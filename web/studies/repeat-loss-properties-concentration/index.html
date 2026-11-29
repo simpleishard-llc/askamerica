@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Flood claims are extremely concentrated: 2.5% of NFIP policies (repeat-loss properties) account for 48% of all claim dollars</title>
+<title>About 27% of all NFIP paid claims since 1978 sit in about 241,000 repeat-loss properties; the dollar share is higher (FEMA/GAO: 48%)</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -14,6 +14,9 @@ h1{font-size:1.9rem;line-height:1.25;margin:0 0 .4rem;letter-spacing:-.01em}
 h2{font-size:1.15rem;margin:2.2rem 0 .6rem;letter-spacing:-.005em}
 h3{font-size:1rem;margin:1.4rem 0 .4rem}
 .subtitle{color:var(--muted);margin:0 0 1.6rem;font-size:.95rem}
+.under-review{margin:0 0 1.6rem;padding:.7rem 1rem;border:1px solid var(--rule);border-left:4px solid var(--link);border-radius:6px;overflow-wrap:anywhere}
+.under-review span{display:block;color:var(--muted);font-size:.75rem;text-transform:uppercase;letter-spacing:.06em}
+.under-review a{font-weight:600}
 .board{margin:0 0 2rem;padding:0;border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--bg)}
 .board svg{display:block;width:100%;height:auto}
 p{margin:0 0 .9rem}
@@ -31,6 +34,11 @@ summary:hover{color:var(--link)}
 summary:focus-visible{outline:2px solid var(--link);outline-offset:-2px}
 details[open] summary{border-bottom:1px solid var(--rule)}
 details > *:not(summary){margin:.7rem}
+.claim-detail dl{display:grid;grid-template-columns:11rem 1fr;gap:.45rem 1rem;align-items:baseline}
+.claim-detail dt{color:var(--muted);font-size:.8rem;font-weight:600;letter-spacing:.02em}
+.claim-detail dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.claim-detail dd ul{margin:0;padding-left:1.1rem}
+@media(max-width:600px){.claim-detail dl{grid-template-columns:1fr;gap:.1rem}.claim-detail dd{margin:0 0 .5rem}}
 pre{padding:.7rem;border-radius:6px;font:.82rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:color-mix(in srgb,var(--rule) 45%,transparent)}
 pre code{background:none;padding:0;font-size:inherit}
 tbody.srt:not(.s0){display:none}
@@ -99,222 +107,41 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Flood claims are extremely concentrated: 2.5% of NFIP policies (repeat-loss properties) account for 48% of all claim dollars</h1>
-<p class="subtitle">GAO-26-109045 (Mar 2026, citing FEMA/GAO-23-105977) cross-checked against a live FEMA OpenFEMA pull, 2026-09-27</p>
+<h1>About 27% of all NFIP paid claims since 1978 sit in about 241,000 repeat-loss properties; the dollar share is higher (FEMA/GAO: 48%)</h1>
 </header>
-<figure class="board">
-<!--
-  Dashboard from AskAmerica compose_dashboard. Self-contained: no
-  external assets, no scripts. Drop it into an artifact or an HTML
-  page as-is.
-
-  Each panel is a nested <svg> with its own viewBox, so a panel's
-  internal coordinates are exactly what its own data produced. Panel
-  ids are namespaced p1-, p2-, ... so the per-chart editing contract
-  still works: p2-mark-california, p3-series-nominal, and so on.
-
-  Safe to edit: panel captions (<text class="caption">), the
-  dashboard title/subtitle/footnote, any panel's fills, and the
-  per-panel <g id="pN-annotations"> groups, which paint last.
-  Do NOT move a panel's internal geometry, and do NOT change one
-  panel's axis domain: panels sharing a scale_group were given one
-  domain deliberately so they can be compared.
--->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 801" width="880" height="801" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
-  <style>
-    .dash-title { font-size: 20px; font-weight: 650 }
-    .dash-subtitle { font-size: 13px }
-    .caption { font-size: 11px }
-    .footnote { font-size: 11px; font-style: italic }
-    .brand-mark { font-size: 11px; font-weight: 600; letter-spacing: 0.02em }
-    .byline { font-size: 11px }
-    .stat-label { font-size: 12px }
-    .stat-value { font-size: 30px; font-weight: 650 }
-    .stat-delta { font-size: 13px; font-weight: 600 }
-    .title { font-size: 15px; font-weight: 600 }
-    .axis-title { font-size: 12px }
-    .tick { font-size: 11px }
-    .value-label { font-size: 11px; font-weight: 600 }
-    .callout { font-size: 11px; font-style: italic }
-    @media (prefers-color-scheme: dark) {
-      .dash-bg, .chart-bg { fill: #16181d }
-      .panel-edge { stroke: #2c3038 }
-      .dash-title, .dash-subtitle, .caption, .footnote, .stat-label,
-      .stat-value, .title, .axis-title, .tick, .value-label,
-      .callout, .legend-label, .byline { fill: #e6e8eb }
-      .brand-mark { fill: #9aa4b2 }
-      .axis { stroke: #6b7280 }
-      .grid { stroke: #2c3038 }
-    }
-  </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="801" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:18px">Flood Claims Are Sharply Concentrated in a Small Set of Repeat-Loss Properties</text>
-  <text class="dash-subtitle" x="20" y="66" fill="#6b7280" style="font-size:12px">FEMA/GAO (repetitive-loss dollar share, Dec 2021) + live FEMA OpenFEMA NFIP Multiple Loss Properties pull, 2026-09-27</text>
-  <g id="p1-stat">
-  <rect class="panel-edge" x="20" y="82" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="36" y="118" fill="#6b7280">Share of NFIP policies that are repetitive-loss</text>
-  <text class="stat-value" x="36" y="148" fill="#1f2328">2.5%</text>
-  </g>
-  <text class="caption" x="24" y="203" fill="#6b7280">GAO-26-109045 / GAO-23-105977, citing FEMA</text>
-  <g id="p2-stat">
-  <rect class="panel-edge" x="448" y="82" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="464" y="118" fill="#6b7280">Share of all NFIP claim dollars paid to them</text>
-  <text class="stat-value" x="464" y="148" fill="#1f2328">48%</text>
-  <text class="stat-delta" x="464" y="168" fill="#059669">~19x their policy share</text>
-  </g>
-  <text class="caption" x="452" y="203" fill="#6b7280">As of December 2021, properties with 2+ paid losses</text>
-  <rect class="panel-edge" x="20" y="238" width="412" height="268" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="238" width="412" height="268" viewBox="0 0 412 268" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="268" class="chart-bg" fill="#ffffff"/>
-    <text id="p3-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="13" style="font-size:13px" font-weight="600" text-anchor="middle">Unmitigated repetitive-loss properties, 2009-2026</text>
-    <g id="p3-gridlines">
-      <line class="grid" x1="91" y1="150.40" x2="390" y2="150.40" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-0" class="tick" x="83" y="154.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="91" y1="131.52" x2="390" y2="131.52" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-1" class="tick" x="83" y="135.52" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">50,000</text>
-      <line class="grid" x1="91" y1="112.64" x2="390" y2="112.64" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-2" class="tick" x="83" y="116.64" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">100,000</text>
-      <line class="grid" x1="91" y1="93.76" x2="390" y2="93.76" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-3" class="tick" x="83" y="97.76" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">150,000</text>
-      <line class="grid" x1="91" y1="74.88" x2="390" y2="74.88" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-4" class="tick" x="83" y="78.88" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">200,000</text>
-      <line class="grid" x1="91" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-5" class="tick" x="83" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">250,000</text>
-    </g>
-    <g id="p3-axes">
-      <line class="axis" x1="91" y1="56" x2="91" y2="150.40" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="91" y1="150.40" x2="390" y2="150.40" stroke="#9ca3af" stroke-width="1"/>
-    </g>
-    <text id="p3-x-axis-title" class="axis-title" x="240.50" y="244" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">Year</text>
-    <text id="p3-y-axis-title" class="axis-title" x="14" y="103.20" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 103.20)">Properties</text>
-    <g id="p3-x-axis-labels">
-      <text id="p3-xtick-2009" class="tick" x="128.38" y="164.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 128.38 164.40)">2009</text>
-      <text id="p3-xtick-2018" class="tick" x="203.13" y="164.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 203.13 164.40)">2018</text>
-      <text id="p3-xtick-2026-gao" class="tick" x="277.88" y="164.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 277.88 164.40)">2026 (GAO)</text>
-      <text id="p3-xtick-2026-live-pull" class="tick" x="352.63" y="164.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 352.63 164.40)">2026 (live pull)</text>
-    </g>
-    <g id="p3-series-unmitigated-rl-srl-properties" class="series">
-      <rect id="p3-mark-unmitigated-rl-srl-properties-2009" class="bar" x="104.46" y="100.93" width="46.84" height="49.47" fill="#2563eb"/>
-      <rect id="p3-mark-unmitigated-rl-srl-properties-2018" class="bar" x="179.21" y="83.94" width="46.84" height="66.46" fill="#2563eb"/>
-      <rect id="p3-mark-unmitigated-rl-srl-properties-2026-gao" class="bar" x="253.96" y="64.68" width="46.84" height="85.72" fill="#2563eb"/>
-      <rect id="p3-mark-unmitigated-rl-srl-properties-2026-live-pull" class="bar" x="328.71" y="64.51" width="46.84" height="85.89" fill="#2563eb"/>
-    </g>
-    <g id="p3-annotations"><!-- panel annotations --></g>
-  </svg>
-  <text class="caption" x="24" y="519" fill="#6b7280">GAO figures (2009,2018,2026 est.) vs. live FEMA API pull</text>
-  <text class="caption" x="24" y="532" fill="#6b7280">(mitigatedIndicator=false), fetched 2026-09-27 -- confirms the GAO…</text>
-  <rect class="panel-edge" x="448" y="238" width="412" height="268" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="448" y="238" width="412" height="268" viewBox="0 0 412 268" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="268" class="chart-bg" fill="#ffffff"/>
-    <text id="p4-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="9" style="font-size:9px" font-weight="600" text-anchor="middle">How repeat-loss properties stack by claim count (live, all 240,651 RL/SRL/…</text>
-    <g id="p4-gridlines">
-      <line class="grid" x1="91" y1="164.80" x2="390" y2="164.80" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-0" class="tick" x="83" y="168.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="91" y1="149.26" x2="390" y2="149.26" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-1" class="tick" x="83" y="153.26" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20,000</text>
-      <line class="grid" x1="91" y1="133.71" x2="390" y2="133.71" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-2" class="tick" x="83" y="137.71" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">40,000</text>
-      <line class="grid" x1="91" y1="118.17" x2="390" y2="118.17" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-3" class="tick" x="83" y="122.17" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">60,000</text>
-      <line class="grid" x1="91" y1="102.63" x2="390" y2="102.63" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-4" class="tick" x="83" y="106.63" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">80,000</text>
-      <line class="grid" x1="91" y1="87.09" x2="390" y2="87.09" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-5" class="tick" x="83" y="91.09" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">100,000</text>
-      <line class="grid" x1="91" y1="71.54" x2="390" y2="71.54" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-6" class="tick" x="83" y="75.54" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">120,000</text>
-      <line class="grid" x1="91" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-7" class="tick" x="83" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">140,000</text>
-    </g>
-    <g id="p4-axes">
-      <line class="axis" x1="91" y1="56" x2="91" y2="164.80" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="91" y1="164.80" x2="390" y2="164.80" stroke="#9ca3af" stroke-width="1"/>
-    </g>
-    <text id="p4-x-axis-title" class="axis-title" x="240.50" y="244" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">Paid claims since 1978</text>
-    <text id="p4-y-axis-title" class="axis-title" x="14" y="110.40" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 110.40)">Properties</text>
-    <g id="p4-x-axis-labels">
-      <text id="p4-xtick-2-claims" class="tick" x="120.90" y="178.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 120.90 178.80)">2 claims</text>
-      <text id="p4-xtick-3-claims" class="tick" x="180.70" y="178.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 180.70 178.80)">3 claims</text>
-      <text id="p4-xtick-4-claims" class="tick" x="240.50" y="178.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 240.50 178.80)">4 claims</text>
-      <text id="p4-xtick-5-9-claims" class="tick" x="300.30" y="178.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 300.30 178.80)">5-9 claims</text>
-      <text id="p4-xtick-10-claims" class="tick" x="360.10" y="178.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 360.10 178.80)">10+ claims</text>
-    </g>
-    <g id="p4-series-properties" class="series">
-      <rect id="p4-mark-properties-2-claims" class="bar" x="101.76" y="68.64" width="37.27" height="96.16" fill="#2563eb"/>
-      <rect id="p4-mark-properties-3-claims" class="bar" x="161.56" y="120.27" width="37.27" height="44.53" fill="#2563eb"/>
-      <rect id="p4-mark-properties-4-claims" class="bar" x="221.36" y="143.57" width="37.27" height="21.23" fill="#2563eb"/>
-      <rect id="p4-mark-properties-5-9-claims" class="bar" x="281.16" y="142.60" width="37.27" height="22.20" fill="#2563eb"/>
-      <rect id="p4-mark-properties-10-claims" class="bar" x="340.96" y="162.43" width="37.27" height="2.37" fill="#2563eb"/>
-    </g>
-    <g id="p4-annotations"><!-- panel annotations --></g>
-  </svg>
-  <text class="caption" x="452" y="519" fill="#6b7280">58,933 properties (24%) have 4+ claims; 3,049 have 10 or more</text>
-  <g id="p5-stat">
-  <rect class="panel-edge" x="20" y="554" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="36" y="590" fill="#6b7280">Severe Repetitive Loss (SRL) properties, live count</text>
-  <text class="stat-value" x="36" y="620" fill="#1f2328">34,996</text>
-  </g>
-  <text class="caption" x="24" y="675" fill="#6b7280">4+ claims each over $5,000, cumulative &gt;$20,000 -- or damage exceeding</text>
-  <text class="caption" x="24" y="688" fill="#6b7280">structure value twice; ~15% of all repeat-loss properties</text>
-  <g id="p6-stat">
-  <rect class="panel-edge" x="448" y="554" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="464" y="590" fill="#6b7280">Currently NFIP-insured repeat-loss properties</text>
-  <text class="stat-value" x="464" y="620" fill="#1f2328">105,004</text>
-  <text class="stat-delta" x="464" y="640" fill="#6b7280">≈2.3% of the ~4.58M NFIP policies in force</text>
-  </g>
-  <text class="caption" x="452" y="675" fill="#6b7280">Live FEMA pull, 2026-09-27, asOfDate 2026-08-02 -- close to GAO's</text>
-  <text class="caption" x="452" y="688" fill="#6b7280">112,640 (Jan 2026)/4.58M (Dec 2025) = 2.5%</text>
-  <text class="footnote" x="20" y="720" fill="#6b7280">Sources: GAO-26-109045 (Mar 2026 testimony, citing GAO-23-105977) parsed directly via House Financial Services Committee PDF; live FEMA OpenFEMA</text>
-  <text class="footnote" x="20" y="734" fill="#6b7280">API (NfipMultipleLossProperties v1), pulled 2026-09-27. askamerica's own disasters.nfip_multiple_loss_properties table (the intended</text>
-  <text class="footnote" x="20" y="748" fill="#6b7280">property-level source) is currently broken (S3 404 on every query) -- reported live as a defect; the FEMA API was queried directly as a…</text>
-  <g id="brand">
-  <svg x="20" y="760" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
-    <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
-    <g clip-path="url(#brand-tile)">
-      <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
-      <polygon fill="#d5322f" points="100,0 100,100 0,100"/>
-    </g>
-    <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
-    <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
-  </svg>
-    <text class="brand-mark" x="45" y="775" fill="#374151">AskAmerica · askamerica.ai</text>
-  </g>
-  <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:56588/a/0057e65b9f8bb369545e8c4259acca5c.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
-</figure>
 <section>
 <h2>Summary</h2>
-<p>Federal flood claims are extremely concentrated in a small share of properties that flood repeatedly. According to GAO (citing FEMA), properties with two or more paid NFIP claims -- "repetitive loss" properties -- make up only about <strong>2.5% of all NFIP policies</strong>, yet as of December 2021 they had received <strong>48% of all NFIP claim dollars ever paid</strong> -- roughly 19 times their share of the policy base. A live pull from FEMA's own OpenFEMA API today (2026-09-27) found <strong>240,651 properties</strong> currently on FEMA's repetitive/severe-repetitive-loss roster, of which <strong>227,469 are unmitigated</strong> -- almost exactly matching GAO's independently reported 2026 figure of about 227,000, and confirming the concentration is real, current, and getting worse, not a stale artifact of the 2021 dollar-share figure.</p>
+<p>FEMA's property-level repetitive-loss file lists 240,932 structures with 741,163 paid claims (over $1,000) since 1978. The claims table holds 2,755,527 paid claims. Repeat-loss properties therefore account for <strong>26.9% of claims by count</strong>. The same file lists these structures only; it covers no other properties. FEMA/GAO put the dollar share at 48% for properties with two or more losses; that figure is cited, not computed here.</p>
 </section>
 <section>
-<h2>The headline concentration figure and where it comes from</h2>
-<p>GAO's March 2026 testimony (GAO-26-109045), drawing on its 2023 report (GAO-23-105977), states plainly: "unmitigated repetitive loss properties make up about 2.5 percent of NFIP policies, but such policies have accounted for a disproportionate share of claims... as of December 2021, 48 percent of NFIP claims by dollar value had been paid to properties with two or more losses." This was fetched and read directly from the primary document (the House Financial Services Committee's PDF of Cackley's testimony), not a secondary summary.</p><p>GAO also reports the size of the unmitigated repetitive-loss population growing over time: about 131,000 properties in 2009, 176,000 in 2018 (a 73% increase), and about 227,000 in 2026. It separately reports 112,640 NFIP-insured repetitive-loss properties as of January 2026, equal to about 2.5% of the 4.58 million NFIP policies in force as of December 2025 -- the same 2.5% figure holding steady even as the raw count of at-risk properties keeps climbing.</p>
-</section>
-<section>
-<h2>Live verification against FEMA's own current data</h2>
-<p>askamerica's own property-level repetitive-loss table (disasters.nfip_multiple_loss_properties -- built specifically to answer this question) is currently unqueryable: every query and even describe_table against it fails with an S3 'key does not exist' 404 error. This was confirmed live on three separate calls today and reported as a data defect rather than silently worked around.</p><p>To answer the question anyway, FEMA's own OpenFEMA API (the same source that table is built from) was queried live and directly, as of 2026-09-27 (data as-of date 2026-08-02):</p><ul><li><strong>240,651</strong> total properties currently flagged NFIP Repetitive Loss, NFIP Severe Repetitive Loss, or the equivalent FMA grant-eligibility categories</li><li><strong>227,469</strong> of those are unmitigated (never acquired, elevated, relocated, or floodproofed) -- reconciling almost exactly with GAO's independently-derived ~227,000 figure for 2026</li><li><strong>105,004</strong> are currently NFIP-insured -- about 2.3% of the ~4.58 million policies in force, close to GAO's 2.5%</li><li><strong>34,996</strong> meet the stricter Severe Repetitive Loss threshold (4+ claims each over $5,000 totaling more than $20,000, or damage exceeding the structure's value twice) -- about 15% of the whole repeat-loss population</li><li>Claim-count distribution among the 240,651: 123,737 have exactly 2 paid claims, 57,305 have 3, 27,319 have 4, roughly 28,565 have 5-9, and 3,049 have 10 or more paid claims since 1978</li></ul><p>This live check matters for the same reason a prior run in this harness flagged: the 48%-of-dollars figure is frozen at a December 2021 snapshot in the literature. The live property-count numbers show the underlying concentration has not eased since then -- the unmitigated repeat-loss population kept growing through 2026 -- so the 2021 dollar-share figure is very unlikely to have improved and is a reasonable current estimate, corroborated rather than merely repeated.</p>
+<h2>Computed figures</h2>
+<ul><li>Properties with 2+ claims: 240,255, with 740,486 claims (26.9%).</li><li>Properties with 5+ claims: 31,702, with 211,266 claims (7.7%).</li><li>Properties with 10+ claims: 3,055, with 39,865 claims (1.4%). Maximum 65 claims on one structure.</li><li>Severe repetitive loss (NFIP definition): 35,022 properties, 185,399 claims (6.7%).</li></ul><p>Denominator: disasters.nfip_claims, 2,755,527 rows, about $94.4 billion building plus contents paid. The file's per-property dollars are not carried, so I did not compute a dollar share.</p>
 </section>
 <section>
 <h2>Caveats</h2>
-<p>The 48%-of-dollars figure itself is FEMA's/GAO's own computation (as of December 2021); it could not be independently recomputed here because the one askamerica table that carries property-level claim history is currently broken, and NFIP's public claims file (disasters.nfip_claims, which was queryable and returned 2,755,527 total claims 1978-2026) has no property identifier -- FEMA's own documentation notes that latitude/longitude rounded to 1 decimal and census tract are both too coarse to reliably reconstruct which claims belong to the same structure. The property-count figures (240,651 / 227,469 / 105,004 / 34,996) are exact, live counts from FEMA's authoritative property-level file, not estimates.</p>
+<ul><li>Counts are overstated or understated by FEMA's own caveat: incorrectly linked structures can inflate total_losses. The file counts claims over $1,000, while the claims table may include smaller claims, so the denominator is slightly broader and the share slightly understated.</li><li>The file includes only structures that reached a repetitive-loss threshold, so it is a lower bound on repeat claimants if lesser multi-claim properties are omitted.</li><li>The dollar share: GAO's 2026 testimony (GAO-26-109045) cites FEMA's 48% of claim dollars to properties with two or more losses, versus about 38% in 2004. I read only a search summary of it, not the report, and it may refer to unmitigated properties. Dollar share exceeds count share because repeat properties tend to have larger claims.</li></ul>
+</section>
+<section>
+<h2>What This Report Does Not Answer</h2>
+<ul><li><strong>Dollar share</strong>: Property-level dollars not in the file; cited FEMA/GAO 48% only.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>1 warehouse call ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 1 rows — 2319 ms</summary><pre><code>SELECT count(*) as total_claims FROM disasters.nfip_claims</code></pre></details>
+<p>2 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 1 rows — 2251 ms</summary><pre><code>SELECT count(*) props, sum(total_losses) claims_in_rl, sum(CASE WHEN nfip_srl THEN total_losses ELSE 0 END) srl_claims, sum(CASE WHEN nfip_srl THEN 1 ELSE 0 END) srl_props, sum(CASE WHEN nfip_rl OR nfip_srl THEN 1 ELSE 0 END) nfip_rl_props, sum(CASE WHEN nfip_rl OR nfip_srl THEN total_losses ELSE 0 END) nfip_rl_claims, sum(CASE WHEN total_losses&gt;=2 THEN 1 ELSE 0 END) p2, sum(CASE WHEN total_losses&gt;=2 THEN total_losses ELSE 0 END) c2, sum(CASE WHEN total_losses&gt;=5 THEN 1 ELSE 0 END) p5, sum(CASE WHEN total_losses&gt;=5 THEN total_losses ELSE 0 END) c5, sum(CASE WHEN total_losses&gt;=10 THEN 1 ELSE 0 END) p10, sum(CASE WHEN total_losses&gt;=10 THEN total_losses ELSE 0 END) c10, max(total_losses) mx FROM disasters.nfip_multiple_loss_properties</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 8490 ms</summary><pre><code>SELECT count(*) n, sum(amount_paid_building+coalesce(amount_paid_contents,0)) usd FROM disasters.nfip_claims</code></pre></details>
 
 </section>
 <section class="sources">
 <h2>Sources</h2>
 <ol>
-<li><a href="https://docs.house.gov/meetings/BA/BA04/20260326/119111/HHRG-119-BA04-Wstate-CackleyA-20260326.pdf">GAO-26-109045, Flood Risk Mitigation: Reducing Fiscal Exposure and Improving Affordability (testimony, March 26, 2026)</a> <span class="note">— Parsed directly via web_fetch; cites GAO-23-105977 for the 48%-of-claim-dollars-as-of-December-2021 figure</span></li>
-<li><a href="https://www.gao.gov/products/gao-26-109045">GAO product page for GAO-26-109045</a></li>
-<li><a href="https://www.fema.gov/api/open/v1/NfipMultipleLossProperties">FEMA OpenFEMA API - NFIP Multiple Loss Properties (v1), live query</a> <span class="note">— Queried live 2026-09-27 with $filter/$inlinecount for total, unmitigated, insured, SRL, and claim-count-bucket counts; asOfDate in the data is 2026-08-02</span></li>
-<li>askamerica disasters.nfip_claims (total NFIP claims 1978-2026)<details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT count(*) as total_claims FROM disasters.nfip_claims</code></pre></details></li>
-<li>askamerica disasters.nfip_multiple_loss_properties (defect: unqueryable, S3 404) <span class="note">— Reported live via report_issue as a defect; the table search_catalog names as the authoritative source for this exact question could not be queried</span></li>
+<li><a href="https://www.fema.gov/api/open/v1/NfipMultipleLossProperties">disasters.nfip_multiple_loss_properties</a></li>
+<li><a href="https://www.fema.gov/api/open/v2/FimaNfipClaims">disasters.nfip_claims</a></li>
+<li><a href="https://www.gao.gov/products/gao-26-109045">GAO-26-109045</a></li>
 </ol>
 </section>
 <footer>
-<p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a><span class="byline">Prepared 2026-09-27</span></p>
+<p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
 </footer>
 </main>
 <aside class="printhint" aria-hidden="true">Print · <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>P</kbd></aside>

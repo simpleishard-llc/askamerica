@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Deposit growth at stablecoin-exposed regional banks slowed only mildly since the GENIUS Act — and the signal is not statistically distinguishable from noise</title>
+<title>No sign that deposit growth slowed at banks most exposed to stablecoins; if anything, low-cost-deposit banks held up better</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -14,6 +14,9 @@ h1{font-size:1.9rem;line-height:1.25;margin:0 0 .4rem;letter-spacing:-.01em}
 h2{font-size:1.15rem;margin:2.2rem 0 .6rem;letter-spacing:-.005em}
 h3{font-size:1rem;margin:1.4rem 0 .4rem}
 .subtitle{color:var(--muted);margin:0 0 1.6rem;font-size:.95rem}
+.under-review{margin:0 0 1.6rem;padding:.7rem 1rem;border:1px solid var(--rule);border-left:4px solid var(--link);border-radius:6px;overflow-wrap:anywhere}
+.under-review span{display:block;color:var(--muted);font-size:.75rem;text-transform:uppercase;letter-spacing:.06em}
+.under-review a{font-weight:600}
 .board{margin:0 0 2rem;padding:0;border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--bg)}
 .board svg{display:block;width:100%;height:auto}
 p{margin:0 0 .9rem}
@@ -31,6 +34,11 @@ summary:hover{color:var(--link)}
 summary:focus-visible{outline:2px solid var(--link);outline-offset:-2px}
 details[open] summary{border-bottom:1px solid var(--rule)}
 details > *:not(summary){margin:.7rem}
+.claim-detail dl{display:grid;grid-template-columns:11rem 1fr;gap:.45rem 1rem;align-items:baseline}
+.claim-detail dt{color:var(--muted);font-size:.8rem;font-weight:600;letter-spacing:.02em}
+.claim-detail dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.claim-detail dd ul{margin:0;padding-left:1.1rem}
+@media(max-width:600px){.claim-detail dl{grid-template-columns:1fr;gap:.1rem}.claim-detail dd{margin:0 0 .5rem}}
 pre{padding:.7rem;border-radius:6px;font:.82rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:color-mix(in srgb,var(--rule) 45%,transparent)}
 pre code{background:none;padding:0;font-size:inherit}
 tbody.srt:not(.s0){display:none}
@@ -89,31 +97,61 @@ figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:
 .dl{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;text-decoration:none;color:var(--muted);letter-spacing:.03em}
 .dl:hover{color:var(--link)}
 @media screen{
-#s5-t1-s1:checked ~ table tbody.s0{display:none}
-#s5-t1-s1:checked ~ table tbody.s1{display:table-row-group}
-#s5-t1-s1:checked ~ table label[for="s5-t1-s1"]{color:var(--link)}
-#s5-t1-s1:checked ~ table label[for="s5-t1-s1"] .srtcue{opacity:1}
-#s5-t1-s1:checked ~ .srtreset{display:inline-block}
-#s5-t1-s2:checked ~ table tbody.s0{display:none}
-#s5-t1-s2:checked ~ table tbody.s2{display:table-row-group}
-#s5-t1-s2:checked ~ table label[for="s5-t1-s2"]{color:var(--link)}
-#s5-t1-s2:checked ~ table label[for="s5-t1-s2"] .srtcue{opacity:1}
-#s5-t1-s2:checked ~ .srtreset{display:inline-block}
-#s5-t1-s3:checked ~ table tbody.s0{display:none}
-#s5-t1-s3:checked ~ table tbody.s3{display:table-row-group}
-#s5-t1-s3:checked ~ table label[for="s5-t1-s3"]{color:var(--link)}
-#s5-t1-s3:checked ~ table label[for="s5-t1-s3"] .srtcue{opacity:1}
-#s5-t1-s3:checked ~ .srtreset{display:inline-block}
-#s5-t1-s4:checked ~ table tbody.s0{display:none}
-#s5-t1-s4:checked ~ table tbody.s4{display:table-row-group}
-#s5-t1-s4:checked ~ table label[for="s5-t1-s4"]{color:var(--link)}
-#s5-t1-s4:checked ~ table label[for="s5-t1-s4"] .srtcue{opacity:1}
-#s5-t1-s4:checked ~ .srtreset{display:inline-block}
-#s5-t1-s5:checked ~ table tbody.s0{display:none}
-#s5-t1-s5:checked ~ table tbody.s5{display:table-row-group}
-#s5-t1-s5:checked ~ table label[for="s5-t1-s5"]{color:var(--link)}
-#s5-t1-s5:checked ~ table label[for="s5-t1-s5"] .srtcue{opacity:1}
-#s5-t1-s5:checked ~ .srtreset{display:inline-block}
+#s3-t1-s1:checked ~ table tbody.s0{display:none}
+#s3-t1-s1:checked ~ table tbody.s1{display:table-row-group}
+#s3-t1-s1:checked ~ table label[for="s3-t1-s1"]{color:var(--link)}
+#s3-t1-s1:checked ~ table label[for="s3-t1-s1"] .srtcue{opacity:1}
+#s3-t1-s1:checked ~ .srtreset{display:inline-block}
+#s3-t1-s2:checked ~ table tbody.s0{display:none}
+#s3-t1-s2:checked ~ table tbody.s2{display:table-row-group}
+#s3-t1-s2:checked ~ table label[for="s3-t1-s2"]{color:var(--link)}
+#s3-t1-s2:checked ~ table label[for="s3-t1-s2"] .srtcue{opacity:1}
+#s3-t1-s2:checked ~ .srtreset{display:inline-block}
+#s3-t1-s3:checked ~ table tbody.s0{display:none}
+#s3-t1-s3:checked ~ table tbody.s3{display:table-row-group}
+#s3-t1-s3:checked ~ table label[for="s3-t1-s3"]{color:var(--link)}
+#s3-t1-s3:checked ~ table label[for="s3-t1-s3"] .srtcue{opacity:1}
+#s3-t1-s3:checked ~ .srtreset{display:inline-block}
+#s3-t1-s4:checked ~ table tbody.s0{display:none}
+#s3-t1-s4:checked ~ table tbody.s4{display:table-row-group}
+#s3-t1-s4:checked ~ table label[for="s3-t1-s4"]{color:var(--link)}
+#s3-t1-s4:checked ~ table label[for="s3-t1-s4"] .srtcue{opacity:1}
+#s3-t1-s4:checked ~ .srtreset{display:inline-block}
+#s3-t1-s5:checked ~ table tbody.s0{display:none}
+#s3-t1-s5:checked ~ table tbody.s5{display:table-row-group}
+#s3-t1-s5:checked ~ table label[for="s3-t1-s5"]{color:var(--link)}
+#s3-t1-s5:checked ~ table label[for="s3-t1-s5"] .srtcue{opacity:1}
+#s3-t1-s5:checked ~ .srtreset{display:inline-block}
+#s3-t2-s1:checked ~ table tbody.s0{display:none}
+#s3-t2-s1:checked ~ table tbody.s1{display:table-row-group}
+#s3-t2-s1:checked ~ table label[for="s3-t2-s1"]{color:var(--link)}
+#s3-t2-s1:checked ~ table label[for="s3-t2-s1"] .srtcue{opacity:1}
+#s3-t2-s1:checked ~ .srtreset{display:inline-block}
+#s3-t2-s2:checked ~ table tbody.s0{display:none}
+#s3-t2-s2:checked ~ table tbody.s2{display:table-row-group}
+#s3-t2-s2:checked ~ table label[for="s3-t2-s2"]{color:var(--link)}
+#s3-t2-s2:checked ~ table label[for="s3-t2-s2"] .srtcue{opacity:1}
+#s3-t2-s2:checked ~ .srtreset{display:inline-block}
+#s3-t2-s3:checked ~ table tbody.s0{display:none}
+#s3-t2-s3:checked ~ table tbody.s3{display:table-row-group}
+#s3-t2-s3:checked ~ table label[for="s3-t2-s3"]{color:var(--link)}
+#s3-t2-s3:checked ~ table label[for="s3-t2-s3"] .srtcue{opacity:1}
+#s3-t2-s3:checked ~ .srtreset{display:inline-block}
+#s3-t2-s4:checked ~ table tbody.s0{display:none}
+#s3-t2-s4:checked ~ table tbody.s4{display:table-row-group}
+#s3-t2-s4:checked ~ table label[for="s3-t2-s4"]{color:var(--link)}
+#s3-t2-s4:checked ~ table label[for="s3-t2-s4"] .srtcue{opacity:1}
+#s3-t2-s4:checked ~ .srtreset{display:inline-block}
+#s3-t2-s5:checked ~ table tbody.s0{display:none}
+#s3-t2-s5:checked ~ table tbody.s5{display:table-row-group}
+#s3-t2-s5:checked ~ table label[for="s3-t2-s5"]{color:var(--link)}
+#s3-t2-s5:checked ~ table label[for="s3-t2-s5"] .srtcue{opacity:1}
+#s3-t2-s5:checked ~ .srtreset{display:inline-block}
+#s3-t2-s6:checked ~ table tbody.s0{display:none}
+#s3-t2-s6:checked ~ table tbody.s6{display:table-row-group}
+#s3-t2-s6:checked ~ table label[for="s3-t2-s6"]{color:var(--link)}
+#s3-t2-s6:checked ~ table label[for="s3-t2-s6"] .srtcue{opacity:1}
+#s3-t2-s6:checked ~ .srtreset{display:inline-block}
 }
 </style>
 </head>
@@ -126,8 +164,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Deposit growth at stablecoin-exposed regional banks slowed only mildly since the GENIUS Act — and the signal is not statistically distinguishable from noise</h1>
-<p class="subtitle">FDIC call-report deposits, 5 stablecoin-exposed regionals vs. 4 diversified money-center banks, year before vs. year after the GENIUS Act (July 18, 2025)</p>
+<h1>No sign that deposit growth slowed at banks most exposed to stablecoins; if anything, low-cost-deposit banks held up better</h1>
+<p class="subtitle">FDIC call reports (banking.financials), domestic deposits, balanced panel of ~4,200 banks; 4-quarter windows ending Jun-2025 vs Jun-2026</p>
 </header>
 <figure class="board">
 <!--
@@ -147,7 +185,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 801" width="880" height="801" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 446" width="880" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -174,113 +212,106 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="801" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:15px">Bank Deposit Growth: Stablecoin-Exposed Regionals vs. Diversified Banks, Before/After GENI…</text>
-  <text class="dash-subtitle" x="20" y="66" fill="#6b7280" style="font-size:12px">FDIC Call Report domestic deposits, YoY growth in the year before vs. year after the GENIUS Act (signed July 18, 2025)</text>
-  <g id="p1-stat">
-  <rect class="panel-edge" x="20" y="82" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="36" y="118" fill="#6b7280">Exposed regionals: pre-Act YoY deposit growth</text>
-  <text class="stat-value" x="36" y="148" fill="#1f2328">+2.87%</text>
-  </g>
-  <text class="caption" x="24" y="203" fill="#6b7280">M&amp;T, Truist, Citizens, Regions, KeyBank (dollar-weighted), 6/24-6/25</text>
-  <g id="p2-stat">
-  <rect class="panel-edge" x="448" y="82" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="464" y="118" fill="#6b7280">Exposed regionals: post-Act YoY deposit growth</text>
-  <text class="stat-value" x="464" y="148" fill="#1f2328">+2.08%</text>
-  <text class="stat-delta" x="464" y="168" fill="#dc2626">-0.79pp</text>
-  </g>
-  <text class="caption" x="452" y="203" fill="#6b7280">Same 5 banks, 6/25-6/26 — a mild deceleration</text>
-  <g id="p3-stat">
-  <rect class="panel-edge" x="20" y="238" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="36" y="274" fill="#6b7280">Diversified banks: pre-Act YoY deposit growth</text>
-  <text class="stat-value" x="36" y="304" fill="#1f2328">+3.94%</text>
-  </g>
-  <text class="caption" x="24" y="359" fill="#6b7280">JPMorgan, BofA, Wells Fargo, Citibank (dollar-weighted), 6/24-6/25</text>
-  <g id="p4-stat">
-  <rect class="panel-edge" x="448" y="238" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="464" y="274" fill="#6b7280">Diversified banks: post-Act YoY deposit growth</text>
-  <text class="stat-value" x="464" y="304" fill="#1f2328">+5.89%</text>
-  <text class="stat-delta" x="464" y="324" fill="#059669">+1.95pp</text>
-  </g>
-  <text class="caption" x="452" y="359" fill="#6b7280">Same 4 banks, 6/25-6/26 — accelerated, not slowed</text>
-  <rect class="panel-edge" x="20" y="394" width="840" height="268" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="394" width="840" height="268" viewBox="0 0 840 268" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="840" height="268" class="chart-bg" fill="#ffffff"/>
-    <text id="p5-chart-title" class="title" x="420" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">YoY deposit growth by bank, pre- vs post-GENIUS Act</text>
-    <g id="p5-gridlines">
-      <line class="grid" x1="60" y1="176" x2="818" y2="176" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p5-ytick-0" class="tick" x="52" y="180" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-2</text>
-      <line class="grid" x1="60" y1="161" x2="818" y2="161" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p5-ytick-1" class="tick" x="52" y="165" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="60" y1="146" x2="818" y2="146" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p5-ytick-2" class="tick" x="52" y="150" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2</text>
-      <line class="grid" x1="60" y1="131" x2="818" y2="131" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p5-ytick-3" class="tick" x="52" y="135" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">4</text>
-      <line class="grid" x1="60" y1="116" x2="818" y2="116" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p5-ytick-4" class="tick" x="52" y="120" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">6</text>
-      <line class="grid" x1="60" y1="101" x2="818" y2="101" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p5-ytick-5" class="tick" x="52" y="105" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">8</text>
-      <line class="grid" x1="60" y1="86" x2="818" y2="86" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p5-ytick-6" class="tick" x="52" y="90" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
-      <line class="grid" x1="60" y1="71" x2="818" y2="71" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p5-ytick-7" class="tick" x="52" y="75" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">12</text>
-      <line class="grid" x1="60" y1="56" x2="818" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p5-ytick-8" class="tick" x="52" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">14</text>
+  <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Median deposit growth by deposit-cost quintile</text>
+  <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Median YoY deposit growth, pre vs post (%)</text>
+    <g id="p1-gridlines">
+      <line class="grid" x1="101" y1="56" x2="101" y2="238" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-0" class="tick" x="101" y="254" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
+      <line class="grid" x1="142.29" y1="56" x2="142.29" y2="238" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-1" class="tick" x="142.29" y="254" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1</text>
+      <line class="grid" x1="183.57" y1="56" x2="183.57" y2="238" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-2" class="tick" x="183.57" y="254" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2</text>
+      <line class="grid" x1="224.86" y1="56" x2="224.86" y2="238" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-3" class="tick" x="224.86" y="254" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">3</text>
+      <line class="grid" x1="266.14" y1="56" x2="266.14" y2="238" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-4" class="tick" x="266.14" y="254" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">4</text>
+      <line class="grid" x1="307.43" y1="56" x2="307.43" y2="238" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-5" class="tick" x="307.43" y="254" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">5</text>
+      <line class="grid" x1="348.71" y1="56" x2="348.71" y2="238" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-6" class="tick" x="348.71" y="254" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">6</text>
+      <line class="grid" x1="390" y1="56" x2="390" y2="238" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-7" class="tick" x="390" y="254" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">7</text>
     </g>
-    <g id="p5-axes">
-      <line class="axis" x1="60" y1="56" x2="60" y2="176" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="60" y1="176" x2="818" y2="176" stroke="#9ca3af" stroke-width="1"/>
+    <g id="p1-axes">
+      <line class="axis" x1="101" y1="56" x2="101" y2="238" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="101" y1="238" x2="390" y2="238" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <text id="p5-x-axis-title" class="axis-title" x="439" y="220" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">Bank</text>
-    <text id="p5-y-axis-title" class="axis-title" x="14" y="116" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle" transform="rotate(-90 14 116)">YoY deposit growth %</text>
-    <g id="p5-x-axis-labels">
-      <text id="p5-xtick-m-t" class="tick" x="102.11" y="194" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">M&amp;T</text>
-      <text id="p5-xtick-truist" class="tick" x="186.33" y="194" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Truist</text>
-      <text id="p5-xtick-citizens" class="tick" x="270.56" y="194" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Citizens</text>
-      <text id="p5-xtick-regions" class="tick" x="354.78" y="194" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Regions</text>
-      <text id="p5-xtick-keybank" class="tick" x="439" y="194" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">KeyBank</text>
-      <text id="p5-xtick-jpmorgan" class="tick" x="523.22" y="194" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">JPMorgan</text>
-      <text id="p5-xtick-bofa" class="tick" x="607.44" y="194" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">BofA</text>
-      <text id="p5-xtick-wells-fargo" class="tick" x="691.67" y="194" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Wells Fargo</text>
-      <text id="p5-xtick-citibank" class="tick" x="775.89" y="194" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Citibank</text>
+    <text id="p1-value-axis-title" class="axis-title" x="245.50" y="282" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">% growth</text>
+    <g id="p1-category-axis-labels">
+      <text id="p1-xtick-q1-lowest-cost" class="tick" x="93" y="78.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Q1 lowest cost</text>
+      <text id="p1-xtick-q2" class="tick" x="93" y="114.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Q2</text>
+      <text id="p1-xtick-q3" class="tick" x="93" y="151" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Q3</text>
+      <text id="p1-xtick-q4" class="tick" x="93" y="187.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Q4</text>
+      <text id="p1-xtick-q5-highest-cost" class="tick" x="93" y="223.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Q5 highest cost</text>
     </g>
-    <g id="p5-series-pre-act-6-24-6-25" class="series">
-      <rect id="p5-mark-pre-act-6-24-6-25-m-t" class="bar" x="75.16" y="139.48" width="25.95" height="21.53" fill="#2563eb"/>
-      <rect id="p5-mark-pre-act-6-24-6-25-truist" class="bar" x="159.38" y="122.98" width="25.95" height="38.03" fill="#2563eb"/>
-      <rect id="p5-mark-pre-act-6-24-6-25-citizens" class="bar" x="243.60" y="161" width="25.95" height="5.47" fill="#2563eb"/>
-      <rect id="p5-mark-pre-act-6-24-6-25-regions" class="bar" x="327.83" y="143.23" width="25.95" height="17.78" fill="#2563eb"/>
-      <rect id="p5-mark-pre-act-6-24-6-25-keybank" class="bar" x="412.05" y="147.28" width="25.95" height="13.72" fill="#2563eb"/>
-      <rect id="p5-mark-pre-act-6-24-6-25-jpmorgan" class="bar" x="496.27" y="114.65" width="25.95" height="46.35" fill="#2563eb"/>
-      <rect id="p5-mark-pre-act-6-24-6-25-bofa" class="bar" x="580.49" y="132.13" width="25.95" height="28.88" fill="#2563eb"/>
-      <rect id="p5-mark-pre-act-6-24-6-25-wells-fargo" class="bar" x="664.72" y="161" width="25.95" height="5.55" fill="#2563eb"/>
-      <rect id="p5-mark-pre-act-6-24-6-25-citibank" class="bar" x="748.94" y="108.80" width="25.95" height="52.20" fill="#2563eb"/>
+    <g id="p1-series-jun24-jun25" class="series">
+      <g class="hover">
+        <title>Q1 lowest cost — Jun24-Jun25: 2.82</title>
+        <rect id="p1-mark-jun24-jun25-q1-lowest-cost" class="bar" x="101" y="62.55" width="116.43" height="10.65" fill="#2563eb"/>
+        <rect class="hit" x="101" y="59.88" width="289" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Q2 — Jun24-Jun25: 4.08</title>
+        <rect id="p1-mark-jun24-jun25-q2" class="bar" x="101" y="98.95" width="168.45" height="10.65" fill="#2563eb"/>
+        <rect class="hit" x="101" y="96.28" width="289" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Q3 — Jun24-Jun25: 4.63</title>
+        <rect id="p1-mark-jun24-jun25-q3" class="bar" x="101" y="135.35" width="191.15" height="10.65" fill="#2563eb"/>
+        <rect class="hit" x="101" y="132.68" width="289" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Q4 — Jun24-Jun25: 5.86</title>
+        <rect id="p1-mark-jun24-jun25-q4" class="bar" x="101" y="171.75" width="241.93" height="10.65" fill="#2563eb"/>
+        <rect class="hit" x="101" y="169.08" width="289" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Q5 highest cost — Jun24-Jun25: 6.78</title>
+        <rect id="p1-mark-jun24-jun25-q5-highest-cost" class="bar" x="101" y="208.15" width="279.92" height="10.65" fill="#2563eb"/>
+        <rect class="hit" x="101" y="205.48" width="289" height="16" fill="#000" fill-opacity="0"/>
+      </g>
     </g>
-    <g id="p5-series-post-act-6-25-6-26" class="series">
-      <rect id="p5-mark-post-act-6-25-6-26-m-t" class="bar" x="102.11" y="143.53" width="25.95" height="17.47" fill="#ea580c"/>
-      <rect id="p5-mark-post-act-6-25-6-26-truist" class="bar" x="186.33" y="158" width="25.95" height="3" fill="#ea580c"/>
-      <rect id="p5-mark-post-act-6-25-6-26-citizens" class="bar" x="270.56" y="119.08" width="25.95" height="41.93" fill="#ea580c"/>
-      <rect id="p5-mark-post-act-6-25-6-26-regions" class="bar" x="354.78" y="161" width="25.95" height="1.28" fill="#ea580c"/>
-      <rect id="p5-mark-post-act-6-25-6-26-keybank" class="bar" x="439.00" y="129.05" width="25.95" height="31.95" fill="#ea580c"/>
-      <rect id="p5-mark-post-act-6-25-6-26-jpmorgan" class="bar" x="523.22" y="128" width="25.95" height="33" fill="#ea580c"/>
-      <rect id="p5-mark-post-act-6-25-6-26-bofa" class="bar" x="607.44" y="157.78" width="25.95" height="3.22" fill="#ea580c"/>
-      <rect id="p5-mark-post-act-6-25-6-26-wells-fargo" class="bar" x="691.67" y="73.85" width="25.95" height="87.15" fill="#ea580c"/>
-      <rect id="p5-mark-post-act-6-25-6-26-citibank" class="bar" x="775.89" y="59.83" width="25.95" height="101.18" fill="#ea580c"/>
+    <g id="p1-series-jun25-jun26" class="series">
+      <g class="hover">
+        <title>Q1 lowest cost — Jun25-Jun26: 2.47</title>
+        <rect id="p1-mark-jun25-jun26-q1-lowest-cost" class="bar" x="101" y="74.20" width="101.98" height="10.65" fill="#ea580c"/>
+        <rect class="hit" x="101" y="71.52" width="289" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Q2 — Jun25-Jun26: 3.95</title>
+        <rect id="p1-mark-jun25-jun26-q2" class="bar" x="101" y="110.60" width="163.08" height="10.65" fill="#ea580c"/>
+        <rect class="hit" x="101" y="107.92" width="289" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Q3 — Jun25-Jun26: 4.94</title>
+        <rect id="p1-mark-jun25-jun26-q3" class="bar" x="101" y="147" width="203.95" height="10.65" fill="#ea580c"/>
+        <rect class="hit" x="101" y="144.32" width="289" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Q4 — Jun25-Jun26: 4.78</title>
+        <rect id="p1-mark-jun25-jun26-q4" class="bar" x="101" y="183.40" width="197.35" height="10.65" fill="#ea580c"/>
+        <rect class="hit" x="101" y="180.72" width="289" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Q5 highest cost — Jun25-Jun26: 4.9</title>
+        <rect id="p1-mark-jun25-jun26-q5-highest-cost" class="bar" x="101" y="219.80" width="202.30" height="10.65" fill="#ea580c"/>
+        <rect class="hit" x="101" y="217.12" width="289" height="16" fill="#000" fill-opacity="0"/>
+      </g>
     </g>
-    <g id="p5-legend">
-      <rect id="p5-legend-swatch-pre-act-6-24-6-25" x="281" y="234" width="11" height="11" fill="#2563eb"/>
-      <text id="p5-legend-label-pre-act-6-24-6-25" class="legend-label" x="297" y="243" fill="#1f2328" font-size="11" style="font-size:11px">Pre-Act (6/24-6/25)</text>
-      <rect id="p5-legend-swatch-post-act-6-25-6-26" x="425" y="234" width="11" height="11" fill="#ea580c"/>
-      <text id="p5-legend-label-post-act-6-25-6-26" class="legend-label" x="441" y="243" fill="#1f2328" font-size="11" style="font-size:11px">Post-Act (6/25-6/26)</text>
+    <g id="p1-legend">
+      <rect id="p1-legend-swatch-jun24-jun25" x="114" y="296" width="11" height="11" fill="#2563eb"/>
+      <text id="p1-legend-label-jun24-jun25" class="legend-label" x="130" y="305" fill="#1f2328" font-size="11" style="font-size:11px">Jun24-Jun25</text>
+      <rect id="p1-legend-swatch-jun25-jun26" x="214" y="296" width="11" height="11" fill="#ea580c"/>
+      <text id="p1-legend-label-jun25-jun26" class="legend-label" x="230" y="305" fill="#1f2328" font-size="11" style="font-size:11px">Jun25-Jun26</text>
     </g>
-    <g id="p5-annotations"><!-- panel annotations --></g>
+    <g id="p1-annotations"><!-- panel annotations --></g>
   </svg>
-  <text class="caption" x="24" y="675" fill="#6b7280">Individual banks are noisy and mixed in direction; the group-level pattern is small and not statistically significant (Welch t-test, p=0.48,</text>
-  <text class="caption" x="24" y="688" fill="#6b7280">n=9).</text>
-  <text class="footnote" x="20" y="720" fill="#6b7280">Source: FDIC BankFind Suite call-report financials (banking.financials). &quot;Exposed&quot; regionals per Standard Chartered's Jan. 2026 NIM-reliance</text>
-  <text class="footnote" x="20" y="734" fill="#6b7280">screen (Huntington and Fifth Third excluded — both show 40%+ deposit jumps in 2026 from bank M&amp;A closings, not organic flows). Wells Fargo's</text>
-  <text class="footnote" x="20" y="748" fill="#6b7280">post-Act jump reflects the Fed lifting its 2018 asset cap in June 2025, unrelated to stablecoins.</text>
   <g id="brand">
-  <svg x="20" y="760" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -289,64 +320,55 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="775" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:63852/a/0e3d713b601c547984494d792e77adb6.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:50677/a/b497546320ca11340bbdd42e08fe458a.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Summary</h2>
-<p>Weak evidence of a slowdown, not a clear one. Using FDIC call-report deposits for five regional banks Standard Chartered's January 2026 research named as most exposed to stablecoin-driven deposit outflows (M&amp;T, Truist, Citizens, Regions, KeyBank), year-over-year domestic deposit growth ticked down slightly, from <strong>+2.87% in the year before</strong> the GENIUS Act was signed (July 18, 2025) to <strong>+2.08% in the year after</strong> (dollar-weighted, June 2024-June 2026). Over the same window, four diversified/money-center banks (JPMorgan, Bank of America, Wells Fargo, Citibank) <em>accelerated</em>, from +3.94% to +5.89%. That gap is directionally consistent with the "exposed banks feel it more" thesis, but at the individual-bank level the pattern is inconsistent (3 of 5 exposed banks slowed, 2 accelerated) and a two-sample t-test on the nine banks' growth deltas is not statistically significant (p=0.48). Two of the most commonly cited "exposed" banks, Huntington and Fifth Third, had to be excluded because 2026 mergers (not stablecoins) roughly doubled their reported deposits. Overall: there is a real, small deceleration among exposed regionals and a real, larger acceleration among diversified banks in the same window, but with only 14 months of post-Act data and n=9 banks, this cannot be called a confirmed stablecoin effect — it is consistent with a mild slowdown, but just as consistent with ordinary bank-to-bank noise.</p>
+<p><strong>No.</strong> Using two proxies for stablecoin exposure, I find no deposit slowdown at the exposed banks. Banks with the lowest deposit costs (cheap transactional balances, the plausible exposure) grew deposits at a median 2.8% in the year before mid-2025 and 2.5% in the year after, a median per-bank change of +0.27 points. Banks with the highest deposit costs slowed most (-1.09 points). Small banks (under $500M) slowed only slightly (4.1% to 3.9% median). Aggregate deposits accelerated at larger banks. Caveat: exposure is a proxy and the post-period is one year, so this cannot rule out an effect. It is descriptive, not causal.</p>
 </section>
 <section>
-<h2>What &quot;clearer regulatory shape&quot; means here</h2>
-<p>The event used as the before/after pivot is the <strong>GENIUS Act</strong> (Guiding and Establishing National Innovation for U.S. Stablecoins Act), signed into law July 18, 2025 — the first comprehensive federal framework for payment stablecoins, requiring 1:1 reserves in cash/Treasuries and <em>banning stablecoin issuers from paying yield directly to holders</em>. That yield ban is exactly why banks lobbied for the bill: without it, stablecoins would compete even more directly for interest-sensitive deposits. A separate market-structure bill governing stablecoin custody/exchange rules was still stalled in the Senate as of late January 2026 per Standard Chartered, so "clearer shape" as of today means GENIUS Act implementation, not full regulatory closure.</p>
+<h2>Exclusions</h2>
+<p>Predicate <code>cost0 IS NOT NULL</code> removed 14 banks whose cost0 (interest expense / deposits) was null, out of 4,201 in the balanced panel. Median growth over all 4,201 banks is 4.61% pre and 4.18% post, so removing the 14 changes nothing material. The regression also left out banks with growth above 100% in either window (4,153 used).</p>
 </section>
 <section>
-<h2>Which banks are &quot;most exposed&quot; and why</h2>
-<p>Standard Chartered's Geoff Kendrick (Jan. 27, 2026 research note, via CoinDesk) screened 19 U.S. banks and securities firms by reliance on net interest margin (NIM) — the metric most directly threatened when sticky retail/transactional deposits migrate to stablecoins. The banks flagged with the largest deposit-outflow risk: <strong>Huntington Bancshares, M&amp;T Bank, Truist Financial, and Citizens Financial Group</strong>. Standard Chartered's broader conclusion: "regional U.S. banks are more exposed on this measure than diversified banks and investment banks, which are least exposed." The firm projects roughly $500B could exit developed-market bank deposits into stablecoins by 2028, versus Citigroup's wider $182B-$908B range through 2030. I added Regions and KeyBank (comparable super-regional, NIM-heavy franchises) to the exposed group to raise the sample past n=4, and used JPMorgan, Bank of America, Wells Fargo and Citibank — the classic diversified/money-center comparison group — as the control.</p>
+<h2>Method</h2>
+<p>Event: GENIUS Act signed 18 July 2025. Pre = Jun-2024 to Jun-2025 deposits, post = Jun-2025 to Jun-2026, both four quarters. Balanced panel of banks reporting at Q2 of 2023 to 2026 with deposits above $10M. Exposure proxies: (1) YTD interest expense / domestic deposits at Jun-2025 (low cost = cheap payment-type balances most substitutable by non-yielding stablecoins), (2) asset size.</p><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s0" checked><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s1"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s2"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s3"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s4"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s5"><table><tr><th><label class="srth" for="s3-t1-s1">Deposit-cost quintile (1 = lowest)<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s2">n<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s3">Median pre<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s4">Median post<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s5">Median per-bank change (pts)<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>1</td><td>838</td><td>2.82%</td><td>2.47%</td><td>+0.27</td></tr><tr><td>2</td><td>838</td><td>4.08%</td><td>3.95%</td><td>-0.21</td></tr><tr><td>3</td><td>837</td><td>4.63%</td><td>4.94%</td><td>+0.16</td></tr><tr><td>4</td><td>837</td><td>5.86%</td><td>4.78%</td><td>-0.58</td></tr><tr><td>5</td><td>837</td><td>6.78%</td><td>4.90%</td><td>-1.09</td></tr></tbody><tbody class="srt s1"><tr><td>5</td><td>837</td><td>6.78%</td><td>4.90%</td><td>-1.09</td></tr><tr><td>4</td><td>837</td><td>5.86%</td><td>4.78%</td><td>-0.58</td></tr><tr><td>3</td><td>837</td><td>4.63%</td><td>4.94%</td><td>+0.16</td></tr><tr><td>2</td><td>838</td><td>4.08%</td><td>3.95%</td><td>-0.21</td></tr><tr><td>1</td><td>838</td><td>2.82%</td><td>2.47%</td><td>+0.27</td></tr></tbody><tbody class="srt s2"><tr><td>1</td><td>838</td><td>2.82%</td><td>2.47%</td><td>+0.27</td></tr><tr><td>2</td><td>838</td><td>4.08%</td><td>3.95%</td><td>-0.21</td></tr><tr><td>3</td><td>837</td><td>4.63%</td><td>4.94%</td><td>+0.16</td></tr><tr><td>4</td><td>837</td><td>5.86%</td><td>4.78%</td><td>-0.58</td></tr><tr><td>5</td><td>837</td><td>6.78%</td><td>4.90%</td><td>-1.09</td></tr></tbody><tbody class="srt s3"><tr><td>5</td><td>837</td><td>6.78%</td><td>4.90%</td><td>-1.09</td></tr><tr><td>4</td><td>837</td><td>5.86%</td><td>4.78%</td><td>-0.58</td></tr><tr><td>3</td><td>837</td><td>4.63%</td><td>4.94%</td><td>+0.16</td></tr><tr><td>2</td><td>838</td><td>4.08%</td><td>3.95%</td><td>-0.21</td></tr><tr><td>1</td><td>838</td><td>2.82%</td><td>2.47%</td><td>+0.27</td></tr></tbody><tbody class="srt s4"><tr><td>3</td><td>837</td><td>4.63%</td><td>4.94%</td><td>+0.16</td></tr><tr><td>5</td><td>837</td><td>6.78%</td><td>4.90%</td><td>-1.09</td></tr><tr><td>4</td><td>837</td><td>5.86%</td><td>4.78%</td><td>-0.58</td></tr><tr><td>2</td><td>838</td><td>4.08%</td><td>3.95%</td><td>-0.21</td></tr><tr><td>1</td><td>838</td><td>2.82%</td><td>2.47%</td><td>+0.27</td></tr></tbody><tbody class="srt s5"><tr><td>1</td><td>838</td><td>2.82%</td><td>2.47%</td><td>+0.27</td></tr><tr><td>3</td><td>837</td><td>4.63%</td><td>4.94%</td><td>+0.16</td></tr><tr><td>2</td><td>838</td><td>4.08%</td><td>3.95%</td><td>-0.21</td></tr><tr><td>4</td><td>837</td><td>5.86%</td><td>4.78%</td><td>-0.58</td></tr><tr><td>5</td><td>837</td><td>6.78%</td><td>4.90%</td><td>-1.09</td></tr></tbody></table><label class="srtreset" for="s3-t1-s0">reset order</label><input type="radio" name="s3-t2" class="srtbox" id="s3-t2-s0" checked><input type="radio" name="s3-t2" class="srtbox" id="s3-t2-s1"><input type="radio" name="s3-t2" class="srtbox" id="s3-t2-s2"><input type="radio" name="s3-t2" class="srtbox" id="s3-t2-s3"><input type="radio" name="s3-t2" class="srtbox" id="s3-t2-s4"><input type="radio" name="s3-t2" class="srtbox" id="s3-t2-s5"><input type="radio" name="s3-t2" class="srtbox" id="s3-t2-s6"><table><tr><th><label class="srth" for="s3-t2-s1">Size<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s3-t2-s2">n<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t2-s3">Median pre<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t2-s4">Median post<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t2-s5">Aggregate pre<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t2-s6">Aggregate post<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>&lt;$500M</td><td>2,465</td><td>4.14</td><td>3.92</td><td>5.75</td><td>5.44</td></tr><tr><td>$0.5-1B</td><td>734</td><td>4.69</td><td>4.27</td><td>6.15</td><td>6.23</td></tr><tr><td>$1-10B</td><td>851</td><td>6.08</td><td>4.86</td><td>7.12</td><td>8.10</td></tr><tr><td>$10-100B</td><td>120</td><td>4.77</td><td>5.09</td><td>7.64</td><td>9.79</td></tr><tr><td>&gt;$100B</td><td>31</td><td>5.07</td><td>4.26</td><td>4.85</td><td>6.88</td></tr></tbody><tbody class="srt s1"><tr><td>$0.5-1B</td><td>734</td><td>4.69</td><td>4.27</td><td>6.15</td><td>6.23</td></tr><tr><td>$1-10B</td><td>851</td><td>6.08</td><td>4.86</td><td>7.12</td><td>8.10</td></tr><tr><td>$10-100B</td><td>120</td><td>4.77</td><td>5.09</td><td>7.64</td><td>9.79</td></tr><tr><td>&gt;$100B</td><td>31</td><td>5.07</td><td>4.26</td><td>4.85</td><td>6.88</td></tr><tr><td>&lt;$500M</td><td>2,465</td><td>4.14</td><td>3.92</td><td>5.75</td><td>5.44</td></tr></tbody><tbody class="srt s2"><tr><td>&lt;$500M</td><td>2,465</td><td>4.14</td><td>3.92</td><td>5.75</td><td>5.44</td></tr><tr><td>$1-10B</td><td>851</td><td>6.08</td><td>4.86</td><td>7.12</td><td>8.10</td></tr><tr><td>$0.5-1B</td><td>734</td><td>4.69</td><td>4.27</td><td>6.15</td><td>6.23</td></tr><tr><td>$10-100B</td><td>120</td><td>4.77</td><td>5.09</td><td>7.64</td><td>9.79</td></tr><tr><td>&gt;$100B</td><td>31</td><td>5.07</td><td>4.26</td><td>4.85</td><td>6.88</td></tr></tbody><tbody class="srt s3"><tr><td>$1-10B</td><td>851</td><td>6.08</td><td>4.86</td><td>7.12</td><td>8.10</td></tr><tr><td>&gt;$100B</td><td>31</td><td>5.07</td><td>4.26</td><td>4.85</td><td>6.88</td></tr><tr><td>$10-100B</td><td>120</td><td>4.77</td><td>5.09</td><td>7.64</td><td>9.79</td></tr><tr><td>$0.5-1B</td><td>734</td><td>4.69</td><td>4.27</td><td>6.15</td><td>6.23</td></tr><tr><td>&lt;$500M</td><td>2,465</td><td>4.14</td><td>3.92</td><td>5.75</td><td>5.44</td></tr></tbody><tbody class="srt s4"><tr><td>$10-100B</td><td>120</td><td>4.77</td><td>5.09</td><td>7.64</td><td>9.79</td></tr><tr><td>$1-10B</td><td>851</td><td>6.08</td><td>4.86</td><td>7.12</td><td>8.10</td></tr><tr><td>$0.5-1B</td><td>734</td><td>4.69</td><td>4.27</td><td>6.15</td><td>6.23</td></tr><tr><td>&gt;$100B</td><td>31</td><td>5.07</td><td>4.26</td><td>4.85</td><td>6.88</td></tr><tr><td>&lt;$500M</td><td>2,465</td><td>4.14</td><td>3.92</td><td>5.75</td><td>5.44</td></tr></tbody><tbody class="srt s5"><tr><td>$10-100B</td><td>120</td><td>4.77</td><td>5.09</td><td>7.64</td><td>9.79</td></tr><tr><td>$1-10B</td><td>851</td><td>6.08</td><td>4.86</td><td>7.12</td><td>8.10</td></tr><tr><td>$0.5-1B</td><td>734</td><td>4.69</td><td>4.27</td><td>6.15</td><td>6.23</td></tr><tr><td>&lt;$500M</td><td>2,465</td><td>4.14</td><td>3.92</td><td>5.75</td><td>5.44</td></tr><tr><td>&gt;$100B</td><td>31</td><td>5.07</td><td>4.26</td><td>4.85</td><td>6.88</td></tr></tbody><tbody class="srt s6"><tr><td>$10-100B</td><td>120</td><td>4.77</td><td>5.09</td><td>7.64</td><td>9.79</td></tr><tr><td>$1-10B</td><td>851</td><td>6.08</td><td>4.86</td><td>7.12</td><td>8.10</td></tr><tr><td>&gt;$100B</td><td>31</td><td>5.07</td><td>4.26</td><td>4.85</td><td>6.88</td></tr><tr><td>$0.5-1B</td><td>734</td><td>4.69</td><td>4.27</td><td>6.15</td><td>6.23</td></tr><tr><td>&lt;$500M</td><td>2,465</td><td>4.14</td><td>3.92</td><td>5.75</td><td>5.44</td></tr></tbody></table><label class="srtreset" for="s3-t2-s0">reset order</label></div>
 </section>
 <section>
-<h2>Method and the M&amp;A confound</h2>
-<p>For each bank I pulled quarterly domestic deposits (FDIC call-report financials, banking.financials) at three anchor dates: 2024-06-30, 2025-06-30 (approximately when GENIUS was signed), and 2026-06-30 — giving two equal-length, one-year windows straddling the signing, per the standard before/after comparison discipline (matched window lengths, not an arbitrarily long baseline). Two commonly-cited "exposed" banks had to be dropped from the analysis: <strong>Huntington National Bank's</strong> reported deposits jumped from $180.6B (Dec. 2025) to $227.5B (Mar. 2026) — a completed bank acquisition, not deposit inflow — and <strong>Fifth Third Bank's</strong> deposits jumped 43% in the same window for the same reason (its pending Comerica acquisition). Including either would misattribute M&amp;A-driven deposit jumps to stablecoin competition running the wrong direction. The remaining diversified-bank comparison also carries one known confound: Wells Fargo's post-Act acceleration (-0.74% to +11.62%) reflects the Federal Reserve lifting its 2018 asset-growth cap in June 2025, unrelated to stablecoins, and by itself explains most of the diversified group's apparent acceleration.</p>
+<h2>Test and caveats</h2>
+<p>Robust (HC1) regression of per-bank growth change on deposit cost and log assets (n=4,153): cost coefficient -0.48 per cost point (p=0.11), size about zero (p=0.78), R-squared 0.001. Slowing is weakly tied to high cost, the opposite of the stablecoin story, and more plausibly rate-cycle mean reversion. Not run: leave-one-out, state controls, true exposure measures (retail vs commercial mix, uninsured share, reserve relationships). Commentary cites advocacy estimates (ICBA about $1.3T potential outflow) and a Charles River study finding no significant community-bank outflow; those are not measured data. Yield-bearing stablecoin rewards remain contested, so effects may not have arrived. Merged or failed banks drop out of the balanced panel.</p>
 </section>
 <section>
-<h2>What the data actually shows</h2>
-<input type="radio" name="s5-t1" class="srtbox" id="s5-t1-s0" checked><input type="radio" name="s5-t1" class="srtbox" id="s5-t1-s1"><input type="radio" name="s5-t1" class="srtbox" id="s5-t1-s2"><input type="radio" name="s5-t1" class="srtbox" id="s5-t1-s3"><input type="radio" name="s5-t1" class="srtbox" id="s5-t1-s4"><input type="radio" name="s5-t1" class="srtbox" id="s5-t1-s5"><table border=1 cellpadding=6 style='border-collapse:collapse'><tr><th><label class="srth" for="s5-t1-s1">Bank<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s5-t1-s2">Group<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s5-t1-s3">Pre-Act YoY<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s5-t1-s4">Post-Act YoY<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s5-t1-s5">Change (pp)<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>M&amp;T</td><td>Exposed</td><td>+2.87%</td><td>+2.33%</td><td>-0.54</td></tr><tr><td>Truist</td><td>Exposed</td><td>+5.07%</td><td>+0.40%</td><td>-4.67</td></tr><tr><td>Citizens</td><td>Exposed</td><td>-0.73%</td><td>+5.59%</td><td>+6.32</td></tr><tr><td>Regions</td><td>Exposed</td><td>+2.37%</td><td>-0.17%</td><td>-2.54</td></tr><tr><td>KeyBank</td><td>Exposed</td><td>+1.83%</td><td>+4.26%</td><td>+2.44</td></tr><tr><td>JPMorgan</td><td>Diversified</td><td>+6.18%</td><td>+4.40%</td><td>-1.79</td></tr><tr><td>Bank of America</td><td>Diversified</td><td>+3.85%</td><td>+0.43%</td><td>-3.43</td></tr><tr><td>Wells Fargo</td><td>Diversified</td><td>-0.74%</td><td>+11.62%</td><td>+12.35</td></tr><tr><td>Citibank</td><td>Diversified</td><td>+6.96%</td><td>+13.49%</td><td>+6.52</td></tr></tbody><tbody class="srt s1"><tr><td>Bank of America</td><td>Diversified</td><td>+3.85%</td><td>+0.43%</td><td>-3.43</td></tr><tr><td>Citibank</td><td>Diversified</td><td>+6.96%</td><td>+13.49%</td><td>+6.52</td></tr><tr><td>Citizens</td><td>Exposed</td><td>-0.73%</td><td>+5.59%</td><td>+6.32</td></tr><tr><td>JPMorgan</td><td>Diversified</td><td>+6.18%</td><td>+4.40%</td><td>-1.79</td></tr><tr><td>KeyBank</td><td>Exposed</td><td>+1.83%</td><td>+4.26%</td><td>+2.44</td></tr><tr><td>M&amp;T</td><td>Exposed</td><td>+2.87%</td><td>+2.33%</td><td>-0.54</td></tr><tr><td>Regions</td><td>Exposed</td><td>+2.37%</td><td>-0.17%</td><td>-2.54</td></tr><tr><td>Truist</td><td>Exposed</td><td>+5.07%</td><td>+0.40%</td><td>-4.67</td></tr><tr><td>Wells Fargo</td><td>Diversified</td><td>-0.74%</td><td>+11.62%</td><td>+12.35</td></tr></tbody><tbody class="srt s2"><tr><td>JPMorgan</td><td>Diversified</td><td>+6.18%</td><td>+4.40%</td><td>-1.79</td></tr><tr><td>Bank of America</td><td>Diversified</td><td>+3.85%</td><td>+0.43%</td><td>-3.43</td></tr><tr><td>Wells Fargo</td><td>Diversified</td><td>-0.74%</td><td>+11.62%</td><td>+12.35</td></tr><tr><td>Citibank</td><td>Diversified</td><td>+6.96%</td><td>+13.49%</td><td>+6.52</td></tr><tr><td>M&amp;T</td><td>Exposed</td><td>+2.87%</td><td>+2.33%</td><td>-0.54</td></tr><tr><td>Truist</td><td>Exposed</td><td>+5.07%</td><td>+0.40%</td><td>-4.67</td></tr><tr><td>Citizens</td><td>Exposed</td><td>-0.73%</td><td>+5.59%</td><td>+6.32</td></tr><tr><td>Regions</td><td>Exposed</td><td>+2.37%</td><td>-0.17%</td><td>-2.54</td></tr><tr><td>KeyBank</td><td>Exposed</td><td>+1.83%</td><td>+4.26%</td><td>+2.44</td></tr></tbody><tbody class="srt s3"><tr><td>Citibank</td><td>Diversified</td><td>+6.96%</td><td>+13.49%</td><td>+6.52</td></tr><tr><td>JPMorgan</td><td>Diversified</td><td>+6.18%</td><td>+4.40%</td><td>-1.79</td></tr><tr><td>Truist</td><td>Exposed</td><td>+5.07%</td><td>+0.40%</td><td>-4.67</td></tr><tr><td>Bank of America</td><td>Diversified</td><td>+3.85%</td><td>+0.43%</td><td>-3.43</td></tr><tr><td>M&amp;T</td><td>Exposed</td><td>+2.87%</td><td>+2.33%</td><td>-0.54</td></tr><tr><td>Regions</td><td>Exposed</td><td>+2.37%</td><td>-0.17%</td><td>-2.54</td></tr><tr><td>KeyBank</td><td>Exposed</td><td>+1.83%</td><td>+4.26%</td><td>+2.44</td></tr><tr><td>Citizens</td><td>Exposed</td><td>-0.73%</td><td>+5.59%</td><td>+6.32</td></tr><tr><td>Wells Fargo</td><td>Diversified</td><td>-0.74%</td><td>+11.62%</td><td>+12.35</td></tr></tbody><tbody class="srt s4"><tr><td>Citibank</td><td>Diversified</td><td>+6.96%</td><td>+13.49%</td><td>+6.52</td></tr><tr><td>Wells Fargo</td><td>Diversified</td><td>-0.74%</td><td>+11.62%</td><td>+12.35</td></tr><tr><td>Citizens</td><td>Exposed</td><td>-0.73%</td><td>+5.59%</td><td>+6.32</td></tr><tr><td>JPMorgan</td><td>Diversified</td><td>+6.18%</td><td>+4.40%</td><td>-1.79</td></tr><tr><td>KeyBank</td><td>Exposed</td><td>+1.83%</td><td>+4.26%</td><td>+2.44</td></tr><tr><td>M&amp;T</td><td>Exposed</td><td>+2.87%</td><td>+2.33%</td><td>-0.54</td></tr><tr><td>Bank of America</td><td>Diversified</td><td>+3.85%</td><td>+0.43%</td><td>-3.43</td></tr><tr><td>Truist</td><td>Exposed</td><td>+5.07%</td><td>+0.40%</td><td>-4.67</td></tr><tr><td>Regions</td><td>Exposed</td><td>+2.37%</td><td>-0.17%</td><td>-2.54</td></tr></tbody><tbody class="srt s5"><tr><td>Wells Fargo</td><td>Diversified</td><td>-0.74%</td><td>+11.62%</td><td>+12.35</td></tr><tr><td>Citibank</td><td>Diversified</td><td>+6.96%</td><td>+13.49%</td><td>+6.52</td></tr><tr><td>Citizens</td><td>Exposed</td><td>-0.73%</td><td>+5.59%</td><td>+6.32</td></tr><tr><td>KeyBank</td><td>Exposed</td><td>+1.83%</td><td>+4.26%</td><td>+2.44</td></tr><tr><td>M&amp;T</td><td>Exposed</td><td>+2.87%</td><td>+2.33%</td><td>-0.54</td></tr><tr><td>JPMorgan</td><td>Diversified</td><td>+6.18%</td><td>+4.40%</td><td>-1.79</td></tr><tr><td>Regions</td><td>Exposed</td><td>+2.37%</td><td>-0.17%</td><td>-2.54</td></tr><tr><td>Bank of America</td><td>Diversified</td><td>+3.85%</td><td>+0.43%</td><td>-3.43</td></tr><tr><td>Truist</td><td>Exposed</td><td>+5.07%</td><td>+0.40%</td><td>-4.67</td></tr></tbody></table><label class="srtreset" for="s5-t1-s0">reset order</label><p>A Welch's t-test on the nine per-bank growth deltas (exposed mean change +0.20pp vs. diversified mean change +3.41pp) returns t=-0.77, p=0.48 — not significant at any conventional threshold, with n far too small to separate a real effect from bank-specific idiosyncrasy (asset caps lifted, mergers, one-off wholesale deposit swings).</p>
-</section>
-<section>
-<h2>Bottom line and caveats</h2>
-<ul><li>There IS a small, real gap: exposed regionals' dollar-weighted deposit growth eased about 0.8 percentage points while diversified banks' growth rose about 2 points, in the 14 months after GENIUS Act signing versus the 12 months before.</li><li>That gap is NOT statistically distinguishable from noise given only 9 banks and 14 months of post-Act data — several individual exposed banks actually accelerated, and the diversified group's acceleration is mostly explained by one bank-specific event (Wells Fargo's asset-cap removal), not stablecoin-driven inflows to money-center banks.</li><li>Two of the four banks most frequently named as "most exposed" (Huntington, and by extension Fifth Third among super-regionals) had their deposit series so distorted by 2025-2026 M&amp;A that they could not be used at all — a real limitation on how cleanly "exposure" can be tested with call-report totals alone.</li><li>Stablecoin market cap itself is still a small fraction of the ~$18-19T U.S. bank deposit base (roughly $300-500B as of early 2026 per various estimates), so any effect through mid-2026 would necessarily be small relative to normal deposit volatility — consistent with what the data shows.</li><li>This is a descriptive comparison of two small bank groups over one post-period, not a causal estimate; it does not control for loan demand, rate-cutting cycles, or bank-specific balance-sheet strategy, any of which move deposits as much as or more than stablecoin competition would at this stage.</li></ul>
+<h2>What This Report Does Not Answer</h2>
+<ul><li><strong>Define exposure</strong>: No direct measure of stablecoin exposure exists. Used proxies: low deposit cost and small size.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>7 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 20 rows — 3005 ms</summary><pre><code>SELECT cert, name, state_abbr, total_assets_thousands, total_deposits_thousands FROM banking.institutions WHERE name ILIKE '%Huntington%' OR name ILIKE '%M&amp;T Bank%' OR name ILIKE '%Truist%' OR name ILIKE '%Citizens Bank%' ORDER BY total_assets_thousands DESC NULLS LAST LIMIT 20</code></pre></details>
-<details class="sqltoggle"><summary>query — 10 rows — 1028 ms</summary><pre><code>SELECT cert, name, state_abbr, total_assets_thousands FROM banking.institutions WHERE name ILIKE '%M&amp;T Bank%' OR name ILIKE '%Manufacturers and Traders%' OR name ILIKE '%JPMorgan Chase Bank%' OR name ILIKE '%Bank of America, National%' OR name ILIKE '%Wells Fargo Bank, National%' OR name ILIKE '%Citibank, National%' ORDER BY total_assets_thousands DESC NULLS LAST FETCH FIRST 20 ROWS ONLY</code></pre></details>
-<details class="sqltoggle"><summary>query — 14 rows — 1348 ms</summary><pre><code>SELECT DISTINCT repdte FROM banking.financials WHERE cert = 9846 AND repdte &gt;= DATE '2023-01-01' ORDER BY repdte</code></pre></details>
-<details class="sqltoggle"><summary>query — 112 rows — 889 ms</summary><pre><code>SELECT cert, repdte, domestic_deposits_thousands FROM banking.financials WHERE cert IN (9846,6560,57957,588,628,3510,7213,3511) AND repdte &gt;= DATE '2023-01-01' ORDER BY cert, repdte</code></pre></details>
-<details class="sqltoggle"><summary>query — 3 rows — 1267 ms</summary><pre><code>SELECT cert, name, state_abbr, total_assets_thousands FROM banking.institutions WHERE (name ILIKE '%Fifth Third%' OR name ILIKE '%Regions Bank%' OR name ILIKE '%KeyBank%' OR name ILIKE '%Comerica Bank%') AND active = true ORDER BY total_assets_thousands DESC NULLS LAST FETCH FIRST 10 ROWS ONLY</code></pre></details>
-<details class="sqltoggle"><summary>query — 9 rows — 890 ms</summary><pre><code>SELECT cert, repdte, domestic_deposits_thousands FROM banking.financials WHERE cert IN (6672,17534,12368) AND repdte IN (DATE '2024-06-30', DATE '2025-06-30', DATE '2026-06-30') ORDER BY cert, repdte</code></pre></details>
-<details class="sqltoggle"><summary>hypothesis_test — 125 ms</summary><pre><code>SELECT * FROM (VALUES
-('exposed', -0.54), ('exposed', -4.67), ('exposed', 6.32), ('exposed', -2.54), ('exposed', 2.44),
-('diversified', -1.79), ('diversified', -3.43), ('diversified', 12.35), ('diversified', 6.52)
-) AS t(group_name, delta_pp)</code></pre></details>
+<p>8 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 14 rows — 1099 ms</summary><pre><code>select repdte, count(*) n, sum(domestic_deposits_thousands)/1e9 d_tn from banking.financials where repdte &gt;= '2023-06-30' group by repdte order by repdte</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>select a.cert, a.total_assets_thousands as assets0, a.interest_expense_thousands*1.0/a.domestic_deposits_thousands as cost0, a.domestic_deposits_thousands/ nullif(a.total_assets_thousands,0)*1.0 as dep_share, p.domestic_deposits_thousands as d_m4, a.domestic_deposits_thousands as d0, q.domestic_deposits_thousands as d_p4, r.domestic_deposits_thousands as d_m8, s.domestic_deposits_thousands as d_p5 from banking.financials a join banking.financials p on p.cert=a.cert and p.repdte=date '2024-06-30' join banking.financials q on q.cert=a.cert and q.repdte=date '2026-06-30' join banking.financials r on r.cert=a.cert and r.repdte=date '2023-06-30' join banking.financials s on s.cert=a.cert and s.repdte=date '2026-09-30' where a.repdte=date '2025-06-30' and a.domestic_deposits_thousands&gt;10000 and p.domestic_deposits_thousands&gt;10000 and r.domestic_deposits_thousands&gt;10000</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 7439 ms</summary><pre><code>select count(*) from banking.financials where repdte=date '2025-06-30'</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>select cert, max(case when repdte=date '2023-06-30' then domestic_deposits_thousands end) d_m8, max(case when repdte=date '2024-06-30' then domestic_deposits_thousands end) d_m4, max(case when repdte=date '2025-06-30' then domestic_deposits_thousands end) d0, max(case when repdte=date '2026-06-30' then domestic_deposits_thousands end) d_p4, max(case when repdte=date '2025-06-30' then total_assets_thousands end) assets0, max(case when repdte=date '2025-06-30' then interest_expense_thousands end)*1.0/max(case when repdte=date '2025-06-30' then domestic_deposits_thousands end) cost0 from banking.financials where repdte in (date '2023-06-30', date '2024-06-30', date '2025-06-30', date '2026-06-30') group by cert having count(*)=4</code></pre></details>
+<details class="sqltoggle"><summary>query — 5 rows — 672 ms</summary><pre><code>WITH panel2 AS (select cert, max(case when repdte=date '2023-06-30' then domestic_deposits_thousands end) d_m8, max(case when repdte=date '2024-06-30' then domestic_deposits_thousands end) d_m4, max(case when repdte=date '2025-06-30' then domestic_deposits_thousands end) d0, max(case when repdte=date '2026-06-30' then domestic_deposits_thousands end) d_p4, max(case when repdte=date '2025-06-30' then total_assets_thousands end) assets0, max(case when repdte=date '2025-06-30' then interest_expense_thousands end)*1.0/max(case when repdte=date '2025-06-30' then domestic_deposits_thousands end) cost0 from banking.financials where repdte in (date '2023-06-30', date '2024-06-30', date '2025-06-30', date '2026-06-30') group by cert having count(*)=4) select sz, count(*) n, median(100.0*(d0-d_m4)/d_m4) pre_med, median(100.0*(d_p4-d0)/d0) post_med, 100.0*(sum(d0)-sum(d_m4))/sum(d_m4) pre_agg, 100.0*(sum(d_p4)-sum(d0))/sum(d0) post_agg, median(100.0*(d_m4-d_m8)/d_m8) pre2_med from (select *, case when assets0&lt;500000 then '1 &lt;$500M' when assets0&lt;1000000 then '2 $0.5-1B' when assets0&lt;10000000 then '3 $1-10B' when assets0&lt;100000000 then '4 $10-100B' else '5 &gt;$100B' end sz from panel2 where d_m8&gt;10000 and d_m4&gt;10000 and d0&gt;10000) group by sz order by sz</code></pre></details>
+<details class="sqltoggle"><summary>query — 5 rows — 1373 ms</summary><pre><code>WITH panel2 AS (select cert, max(case when repdte=date '2023-06-30' then domestic_deposits_thousands end) d_m8, max(case when repdte=date '2024-06-30' then domestic_deposits_thousands end) d_m4, max(case when repdte=date '2025-06-30' then domestic_deposits_thousands end) d0, max(case when repdte=date '2026-06-30' then domestic_deposits_thousands end) d_p4, max(case when repdte=date '2025-06-30' then total_assets_thousands end) assets0, max(case when repdte=date '2025-06-30' then interest_expense_thousands end)*1.0/max(case when repdte=date '2025-06-30' then domestic_deposits_thousands end) cost0 from banking.financials where repdte in (date '2023-06-30', date '2024-06-30', date '2025-06-30', date '2026-06-30') group by cert having count(*)=4) select cq, count(*) n, avg(cost0)*200 cost_ann_pct, median(100.0*(d0-d_m4)/d_m4) pre_med, median(100.0*(d_p4-d0)/d0) post_med, median(100.0*(d_p4-d0)/d0 - 100.0*(d0-d_m4)/d_m4) chg_med, 100.0*(sum(d0)-sum(d_m4))/sum(d_m4) pre_agg, 100.0*(sum(d_p4)-sum(d0))/sum(d0) post_agg from (select *, ntile(5) over (order by cost0) cq from panel2 where d_m8&gt;10000 and d_m4&gt;10000 and d0&gt;10000 and cost0 is not null) group by cq order by cq</code></pre></details>
+<details class="sqltoggle"><summary>robust_regression — 1407 ms</summary><pre><code>WITH panel2 AS (select cert, max(case when repdte=date '2023-06-30' then domestic_deposits_thousands end) d_m8, max(case when repdte=date '2024-06-30' then domestic_deposits_thousands end) d_m4, max(case when repdte=date '2025-06-30' then domestic_deposits_thousands end) d0, max(case when repdte=date '2026-06-30' then domestic_deposits_thousands end) d_p4, max(case when repdte=date '2025-06-30' then total_assets_thousands end) assets0, max(case when repdte=date '2025-06-30' then interest_expense_thousands end)*1.0/max(case when repdte=date '2025-06-30' then domestic_deposits_thousands end) cost0 from banking.financials where repdte in (date '2023-06-30', date '2024-06-30', date '2025-06-30', date '2026-06-30') group by cert having count(*)=4) select 100.0*(d_p4-d0)/d0 - 100.0*(d0-d_m4)/d_m4 as chg, cost0*200 as cost_pct, ln(assets0) as lnassets, 100.0*(d_m4-d_m8)/d_m8 as prior_growth from panel2 where d_m8&gt;10000 and d_m4&gt;10000 and d0&gt;10000 and cost0 is not null and abs(100.0*(d_p4-d0)/d0)&lt;100 and abs(100.0*(d0-d_m4)/d_m4)&lt;100</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 706 ms</summary><pre><code>WITH panel2 AS (select cert, max(case when repdte=date '2023-06-30' then domestic_deposits_thousands end) d_m8, max(case when repdte=date '2024-06-30' then domestic_deposits_thousands end) d_m4, max(case when repdte=date '2025-06-30' then domestic_deposits_thousands end) d0, max(case when repdte=date '2026-06-30' then domestic_deposits_thousands end) d_p4, max(case when repdte=date '2025-06-30' then total_assets_thousands end) assets0, max(case when repdte=date '2025-06-30' then interest_expense_thousands end)*1.0/max(case when repdte=date '2025-06-30' then domestic_deposits_thousands end) cost0 from banking.financials where repdte in (date '2023-06-30', date '2024-06-30', date '2025-06-30', date '2026-06-30') group by cert having count(*)=4) select count(*) n_all, sum(case when cost0 is null then 1 else 0 end) n_null_cost, median(100.0*(d_p4-d0)/d0) post_med_all, median(100.0*(d0-d_m4)/d_m4) pre_med_all from panel2 where d_m8&gt;10000 and d_m4&gt;10000 and d0&gt;10000</code></pre></details>
 
 </section>
 <section class="sources">
 <h2>Sources</h2>
 <ol>
-<li><a href="https://api.fdic.gov/banks/financials">FDIC call-report financials (domestic deposits by cert/quarter)</a> <span class="note">— banking.financials table; certs for M&amp;T(588), Truist(9846), Citizens(57957), Regions(12368), KeyBank(17534), JPMorgan(628), BofA(3510), Wells Fargo(3511), Citibank(7213)</span><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT cert, repdte, domestic_deposits_thousands FROM banking.financials WHERE cert IN (588,9846,57957,12368,17534,628,3510,3511,7213) AND repdte IN (DATE '2024-06-30', DATE '2025-06-30', DATE '2026-06-30') ORDER BY cert, repdte</code></pre></details></li>
-<li><a href="https://www.coindesk.com/business/2026/01/27/standard-chartered-says-u-s-regional-banks-most-at-risk-in-usd500-billion-stablecoin-shift">Standard Chartered: U.S. regional banks most at risk in $500B stablecoin shift</a> <span class="note">— Named Huntington, M&amp;T, Truist, Citizens Financial as highest deposit-outflow risk via NIM-reliance screen; fetched 2026-09-28</span></li>
-<li><a href="https://www.lw.com/en/insights/the-genius-act-of-2025-stablecoin-legislation-adopted-in-the-us">The GENIUS Act of 2025: Stablecoin Legislation Adopted in the US</a></li>
-<li><a href="https://dart.deloitte.com/USDART/home/news/all-news/2025/jul/trump-signs-genius-act">GENIUS Act Signed Into Law (Deloitte)</a> <span class="note">— Confirms July 18, 2025 signing date</span></li>
-<li><a href="https://www.richmondfed.org/banking/banker_resources/news_flash/2025/20251118_genius_act">Stablecoins and the GENIUS Act: An Overview (Richmond Fed)</a></li>
-<li>Welch's t-test on per-bank YoY growth deltas, exposed vs. diversified<details class="sqltoggle"><summary>Show tool call</summary><pre><code>hypothesis_test(test=&quot;t_test&quot;, group_col=&quot;group_name&quot;, value_col=&quot;delta_pp&quot;)</code></pre></details></li>
+<li><a href="https://api.fdic.gov/banks/financials">FDIC call reports via banking.financials</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>select cert, domestic_deposits_thousands, interest_expense_thousands, total_assets_thousands from banking.financials where repdte in ('2023-06-30','2024-06-30','2025-06-30','2026-06-30')</code></pre></details></li>
+<li><a href="https://www.icba.org/w/genius-act-one-year-later-what-stablecoin-regulation-means-for-community-banks">ICBA, GENIUS Act one year later</a></li>
+<li><a href="https://www.americanbanker.com/news/are-stablecoins-coming-for-your-deposits">American Banker, are stablecoins coming for your deposits</a></li>
+<li><a href="https://thefinancialbrand.com/news/payments-trends/how-should-banks-weigh-opportunities-in-payment-stablecoins-as-license-deadline-nears-200681">The Financial Brand, OCC view</a></li>
 </ol>
 </section>
 <footer>
-<p class="footnote">Descriptive comparison of 9 large banks over ~14 post-Act months; not a causal estimate and not statistically significant (p=0.48). Two of the most-cited &quot;exposed&quot; banks (Huntington, Fifth Third) were excluded due to 2025-2026 M&amp;A distorting reported deposits.</p>
-<p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a><span class="byline">Prepared 2026-09-28</span></p>
+<p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
 </footer>
 </main>
 <aside class="printhint" aria-hidden="true">Print · <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>P</kbd></aside>

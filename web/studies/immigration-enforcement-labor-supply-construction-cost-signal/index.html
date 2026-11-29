@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Construction jobs fell in 2025 mainly in the Pacific West (OR, CA, WA); wages kept rising, and the state data cannot isolate enforcement</title>
+<title>Immigration enforcement is not clearly visible in construction pay or jobs; the faint signal is in high-immigrant states, led by California and Florida</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -96,6 +96,23 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);font-si
 figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:1px solid var(--rule)}
 .dl{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;text-decoration:none;color:var(--muted);letter-spacing:.03em}
 .dl:hover{color:var(--link)}
+@media screen{
+#s2-t1-s1:checked ~ table tbody.s0{display:none}
+#s2-t1-s1:checked ~ table tbody.s1{display:table-row-group}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"]{color:var(--link)}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"] .srtcue{opacity:1}
+#s2-t1-s1:checked ~ .srtreset{display:inline-block}
+#s2-t1-s2:checked ~ table tbody.s0{display:none}
+#s2-t1-s2:checked ~ table tbody.s2{display:table-row-group}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"]{color:var(--link)}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"] .srtcue{opacity:1}
+#s2-t1-s2:checked ~ .srtreset{display:inline-block}
+#s2-t1-s3:checked ~ table tbody.s0{display:none}
+#s2-t1-s3:checked ~ table tbody.s3{display:table-row-group}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"]{color:var(--link)}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"] .srtcue{opacity:1}
+#s2-t1-s3:checked ~ .srtreset{display:inline-block}
+}
 </style>
 </head>
 <body>
@@ -107,8 +124,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Construction jobs fell in 2025 mainly in the Pacific West (OR, CA, WA); wages kept rising, and the state data cannot isolate enforcement</h1>
-<p class="subtitle">BLS QCEW private NAICS 23 annual (2023-2025) and BLS SM monthly construction jobs (to Sep 2026); ACS 2024 non-citizen share</p>
+<h1>Immigration enforcement is not clearly visible in construction pay or jobs; the faint signal is in high-immigrant states, led by California and Florida</h1>
+<p class="subtitle">BLS state CES construction employment (NSA, Jan-Oct avg), BLS QCEW private construction (NAICS 23) 2023-2025, ACS 2024 foreign-born share of construction workers</p>
 </header>
 <figure class="board">
 <!--
@@ -128,7 +145,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 446" width="880" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 446" width="460" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -155,210 +172,97 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Construction employment 2025 vs 2024 (QCEW, private)</text>
-  <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Construction jobs change 2024-25, %</text>
+  <rect class="dash-bg" x="0" y="0" width="460" height="446" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:13px">Construction employment growth by state immigrant…</text>
+  <rect class="panel-edge" x="20" y="64" width="420" height="298" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="64" width="420" height="298" viewBox="0 0 420 298" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="420" height="298" class="chart-bg" fill="#ffffff"/>
+    <text id="p1-chart-title" class="title" x="210" y="26" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">Construction employment growth, % (Jan-Oct avg vs prior year)</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="74" y1="56" x2="74" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-0" class="tick" x="74" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-4</text>
-      <line class="grid" x1="121.17" y1="56" x2="121.17" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-1" class="tick" x="121.17" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-2</text>
-      <line class="grid" x1="168.33" y1="56" x2="168.33" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-2" class="tick" x="168.33" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
-      <line class="grid" x1="215.50" y1="56" x2="215.50" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-3" class="tick" x="215.50" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2</text>
-      <line class="grid" x1="262.67" y1="56" x2="262.67" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-4" class="tick" x="262.67" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">4</text>
-      <line class="grid" x1="309.83" y1="56" x2="309.83" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-5" class="tick" x="309.83" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">6</text>
-      <line class="grid" x1="357" y1="56" x2="357" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-6" class="tick" x="357" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">8</text>
+      <line class="grid" x1="63" y1="200" x2="398" y2="200" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-0" class="tick" x="55" y="204" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.0</text>
+      <line class="grid" x1="63" y1="164" x2="398" y2="164" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-1" class="tick" x="55" y="168" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.0</text>
+      <line class="grid" x1="63" y1="128" x2="398" y2="128" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-2" class="tick" x="55" y="132" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2.0</text>
+      <line class="grid" x1="63" y1="92" x2="398" y2="92" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-3" class="tick" x="55" y="96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">3.0</text>
+      <line class="grid" x1="63" y1="56" x2="398" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-4" class="tick" x="55" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">4.0</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="168.33" y1="56" x2="168.33" y2="262" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="74" y1="262" x2="357" y2="262" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="63" y1="56" x2="63" y2="200" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="63" y1="200" x2="398" y2="200" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <text id="p1-value-axis-title" class="axis-title" x="215.50" y="306" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">% change</text>
-    <g id="p1-category-axis-labels">
-      <text id="p1-xtick-or" class="tick" x="25" y="67.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">OR</text>
-      <text id="p1-xtick-ca" class="tick" x="25" y="82.07" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">CA</text>
-      <text id="p1-xtick-wa" class="tick" x="25" y="96.79" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">WA</text>
-      <text id="p1-xtick-co" class="tick" x="25" y="111.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">CO</text>
-      <text id="p1-xtick-az" class="tick" x="25" y="126.21" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">AZ</text>
-      <text id="p1-xtick-wy" class="tick" x="25" y="140.93" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">WY</text>
-      <text id="p1-xtick-mt" class="tick" x="25" y="155.64" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">MT</text>
-      <text id="p1-xtick-ny" class="tick" x="25" y="170.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NY</text>
-      <text id="p1-xtick-fl" class="tick" x="25" y="185.07" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">FL</text>
-      <text id="p1-xtick-nv" class="tick" x="25" y="199.79" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NV</text>
-      <text id="p1-xtick-ga" class="tick" x="25" y="214.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">GA</text>
-      <text id="p1-xtick-tx" class="tick" x="25" y="229.21" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">TX</text>
-      <text id="p1-xtick-va" class="tick" x="25" y="243.93" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">VA</text>
-      <text id="p1-xtick-ms" class="tick" x="25" y="258.64" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">MS</text>
+    <text id="p1-y-axis-title" class="axis-title" x="14" y="128" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 128)">% growth</text>
+    <g id="p1-x-axis-labels">
+      <text id="p1-xtick-2024" class="tick" x="118.83" y="218" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2024</text>
+      <text id="p1-xtick-2025" class="tick" x="230.50" y="218" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2025</text>
+      <text id="p1-xtick-2026" class="tick" x="342.17" y="218" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2026</text>
     </g>
-    <g id="p1-series-2025-vs-2024" class="series">
+    <g id="p1-series-low-foreign-born-share-15-21-states" class="series">
       <g class="hover">
-        <title>OR — 2025 vs 2024: -3.01</title>
-        <rect id="p1-mark-2025-vs-2024-or" class="bar" x="97.35" y="58.65" width="70.99" height="8.42" fill="#2563eb"/>
-        <rect class="hit" x="74" y="54.86" width="283" height="16" fill="#000" fill-opacity="0"/>
+        <title>2024 — Low foreign-born share (&lt;15%, 21 states): 3.8</title>
+        <rect id="p1-mark-low-foreign-born-share-15-21-states-2024" class="bar" x="83.10" y="65" width="22.82" height="135" fill="#2563eb"/>
+        <rect class="hit" x="83.10" y="56" width="22.82" height="144" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-2025-vs-2024-or" class="value-label" x="93.35" y="67.36" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="end">-3.01</text>
       <g class="hover">
-        <title>CA — 2025 vs 2024: -2.3</title>
-        <rect id="p1-mark-2025-vs-2024-ca" class="bar" x="114.09" y="73.36" width="54.24" height="8.42" fill="#2563eb"/>
-        <rect class="hit" x="74" y="69.57" width="283" height="16" fill="#000" fill-opacity="0"/>
+        <title>2025 — Low foreign-born share (&lt;15%, 21 states): 2.0</title>
+        <rect id="p1-mark-low-foreign-born-share-15-21-states-2025" class="bar" x="194.77" y="126.56" width="22.82" height="73.44" fill="#2563eb"/>
+        <rect class="hit" x="194.77" y="56" width="22.82" height="144" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-2025-vs-2024-ca" class="value-label" x="110.09" y="82.07" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="end">-2.3</text>
       <g class="hover">
-        <title>WA — 2025 vs 2024: -2.13</title>
-        <rect id="p1-mark-2025-vs-2024-wa" class="bar" x="118.10" y="88.08" width="50.23" height="8.42" fill="#2563eb"/>
-        <rect class="hit" x="74" y="84.29" width="283" height="16" fill="#000" fill-opacity="0"/>
+        <title>2026 — Low foreign-born share (&lt;15%, 21 states): 1.7</title>
+        <rect id="p1-mark-low-foreign-born-share-15-21-states-2026" class="bar" x="306.43" y="137.72" width="22.82" height="62.28" fill="#2563eb"/>
+        <rect class="hit" x="306.43" y="56" width="22.82" height="144" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-2025-vs-2024-wa" class="value-label" x="114.10" y="96.79" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="end">-2.13</text>
+    </g>
+    <g id="p1-series-mid-15-30-20-states" class="series">
       <g class="hover">
-        <title>CO — 2025 vs 2024: -1.3</title>
-        <rect id="p1-mark-2025-vs-2024-co" class="bar" x="137.68" y="102.79" width="30.66" height="8.42" fill="#2563eb"/>
-        <rect class="hit" x="74" y="99" width="283" height="16" fill="#000" fill-opacity="0"/>
+        <title>2024 — Mid (15-30%, 20 states): 2.9</title>
+        <rect id="p1-mark-mid-15-30-20-states-2024" class="bar" x="106.92" y="97.40" width="22.82" height="102.60" fill="#ea580c"/>
+        <rect class="hit" x="106.92" y="56" width="22.82" height="144" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-2025-vs-2024-co" class="value-label" x="133.68" y="111.50" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="end">-1.3</text>
       <g class="hover">
-        <title>AZ — 2025 vs 2024: -1.27</title>
-        <rect id="p1-mark-2025-vs-2024-az" class="bar" x="138.38" y="117.51" width="29.95" height="8.42" fill="#2563eb"/>
-        <rect class="hit" x="74" y="113.71" width="283" height="16" fill="#000" fill-opacity="0"/>
+        <title>2025 — Mid (15-30%, 20 states): 1.3</title>
+        <rect id="p1-mark-mid-15-30-20-states-2025" class="bar" x="218.59" y="155" width="22.82" height="45" fill="#ea580c"/>
+        <rect class="hit" x="218.59" y="56" width="22.82" height="144" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-2025-vs-2024-az" class="value-label" x="134.38" y="126.21" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="end">-1.27</text>
       <g class="hover">
-        <title>WY — 2025 vs 2024: -1.2</title>
-        <rect id="p1-mark-2025-vs-2024-wy" class="bar" x="140.03" y="132.22" width="28.30" height="8.42" fill="#2563eb"/>
-        <rect class="hit" x="74" y="128.43" width="283" height="16" fill="#000" fill-opacity="0"/>
+        <title>2026 — Mid (15-30%, 20 states): 2.0</title>
+        <rect id="p1-mark-mid-15-30-20-states-2026" class="bar" x="330.26" y="127.64" width="22.82" height="72.36" fill="#ea580c"/>
+        <rect class="hit" x="330.26" y="56" width="22.82" height="144" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-2025-vs-2024-wy" class="value-label" x="136.03" y="140.93" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="end">-1.2</text>
+    </g>
+    <g id="p1-series-high-30-7-states-ca-tx-nj-fl-ny-nv-md" class="series">
       <g class="hover">
-        <title>MT — 2025 vs 2024: -1.04</title>
-        <rect id="p1-mark-2025-vs-2024-mt" class="bar" x="143.81" y="146.93" width="24.53" height="8.42" fill="#2563eb"/>
-        <rect class="hit" x="74" y="143.14" width="283" height="16" fill="#000" fill-opacity="0"/>
+        <title>2024 — High (&gt;=30%, 7 states: CA TX NJ FL NY NV MD): 1.1</title>
+        <rect id="p1-mark-high-30-7-states-ca-tx-nj-fl-ny-nv-md-2024" class="bar" x="130.74" y="161.48" width="22.82" height="38.52" fill="#059669"/>
+        <rect class="hit" x="130.74" y="56" width="22.82" height="144" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-2025-vs-2024-mt" class="value-label" x="139.81" y="155.64" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="end">-1.04</text>
       <g class="hover">
-        <title>NY — 2025 vs 2024: -0.83</title>
-        <rect id="p1-mark-2025-vs-2024-ny" class="bar" x="148.76" y="161.65" width="19.57" height="8.42" fill="#2563eb"/>
-        <rect class="hit" x="74" y="157.86" width="283" height="16" fill="#000" fill-opacity="0"/>
+        <title>2025 — High (&gt;=30%, 7 states: CA TX NJ FL NY NV MD): 0.8</title>
+        <rect id="p1-mark-high-30-7-states-ca-tx-nj-fl-ny-nv-md-2025" class="bar" x="242.41" y="171.92" width="22.82" height="28.08" fill="#059669"/>
+        <rect class="hit" x="242.41" y="56" width="22.82" height="144" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-2025-vs-2024-ny" class="value-label" x="144.76" y="170.36" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="end">-0.83</text>
       <g class="hover">
-        <title>FL — 2025 vs 2024: 1.2</title>
-        <rect id="p1-mark-2025-vs-2024-fl" class="bar" x="168.33" y="176.36" width="28.30" height="8.42" fill="#2563eb"/>
-        <rect class="hit" x="74" y="172.57" width="283" height="16" fill="#000" fill-opacity="0"/>
+        <title>2026 — High (&gt;=30%, 7 states: CA TX NJ FL NY NV MD): 0.3</title>
+        <rect id="p1-mark-high-30-7-states-ca-tx-nj-fl-ny-nv-md-2026" class="bar" x="354.08" y="190.28" width="22.82" height="9.72" fill="#059669"/>
+        <rect class="hit" x="354.08" y="56" width="22.82" height="144" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-2025-vs-2024-fl" class="value-label" x="200.63" y="185.07" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">1.2</text>
-      <g class="hover">
-        <title>NV — 2025 vs 2024: 2.2</title>
-        <rect id="p1-mark-2025-vs-2024-nv" class="bar" x="168.33" y="191.08" width="51.88" height="8.42" fill="#2563eb"/>
-        <rect class="hit" x="74" y="187.29" width="283" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2025-vs-2024-nv" class="value-label" x="224.22" y="199.79" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">2.2</text>
-      <g class="hover">
-        <title>GA — 2025 vs 2024: 2.77</title>
-        <rect id="p1-mark-2025-vs-2024-ga" class="bar" x="168.33" y="205.79" width="65.33" height="8.42" fill="#2563eb"/>
-        <rect class="hit" x="74" y="202.00" width="283" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2025-vs-2024-ga" class="value-label" x="237.66" y="214.50" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">2.77</text>
-      <g class="hover">
-        <title>TX — 2025 vs 2024: 5.18</title>
-        <rect id="p1-mark-2025-vs-2024-tx" class="bar" x="168.33" y="220.51" width="122.16" height="8.42" fill="#2563eb"/>
-        <rect class="hit" x="74" y="216.71" width="283" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2025-vs-2024-tx" class="value-label" x="294.50" y="229.21" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">5.18</text>
-      <g class="hover">
-        <title>VA — 2025 vs 2024: 5.17</title>
-        <rect id="p1-mark-2025-vs-2024-va" class="bar" x="168.33" y="235.22" width="121.93" height="8.42" fill="#2563eb"/>
-        <rect class="hit" x="74" y="231.43" width="283" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2025-vs-2024-va" class="value-label" x="294.26" y="243.93" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">5.17</text>
-      <g class="hover">
-        <title>MS — 2025 vs 2024: 6.33</title>
-        <rect id="p1-mark-2025-vs-2024-ms" class="bar" x="168.33" y="249.93" width="149.28" height="8.42" fill="#2563eb"/>
-        <rect class="hit" x="74" y="246.14" width="283" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2025-vs-2024-ms" class="value-label" x="321.62" y="258.64" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">6.33</text>
+    </g>
+    <g id="p1-legend">
+      <rect id="p1-legend-swatch-low-foreign-born-share-15-21-states" x="11" y="244" width="11" height="11" fill="#2563eb"/>
+      <text id="p1-legend-label-low-foreign-born-share-15-21-states" class="legend-label" x="27" y="253" fill="#1f2328" font-size="11" style="font-size:11px">Low foreign-born share (&lt;15%, 21 states)</text>
+      <rect id="p1-legend-swatch-mid-15-30-20-states" x="267" y="244" width="11" height="11" fill="#ea580c"/>
+      <text id="p1-legend-label-mid-15-30-20-states" class="legend-label" x="283" y="253" fill="#1f2328" font-size="11" style="font-size:11px">Mid (15-30%, 20 states)</text>
+      <rect id="p1-legend-swatch-high-30-7-states-ca-tx-nj-fl-ny-nv-md" x="78.50" y="264" width="11" height="11" fill="#059669"/>
+      <text id="p1-legend-label-high-30-7-states-ca-tx-nj-fl-ny-nv-md" class="legend-label" x="94.50" y="273" fill="#1f2328" font-size="11" style="font-size:11px">High (&gt;=30%, 7 states: CA TX NJ FL NY NV MD)</text>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
   </svg>
-  <rect class="panel-edge" x="448" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="448" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Avg weekly wage growth 2024-25, %</text>
-    <g id="p2-gridlines">
-      <line class="grid" x1="53" y1="276" x2="390" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-0" class="tick" x="45" y="280" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="53" y1="239.33" x2="390" y2="239.33" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-1" class="tick" x="45" y="243.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1</text>
-      <line class="grid" x1="53" y1="202.67" x2="390" y2="202.67" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-2" class="tick" x="45" y="206.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2</text>
-      <line class="grid" x1="53" y1="166" x2="390" y2="166" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-3" class="tick" x="45" y="170" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">3</text>
-      <line class="grid" x1="53" y1="129.33" x2="390" y2="129.33" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-4" class="tick" x="45" y="133.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">4</text>
-      <line class="grid" x1="53" y1="92.67" x2="390" y2="92.67" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-5" class="tick" x="45" y="96.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">5</text>
-      <line class="grid" x1="53" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-6" class="tick" x="45" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">6</text>
-    </g>
-    <g id="p2-axes">
-      <line class="axis" x1="53" y1="56" x2="53" y2="276" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="53" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
-    </g>
-    <text id="p2-y-axis-title" class="axis-title" x="14" y="166" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 166)">% change</text>
-    <g id="p2-x-axis-labels">
-      <text id="p2-xtick-ca" class="tick" x="81.08" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">CA</text>
-      <text id="p2-xtick-tx" class="tick" x="137.25" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">TX</text>
-      <text id="p2-xtick-fl" class="tick" x="193.42" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">FL</text>
-      <text id="p2-xtick-az" class="tick" x="249.58" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">AZ</text>
-      <text id="p2-xtick-wa" class="tick" x="305.75" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">WA</text>
-      <text id="p2-xtick-or" class="tick" x="361.92" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">OR</text>
-    </g>
-    <g id="p2-series-2025-vs-2024" class="series">
-      <g class="hover">
-        <title>CA — 2025 vs 2024: 4.36</title>
-        <rect id="p2-mark-2025-vs-2024-ca" class="bar" x="63.11" y="116.13" width="34.95" height="159.87" fill="#2563eb"/>
-        <rect class="hit" x="63.11" y="56" width="34.95" height="220" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-2025-vs-2024-ca" class="value-label" x="80.58" y="112.13" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">4.36</text>
-      <g class="hover">
-        <title>TX — 2025 vs 2024: 4.05</title>
-        <rect id="p2-mark-2025-vs-2024-tx" class="bar" x="119.28" y="127.50" width="34.95" height="148.50" fill="#2563eb"/>
-        <rect class="hit" x="119.28" y="56" width="34.95" height="220" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-2025-vs-2024-tx" class="value-label" x="136.75" y="123.50" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">4.05</text>
-      <g class="hover">
-        <title>FL — 2025 vs 2024: 5.26</title>
-        <rect id="p2-mark-2025-vs-2024-fl" class="bar" x="175.44" y="83.13" width="34.95" height="192.87" fill="#2563eb"/>
-        <rect class="hit" x="175.44" y="56" width="34.95" height="220" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-2025-vs-2024-fl" class="value-label" x="192.92" y="79.13" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">5.26</text>
-      <g class="hover">
-        <title>AZ — 2025 vs 2024: 4.39</title>
-        <rect id="p2-mark-2025-vs-2024-az" class="bar" x="231.61" y="115.03" width="34.95" height="160.97" fill="#2563eb"/>
-        <rect class="hit" x="231.61" y="56" width="34.95" height="220" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-2025-vs-2024-az" class="value-label" x="249.08" y="111.03" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">4.39</text>
-      <g class="hover">
-        <title>WA — 2025 vs 2024: 4.74</title>
-        <rect id="p2-mark-2025-vs-2024-wa" class="bar" x="287.78" y="102.20" width="34.95" height="173.80" fill="#2563eb"/>
-        <rect class="hit" x="287.78" y="56" width="34.95" height="220" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-2025-vs-2024-wa" class="value-label" x="305.25" y="98.20" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">4.74</text>
-      <g class="hover">
-        <title>OR — 2025 vs 2024: 4.04</title>
-        <rect id="p2-mark-2025-vs-2024-or" class="bar" x="343.94" y="127.87" width="34.95" height="148.13" fill="#2563eb"/>
-        <rect class="hit" x="343.94" y="56" width="34.95" height="220" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-2025-vs-2024-or" class="value-label" x="361.42" y="123.87" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">4.04</text>
-    </g>
-    <g id="p2-annotations"><!-- panel annotations --></g>
-  </svg>
+  <text class="caption" x="24" y="375" fill="#6b7280">All groups decelerated in 2025; the high-immigrant group was weakest</text>
+  <text class="caption" x="24" y="388" fill="#6b7280">every year, including before 2025.</text>
   <g id="brand">
   <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
@@ -372,51 +276,169 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:49601/a/0e723576e85b0ba68e1e394b3a01990f.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:64880/a/25b2b3b1fa5634ea75b8e2a16af456a5.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Summary</h2>
-<p>Partly. Private construction employment (QCEW) fell in 2025 in Oregon (-3.0%), California (-2.3%), Washington (-2.1%), Colorado (-1.3%) and Arizona (-1.3%), while Texas (+5.2%) and Virginia (+5.2%) kept growing. California and Arizona are the clearest breaks from their 2024 trend (California +0.2% to -2.3%; Arizona +6.4% to -1.3%). Wages did not fall or spike anywhere: construction weekly pay still rose 4-5% in those states. But the pattern does not track immigrant exposure: across 34 states, non-citizen population share has no significant relation to the 2025 employment change, so these data show a regional construction slowdown, not an enforcement effect.</p>
+<p>Only faintly. National construction employment kept growing (about +1% in 2025 and +1.8% by October 2026 year over year), and across 48 states there is no statistically significant link between a state's foreign-born share of construction workers and its 2025 or 2026 job growth or wage growth (all p between 0.2 and 0.7). The weak signal is in high-immigrant states: they grew slowest (0.8% in 2025, 0.3% in 2026 versus 2.0% and 1.7% for low-immigrant states), but they were already slowest in 2024 (1.1% versus 3.7%), so most of that gap is not new. <strong>Where first:</strong> California's construction jobs were already down 3.0% year over year in January 2025 and the decline narrowed after the June 2025 Los Angeles raids, so California is not an enforcement story in this data. Florida is the best candidate: construction job growth slid steadily from +2.4% (Jan 2025) to about -1% (Dec 2025 to Jan 2026). Wages in the seven high-immigrant states accelerated from 3.9% (2024) to 5.4% (2025), a small catch-up consistent with tighter labor, but not distinguishable from noise.</p>
 </section>
 <section>
-<h2>Evidence</h2>
-<ul><li>Monthly SM data: first-half 2025 vs first-half 2024 California -2.1%, Oregon -3.3%, Washington -1.0%, Arizona -0.5%; second half 2025 California -2.4%, Arizona -1.8%. First-half 2026 vs first-half 2025: California -1.2%, Oregon -1.7%, Arizona -0.9%, Washington -0.9%, Florida -1.0%, Georgia -0.6%, Texas +2.3%. California and Oregon were already soft in H1 2025, before the second-half enforcement escalation; Oregon and Washington were also falling in 2024 (-1.1%, -3.0%), so their weakness predates enforcement.</li><li>Immigrant-heavy states are not uniformly worse: the 11 states with 6.5%+ non-citizen share averaged +0.6% employment growth in 2025 versus +2.1% for the rest, but the change relative to 2024 is almost identical (-0.67 vs -0.93 points; Welch p=0.80). Slope of 2025 growth on non-citizen share is -0.24 points per point (p=0.10, r=-0.29, n=34); wage growth slope -0.07 (p=0.37). Texas and Florida, big immigrant-labor states, kept adding construction jobs.</li><li>Confounds not held fixed: high mortgage rates and weak housing starts, tariffs on materials, the Los Angeles fires, and 2025 QCEW preliminary status.</li></ul><p><strong>Exclusions: rows where annual_avg_emplvl IS NOT NULL were kept; the rest were excluded.</strong> The units removed by that filter are Alaska, Arkansas, Connecticut, Delaware, District of Columbia, Indiana, Louisiana, Maine, Massachusetts, Missouri, North Carolina, Puerto Rico, Rhode Island, South Carolina, South Dakota, Utah, Vermont and Wisconsin, all 2025 cells suppressed by BLS (disclosure code N, employment NULL). The headline statistic without them cannot be computed because their 2025 values do not exist; the monthly SM series covers them and was used only as a cross-check. The regression also left out states lacking a matching non-citizen share (n=34 of the remaining states).</p>
+<h2>What I measured</h2>
+<ul><li>Employment: state construction payrolls, monthly through October 2026, Jan-Oct average each year, growth versus the prior year (2024, 2025, 2026).</li><li>Wages: QCEW private construction total wages divided by employment (annual pay per job; 2025 is the latest year). Growth 2024 and 2025.</li><li>Exposure: foreign-born share of each state's construction workforce (ACS 2024, derived from industry-by-nativity percentages; includes naturalized citizens and legal immigrants, so it overstates undocumented exposure).</li></ul><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><table><tr><th><label class="srth" for="s2-t1-s1">Regression (n=48 states)<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s2">Coefficient on FB share<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">p<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>2025 job growth (controlling for 2024 growth)</td><td>-0.013 pts per pt</td><td>0.66</td></tr><tr><td>Change in job growth 2025 minus 2024</td><td>+0.038</td><td>0.29</td></tr><tr><td>Change in wage growth 2025 minus 2024 (n=47)</td><td>+0.042</td><td>0.20</td></tr><tr><td>2026 job growth (controlling for 2025)</td><td>-0.027</td><td>0.39</td></tr></tbody><tbody class="srt s1"><tr><td>Change in wage growth 2025 minus 2024 (n=47)</td><td>+0.042</td><td>0.20</td></tr><tr><td>2026 job growth (controlling for 2025)</td><td>-0.027</td><td>0.39</td></tr><tr><td>2025 job growth (controlling for 2024 growth)</td><td>-0.013 pts per pt</td><td>0.66</td></tr><tr><td>Change in job growth 2025 minus 2024</td><td>+0.038</td><td>0.29</td></tr></tbody><tbody class="srt s2"><tr><td>Change in wage growth 2025 minus 2024 (n=47)</td><td>+0.042</td><td>0.20</td></tr><tr><td>Change in job growth 2025 minus 2024</td><td>+0.038</td><td>0.29</td></tr><tr><td>2025 job growth (controlling for 2024 growth)</td><td>-0.013 pts per pt</td><td>0.66</td></tr><tr><td>2026 job growth (controlling for 2025)</td><td>-0.027</td><td>0.39</td></tr></tbody><tbody class="srt s3"><tr><td>2025 job growth (controlling for 2024 growth)</td><td>-0.013 pts per pt</td><td>0.66</td></tr><tr><td>2026 job growth (controlling for 2025)</td><td>-0.027</td><td>0.39</td></tr><tr><td>Change in job growth 2025 minus 2024</td><td>+0.038</td><td>0.29</td></tr><tr><td>Change in wage growth 2025 minus 2024 (n=47)</td><td>+0.042</td><td>0.20</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>Group means by foreign-born share: wage growth 2025 was 5.4% (high), 5.9% (mid), 5.9% (low); 2024 was 3.9%, 5.6%, 5.6%.</p>
+</section>
+<section>
+<h2>Exclusions and what they changed</h2>
+<ul><li>Excluded Puerto Rico (FIPS 72) and the Virgin Islands (78): not states.</li><li>Excluded the annual-average rows (period M13) so months are not double counted.</li><li>Delaware, the District of Columbia and Hawaii have no stand-alone construction series in this table, leaving 48 states.</li><li>annual_avg_emplvl IS NOT NULL: QCEW cells with suppressed employment were dropped from state wage sums (disclosure code N); this only matters where a county is suppressed.</li><li>fb_share IS NOT NULL: this filter removed no state (zero rows dropped), so it changed nothing.</li><li>dwg IS NOT NULL: this removed Rhode Island from the wage-change regression only (no 2025 wage value), giving n=47; the coefficient moved from +0.038 on jobs to +0.042 on wages, both insignificant, so the result does not depend on it.</li></ul><p>Puerto Rico's 2025 construction growth (+5.5%) would not change the null result.</p>
+</section>
+<section>
+<h2>Where first, and why I would not overclaim</h2>
+<p>California construction employment fell from 902.7k (Jan 2024) to 875.6k (Jan 2025) and was still lower than a year earlier at the end of 2025 (878.5k vs 898.4k), then stabilized in 2026 (about -1%, then near -0.2% by September). The slide began before January 2025 and eased after the June raids, which argues against enforcement as the driver (high rates, weak housing starts are alternatives). Florida went from 649.9k (Jan 2025) to 651.1k (Dec 2025), versus +3% growth in 2024, with year over year turning negative from August 2025. That timing fits enforcement (state E-Verify and 287(g) activity) but equally fits Florida's housing and condo slowdown. Texas, the other high-immigrant state, grew 5.1% in 2025, the opposite of an enforcement effect.</p>
 </section>
 <section>
 <h2>Limits</h2>
-<p>The warehouse has no state enforcement-intensity series (ICE arrests, worksite raids, 287(g) agreements) and no construction-worker nativity or unauthorized-worker estimate. State QCEW also undercounts off-the-books and 1099 labor, which is where enforcement would hit first, so a null in payroll data does not prove no effect. Best narrower follow-up: county QCEW for specific raid sites, or CPS/ACS construction-occupation microdata. Several queries timed out on the data store, so the regression was recomputed from the query outputs in Python rather than with the warehouse tools.</p>
+<ul><li>State aggregates cannot separate enforcement from rates, housing and tariffs; no state-level undocumented-worker series exists here, so exposure is a foreign-born proxy.</li><li>A state-level design (n=48) with one national shock cannot identify a causal effect; this is descriptive.</li><li>Employment comparisons use a different base period than wages (QCEW only through 2025). Arizona, Arkansas, Louisiana, Wyoming and Kentucky show large 2025 deceleration but have low or mid immigrant shares, a sign of noise or other causes.</li><li>I did not read outside literature or news coverage on enforcement timing; the June 2025 LA raid date is from general knowledge, not a fetched source.</li></ul>
+</section>
+<section>
+<h2>What This Report Does Not Answer</h2>
+<ul><li><strong>Outside literature/news on enforcement timing</strong>: Not searched; timing from general knowledge, flagged in limits.</li><li><strong>Sub-state (metro/county) timing</strong>: Metro construction series and county monthly data were not available in the corpus at the needed grain; state grain only.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>10 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 16 rows — 2403 ms</summary><pre><code>SELECT state_name, agglvl_code, year, annual_avg_emplvl e, annual_avg_wkly_wage w FROM econ.state_wages WHERE industry_code='23' AND own_code='5' AND year IN (2022,2023,2024,2025) AND state_fips IN ('06','48','12','04') ORDER BY state_name, year</code></pre></details>
-<details class="sqltoggle"><summary>query — 445 ms</summary><pre><code>SELECT year, period, count(*) n, max(value) FROM econ.state_industry WHERE series='SMU06000000200000001' AND year&gt;=2025 GROUP BY year, period ORDER BY year, period</code></pre></details>
-<details class="sqltoggle"><summary>query — 35 rows — 2269 ms</summary><pre><code>WITH a AS (SELECT state_name, state_fips, year, annual_avg_emplvl e, annual_avg_wkly_wage w FROM econ.state_wages WHERE industry_code='23' AND own_code='5' AND agglvl_code='54' AND year IN (2023,2024,2025) AND annual_avg_emplvl IS NOT NULL)
-SELECT x.state_name, x.state_fips, x.e e24, y.e e25, round(100.0*(y.e-x.e)/x.e,2) emp_g25, round(100.0*(x.e-z.e)/z.e,2) emp_g24, round(100.0*(y.w-x.w)/x.w,2) wage_g25, round(100.0*(x.w-z.w)/z.w,2) wage_g24 FROM a x JOIN a y ON x.state_fips=y.state_fips AND y.year=2025 JOIN a z ON z.state_fips=x.state_fips AND z.year=2023 WHERE x.year=2024 ORDER BY emp_g25</code></pre></details>
-<details class="sqltoggle"><summary>query — 30 rows — 444 ms</summary><pre><code>SELECT series, year, period, value FROM econ.state_industry WHERE series LIKE 'SMU06%2000000%' AND year&gt;=2025 ORDER BY year, period FETCH FIRST 30 ROWS ONLY</code></pre></details>
-<details class="sqltoggle"><summary>query — 49 rows — 549 ms</summary><pre><code>WITH m AS (SELECT substr(series,4,2) f, year, period, max(value) v FROM econ.state_industry WHERE series LIKE 'SMU__000002000000001' AND year&gt;=2024 GROUP BY substr(series,4,2), year, period)
-SELECT f, max(CASE WHEN year=2026 THEN period END) lastper,
- round(100.0*(avg(CASE WHEN year=2025 AND period IN ('M01','M02','M03','M04','M05','M06') THEN v END)/avg(CASE WHEN year=2024 AND period IN ('M01','M02','M03','M04','M05','M06') THEN v END)-1),2) h1_25,
- round(100.0*(avg(CASE WHEN year=2026 AND period IN ('M01','M02','M03','M04','M05','M06') THEN v END)/avg(CASE WHEN year=2025 AND period IN ('M01','M02','M03','M04','M05','M06') THEN v END)-1),2) h1_26,
- round(100.0*(avg(CASE WHEN year=2025 AND period IN ('M07','M08','M09','M10','M11','M12') THEN v END)/avg(CASE WHEN year=2024 AND period IN ('M07','M08','M09','M10','M11','M12') THEN v END)-1),2) h2_25
-FROM m GROUP BY f ORDER BY f</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>WITH a AS (SELECT state_fips, year, annual_avg_emplvl e, annual_avg_wkly_wage w FROM econ.state_wages WHERE industry_code='23' AND own_code='5' AND agglvl_code='54' AND year IN (2023,2024,2025) AND annual_avg_emplvl IS NOT NULL AND state_fips&lt;'57'),
-n AS (SELECT state, 100.0*not_a_citizen/total_population nc FROM census.acs_nativity WHERE year=2024 AND (county IS NULL OR county='' OR county='000') AND geography NOT LIKE '%ounty%')
-SELECT x.state_fips, 100.0*(y.e-x.e)/x.e g25, 100.0*(x.e-z.e)/z.e g24, 100.0*(y.e-x.e)/x.e-100.0*(x.e-z.e)/z.e dg, 100.0*(y.w-x.w)/x.w wg25, n.nc FROM a x JOIN a y ON x.state_fips=y.state_fips AND y.year=2025 JOIN a z ON z.state_fips=x.state_fips AND z.year=2023 JOIN n ON n.state=x.state_fips WHERE x.year=2024</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 8738 ms</summary><pre><code>SELECT count(*) FROM econ.state_wages WHERE year=2025 AND industry_code='23' AND own_code='5' AND agglvl_code='54'</code></pre></details>
-<details class="sqltoggle"><summary>query — 52 rows — 1575 ms</summary><pre><code>SELECT state, round(100.0*not_a_citizen/total_population,2) nc FROM census.acs_nativity WHERE year=2024 AND geography LIKE 'state%' ORDER BY state</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>WITH a AS (SELECT state_fips, year, annual_avg_emplvl e, annual_avg_wkly_wage w FROM econ.state_wages WHERE industry_code='23' AND own_code='5' AND agglvl_code='54' AND year IN (2023,2024,2025) AND annual_avg_emplvl IS NOT NULL AND state_fips&lt;'57'),
-n AS (SELECT state, 100.0*not_a_citizen/total_population nc FROM census.acs_nativity WHERE year=2024 AND geography LIKE 'state%')
-SELECT x.state_fips, 100.0*(y.e-x.e)/x.e g25, 100.0*(x.e-z.e)/z.e g24, 100.0*(y.w-x.w)/x.w wg25, n.nc FROM a x JOIN a y ON x.state_fips=y.state_fips AND y.year=2025 JOIN a z ON z.state_fips=x.state_fips AND z.year=2023 JOIN n ON n.state=x.state_fips WHERE x.year=2024</code></pre></details>
-<details class="sqltoggle"><summary>query — 18 rows — 6451 ms</summary><pre><code>SELECT state_name, year, disclosure_code FROM econ.state_wages WHERE industry_code='23' AND own_code='5' AND agglvl_code='54' AND year IN (2023,2024,2025) AND annual_avg_emplvl IS NULL ORDER BY state_name, year</code></pre></details>
+<p>16 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 5000 rows — 3904 ms</summary><pre><code>SELECT substr(series,4,2) AS st, &quot;year&quot;, period, value FROM econ.state_industry WHERE series LIKE 'SMU__00000200000000%1' AND length(series)=20 AND substr(series,-2)='01' AND &quot;year&quot; IN (2023,2024,2025,2026) AND period LIKE 'M%' AND period&lt;&gt;'M13' ORDER BY st,&quot;year&quot;,period</code></pre></details>
+<details class="sqltoggle"><summary>query — 563 ms</summary><pre><code>SELECT substr(series,4,2) AS st, &quot;year&quot;, period, value FROM econ.state_industry WHERE series LIKE 'SMU__0000020000000001' AND &quot;year&quot; IN (2024,2025,2026) AND period IN ('M01','M02','M03','M04','M05','M06','M07','M08','M09','M10','M11','M12') ORDER BY st,&quot;year&quot;,period</code></pre></details>
+<details class="sqltoggle"><summary>query — 22 rows — 516 ms</summary><pre><code>SELECT series, &quot;year&quot;, period, value FROM econ.state_industry WHERE series LIKE 'SMU06%' AND &quot;year&quot;=2025 AND period='M06' FETCH FIRST 30 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 4998 rows — 675 ms</summary><pre><code>SELECT substr(series,4,2) AS st, &quot;year&quot;, period, value FROM econ.state_industry WHERE series LIKE 'SMU__000002000000001' AND &quot;year&quot; IN (2024,2025,2026) AND period IN ('M01','M02','M03','M04','M05','M06','M07','M08','M09','M10','M11','M12') ORDER BY st,&quot;year&quot;,period</code></pre></details>
+<details class="sqltoggle"><summary>query — 49 rows — 610 ms</summary><pre><code>SELECT substr(series,4,2) AS st,
+ avg(CASE WHEN &quot;year&quot;=2024 AND period IN ('M01','M02','M03','M04','M05','M06','M07','M08','M09') THEN value END) AS a24,
+ avg(CASE WHEN &quot;year&quot;=2025 AND period IN ('M01','M02','M03','M04','M05','M06','M07','M08','M09') THEN value END) AS a25,
+ avg(CASE WHEN &quot;year&quot;=2023 AND period IN ('M01','M02','M03','M04','M05','M06','M07','M08','M09') THEN value END) AS a23,
+ avg(CASE WHEN &quot;year&quot;=2025 AND period IN ('M01','M02','M03') THEN value END) / avg(CASE WHEN &quot;year&quot;=2024 AND period IN ('M01','M02','M03') THEN value END) AS q1r,
+ avg(CASE WHEN &quot;year&quot;=2025 AND period IN ('M04','M05','M06') THEN value END) / avg(CASE WHEN &quot;year&quot;=2024 AND period IN ('M04','M05','M06') THEN value END) AS q2r,
+ avg(CASE WHEN &quot;year&quot;=2025 AND period IN ('M07','M08','M09') THEN value END) / avg(CASE WHEN &quot;year&quot;=2024 AND period IN ('M07','M08','M09') THEN value END) AS q3r,
+ max(CASE WHEN &quot;year&quot;=2026 THEN 1 END) AS has26
+FROM econ.state_industry WHERE series LIKE 'SMU__000002000000001' AND &quot;year&quot; IN (2023,2024,2025,2026) GROUP BY substr(series,4,2) ORDER BY st</code></pre></details>
+<details class="sqltoggle"><summary>query — 36 rows — 533 ms</summary><pre><code>SELECT &quot;year&quot;, period, sum(value) AS us_sum_states FROM econ.state_industry WHERE series LIKE 'SMU__000002000000001' AND substr(series,4,2)&lt;&gt;'72' AND &quot;year&quot; IN (2024,2025,2026) GROUP BY &quot;year&quot;, period ORDER BY &quot;year&quot;, period</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>WITH e AS (SELECT substr(series,4,2) AS st,
+ avg(CASE WHEN &quot;year&quot;=2023 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a23,
+ avg(CASE WHEN &quot;year&quot;=2024 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a24,
+ avg(CASE WHEN &quot;year&quot;=2025 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a25,
+ avg(CASE WHEN &quot;year&quot;=2026 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a26
+ FROM econ.state_industry WHERE series LIKE 'SMU__000002000000001' AND &quot;year&quot; BETWEEN 2023 AND 2026 AND period&lt;&gt;'M13' GROUP BY substr(series,4,2)),
+n AS (SELECT state AS st, 100.0*employed_foreign_born*construction_pct_foreign_born/NULLIF(employed_total*construction_pct_total,0) AS fb_share FROM census.acs_industry_by_nativity WHERE &quot;year&quot;=2024),
+w AS (SELECT substr(area_fips,1,2) AS st,
+ sum(CASE WHEN &quot;year&quot;=2024 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2024 THEN annual_avg_emplvl END) AS wpw24,
+ sum(CASE WHEN &quot;year&quot;=2025 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2025 THEN annual_avg_emplvl END) AS wpw25,
+ sum(CASE WHEN &quot;year&quot;=2023 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2023 THEN annual_avg_emplvl END) AS wpw23
+ FROM econ.county_qcew WHERE industry_code='23' AND own_code='5' AND &quot;year&quot; IN (2023,2024,2025) AND annual_avg_emplvl IS NOT NULL GROUP BY substr(area_fips,1,2))
+SELECT e.st, 100*(a24/a23-1) AS g24, 100*(a25/a24-1) AS g25, 100*(a26/a25-1) AS g26, n.fb_share, 100*(w.wpw24/w.wpw23-1) AS wg24, 100*(w.wpw25/w.wpw24-1) AS wg25, 100*(a25/a24-1)-100*(a24/a23-1) AS dg FROM e LEFT JOIN n ON e.st=n.st LEFT JOIN w ON e.st=w.st WHERE e.st NOT IN ('72','78')</code></pre></details>
+<details class="sqltoggle"><summary>query — 48 rows — 4978 ms</summary><pre><code>WITH cons AS (WITH e AS (SELECT substr(series,4,2) AS st,
+ avg(CASE WHEN &quot;year&quot;=2023 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a23,
+ avg(CASE WHEN &quot;year&quot;=2024 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a24,
+ avg(CASE WHEN &quot;year&quot;=2025 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a25,
+ avg(CASE WHEN &quot;year&quot;=2026 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a26
+ FROM econ.state_industry WHERE series LIKE 'SMU__000002000000001' AND &quot;year&quot; BETWEEN 2023 AND 2026 AND period&lt;&gt;'M13' GROUP BY substr(series,4,2)),
+n AS (SELECT state AS st, 100.0*employed_foreign_born*construction_pct_foreign_born/NULLIF(employed_total*construction_pct_total,0) AS fb_share FROM census.acs_industry_by_nativity WHERE &quot;year&quot;=2024),
+w AS (SELECT substr(area_fips,1,2) AS st,
+ sum(CASE WHEN &quot;year&quot;=2024 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2024 THEN annual_avg_emplvl END) AS wpw24,
+ sum(CASE WHEN &quot;year&quot;=2025 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2025 THEN annual_avg_emplvl END) AS wpw25,
+ sum(CASE WHEN &quot;year&quot;=2023 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2023 THEN annual_avg_emplvl END) AS wpw23
+ FROM econ.county_qcew WHERE industry_code='23' AND own_code='5' AND &quot;year&quot; IN (2023,2024,2025) AND annual_avg_emplvl IS NOT NULL GROUP BY substr(area_fips,1,2))
+SELECT e.st, 100*(a24/a23-1) AS g24, 100*(a25/a24-1) AS g25, 100*(a26/a25-1) AS g26, n.fb_share, 100*(w.wpw24/w.wpw23-1) AS wg24, 100*(w.wpw25/w.wpw24-1) AS wg25, 100*(a25/a24-1)-100*(a24/a23-1) AS dg FROM e LEFT JOIN n ON e.st=n.st LEFT JOIN w ON e.st=w.st WHERE e.st NOT IN ('72','78')) SELECT * FROM cons ORDER BY fb_share DESC</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>WITH e AS (SELECT substr(series,4,2) AS st,
+ avg(CASE WHEN &quot;year&quot;=2023 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a23,
+ avg(CASE WHEN &quot;year&quot;=2024 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a24,
+ avg(CASE WHEN &quot;year&quot;=2025 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a25,
+ avg(CASE WHEN &quot;year&quot;=2026 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a26
+ FROM econ.state_industry WHERE series LIKE 'SMU__000002000000001' AND &quot;year&quot; BETWEEN 2023 AND 2026 AND period&lt;&gt;'M13' GROUP BY substr(series,4,2)),
+n AS (SELECT state AS st, 100.0*employed_foreign_born*construction_pct_foreign_born/NULLIF(employed_total*construction_pct_total,0) AS fb_share FROM census.acs_industry_by_nativity WHERE &quot;year&quot;=2024),
+w AS (SELECT substr(area_fips,1,2) AS st,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2024 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2024 THEN annual_avg_emplvl END) AS wpw24,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2025 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2025 THEN annual_avg_emplvl END) AS wpw25,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2023 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2023 THEN annual_avg_emplvl END) AS wpw23,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2024 THEN annual_avg_emplvl END) AS e24, 1.0*sum(CASE WHEN &quot;year&quot;=2025 THEN annual_avg_emplvl END) AS e25
+ FROM econ.county_qcew WHERE industry_code='23' AND own_code='5' AND &quot;year&quot; IN (2023,2024,2025) AND annual_avg_emplvl IS NOT NULL GROUP BY substr(area_fips,1,2))
+SELECT e.st, 100*(a24/a23-1) AS g24, 100*(a25/a24-1) AS g25, 100*(a26/a25-1) AS g26, n.fb_share, 100*(w.wpw24/w.wpw23-1) AS wg24, 100*(w.wpw25/w.wpw24-1) AS wg25, 100*(a25/a24-1)-100*(a24/a23-1) AS dg, 100*(w.wpw25/w.wpw24-1)-100*(w.wpw24/w.wpw23-1) AS dwg FROM e LEFT JOIN n ON e.st=n.st LEFT JOIN w ON e.st=w.st WHERE e.st NOT IN ('72','78')</code></pre></details>
+<details class="sqltoggle"><summary>ols_regression — 1203 ms</summary><pre><code>WITH cons2 AS (WITH e AS (SELECT substr(series,4,2) AS st,
+ avg(CASE WHEN &quot;year&quot;=2023 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a23,
+ avg(CASE WHEN &quot;year&quot;=2024 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a24,
+ avg(CASE WHEN &quot;year&quot;=2025 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a25,
+ avg(CASE WHEN &quot;year&quot;=2026 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a26
+ FROM econ.state_industry WHERE series LIKE 'SMU__000002000000001' AND &quot;year&quot; BETWEEN 2023 AND 2026 AND period&lt;&gt;'M13' GROUP BY substr(series,4,2)),
+n AS (SELECT state AS st, 100.0*employed_foreign_born*construction_pct_foreign_born/NULLIF(employed_total*construction_pct_total,0) AS fb_share FROM census.acs_industry_by_nativity WHERE &quot;year&quot;=2024),
+w AS (SELECT substr(area_fips,1,2) AS st,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2024 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2024 THEN annual_avg_emplvl END) AS wpw24,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2025 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2025 THEN annual_avg_emplvl END) AS wpw25,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2023 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2023 THEN annual_avg_emplvl END) AS wpw23,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2024 THEN annual_avg_emplvl END) AS e24, 1.0*sum(CASE WHEN &quot;year&quot;=2025 THEN annual_avg_emplvl END) AS e25
+ FROM econ.county_qcew WHERE industry_code='23' AND own_code='5' AND &quot;year&quot; IN (2023,2024,2025) AND annual_avg_emplvl IS NOT NULL GROUP BY substr(area_fips,1,2))
+SELECT e.st, 100*(a24/a23-1) AS g24, 100*(a25/a24-1) AS g25, 100*(a26/a25-1) AS g26, n.fb_share, 100*(w.wpw24/w.wpw23-1) AS wg24, 100*(w.wpw25/w.wpw24-1) AS wg25, 100*(a25/a24-1)-100*(a24/a23-1) AS dg, 100*(w.wpw25/w.wpw24-1)-100*(w.wpw24/w.wpw23-1) AS dwg FROM e LEFT JOIN n ON e.st=n.st LEFT JOIN w ON e.st=w.st WHERE e.st NOT IN ('72','78')) SELECT g25, g24, fb_share FROM cons2 WHERE fb_share IS NOT NULL</code></pre></details>
+<details class="sqltoggle"><summary>ols_regression — 1194 ms</summary><pre><code>WITH cons2 AS (WITH e AS (SELECT substr(series,4,2) AS st,
+ avg(CASE WHEN &quot;year&quot;=2023 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a23,
+ avg(CASE WHEN &quot;year&quot;=2024 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a24,
+ avg(CASE WHEN &quot;year&quot;=2025 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a25,
+ avg(CASE WHEN &quot;year&quot;=2026 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a26
+ FROM econ.state_industry WHERE series LIKE 'SMU__000002000000001' AND &quot;year&quot; BETWEEN 2023 AND 2026 AND period&lt;&gt;'M13' GROUP BY substr(series,4,2)),
+n AS (SELECT state AS st, 100.0*employed_foreign_born*construction_pct_foreign_born/NULLIF(employed_total*construction_pct_total,0) AS fb_share FROM census.acs_industry_by_nativity WHERE &quot;year&quot;=2024),
+w AS (SELECT substr(area_fips,1,2) AS st,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2024 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2024 THEN annual_avg_emplvl END) AS wpw24,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2025 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2025 THEN annual_avg_emplvl END) AS wpw25,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2023 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2023 THEN annual_avg_emplvl END) AS wpw23,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2024 THEN annual_avg_emplvl END) AS e24, 1.0*sum(CASE WHEN &quot;year&quot;=2025 THEN annual_avg_emplvl END) AS e25
+ FROM econ.county_qcew WHERE industry_code='23' AND own_code='5' AND &quot;year&quot; IN (2023,2024,2025) AND annual_avg_emplvl IS NOT NULL GROUP BY substr(area_fips,1,2))
+SELECT e.st, 100*(a24/a23-1) AS g24, 100*(a25/a24-1) AS g25, 100*(a26/a25-1) AS g26, n.fb_share, 100*(w.wpw24/w.wpw23-1) AS wg24, 100*(w.wpw25/w.wpw24-1) AS wg25, 100*(a25/a24-1)-100*(a24/a23-1) AS dg, 100*(w.wpw25/w.wpw24-1)-100*(w.wpw24/w.wpw23-1) AS dwg FROM e LEFT JOIN n ON e.st=n.st LEFT JOIN w ON e.st=w.st WHERE e.st NOT IN ('72','78')) SELECT dg, fb_share FROM cons2 WHERE fb_share IS NOT NULL</code></pre></details>
+<details class="sqltoggle"><summary>ols_regression — 2140 ms</summary><pre><code>WITH cons2 AS (WITH e AS (SELECT substr(series,4,2) AS st,
+ avg(CASE WHEN &quot;year&quot;=2023 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a23,
+ avg(CASE WHEN &quot;year&quot;=2024 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a24,
+ avg(CASE WHEN &quot;year&quot;=2025 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a25,
+ avg(CASE WHEN &quot;year&quot;=2026 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a26
+ FROM econ.state_industry WHERE series LIKE 'SMU__000002000000001' AND &quot;year&quot; BETWEEN 2023 AND 2026 AND period&lt;&gt;'M13' GROUP BY substr(series,4,2)),
+n AS (SELECT state AS st, 100.0*employed_foreign_born*construction_pct_foreign_born/NULLIF(employed_total*construction_pct_total,0) AS fb_share FROM census.acs_industry_by_nativity WHERE &quot;year&quot;=2024),
+w AS (SELECT substr(area_fips,1,2) AS st,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2024 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2024 THEN annual_avg_emplvl END) AS wpw24,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2025 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2025 THEN annual_avg_emplvl END) AS wpw25,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2023 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2023 THEN annual_avg_emplvl END) AS wpw23,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2024 THEN annual_avg_emplvl END) AS e24, 1.0*sum(CASE WHEN &quot;year&quot;=2025 THEN annual_avg_emplvl END) AS e25
+ FROM econ.county_qcew WHERE industry_code='23' AND own_code='5' AND &quot;year&quot; IN (2023,2024,2025) AND annual_avg_emplvl IS NOT NULL GROUP BY substr(area_fips,1,2))
+SELECT e.st, 100*(a24/a23-1) AS g24, 100*(a25/a24-1) AS g25, 100*(a26/a25-1) AS g26, n.fb_share, 100*(w.wpw24/w.wpw23-1) AS wg24, 100*(w.wpw25/w.wpw24-1) AS wg25, 100*(a25/a24-1)-100*(a24/a23-1) AS dg, 100*(w.wpw25/w.wpw24-1)-100*(w.wpw24/w.wpw23-1) AS dwg FROM e LEFT JOIN n ON e.st=n.st LEFT JOIN w ON e.st=w.st WHERE e.st NOT IN ('72','78')) SELECT dwg, fb_share FROM cons2 WHERE fb_share IS NOT NULL AND dwg IS NOT NULL</code></pre></details>
+<details class="sqltoggle"><summary>ols_regression — 1237 ms</summary><pre><code>WITH cons2 AS (WITH e AS (SELECT substr(series,4,2) AS st,
+ avg(CASE WHEN &quot;year&quot;=2023 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a23,
+ avg(CASE WHEN &quot;year&quot;=2024 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a24,
+ avg(CASE WHEN &quot;year&quot;=2025 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a25,
+ avg(CASE WHEN &quot;year&quot;=2026 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a26
+ FROM econ.state_industry WHERE series LIKE 'SMU__000002000000001' AND &quot;year&quot; BETWEEN 2023 AND 2026 AND period&lt;&gt;'M13' GROUP BY substr(series,4,2)),
+n AS (SELECT state AS st, 100.0*employed_foreign_born*construction_pct_foreign_born/NULLIF(employed_total*construction_pct_total,0) AS fb_share FROM census.acs_industry_by_nativity WHERE &quot;year&quot;=2024),
+w AS (SELECT substr(area_fips,1,2) AS st,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2024 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2024 THEN annual_avg_emplvl END) AS wpw24,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2025 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2025 THEN annual_avg_emplvl END) AS wpw25,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2023 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2023 THEN annual_avg_emplvl END) AS wpw23,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2024 THEN annual_avg_emplvl END) AS e24, 1.0*sum(CASE WHEN &quot;year&quot;=2025 THEN annual_avg_emplvl END) AS e25
+ FROM econ.county_qcew WHERE industry_code='23' AND own_code='5' AND &quot;year&quot; IN (2023,2024,2025) AND annual_avg_emplvl IS NOT NULL GROUP BY substr(area_fips,1,2))
+SELECT e.st, 100*(a24/a23-1) AS g24, 100*(a25/a24-1) AS g25, 100*(a26/a25-1) AS g26, n.fb_share, 100*(w.wpw24/w.wpw23-1) AS wg24, 100*(w.wpw25/w.wpw24-1) AS wg25, 100*(a25/a24-1)-100*(a24/a23-1) AS dg, 100*(w.wpw25/w.wpw24-1)-100*(w.wpw24/w.wpw23-1) AS dwg FROM e LEFT JOIN n ON e.st=n.st LEFT JOIN w ON e.st=w.st WHERE e.st NOT IN ('72','78')) SELECT g26, g25, fb_share FROM cons2 WHERE fb_share IS NOT NULL</code></pre></details>
+<details class="sqltoggle"><summary>query — 3 rows — 1750 ms</summary><pre><code>WITH cons2 AS (WITH e AS (SELECT substr(series,4,2) AS st,
+ avg(CASE WHEN &quot;year&quot;=2023 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a23,
+ avg(CASE WHEN &quot;year&quot;=2024 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a24,
+ avg(CASE WHEN &quot;year&quot;=2025 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a25,
+ avg(CASE WHEN &quot;year&quot;=2026 AND period BETWEEN 'M01' AND 'M10' THEN value END) AS a26
+ FROM econ.state_industry WHERE series LIKE 'SMU__000002000000001' AND &quot;year&quot; BETWEEN 2023 AND 2026 AND period&lt;&gt;'M13' GROUP BY substr(series,4,2)),
+n AS (SELECT state AS st, 100.0*employed_foreign_born*construction_pct_foreign_born/NULLIF(employed_total*construction_pct_total,0) AS fb_share FROM census.acs_industry_by_nativity WHERE &quot;year&quot;=2024),
+w AS (SELECT substr(area_fips,1,2) AS st,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2024 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2024 THEN annual_avg_emplvl END) AS wpw24,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2025 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2025 THEN annual_avg_emplvl END) AS wpw25,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2023 THEN total_annual_wages END)/sum(CASE WHEN &quot;year&quot;=2023 THEN annual_avg_emplvl END) AS wpw23,
+ 1.0*sum(CASE WHEN &quot;year&quot;=2024 THEN annual_avg_emplvl END) AS e24, 1.0*sum(CASE WHEN &quot;year&quot;=2025 THEN annual_avg_emplvl END) AS e25
+ FROM econ.county_qcew WHERE industry_code='23' AND own_code='5' AND &quot;year&quot; IN (2023,2024,2025) AND annual_avg_emplvl IS NOT NULL GROUP BY substr(area_fips,1,2))
+SELECT e.st, 100*(a24/a23-1) AS g24, 100*(a25/a24-1) AS g25, 100*(a26/a25-1) AS g26, n.fb_share, 100*(w.wpw24/w.wpw23-1) AS wg24, 100*(w.wpw25/w.wpw24-1) AS wg25, 100*(a25/a24-1)-100*(a24/a23-1) AS dg, 100*(w.wpw25/w.wpw24-1)-100*(w.wpw24/w.wpw23-1) AS dwg FROM e LEFT JOIN n ON e.st=n.st LEFT JOIN w ON e.st=w.st WHERE e.st NOT IN ('72','78')) SELECT CASE WHEN fb_share&gt;=30 THEN 'high FB (&gt;=30%)' WHEN fb_share&gt;=15 THEN 'mid (15-30%)' ELSE 'low (&lt;15%)' END AS grp, count(*) n, avg(g24) g24, avg(g25) g25, avg(g26) g26, avg(wg24) wg24, avg(wg25) wg25 FROM cons2 GROUP BY CASE WHEN fb_share&gt;=30 THEN 'high FB (&gt;=30%)' WHEN fb_share&gt;=15 THEN 'mid (15-30%)' ELSE 'low (&lt;15%)' END</code></pre></details>
+<details class="sqltoggle"><summary>query — 200 rows — 602 ms</summary><pre><code>SELECT substr(series,4,2) st, &quot;year&quot;, period, value FROM econ.state_industry WHERE series IN ('SMU06000002000000001','SMU48000002000000001','SMU12000002000000001') AND &quot;year&quot; BETWEEN 2024 AND 2026 AND period&lt;&gt;'M13' ORDER BY st,&quot;year&quot;,period</code></pre></details>
+<details class="sqltoggle"><summary>query — 3480 ms</summary><pre><code>SELECT series, &quot;year&quot;, period, value FROM econ.metro_industry WHERE series LIKE 'SMU06310800000002000000001' OR series LIKE 'SMU06_____02000000001' AND &quot;year&quot; BETWEEN 2024 AND 2026 FETCH FIRST 5 ROWS ONLY</code></pre></details>
 
 </section>
 <section class="sources">
 <h2>Sources</h2>
 <ol>
-<li><a href="https://www.bls.gov/cew/">BLS QCEW via econ.state_wages (industry 23, own 5, agglvl 54)</a></li>
-<li><a href="https://www.bls.gov/sae/">BLS State and Metro Area Employment via econ.state_industry (SM construction series)</a></li>
-<li><a href="https://data.census.gov/">ACS B05001 via census.acs_nativity (2024 5-year)</a></li>
+<li><a href="https://www.bls.gov/sae/">econ.state_industry (BLS SM state construction employment)</a></li>
+<li><a href="https://www.bls.gov/cew/">econ.county_qcew (BLS QCEW NAICS 23, own 5)</a></li>
+<li><a href="https://data.census.gov/">census.acs_industry_by_nativity (ACS S0501 2024)</a></li>
 </ol>
 </section>
 <footer>
