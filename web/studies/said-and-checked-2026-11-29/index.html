@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Said &amp; Checked — 2026-11-29 — AskAmerica</title>
+<link rel="alternate" type="application/rss+xml" title="Said &amp; Checked" href="/studies/said-and-checked.xml">
+<link rel="icon" type="image/svg+xml" href="/icon.svg">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #080b0f; --bg2: #0d1117; --border: #1e2d3d; --amber: #e8a24a;
+    --text: #cdd9e5; --text-dim: #768390; --white: #f0f6fc;
+    --mono: 'JetBrains Mono', monospace; --serif: 'Instrument Serif', serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: var(--mono);
+          font-size: 14px; line-height: 1.7; }
+  main { max-width: 820px; margin: 0 auto; padding: 3rem 1rem 6rem; }
+  a { color: var(--amber); }
+  .label { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--amber); }
+  h1 { font-family: var(--serif); font-size: clamp(1.8rem, 5vw, 2.6rem); font-weight: 400;
+        color: var(--white); margin: 0.4rem 0 0.4rem; }
+  .meta { color: var(--text-dim); font-size: 12px; margin-bottom: 0.3rem; }
+  .lede { max-width: 68ch; }
+  .lede p { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+             Arial, sans-serif; font-size: 16px; line-height: 1.65; color: var(--text);
+             margin-bottom: 1rem; }
+  details { border: 1px solid var(--border); background: var(--bg2); padding: 0.8rem 1rem;
+             margin: 1.5rem 0 2.5rem; font-size: 12px; }
+  summary { cursor: pointer; color: var(--text-dim); }
+  dl { margin-top: 0.8rem; }
+  dt { color: var(--white); margin-top: 0.5rem; }
+  dd { color: var(--text-dim); }
+  .rule { color: var(--text-dim); margin-top: 0.8rem; }
+  details.person { border: 0; border-top: 1px solid var(--border); background: none; padding: 0;
+                    margin: 0; font-size: 14px; }
+  details.person:last-of-type { border-bottom: 1px solid var(--border); }
+  details.person > summary { list-style: none; padding: 0.9rem 0 0.9rem 1.4rem; position: relative; }
+  details.person > summary::-webkit-details-marker { display: none; }
+  details.person > summary::before { content: "+"; position: absolute; left: 0; top: 1.05rem;
+                                      color: var(--amber); font-size: 16px; line-height: 1.5; }
+  details.person[open] > summary::before { content: "\2212"; }
+  details.person[open] > summary { border-bottom: 1px solid var(--border); margin-bottom: 1.2rem; }
+  details.person[open] { padding-bottom: 1.5rem; }
+  details.person .office { border: 0; padding: 0; margin: 0; }
+  .ptally { color: var(--text); font-size: 12px; margin-top: 0.2rem; }
+  .controls { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+               gap: 0.6rem 1.5rem; margin: 0 0 0.8rem; font-size: 12px; color: var(--text-dim); }
+  .openall, .viewbtn { font: inherit; font-size: 12px; color: var(--amber); background: none;
+                        border: 0; padding: 0; cursor: pointer; }
+  .viewbtn { border: 1px solid var(--border); padding: 2px 10px; margin-left: 0.4rem; }
+  .viewbtn[aria-pressed="true"] { color: var(--bg); background: var(--amber);
+                                   border-color: var(--amber); }
+  details.sub { border: 0; border-left: 1px solid var(--border); background: none;
+                 padding: 0 0 0 1rem; margin: 0 0 0.6rem 0.2rem; font-size: 14px; }
+  details.sub > summary { padding: 0.35rem 0; }
+  details.sub[open] > summary { margin-bottom: 1rem; }
+  details.sub h3 { display: inline; font-family: var(--mono); font-weight: 500; font-size: 14px;
+                    color: var(--white); }
+  details.sub .ptally { color: var(--text-dim); margin: 0 0 0 1rem; }
+  .slot .stmt:last-child { border-bottom: 0; }
+  h2 { font-family: var(--serif); font-weight: 400; font-size: 1.5rem; color: var(--white); }
+  .office { color: var(--text-dim); font-size: 12px; border-bottom: 1px solid var(--border);
+             padding-bottom: 0.5rem; margin-bottom: 1rem; }
+  .stmt { padding: 0 0 1.2rem; margin-bottom: 1.2rem; border-bottom: 1px solid var(--border); }
+  .tags { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin-bottom: 0.5rem; }
+  .badge { font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase;
+            padding: 2px 8px; border: 1px solid currentColor; }
+  .r-supported { color: #57ab5a; } .r-contradicted { color: #e5534b; }
+  .badge.r-false { color: #080b0f; background: #e5534b; border-color: #e5534b; }
+  .rating.r-false { color: #e5534b; font-weight: 700; }
+  .r-unsupported { color: #c69026; } .r-citejacked { color: #b083f0; }
+  .r-unsettled { color: #6cb6ff; }
+  .r-not_checked, .r-na { color: var(--text-dim); }
+  .kind { color: var(--text-dim); font-size: 11px; }
+  blockquote { border-left: 2px solid var(--amber); padding-left: 0.9rem; color: var(--white);
+                overflow-wrap: anywhere; }
+  .context { color: var(--text-dim); font-size: 12px; margin-bottom: 0.4rem; }
+  details.also { margin-top: 0.5rem; font-size: 13px; }
+  details.also summary { cursor: pointer; color: var(--text-dim); font-size: 12px; }
+  details.also ul { margin: 0.4rem 0 0; padding-left: 1.1rem; }
+  details.also li { margin-bottom: 0.35rem; }
+  details.also .where { color: var(--text-dim); font-size: 12px; }
+  .counter .where { color: var(--text-dim); font-size: 12px; }
+  .premise, .counter { margin-top: 0.7rem; font-size: 13px; overflow-wrap: anywhere; }
+  .counter span.rating { font-size: 12px; letter-spacing: 0; text-transform: none; margin: 0 0 0 0.3rem; }
+  .test { margin-top: 0.6rem; font-size: 12px; color: var(--text-dim); overflow-wrap: anywhere; }
+  .test > span { color: var(--text-dim); font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase;
+                  border: 1px solid var(--border); padding: 1px 6px; margin-right: 0.4rem; }
+  .premise > span, .counter > span:first-child { color: var(--amber); font-size: 11px; letter-spacing: 0.06em;
+                                  text-transform: uppercase; margin-right: 0.4rem; }
+  details.fold { margin: 0 0 1rem; padding: 0.6rem 0.9rem; }
+  details.fold[open] summary { margin-bottom: 1rem; }
+  details.fold .stmt:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0.2rem; }
+  .stmt:target { outline: 1px solid var(--amber); outline-offset: 8px; }
+  .tally { color: var(--text); font-size: 13px; margin-bottom: 1.5rem; }
+  .evidence .aa { color: var(--bg); background: var(--amber); font-size: 10px; letter-spacing: 0.06em;
+                  text-transform: uppercase; padding: 1px 6px; margin-right: 0.2rem; }
+  .sqlbtn { font: inherit; font-size: 11px; color: var(--amber); background: none; border: 0;
+            padding: 0 0.15rem; cursor: pointer; }
+  .sqlbtn:hover, .sqlbtn[aria-expanded="true"] { text-decoration: underline; }
+  pre.sql { margin: 0.4rem 0 0; padding: 0.6rem 0.8rem; border: 1px solid var(--border);
+            font-size: 12px; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere;
+            color: var(--text); }
+  .finding { margin-top: 0.6rem; }
+  .evidence, .src { margin-top: 0.4rem; font-size: 12px; color: var(--text-dim);
+                     overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:999;background:#080b0f;border-bottom:1px solid #1e2d3d;
+padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
+  <a href="/studies/" style="color:#e8a24a;text-decoration:none;">&larr; All studies</a>
+  <span style="color:#768390;"> &middot; </span>
+  <a href="/" style="color:#768390;text-decoration:none;">askamerica.ai</a>
+</div>
+<main>
+  <div class="label">Said &amp; Checked</div>
+  <h1>What officeholders said, and what the data shows</h1>
+  <p class="meta">2026-11-29 &middot; 7 statements
+    from 2 speakers</p>
+  <p class="tally">5 checked: 1 supported, 2 unsettled, 2 contradicted &middot; 2 not checkable</p>
+  <div class="lede"><p>Two officeholders in scope were quoted in the day&#x27;s politics coverage from NPR and PBS NewsHour, which was light over the Thanksgiving weekend. Most of the statements came from an Associated Press story on President Trump&#x27;s remarks at Mar-a-Lago on Thanksgiving Day.</p><p>Trump said gasoline prices were coming way down, which the Energy Information Administration&#x27;s weekly figures support: regular gasoline fell 12.3% from the last report before the Nov. 3 election to Nov. 23. His statement that the fall happened right after the election is contradicted by the same series, which had been falling every week since late September; the decline sped up after the election.</p><p>Trump&#x27;s claim that the Commerce Department&#x27;s pre-election GDP estimate was a purposeful error is contradicted by the Bureau of Economic Analysis record, which shows the change from 3.4% to 4.3% as its scheduled second estimate based on revised source data; the investigation he ordered has not reported. His premise that Democrats have been calling him, and Senate Minority Leader Chuck Schumer&#x27;s statement that he has the votes to remain the Senate Democrats&#x27; leader in Tuesday&#x27;s ballot, could not be settled from the available record.</p></div>
+  <p class="meta">Subscribe: <a href="/studies/said-and-checked.xml" target="_blank" rel="noopener">RSS</a> &middot; <a href="https://feedly.com/i/subscription/feed%2Fhttps%3A%2F%2Faskamerica.ai%2Fstudies%2Fsaid-and-checked.xml" target="_blank" rel="noopener">Feedly</a> &middot; <a href="https://www.inoreader.com/?add_feed=https%3A%2F%2Faskamerica.ai%2Fstudies%2Fsaid-and-checked.xml" target="_blank" rel="noopener">Inoreader</a> &middot; <a href="/studies/said-and-checked-archive/#topics">by topic</a> &middot; <a href="/studies/said-and-checked-archive/#states">by state</a></p>
+  <div class="meta"><form class="sc-signup" onsubmit="return scSignup(this)"><label>Get Said &amp; Checked by email, once a day: <input type="email" name="email" required placeholder="you@example.com" style="font:inherit;padding:4px 8px;border-radius:4px;border:1px solid #444;background:transparent;color:inherit;max-width:100%"></label> <button type="submit" style="font:inherit;padding:4px 12px;border-radius:4px;border:1px solid #e8a24a;background:#e8a24a;color:#080b0f;cursor:pointer">Subscribe</button> <span class="sc-signup-msg" role="status"></span></form><script>function scSignup(f){var m=f.querySelector('.sc-signup-msg');m.textContent='Sending\u2026';fetch('https://api.askamerica.ai/v1/said-and-checked/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:f.email.value})}).then(function(r){m.textContent=r.ok?'Check your inbox for a confirmation link.':r.status===429?'Too many tries; please wait an hour.':r.status===400?'That address does not look right.':'Something went wrong; please try again later.';}).catch(function(){m.textContent='Something went wrong; please try again later.';});return false;}</script></div>
+  <details>
+    <summary>How to read this page</summary>
+    <dl><dt>Supported</dt><dd>Warehouse or external primary data confirms the statement.</dd><dt>Unsettled</dt><dd>Evidence was found, but it does not decide the claim: it turns on how a law or a loose term is read, or the evidence does not speak to the specific point.</dd><dt>Unsupported</dt><dd>No evidence was found in the AskAmerica warehouse or any external factual source. This does not mean the statement is false.</dd><dt>Contradicted</dt><dd>A primary source, read directly, says something different on the specific point, but some question remains open: an inquiry is unfinished, or the source could be using a different definition or period.</dd><dt>False</dt><dd>A settled official record, read directly, rules the statement out: a published measurement, no ordinary reading of the statement that fits it, and nothing pending that could change it.</dd><dt>Citejacked</dt><dd>The speaker cites a source that does not say what the speaker claims.</dd><dt>Premised prediction</dt><dd>An opinion or prediction that rests on a factual premise. The label rates the premise only, never the opinion or prediction built on it.</dd><dt>Counter-statement</dt><dd>A link to a statement by another speaker, or to an official document, that directly addresses the same point and says otherwise. A link is not a finding about which is right, and a rating shown beside a counter-statement rates that statement only.</dd><dt>Said more than once</dt><dd>When a speaker makes the same claim several times in similar words, it is listed once, with the other wordings and where each was said shown beneath it. Versions that differ on a figure, date or cause stay separate.</dd><dt>Contradicts own statement</dt><dd>A link between two factual statements by the same speaker that cannot both be true on the same specific point. A link is not a finding about which one is right; each statement keeps its own label.</dd><dt>Not checkable</dt><dd>An opinion, prediction, promise or personal attack. No data can settle it.</dd></dl>
+    <p class="rule">Every statement is listed, whatever its kind. There are no scores. Statements
+      are grouped two levels deep, by speaker and then topic or by topic and then speaker, and
+      every group is collapsed. A topic with a single statement is listed under Other. The counts
+      beside a name cover only that person's statements on this page, and are not a rating of
+      the person. Statements that could not be checked are
+      folded under each speaker.
+      Selection: Every statement by an in-scope officeholder quoted in a story published on Nov. 28 or 29, 2026 in the NPR Politics and PBS NewsHour Politics feeds, as read on Nov. 29, less the stories earlier pages already used, plus every transcript from the fixed transcript sources dated in that window (none was). PBS NewsHour carries Associated Press reporting. Five stories were read; two of them (on Spain&#x27;s election and on state voting-access bills) quoted no one in the offices in scope. Transcripts from Nov. 22 to 25 were searched only to confirm quotes; none held any of the day&#x27;s quotes. A reporter&#x27;s paraphrase of an opinion, quotes of under five words, and statements by people outside the offices in scope (including the first lady, advocates and academics) were left out. Statements are worded as the outlet reported them.</p>
+  </details>
+  <div class="controls">
+    <span class="by">Organize by
+      <button class="viewbtn" type="button" data-view="speaker" aria-pressed="true">Speaker</button>
+      <button class="viewbtn" type="button" data-view="topic" aria-pressed="false">Topic</button>
+    </span>
+    <button class="openall" type="button" aria-expanded="false">Open all</button>
+  </div>
+  <div class="view" id="view-speaker"><details class="person"><summary><h2>Chuck Schumer (D)</h2><p class="office">U.S. Senator from New York and Senate Minority Leader</p><p class="ptally">1 statement &middot; 1 topic &middot; 1 checked: 1 unsettled &middot; 0 not checkable</p></summary><details class="sub"><summary><h3>Other</h3><p class="ptally">1 statement &middot; 1 checked: 1 unsettled &middot; 0 not checkable</p></summary><div class="slot" data-ids="8"><div class="stmt" id="s8"><div class="tags"><span class="badge r-unsettled">Unsettled</span><span class="kind">Factual claim</span></div><p class="context">In the contest for Senate Democratic leader against Chris Van Hollen, to be decided by secret ballot Tuesday, Schumer said he has the votes.</p><blockquote>Reported as: He says he has enough votes from his colleagues to win.</blockquote><p class="finding">The secret-ballot vote is set for Dec. 1 and had not taken place. Public tallies, as reported by Wikipedia and in search results for The Hill and The Washington Post (not read directly), put senators publicly backing Schumer at about 15 to 16 of the 28 needed in a 55-member caucus, with about 34 undeclared; his claim rests on private commitments no record shows.</p><p class="test"><span>How this was tested</span> True if the Senate Democratic caucus leadership ballot, scheduled for Dec. 1, 2026, elected Schumer, or a majority of incoming Democratic senators publicly committed to him. False if he lost the vote. Cannot be determined if the vote has not yet taken place and no public count of committed senators shows a majority.</p><p class="evidence">Evidence: <a href="https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list" target="_blank" rel="noopener noreferrer">NPR, Week in Politics transcript, Nov. 28, 2026</a>, <a href="https://en.wikipedia.org/wiki/2026_Senate_Democratic_Caucus_leadership_election" target="_blank" rel="noopener noreferrer">Wikipedia, 2026 Senate Democratic Caucus leadership election (secondary)</a></p><p class="src">Original not found; wording as reported &middot; reported by <a href="https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list" target="_blank" rel="noopener noreferrer">NPR</a></p></div></div></details></details><details class="person"><summary><h2>Donald Trump (R)</h2><p class="office">President of the United States</p><p class="ptally">6 statements &middot; 3 topics &middot; 4 checked: 1 supported, 1 unsettled, 2 contradicted &middot; 2 not checkable</p></summary><details class="sub"><summary><h3>Gasoline prices</h3><p class="ptally">2 statements &middot; 2 checked: 1 supported, 1 contradicted &middot; 0 not checkable</p></summary><div class="slot" data-ids="4,5"><div class="stmt" id="s4"><div class="tags"><span class="badge r-supported">Supported</span><span class="kind">Factual claim</span></div><p class="context">Speaking Thursday at Mar-a-Lago about U.S. gasoline prices after the Nov. 3 midterm election.</p><blockquote>Gasoline is coming way down</blockquote><p class="finding">EIA weekly U.S. regular retail gasoline, in AskAmerica&#x27;s energy.eia_retail_gasoline_prices table, fell from $4.153 a gallon on Nov. 2 (the last report before the election) to $3.642 on Nov. 23, a 12.3% drop, and was down 18.7% from the Sept. 21 peak of $4.478.</p><p class="test"><span>How this was tested</span> True if U.S. average retail gasoline prices (EIA weekly regular retail) fell substantially from their pre-election level to the latest week of November 2026. False if they rose or were flat over that period. Cannot be determined if no weekly price series covering October-November 2026 is available.</p><p class="evidence">Evidence: <span class="aa">AskAmerica data</span> <a href="https://askamerica.ai/catalog/schemas/energy/#eia_retail_gasoline_prices-table" target="_blank" rel="noopener noreferrer">energy.eia_retail_gasoline_prices (EIA weekly U.S. regular retail, Sep.-Nov. 2026)</a> <button type="button" class="sqlbtn" aria-expanded="false" aria-controls="sql-4-0">[SQL]</button>, <a href="https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&amp;s=EMM_EPMR_PTE_NUS_DPG&amp;f=W" target="_blank" rel="noopener noreferrer">EIA weekly U.S. regular gasoline price history</a></p><pre class="sql" id="sql-4-0" hidden>SELECT report_date, price_dollars_per_gallon FROM energy.eia_retail_gasoline_prices WHERE series_id=&#x27;EMM_EPMR_PTE_NUS_DPG&#x27; AND report_date &gt;= &#x27;2026-09-01&#x27; ORDER BY report_date</pre><p class="src">Original not found; wording as reported &middot; reported by <a href="https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda" target="_blank" rel="noopener noreferrer">PBS NewsHour</a></p></div><div class="stmt" id="s5"><div class="tags"><span class="badge r-contradicted">Contradicted</span><span class="kind">Factual claim</span></div><p class="context">Speaking Thursday at Mar-a-Lago about the timing of the fall in U.S. gasoline prices relative to the Nov. 3 midterm election.</p><blockquote>That happened right after the election was over.</blockquote><p class="finding">The EIA weekly price in AskAmerica&#x27;s energy.eia_retail_gasoline_prices table fell every week from the Sept. 21 peak of $4.478 to $4.153 on Nov. 2, so the decline began about six weeks before the Nov. 3 election. What remains open: the fall sped up after the election (about 12 cents a week in October, about 16 in November), and the EIA history page itself could not be read directly by this run.</p><p class="test"><span>How this was tested</span> True if the decline in U.S. average retail gasoline prices began in the week after the Nov. 3, 2026 election, with prices flat or rising in the weeks before it. False if the decline was already under way in the weeks before Nov. 3. Cannot be determined if no weekly price series covering October-November 2026 is available.</p><p class="evidence">Evidence: <span class="aa">AskAmerica data</span> <a href="https://askamerica.ai/catalog/schemas/energy/#eia_retail_gasoline_prices-table" target="_blank" rel="noopener noreferrer">energy.eia_retail_gasoline_prices (EIA weekly U.S. regular retail, Sep.-Nov. 2026)</a> <button type="button" class="sqlbtn" aria-expanded="false" aria-controls="sql-5-0">[SQL]</button>, <a href="https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&amp;s=EMM_EPMR_PTE_NUS_DPG&amp;f=W" target="_blank" rel="noopener noreferrer">EIA weekly U.S. regular gasoline price history</a></p><pre class="sql" id="sql-5-0" hidden>SELECT report_date, price_dollars_per_gallon FROM energy.eia_retail_gasoline_prices WHERE series_id=&#x27;EMM_EPMR_PTE_NUS_DPG&#x27; AND report_date &gt;= &#x27;2026-09-01&#x27; ORDER BY report_date</pre><p class="src">Original not found; wording as reported &middot; reported by <a href="https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda" target="_blank" rel="noopener noreferrer">PBS NewsHour</a></p></div></div></details><details class="sub"><summary><h3>Veto power and Democrats</h3><p class="ptally">2 statements &middot; 1 checked: 1 unsettled &middot; 1 not checkable</p></summary><div class="slot" data-ids="2"><div class="stmt" id="s2"><div class="tags"><span class="badge r-unsettled">Unsettled</span><span class="kind">Premised prediction</span></div><p class="context">Speaking Thursday at Mar-a-Lago about how Democrats, who won House and Senate majorities in the midterms, are approaching him.</p><blockquote>They&#x27;re calling because I have the power of veto</blockquote><p class="premise"><span>Premise rated</span> Democrats have been calling Trump since the midterm election.</p><p class="finding">The only record found of Democrats calling Trump after Nov. 3 is Trump&#x27;s own statements, which name no caller. Chuck Schumer and Hakeem Jeffries said they had not spoken with him since the election, as reported by the Washington Examiner and Yahoo News (not read directly), which covers only those two leaders; no Democratic member was found confirming a call or saying none was made.</p><p class="test"><span>How this was tested</span> True if a record (call log, statement by a Democratic member of Congress, or reporting citing one) shows Democrats calling Trump after the Nov. 3, 2026 election. False if Democratic leaders state on the record that none of them has called him. Cannot be determined if no record of such calls, or of their absence, is available. Only the premise that Democrats are calling is tested, not Trump&#x27;s view of why they are calling.</p><p class="evidence">Evidence: <a href="https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda" target="_blank" rel="noopener noreferrer">PBS NewsHour / AP, Nov. 28, 2026 (Trump&#x27;s remarks, no caller named)</a></p><p class="src">Original not found; wording as reported &middot; reported by <a href="https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda" target="_blank" rel="noopener noreferrer">PBS NewsHour</a></p></div></div><details class="fold"><summary>1 statement not checkable</summary><div class="slot" data-ids="3"><div class="stmt" id="s3"><div class="tags"><span class="badge r-na">Not checkable</span><span class="kind">Promise</span></div><p class="context">Speaking Thursday at Mar-a-Lago about whether he would use his veto against legislation sent by the incoming Democratic Congress.</p><blockquote>I&#x27;m not looking to use it, but it&#x27;s a very strong power.</blockquote><p class="src">Original not found; wording as reported &middot; reported by <a href="https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda" target="_blank" rel="noopener noreferrer">PBS NewsHour</a></p></div></div></details></details><details class="sub"><summary><h3>Other</h3><p class="ptally">2 statements &middot; 1 checked: 1 contradicted &middot; 1 not checkable</p></summary><div class="slot" data-ids="6"><div class="stmt" id="s6"><div class="tags"><span class="badge r-contradicted">Contradicted</span><span class="kind">Factual claim</span></div><p class="context">On Thanksgiving Day, on social media, Trump said the Commerce Department&#x27;s pre-election GDP report was a purposeful error and ordered an investigation.</p><blockquote>Reported as: But Trump claimed without evidence that it was a &quot;purposeful&quot; error and he took to social media to order an investigation.</blockquote><p class="finding">BEA&#x27;s Oct. 29 advance release named Nov. 25 as the date of the scheduled second estimate, and the Nov. 25 release says real GDP &quot;was revised up 0.9 percentage point from the advance estimate, primarily reflecting upward revisions to investment and consumer spending,&quot; based on revised source data; it does not mention an error. What remains open: the investigation Trump ordered has not reported.</p><p class="test"><span>How this was tested</span> True if a published finding (Commerce Department, BEA, inspector general or other official record) shows the October 2026 advance estimate of third-quarter GDP was deliberately misstated. False if BEA records show the change from 3.4% to 4.3% was a scheduled revision under its standard procedure and no official finding of deliberate error exists. Cannot be determined if the revision record cannot be read.</p><p class="evidence">Evidence: <a href="https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026" target="_blank" rel="noopener noreferrer">BEA, GDP (Second Estimate), 3rd Quarter 2026 (Nov. 25, 2026)</a>, <a href="https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026/" target="_blank" rel="noopener noreferrer">BEA, GDP (Advance Estimate), 3rd Quarter 2026 (Oct. 29, 2026)</a>, <a href="https://www.bea.gov/taxonomy/term/456" target="_blank" rel="noopener noreferrer">BEA GDP release listing</a></p><p class="counter"><span>Counter-statement</span> <a href="https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026" target="_blank" rel="noopener noreferrer">BEA, GDP (Second Estimate), 3rd Quarter 2026</a></p><p class="src">Original not found; wording as reported &middot; reported by <a href="https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda" target="_blank" rel="noopener noreferrer">PBS NewsHour</a></p></div></div><details class="fold"><summary>1 statement not checkable</summary><div class="slot" data-ids="1"><div class="stmt" id="s1"><div class="tags"><span class="badge r-na">Not checkable</span><span class="kind">Opinion or prediction</span></div><p class="context">Speaking Thursday at Mar-a-Lago about Jensen Huang, whom Trump pushed to have reinstated as Nvidia CEO after Huang admitted an extramarital affair.</p><blockquote>He is so happy to be going back. He calls it his second term,</blockquote><p class="src">Original not found; wording as reported &middot; reported by <a href="https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda" target="_blank" rel="noopener noreferrer">PBS NewsHour</a></p></div></div></details></details></details></div><div class="view" id="view-topic" hidden><details class="person"><summary><h2>Gasoline prices</h2><p class="ptally">2 statements &middot; 1 speaker &middot; 2 checked: 1 supported, 1 contradicted &middot; 0 not checkable</p></summary><details class="sub"><summary><h3>Donald Trump (R)</h3><p class="ptally">2 statements &middot; 2 checked: 1 supported, 1 contradicted &middot; 0 not checkable</p></summary><div class="slot" data-ids="4,5"></div></details></details><details class="person"><summary><h2>Veto power and Democrats</h2><p class="ptally">2 statements &middot; 1 speaker &middot; 1 checked: 1 unsettled &middot; 1 not checkable</p></summary><details class="sub"><summary><h3>Donald Trump (R)</h3><p class="ptally">2 statements &middot; 1 checked: 1 unsettled &middot; 1 not checkable</p></summary><div class="slot" data-ids="2"></div><details class="fold"><summary>1 statement not checkable</summary><div class="slot" data-ids="3"></div></details></details></details><details class="person"><summary><h2>Other</h2><p class="ptally">3 statements &middot; 2 speakers &middot; 2 checked: 1 unsettled, 1 contradicted &middot; 1 not checkable</p></summary><details class="sub"><summary><h3>Chuck Schumer (D)</h3><p class="ptally">1 statement &middot; 1 checked: 1 unsettled &middot; 0 not checkable</p></summary><div class="slot" data-ids="8"></div></details><details class="sub"><summary><h3>Donald Trump (R)</h3><p class="ptally">2 statements &middot; 1 checked: 1 contradicted &middot; 1 not checkable</p></summary><div class="slot" data-ids="6"></div><details class="fold"><summary>1 statement not checkable</summary><div class="slot" data-ids="1"></div></details></details></details></div>
+</main>
+<script>
+(function () {
+  function reveal() {
+    var id = location.hash.slice(1);
+    var el = id && document.getElementById(id);
+    if (!el) { return; }
+    for (var p = el.parentElement; p; p = p.parentElement) {
+      if (p.tagName === "DETAILS") { p.open = true; }
+    }
+    el.scrollIntoView();
+  }
+  // Each statement exists once. Changing the view moves it into that view's slots.
+  function show(name) {
+    var views = document.querySelectorAll(".view");
+    for (var i = 0; i < views.length; i++) { views[i].hidden = views[i].id !== "view-" + name; }
+    var slots = document.querySelectorAll("#view-" + name + " .slot");
+    for (var j = 0; j < slots.length; j++) {
+      var ids = slots[j].getAttribute("data-ids").split(",");
+      for (var k = 0; k < ids.length; k++) {
+        slots[j].appendChild(document.getElementById("s" + ids[k]));
+      }
+    }
+    var btns = document.querySelectorAll(".viewbtn");
+    for (var m = 0; m < btns.length; m++) {
+      btns[m].setAttribute("aria-pressed", String(btns[m].getAttribute("data-view") === name));
+    }
+    var all = document.querySelector(".openall");
+    all.setAttribute("aria-expanded", "false");
+    all.textContent = "Open all";
+  }
+  window.addEventListener("hashchange", reveal);
+  reveal();
+  document.addEventListener("click", function (ev) {
+    var all = ev.target.closest && ev.target.closest(".openall");
+    if (all) {
+      var open = all.getAttribute("aria-expanded") !== "true";
+      var people = document.querySelectorAll(".view:not([hidden]) details");
+      for (var i = 0; i < people.length; i++) { people[i].open = open; }
+      all.setAttribute("aria-expanded", String(open));
+      all.textContent = open ? "Close all" : "Open all";
+      return;
+    }
+    var v = ev.target.closest && ev.target.closest(".viewbtn");
+    if (v) { show(v.getAttribute("data-view")); return; }
+    var b = ev.target.closest && ev.target.closest(".sqlbtn");
+    if (!b) { return; }
+    var panel = document.getElementById(b.getAttribute("aria-controls"));
+    panel.hidden = !panel.hidden;
+    b.setAttribute("aria-expanded", String(!panel.hidden));
+  });
+})();
+</script>
+</body>
+</html>
