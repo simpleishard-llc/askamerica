@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Steel Dynamics' Sinton mill and a handful of refineries lead Texas industrial plants in recent EPA permit exceedances</title>
+<title>Louisiana leads the nation in permit-limit exceedances; Smitty's Supply (water) and Nucor Steel Louisiana (air) top its industrial plants</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -14,6 +14,9 @@ h1{font-size:1.9rem;line-height:1.25;margin:0 0 .4rem;letter-spacing:-.01em}
 h2{font-size:1.15rem;margin:2.2rem 0 .6rem;letter-spacing:-.005em}
 h3{font-size:1rem;margin:1.4rem 0 .4rem}
 .subtitle{color:var(--muted);margin:0 0 1.6rem;font-size:.95rem}
+.under-review{margin:0 0 1.6rem;padding:.7rem 1rem;border:1px solid var(--rule);border-left:4px solid var(--link);border-radius:6px;overflow-wrap:anywhere}
+.under-review span{display:block;color:var(--muted);font-size:.75rem;text-transform:uppercase;letter-spacing:.06em}
+.under-review a{font-weight:600}
 .board{margin:0 0 2rem;padding:0;border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--bg)}
 .board svg{display:block;width:100%;height:auto}
 p{margin:0 0 .9rem}
@@ -31,6 +34,11 @@ summary:hover{color:var(--link)}
 summary:focus-visible{outline:2px solid var(--link);outline-offset:-2px}
 details[open] summary{border-bottom:1px solid var(--rule)}
 details > *:not(summary){margin:.7rem}
+.claim-detail dl{display:grid;grid-template-columns:11rem 1fr;gap:.45rem 1rem;align-items:baseline}
+.claim-detail dt{color:var(--muted);font-size:.8rem;font-weight:600;letter-spacing:.02em}
+.claim-detail dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.claim-detail dd ul{margin:0;padding-left:1.1rem}
+@media(max-width:600px){.claim-detail dl{grid-template-columns:1fr;gap:.1rem}.claim-detail dd{margin:0 0 .5rem}}
 pre{padding:.7rem;border-radius:6px;font:.82rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:color-mix(in srgb,var(--rule) 45%,transparent)}
 pre code{background:none;padding:0;font-size:inherit}
 tbody.srt:not(.s0){display:none}
@@ -99,8 +107,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Steel Dynamics' Sinton mill and a handful of refineries lead Texas industrial plants in recent EPA permit exceedances</h1>
-<p class="subtitle">EPA ECHO Exporter facility compliance data, snapshot checked 2026-09-26</p>
+<h1>Louisiana leads the nation in permit-limit exceedances; Smitty's Supply (water) and Nucor Steel Louisiana (air) top its industrial plants</h1>
+<p class="subtitle">EPA ECHO via environment.epa_facilities / facility_compliance; CWA exceedances = last 13 quarters, CAA = quarters in noncompliance of last 12; weekly snapshot</p>
 </header>
 <figure class="board">
 <!--
@@ -120,7 +128,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 750" width="880" height="750" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 446" width="880" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -147,118 +155,140 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="750" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Texas Industrial Plants With the Most Recent Permit Exceedances</text>
-  <text class="dash-subtitle" x="20" y="66" fill="#6b7280" style="font-size:9px">EPA ECHO Exporter facility compliance snapshot, checked 2026-09-26 — CWA effluent exceedances (last 13 qtrs) and CAA quarters in noncompliance (last 12 qtrs)</text>
-  <rect class="panel-edge" x="20" y="82" width="412" height="268" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="82" width="412" height="268" viewBox="0 0 412 268" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="268" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="10" style="font-size:10px" font-weight="600" text-anchor="middle">Top TX industrial plants by CWA (water) effluent exceedance count</text>
+  <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Permit exceedances by state and top Louisiana industrial plants</text>
+  <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="13" style="font-size:13px" font-weight="600" text-anchor="middle">CWA effluent exceedances, last 13 qtrs (top 6 states)</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="74" y1="134" x2="390" y2="134" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-0" class="tick" x="66" y="138" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="74" y1="124.25" x2="390" y2="124.25" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-1" class="tick" x="66" y="128.25" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
-      <line class="grid" x1="74" y1="114.50" x2="390" y2="114.50" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-2" class="tick" x="66" y="118.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20</text>
-      <line class="grid" x1="74" y1="104.75" x2="390" y2="104.75" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-3" class="tick" x="66" y="108.75" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">30</text>
-      <line class="grid" x1="74" y1="95" x2="390" y2="95" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-4" class="tick" x="66" y="99" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">40</text>
-      <line class="grid" x1="74" y1="85.25" x2="390" y2="85.25" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-5" class="tick" x="66" y="89.25" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">50</text>
-      <line class="grid" x1="74" y1="75.50" x2="390" y2="75.50" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-6" class="tick" x="66" y="79.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">60</text>
-      <line class="grid" x1="74" y1="65.75" x2="390" y2="65.75" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-7" class="tick" x="66" y="69.75" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">70</text>
-      <line class="grid" x1="74" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-8" class="tick" x="66" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">80</text>
+      <line class="grid" x1="34" y1="56" x2="34" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-0" class="tick" x="34" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
+      <line class="grid" x1="105.20" y1="56" x2="105.20" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-1" class="tick" x="105.20" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10,000</text>
+      <line class="grid" x1="176.40" y1="56" x2="176.40" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-2" class="tick" x="176.40" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">20,000</text>
+      <line class="grid" x1="247.60" y1="56" x2="247.60" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-3" class="tick" x="247.60" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">30,000</text>
+      <line class="grid" x1="318.80" y1="56" x2="318.80" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-4" class="tick" x="318.80" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">40,000</text>
+      <line class="grid" x1="390" y1="56" x2="390" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-5" class="tick" x="390" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">50,000</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="74" y1="56" x2="74" y2="134" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="74" y1="134" x2="390" y2="134" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="34" y1="56" x2="34" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="34" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <text id="p1-x-axis-title" class="axis-title" x="232" y="244" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">Facility</text>
-    <text id="p1-y-axis-title" class="axis-title" x="14" y="95" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 95)">Exceedances</text>
-    <text id="p1-y-axis-title-2" class="axis-title" x="28" y="95" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 28 95)">(13 qtrs)</text>
-    <g id="p1-x-axis-labels">
-      <text id="p1-xtick-steel-dynamics-sinton" class="tick" x="93.75" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 93.75 148)">Steel Dynamics Sinton</text>
-      <text id="p1-xtick-wyman-gordon-forgings" class="tick" x="133.25" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 133.25 148)">Wyman-Gordon Forgings</text>
-      <text id="p1-xtick-huntsman-petrochem-c4" class="tick" x="172.75" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 172.75 148)">Huntsman Petrochem C4</text>
-      <text id="p1-xtick-ash-grove-cement-midlothian" class="tick" x="212.25" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 212.25 148)">Ash Grove Cement Midlothian</text>
-      <text id="p1-xtick-shell-chemical-deer-park" class="tick" x="251.75" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 251.75 148)">Shell Chemical Deer Park</text>
-      <text id="p1-xtick-wrb-refining-borger" class="tick" x="291.25" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 291.25 148)">WRB Refining Borger</text>
-      <text id="p1-xtick-airgas-dry-ice-la-porte" class="tick" x="330.75" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 330.75 148)">Airgas Dry Ice La Porte</text>
-      <text id="p1-xtick-ufp-new-waverly" class="tick" x="370.25" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 370.25 148)">UFP New Waverly</text>
+    <g id="p1-category-axis-labels">
+      <text id="p1-xtick-la" class="tick" x="26" y="78.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">LA</text>
+      <text id="p1-xtick-tx" class="tick" x="26" y="115" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">TX</text>
+      <text id="p1-xtick-wv" class="tick" x="26" y="151.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">WV</text>
+      <text id="p1-xtick-mo" class="tick" x="26" y="188.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">MO</text>
+      <text id="p1-xtick-oh" class="tick" x="26" y="225" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">OH</text>
+      <text id="p1-xtick-pa" class="tick" x="26" y="261.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">PA</text>
     </g>
-    <g id="p1-series-cwa-exceedances" class="series">
-      <rect id="p1-mark-cwa-exceedances-steel-dynamics-sinton" class="bar" x="81.11" y="62.83" width="24.28" height="71.18" fill="#2563eb"/>
-      <rect id="p1-mark-cwa-exceedances-wyman-gordon-forgings" class="bar" x="120.61" y="82.33" width="24.28" height="51.68" fill="#2563eb"/>
-      <rect id="p1-mark-cwa-exceedances-huntsman-petrochem-c4" class="bar" x="160.11" y="83.30" width="24.28" height="50.70" fill="#2563eb"/>
-      <rect id="p1-mark-cwa-exceedances-ash-grove-cement-midlothian" class="bar" x="199.61" y="95.98" width="24.28" height="38.03" fill="#2563eb"/>
-      <rect id="p1-mark-cwa-exceedances-shell-chemical-deer-park" class="bar" x="239.11" y="101.83" width="24.28" height="32.18" fill="#2563eb"/>
-      <rect id="p1-mark-cwa-exceedances-wrb-refining-borger" class="bar" x="278.61" y="104.75" width="24.28" height="29.25" fill="#2563eb"/>
-      <rect id="p1-mark-cwa-exceedances-airgas-dry-ice-la-porte" class="bar" x="318.11" y="106.70" width="24.28" height="27.30" fill="#2563eb"/>
-      <rect id="p1-mark-cwa-exceedances-ufp-new-waverly" class="bar" x="357.61" y="107.68" width="24.28" height="26.33" fill="#2563eb"/>
+    <g id="p1-series-exceedances" class="series">
+      <g class="hover">
+        <title>LA — Exceedances: 47,630</title>
+        <rect id="p1-mark-exceedances-la" class="bar" x="34" y="62.60" width="339.13" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="34" y="62.60" width="356" height="22.47" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>TX — Exceedances: 23,729</title>
+        <rect id="p1-mark-exceedances-tx" class="bar" x="34" y="99.27" width="168.95" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="34" y="99.27" width="356" height="22.47" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>WV — Exceedances: 20,715</title>
+        <rect id="p1-mark-exceedances-wv" class="bar" x="34" y="135.93" width="147.49" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="34" y="135.93" width="356" height="22.47" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>MO — Exceedances: 20,537</title>
+        <rect id="p1-mark-exceedances-mo" class="bar" x="34" y="172.60" width="146.22" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="34" y="172.60" width="356" height="22.47" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>OH — Exceedances: 20,490</title>
+        <rect id="p1-mark-exceedances-oh" class="bar" x="34" y="209.27" width="145.89" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="34" y="209.27" width="356" height="22.47" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>PA — Exceedances: 19,485</title>
+        <rect id="p1-mark-exceedances-pa" class="bar" x="34" y="245.93" width="138.73" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="34" y="245.93" width="356" height="22.47" fill="#000" fill-opacity="0"/>
+      </g>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
   </svg>
-  <text class="caption" x="24" y="363" fill="#6b7280">Count of times a facility's discharge monitoring reports showed a</text>
-  <text class="caption" x="24" y="376" fill="#6b7280">Clean Water Act effluent limit exceeded, EPA ECHO, most recent 13…</text>
-  <g id="p2-stat">
-  <rect class="panel-edge" x="448" y="178" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="464" y="214" fill="#6b7280">Highest water-permit exceedance count</text>
-  <text class="stat-value" x="464" y="244" fill="#1f2328">73</text>
-  <text class="stat-delta" x="464" y="264" fill="#059669">Steel Dynamics Sinton</text>
-  </g>
-  <g id="p3-stat">
-  <rect class="panel-edge" x="20" y="494" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="36" y="530" fill="#6b7280" style="font-size:10px">Highest air-enforcement penalty among max-noncompliance plants</text>
-  <text class="stat-value" x="36" y="560" fill="#1f2328">$3.75M</text>
-  <text class="stat-delta" x="36" y="580" fill="#059669">Port Arthur Plant, 8 formal actions</text>
-  </g>
-  <rect class="panel-edge" x="448" y="398" width="412" height="268" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="448" y="398" width="412" height="268" viewBox="0 0 412 268" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="268" class="chart-bg" fill="#ffffff"/>
-    <text id="p4-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="9" style="font-size:9px" font-weight="600" text-anchor="middle">TX plants in CAA noncompliance every quarter, ranked by penalties assessed</text>
-    <g id="p4-gridlines">
-      <line class="grid" x1="62" y1="134" x2="390" y2="134" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-0" class="tick" x="54" y="138" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="62" y1="114.50" x2="390" y2="114.50" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-1" class="tick" x="54" y="118.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1M</text>
-      <line class="grid" x1="62" y1="95" x2="390" y2="95" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-2" class="tick" x="54" y="99" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2M</text>
-      <line class="grid" x1="62" y1="75.50" x2="390" y2="75.50" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-3" class="tick" x="54" y="79.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">3M</text>
-      <line class="grid" x1="62" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-4" class="tick" x="54" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">4M</text>
+  <rect class="panel-edge" x="448" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="448" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
+    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="14" style="font-size:14px" font-weight="600" text-anchor="middle">LA industrial plants: water exceedances (13 qtrs)</text>
+    <g id="p2-gridlines">
+      <line class="grid" x1="132" y1="56" x2="132" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-0" class="tick" x="132" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
+      <line class="grid" x1="175" y1="56" x2="175" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-1" class="tick" x="175" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">20</text>
+      <line class="grid" x1="218" y1="56" x2="218" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-2" class="tick" x="218" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">40</text>
+      <line class="grid" x1="261" y1="56" x2="261" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-3" class="tick" x="261" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">60</text>
+      <line class="grid" x1="304" y1="56" x2="304" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-4" class="tick" x="304" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">80</text>
+      <line class="grid" x1="347" y1="56" x2="347" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-5" class="tick" x="347" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">100</text>
+      <line class="grid" x1="390" y1="56" x2="390" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-6" class="tick" x="390" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">120</text>
     </g>
-    <g id="p4-axes">
-      <line class="axis" x1="62" y1="56" x2="62" y2="134" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="62" y1="134" x2="390" y2="134" stroke="#9ca3af" stroke-width="1"/>
+    <g id="p2-axes">
+      <line class="axis" x1="132" y1="56" x2="132" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="132" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <text id="p4-x-axis-title" class="axis-title" x="226" y="244" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">Facility</text>
-    <text id="p4-y-axis-title" class="axis-title" x="14" y="95" fill="#1f2328" font-size="8" style="font-size:8px" text-anchor="middle" transform="rotate(-90 14 95)">Total penalties ($)</text>
-    <g id="p4-x-axis-labels">
-      <text id="p4-xtick-port-arthur-plant" class="tick" x="94.80" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 94.80 148)">Port Arthur Plant</text>
-      <text id="p4-xtick-gerdau-midlothian" class="tick" x="160.40" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 160.40 148)">Gerdau Midlothian</text>
-      <text id="p4-xtick-valero-corpus-christi-west" class="tick" x="226" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 226 148)">Valero Corpus Christi West</text>
-      <text id="p4-xtick-big-spring-carbon-black" class="tick" x="291.60" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 291.60 148)">Big Spring Carbon Black</text>
-      <text id="p4-xtick-tolar-plant" class="tick" x="357.20" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 357.20 148)">Tolar Plant</text>
+    <g id="p2-category-axis-labels">
+      <text id="p2-xtick-smitty-s-supply" class="tick" x="124" y="78.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Smitty's Supply</text>
+      <text id="p2-xtick-shell-offshore" class="tick" x="124" y="115" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Shell Offshore</text>
+      <text id="p2-xtick-compass-minerals" class="tick" x="124" y="151.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Compass Minerals</text>
+      <text id="p2-xtick-kleinpeter-dairy" class="tick" x="124" y="188.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Kleinpeter Dairy</text>
+      <text id="p2-xtick-boise-cascade-florien" class="tick" x="124" y="225" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Boise Cascade Florien</text>
+      <text id="p2-xtick-nachurs-alpine" class="tick" x="124" y="261.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Nachurs Alpine</text>
     </g>
-    <g id="p4-series-total-penalties" class="series">
-      <rect id="p4-mark-total-penalties-port-arthur-plant" class="bar" x="73.81" y="60.94" width="40.98" height="73.06" fill="#2563eb"/>
-      <rect id="p4-mark-total-penalties-gerdau-midlothian" class="bar" x="139.41" y="130.30" width="40.98" height="3.70" fill="#2563eb"/>
-      <rect id="p4-mark-total-penalties-valero-corpus-christi-west" class="bar" x="205.01" y="131.99" width="40.98" height="2.01" fill="#2563eb"/>
-      <rect id="p4-mark-total-penalties-big-spring-carbon-black" class="bar" x="270.61" y="133.30" width="40.98" height="0.70" fill="#2563eb"/>
-      <rect id="p4-mark-total-penalties-tolar-plant" class="bar" x="336.21" y="134" width="40.98" height="0" fill="#2563eb"/>
+    <g id="p2-series-exceedances" class="series">
+      <g class="hover">
+        <title>Smitty's Supply — Exceedances: 112</title>
+        <rect id="p2-mark-exceedances-smitty-s-supply" class="bar" x="132" y="62.60" width="240.80" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="132" y="62.60" width="258" height="22.47" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Shell Offshore — Exceedances: 78</title>
+        <rect id="p2-mark-exceedances-shell-offshore" class="bar" x="132" y="99.27" width="167.70" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="132" y="99.27" width="258" height="22.47" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Compass Minerals — Exceedances: 65</title>
+        <rect id="p2-mark-exceedances-compass-minerals" class="bar" x="132" y="135.93" width="139.75" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="132" y="135.93" width="258" height="22.47" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Kleinpeter Dairy — Exceedances: 61</title>
+        <rect id="p2-mark-exceedances-kleinpeter-dairy" class="bar" x="132" y="172.60" width="131.15" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="132" y="172.60" width="258" height="22.47" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Boise Cascade Florien — Exceedances: 55</title>
+        <rect id="p2-mark-exceedances-boise-cascade-florien" class="bar" x="132" y="209.27" width="118.25" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="132" y="209.27" width="258" height="22.47" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Nachurs Alpine — Exceedances: 49</title>
+        <rect id="p2-mark-exceedances-nachurs-alpine" class="bar" x="132" y="245.93" width="105.35" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="132" y="245.93" width="258" height="22.47" fill="#000" fill-opacity="0"/>
+      </g>
     </g>
-    <g id="p4-annotations"><!-- panel annotations --></g>
+    <g id="p2-annotations"><!-- panel annotations --></g>
   </svg>
-  <text class="caption" x="452" y="679" fill="#6b7280">All were in Clean Air Act noncompliance in 12 of the last 12 quarters</text>
-  <text class="caption" x="452" y="692" fill="#6b7280">(the metric caps at 12, so ties are common); penalties/formal actions…</text>
   <g id="brand">
-  <svg x="20" y="709" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -267,72 +297,36 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="724" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:51083/a/98ca5e7f5bc5706eb17429b28bada74d.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:57500/a/2a7babcbdeaa09c4e005cd8c234e5813.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
-<h2>Summary</h2>
-<p>The question did not name a state, so this report answers for <strong>Texas</strong>, which has by far the largest concentration of heavy industrial, petrochemical and refining facilities in EPA's national compliance database. Using EPA's ECHO Exporter facility-compliance data (checked 2026-09-26):</p><ul><li><strong>Water permits (Clean Water Act):</strong> <strong>Steel Dynamics Southwest — Sinton Division</strong> (steel mill, Sinton, TX) had <strong>73 effluent-limit exceedances</strong> in its discharge monitoring reports over the last 13 quarters — the most of any Texas industrial facility that has a reported count. It is followed by Wyman-Gordon Forgings (Houston, 53), Huntsman Petrochemical's C4 Plant (Port Neches, 52), Ash Grove cement plant (Midlothian, 39), and Shell Chemical (Deer Park, 33).</li><li><strong>Air permits (Clean Air Act):</strong> EPA's rolled-up metric here is quarters-in-noncompliance out of the last 12, not a raw violation count, and it is capped at 12 — so a large number of Texas plants (refineries, a power station, steel mills, compressor stations) are tied at the maximum, having been in CAA noncompliance in every one of the last 12 quarters. Among those tied-at-12 plants, the <strong>Port Arthur Plant</strong> (petrochemicals) stands out with $3.75 million in penalties and 8 formal enforcement actions — the most severe enforcement record of the group — followed by Gerdau's Midlothian steel plant and Valero's Corpus Christi West refinery.</li></ul>
-</section>
-<section>
-<h2>Data and method, including what the water filter excluded</h2>
-<p>Source: EPA ECHO Exporter (Envirofacts), loaded into this corpus's <code>environment.epa_facilities</code> table and its <code>environment.facility_compliance</code> view. This is a keyless, weekly-refreshed national snapshot with no year dimension — it reports EPA's own current rolling-window rollups, not a filterable year-by-year history, so 'recently' here means EPA's own most-recent 13-quarter (water) and 12-quarter (air) reporting windows as of the snapshot date.</p><p>Facilities were scoped to primary NAICS codes for manufacturing (31–33), utilities/power generation, oil & gas extraction and mining (21, 211–213, 2211–2212) to match 'industrial plants,' filtered to Texas (<code>state_abbr='TX'</code>). That scope returns 15,518 Texas facilities.</p><p><strong>Exclusion, named exactly:</strong> the water ranking applied the filter <code>c.cwa_effluent_exceedance_count IS NOT NULL</code> to the same 15,518-facility population. That single predicate removed <strong>15,185 of the 15,518 in-scope Texas facilities (98%)</strong>, leaving only <strong>333 facilities (2%)</strong> with any reported CWA effluent-exceedance value to rank. Without that filter, <code>ORDER BY c.cwa_effluent_exceedance_count DESC</code> would put every NULL-valued facility at the bottom (or scattered, depending on NULL handling) rather than showing a meaningful rank, since NULL here is not the same as zero — it means EPA's ECHO rollup has no discharge-monitoring-report data for that facility at all, most likely because it holds no NPDES surface-water discharge permit (many manufacturing/mining sites discharge to a municipal sewer system instead, or hold no water discharge permit). The headline statistic is unchanged whether or not the filter is applied: Steel Dynamics Sinton's 73 is still the maximum non-null value in the full 15,518-facility set, because every excluded row is NULL, not a competing number. But the population this ranking speaks for is the 333 monitored facilities, not all 15,518 in-scope Texas industrial plants — which is a real restriction on what 'exceeded permit limits the most' can mean here.</p><p><strong>Air-side metric limitation:</strong> <code>caa_qtrs_in_noncompliance</code> counts quarters (not individual violations) and is capped at 12 — many plants tie at the ceiling, so it cannot distinguish a plant violating once a quarter from one violating continuously. Total penalties and formal-enforcement-action counts were used as a secondary tiebreaker among the tied plants, a reasonable but not identical proxy for violation frequency. EPA's own facility-level, itemized CAA violation count (as opposed to this quarterly rollup) is not carried in this table.</p><p>One entry worth flagging: 'Upper Martinez Creek WWTF' (San Antonio, 51 CWA exceedances) is coded to a manufacturing NAICS code but is named as a wastewater treatment facility — likely a NAICS mis-coding in the source data rather than a true manufacturing plant, so it was left out of the headline chart above but is visible in the underlying query.</p>
+<h2>Answer</h2>
+<p>You didn't name a state, so I ranked all states: Louisiana has the most Clean Water Act effluent-limit exceedances (47,630 over the last 13 quarters across 4,350 facilities), ahead of Texas (23,729) and West Virginia (20,715). Within Louisiana, the industrial plants with the most water exceedances are <b>Smitty's Supply (Roseland, 112)</b>, <b>Shell Offshore (New Orleans, 78)</b>, <b>Compass Minerals Cote Blanche Mine (65)</b>, <b>Kleinpeter Farms Dairy (61)</b>, <b>Boise Cascade Florien plywood (55)</b> and <b>Nachurs Alpine (St. Gabriel, 49)</b>. The raw top of the list is mostly sewage plants and trailer parks (e.g. Springhill and Alma Trailer Park, 139 each), which I excluded as not industrial.</p><p>For air, the data gives quarters in noncompliance, not event counts. Louisiana plants in noncompliance all 12 of the last 12 quarters include <b>Nucor Steel Louisiana (Convent; $1.69M penalties)</b>, Discovery Producer Services Larose gas plant ($878K), Tampa Port Services Faustina (11 formal actions), Lotte Chemical Louisiana (10 actions), Calumet Shreveport Refining, Mosaic Uncle Sam and Lake Charles Manufacturing Complex. Nationally California has the most plants with 8+ air noncompliant quarters (250).</p>
 </section>
 <section>
 <h2>Caveats</h2>
-<ul><li>State choice: Texas was selected by the analyst as illustrative of a heavy-industry state, since the question left this unspecified; the same query pattern applies to any other state by changing the state_abbr filter.</li><li>This is a snapshot of EPA's current rolling compliance windows, not a trend — it cannot show whether exceedances are rising or falling over time.</li><li>'Significant noncompliance' flags (snc_flag='Y') were visible in the data for most of the tied-at-12 air list, indicating EPA itself considers these facilities in a serious violation category, not just borderline late paperwork.</li></ul>
+<ul><li>Exceedances are counted by EPA across all monitored parameters and outfalls, so a plant with many parameters scores higher; this is not a count of distinct incidents or of severity.</li><li>Industrial filter is by NAICS prefix (31-33, 21) and misses plants with missing or odd codes; small facilities like Smitty's are classed only as '32'.</li><li>Air noncompliance quarters include HPV/noncompliance status, not necessarily emission-limit exceedances; max is 12, so the top plants tie.</li><li>Facility-level data is a snapshot; I did not verify against EPA's ECHO site, and a different state would give a different list.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>4 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 15 rows — 21034 ms</summary><pre><code>SELECT f.registry_id, f.facility_name, f.city, f.state_abbr, f.naics_codes,
-       c.caa_qtrs_in_noncompliance, c.cwa_qtrs_in_noncompliance, c.rcra_qtrs_in_noncompliance,
-       c.cwa_effluent_exceedance_count, c.formal_action_count, c.total_penalties, c.snc_flag
-FROM environment.epa_facilities f
-JOIN environment.facility_compliance c ON f.registry_id = c.registry_id
-WHERE f.state_abbr = 'TX'
-  AND (f.naics_codes ILIKE '31%' OR f.naics_codes ILIKE '32%' OR f.naics_codes ILIKE '33%'
-       OR f.naics_codes ILIKE '2211%' OR f.naics_codes ILIKE '2212%' OR f.naics_codes ILIKE '211%' OR f.naics_codes ILIKE '212%' OR f.naics_codes ILIKE '213%')
-  AND c.cwa_effluent_exceedance_count IS NOT NULL
-ORDER BY c.cwa_effluent_exceedance_count DESC
-LIMIT 15</code></pre></details>
-<details class="sqltoggle"><summary>query — 15 rows — 2754 ms</summary><pre><code>SELECT f.registry_id, f.facility_name, f.city, f.state_abbr, f.naics_codes,
-       c.caa_qtrs_in_noncompliance, c.cwa_qtrs_in_noncompliance, c.rcra_qtrs_in_noncompliance,
-       c.formal_action_count, c.total_penalties, c.snc_flag
-FROM environment.epa_facilities f
-JOIN environment.facility_compliance c ON f.registry_id = c.registry_id
-WHERE f.state_abbr = 'TX'
-  AND (f.naics_codes ILIKE '31%' OR f.naics_codes ILIKE '32%' OR f.naics_codes ILIKE '33%'
-       OR f.naics_codes ILIKE '2211%' OR f.naics_codes ILIKE '2212%' OR f.naics_codes ILIKE '211%' OR f.naics_codes ILIKE '212%' OR f.naics_codes ILIKE '213%')
-ORDER BY c.caa_qtrs_in_noncompliance DESC NULLS LAST
-LIMIT 15</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 2370 ms</summary><pre><code>SELECT COUNT(*) AS null_count
-FROM environment.epa_facilities f
-JOIN environment.facility_compliance c ON f.registry_id = c.registry_id
-WHERE f.state_abbr = 'TX'
-  AND (f.naics_codes ILIKE '31%' OR f.naics_codes ILIKE '32%' OR f.naics_codes ILIKE '33%'
-       OR f.naics_codes ILIKE '2211%' OR f.naics_codes ILIKE '2212%' OR f.naics_codes ILIKE '211%' OR f.naics_codes ILIKE '212%' OR f.naics_codes ILIKE '213%')
-  AND c.cwa_effluent_exceedance_count IS NULL</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 1991 ms</summary><pre><code>SELECT COUNT(*) AS total_count
-FROM environment.epa_facilities f
-JOIN environment.facility_compliance c ON f.registry_id = c.registry_id
-WHERE f.state_abbr = 'TX'
-  AND (f.naics_codes ILIKE '31%' OR f.naics_codes ILIKE '32%' OR f.naics_codes ILIKE '33%'
-       OR f.naics_codes ILIKE '2211%' OR f.naics_codes ILIKE '2212%' OR f.naics_codes ILIKE '211%' OR f.naics_codes ILIKE '212%' OR f.naics_codes ILIKE '213%')</code></pre></details>
+<p>5 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 8 rows — 3114 ms</summary><pre><code>SELECT state_abbr, COUNT(*) n_exceeders, SUM(cwa_effluent_exceedance_count) total_exceed, MAX(cwa_effluent_exceedance_count) mx FROM environment.facility_compliance WHERE cwa_effluent_exceedance_count&gt;0 GROUP BY state_abbr ORDER BY total_exceed DESC FETCH FIRST 8 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 6 rows — 708 ms</summary><pre><code>SELECT state_abbr, COUNT(*) n_caa_12q, SUM(caa_qtrs_in_noncompliance) q FROM environment.facility_compliance WHERE caa_qtrs_in_noncompliance&gt;=8 GROUP BY state_abbr ORDER BY n_caa_12q DESC FETCH FIRST 6 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 15 rows — 5836 ms</summary><pre><code>SELECT facility_name, city, naics_codes, cwa_effluent_exceedance_count ex13q, cwa_qtrs_in_noncompliance cwa_q, caa_qtrs_in_noncompliance caa_q, formal_action_count, total_penalties FROM environment.epa_facilities WHERE state_abbr='LA' AND cwa_effluent_exceedance_count&gt;0 ORDER BY cwa_effluent_exceedance_count DESC FETCH FIRST 15 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 12 rows — 535 ms</summary><pre><code>SELECT facility_name, city, naics_codes, caa_qtrs_in_noncompliance caa_q, cwa_qtrs_in_noncompliance cwa_q, formal_action_count, total_penalties FROM environment.epa_facilities WHERE state_abbr='LA' AND caa_qtrs_in_noncompliance&gt;=10 ORDER BY caa_qtrs_in_noncompliance DESC, total_penalties DESC FETCH FIRST 12 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 12 rows — 688 ms</summary><pre><code>SELECT facility_name, city, naics_codes, cwa_effluent_exceedance_count ex13q, cwa_qtrs_in_noncompliance cwa_q, formal_action_count, total_penalties FROM environment.epa_facilities WHERE state_abbr='LA' AND cwa_effluent_exceedance_count&gt;0 AND (naics_codes LIKE '31%' OR naics_codes LIKE '32%' OR naics_codes LIKE '33%' OR naics_codes LIKE '21%' OR naics_codes LIKE '4247%' OR naics_codes LIKE '3241%') ORDER BY cwa_effluent_exceedance_count DESC FETCH FIRST 12 ROWS ONLY</code></pre></details>
 
 </section>
 <section class="sources">
 <h2>Sources</h2>
 <ol>
-<li><a href="https://echo.epa.gov/">EPA ECHO Exporter facility compliance (water exceedances)</a> <span class="note">— environment.facility_compliance view, cwa_effluent_exceedance_count, TX manufacturing/energy/mining NAICS</span><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT f.registry_id, f.facility_name, f.city, f.naics_codes, c.cwa_effluent_exceedance_count FROM environment.epa_facilities f JOIN environment.facility_compliance c ON f.registry_id=c.registry_id WHERE f.state_abbr='TX' AND (f.naics_codes ILIKE '31%' OR f.naics_codes ILIKE '32%' OR f.naics_codes ILIKE '33%' OR f.naics_codes ILIKE '2211%' OR f.naics_codes ILIKE '2212%' OR f.naics_codes ILIKE '211%' OR f.naics_codes ILIKE '212%' OR f.naics_codes ILIKE '213%') AND c.cwa_effluent_exceedance_count IS NOT NULL ORDER BY c.cwa_effluent_exceedance_count DESC</code></pre></details></li>
-<li><a href="https://echo.epa.gov/">EPA ECHO Exporter facility compliance (air noncompliance quarters)</a> <span class="note">— environment.facility_compliance view, caa_qtrs_in_noncompliance, TX manufacturing/energy/mining NAICS</span><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT f.registry_id, f.facility_name, f.city, f.naics_codes, c.caa_qtrs_in_noncompliance, c.formal_action_count, c.total_penalties FROM environment.epa_facilities f JOIN environment.facility_compliance c ON f.registry_id=c.registry_id WHERE f.state_abbr='TX' AND (f.naics_codes ILIKE '31%' OR f.naics_codes ILIKE '32%' OR f.naics_codes ILIKE '33%' OR f.naics_codes ILIKE '2211%' OR f.naics_codes ILIKE '2212%' OR f.naics_codes ILIKE '211%' OR f.naics_codes ILIKE '212%' OR f.naics_codes ILIKE '213%') ORDER BY c.caa_qtrs_in_noncompliance DESC NULLS LAST</code></pre></details></li>
-<li><a href="https://echo.epa.gov/">Count of Texas industrial facilities excluded by c.cwa_effluent_exceedance_count IS NOT NULL</a> <span class="note">— 15,185 of 15,518 in-scope facilities have NULL cwa_effluent_exceedance_count and were excluded by this predicate</span><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT COUNT(*) FROM environment.epa_facilities f JOIN environment.facility_compliance c ON f.registry_id=c.registry_id WHERE f.state_abbr='TX' AND (f.naics_codes ILIKE '31%' OR f.naics_codes ILIKE '32%' OR f.naics_codes ILIKE '33%' OR f.naics_codes ILIKE '2211%' OR f.naics_codes ILIKE '2212%' OR f.naics_codes ILIKE '211%' OR f.naics_codes ILIKE '212%' OR f.naics_codes ILIKE '213%') AND c.cwa_effluent_exceedance_count IS NULL</code></pre></details></li>
+<li><a href="https://echo.epa.gov/tools/data-downloads">environment.epa_facilities (EPA ECHO)</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT facility_name, city, naics_codes, cwa_effluent_exceedance_count FROM environment.epa_facilities WHERE state_abbr='LA' AND cwa_effluent_exceedance_count&gt;0 ORDER BY 4 DESC</code></pre></details></li>
 </ol>
 </section>
 <footer>
-<p class="footnote">State not specified in the question; Texas used as an illustrative major industrial state. Air-side metric is quarters-in-noncompliance (capped at 12), not a per-violation count, so it is a weaker 'count' than the water-side effluent exceedance metric. Water ranking covers only the 333 of 15,518 in-scope facilities (2%) with a reported effluent-exceedance value; the filter c.cwa_effluent_exceedance_count IS NOT NULL excluded the other 15,185.</p>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
 </footer>
 </main>
