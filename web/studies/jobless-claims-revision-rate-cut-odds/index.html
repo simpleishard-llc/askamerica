@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Initial jobless claims are revised almost every week, but by only about 1,000 claims, too small to move rate-cut odds</title>
+<title>Initial claims are revised most weeks, but by about 1% of the level, so the revision is too small to move rate-cut odds</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -96,28 +96,6 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);font-si
 figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:1px solid var(--rule)}
 .dl{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;text-decoration:none;color:var(--muted);letter-spacing:.03em}
 .dl:hover{color:var(--link)}
-@media screen{
-#s2-t1-s1:checked ~ table tbody.s0{display:none}
-#s2-t1-s1:checked ~ table tbody.s1{display:table-row-group}
-#s2-t1-s1:checked ~ table label[for="s2-t1-s1"]{color:var(--link)}
-#s2-t1-s1:checked ~ table label[for="s2-t1-s1"] .srtcue{opacity:1}
-#s2-t1-s1:checked ~ .srtreset{display:inline-block}
-#s2-t1-s2:checked ~ table tbody.s0{display:none}
-#s2-t1-s2:checked ~ table tbody.s2{display:table-row-group}
-#s2-t1-s2:checked ~ table label[for="s2-t1-s2"]{color:var(--link)}
-#s2-t1-s2:checked ~ table label[for="s2-t1-s2"] .srtcue{opacity:1}
-#s2-t1-s2:checked ~ .srtreset{display:inline-block}
-#s2-t1-s3:checked ~ table tbody.s0{display:none}
-#s2-t1-s3:checked ~ table tbody.s3{display:table-row-group}
-#s2-t1-s3:checked ~ table label[for="s2-t1-s3"]{color:var(--link)}
-#s2-t1-s3:checked ~ table label[for="s2-t1-s3"] .srtcue{opacity:1}
-#s2-t1-s3:checked ~ .srtreset{display:inline-block}
-#s2-t1-s4:checked ~ table tbody.s0{display:none}
-#s2-t1-s4:checked ~ table tbody.s4{display:table-row-group}
-#s2-t1-s4:checked ~ table label[for="s2-t1-s4"]{color:var(--link)}
-#s2-t1-s4:checked ~ table label[for="s2-t1-s4"] .srtcue{opacity:1}
-#s2-t1-s4:checked ~ .srtreset{display:inline-block}
-}
 </style>
 </head>
 <body>
@@ -129,210 +107,33 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Initial jobless claims are revised almost every week, but by only about 1,000 claims, too small to move rate-cut odds</h1>
-<p class="subtitle">ICSA seasonally adjusted, ALFRED vintages (Thursday releases 2026-08-20 to 2026-11-12), 12 weeks; units persons</p>
+<h1>Initial claims are revised most weeks, but by about 1% of the level, so the revision is too small to move rate-cut odds</h1>
+<p class="subtitle">ALFRED vintages of ICSA (econ.claims_revision_vintages), weeks from 2010, first print vs. the next release within 8 days</p>
 </header>
-<figure class="board">
-<!--
-  Dashboard from AskAmerica compose_dashboard. Self-contained: no
-  external assets, no scripts. Drop it into an artifact or an HTML
-  page as-is.
-
-  Each panel is a nested <svg> with its own viewBox, so a panel's
-  internal coordinates are exactly what its own data produced. Panel
-  ids are namespaced p1-, p2-, ... so the per-chart editing contract
-  still works: p2-mark-california, p3-series-nominal, and so on.
-
-  Safe to edit: panel captions (<text class="caption">), the
-  dashboard title/subtitle/footnote, any panel's fills, and the
-  per-panel <g id="pN-annotations"> groups, which paint last.
-  Do NOT move a panel's internal geometry, and do NOT change one
-  panel's axis domain: panels sharing a scale_group were given one
-  domain deliberately so they can be compared.
--->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 570" width="880" height="570" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
-  <style>
-    .dash-title { font-size: 20px; font-weight: 650 }
-    .dash-subtitle { font-size: 13px }
-    .caption { font-size: 11px }
-    .footnote { font-size: 11px; font-style: italic }
-    .brand-mark { font-size: 11px; font-weight: 600; letter-spacing: 0.02em }
-    .byline { font-size: 11px }
-    .stat-label { font-size: 12px }
-    .stat-value { font-size: 30px; font-weight: 650 }
-    .stat-delta { font-size: 13px; font-weight: 600 }
-    .title { font-size: 15px; font-weight: 600 }
-    .axis-title { font-size: 12px }
-    .tick { font-size: 11px }
-    .value-label { font-size: 11px; font-weight: 600 }
-    .callout { font-size: 11px; font-style: italic }
-    @media (prefers-color-scheme: dark) {
-      .dash-bg, .chart-bg { fill: #16181d }
-      .panel-edge { stroke: #2c3038 }
-      .dash-title, .dash-subtitle, .caption, .footnote, .stat-label,
-      .stat-value, .title, .axis-title, .tick, .value-label,
-      .callout, .legend-label, .byline { fill: #e6e8eb }
-      .brand-mark { fill: #9aa4b2 }
-      .axis { stroke: #6b7280 }
-      .grid { stroke: #2c3038 }
-    }
-  </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="570" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Next-week revision to advance initial claims (thousands)</text>
-  <g id="p1-stat">
-  <rect class="panel-edge" x="20" y="64" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="36" y="100" fill="#6b7280">Weeks revised</text>
-  <text class="stat-value" x="36" y="130" fill="#1f2328">11 of 12</text>
-  </g>
-  <g id="p2-stat">
-  <rect class="panel-edge" x="448" y="64" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="464" y="100" fill="#6b7280">Mean revision</text>
-  <text class="stat-value" x="464" y="130" fill="#1f2328">+1.1k</text>
-  </g>
-  <rect class="panel-edge" x="20" y="188" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="188" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p3-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Revision by claims week (thousands)</text>
-    <g id="p3-gridlines">
-      <line class="grid" x1="52" y1="56" x2="52" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-value-tick-0" class="tick" x="52" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.0</text>
-      <line class="grid" x1="136.50" y1="56" x2="136.50" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-value-tick-1" class="tick" x="136.50" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.5</text>
-      <line class="grid" x1="221" y1="56" x2="221" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-value-tick-2" class="tick" x="221" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1.0</text>
-      <line class="grid" x1="305.50" y1="56" x2="305.50" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-value-tick-3" class="tick" x="305.50" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1.5</text>
-      <line class="grid" x1="390" y1="56" x2="390" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-value-tick-4" class="tick" x="390" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2.0</text>
-    </g>
-    <g id="p3-axes">
-      <line class="axis" x1="52" y1="56" x2="52" y2="276" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="52" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
-    </g>
-    <g id="p3-category-axis-labels">
-      <text id="p3-xtick-aug15" class="tick" x="44" y="69.17" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Aug15</text>
-      <text id="p3-xtick-aug22" class="tick" x="44" y="87.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Aug22</text>
-      <text id="p3-xtick-aug29" class="tick" x="44" y="105.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Aug29</text>
-      <text id="p3-xtick-sep5" class="tick" x="44" y="124.17" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Sep5</text>
-      <text id="p3-xtick-sep12" class="tick" x="44" y="142.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Sep12</text>
-      <text id="p3-xtick-sep19" class="tick" x="44" y="160.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Sep19</text>
-      <text id="p3-xtick-sep26" class="tick" x="44" y="179.17" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Sep26</text>
-      <text id="p3-xtick-oct3" class="tick" x="44" y="197.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Oct3</text>
-      <text id="p3-xtick-oct10" class="tick" x="44" y="215.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Oct10</text>
-      <text id="p3-xtick-oct17" class="tick" x="44" y="234.17" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Oct17</text>
-      <text id="p3-xtick-oct24" class="tick" x="44" y="252.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Oct24</text>
-      <text id="p3-xtick-oct31" class="tick" x="44" y="270.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Oct31</text>
-    </g>
-    <g id="p3-series-revision" class="series">
-      <g class="hover">
-        <title>Aug15 — Revision: 1</title>
-        <rect id="p3-mark-revision-aug15" class="bar" x="52" y="59.30" width="169" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="52" y="56.67" width="338" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>Aug22 — Revision: 1</title>
-        <rect id="p3-mark-revision-aug22" class="bar" x="52" y="77.63" width="169" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="52" y="75.00" width="338" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>Aug29 — Revision: 1</title>
-        <rect id="p3-mark-revision-aug29" class="bar" x="52" y="95.97" width="169" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="52" y="93.33" width="338" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>Sep5 — Revision: 0</title>
-        <rect id="p3-mark-revision-sep5" class="bar" x="52" y="114.30" width="0" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="52" y="111.67" width="338" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>Sep12 — Revision: 2</title>
-        <rect id="p3-mark-revision-sep12" class="bar" x="52" y="132.63" width="338" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="52" y="130" width="338" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>Sep19 — Revision: 1</title>
-        <rect id="p3-mark-revision-sep19" class="bar" x="52" y="150.97" width="169" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="52" y="148.33" width="338" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>Sep26 — Revision: 2</title>
-        <rect id="p3-mark-revision-sep26" class="bar" x="52" y="169.30" width="338" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="52" y="166.67" width="338" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>Oct3 — Revision: 1</title>
-        <rect id="p3-mark-revision-oct3" class="bar" x="52" y="187.63" width="169" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="52" y="185" width="338" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>Oct10 — Revision: 1</title>
-        <rect id="p3-mark-revision-oct10" class="bar" x="52" y="205.97" width="169" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="52" y="203.33" width="338" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>Oct17 — Revision: 1</title>
-        <rect id="p3-mark-revision-oct17" class="bar" x="52" y="224.30" width="169" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="52" y="221.67" width="338" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>Oct24 — Revision: 1</title>
-        <rect id="p3-mark-revision-oct24" class="bar" x="52" y="242.63" width="169" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="52" y="240" width="338" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>Oct31 — Revision: 2</title>
-        <rect id="p3-mark-revision-oct31" class="bar" x="52" y="260.97" width="338" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="52" y="258.33" width="338" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-    </g>
-    <g id="p3-annotations"><!-- panel annotations --></g>
-  </svg>
-  <g id="brand">
-  <svg x="20" y="529" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
-    <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
-    <g clip-path="url(#brand-tile)">
-      <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
-      <polygon fill="#d5322f" points="100,0 100,100 0,100"/>
-    </g>
-    <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
-    <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
-  </svg>
-    <text class="brand-mark" x="45" y="544" fill="#374151">AskAmerica · askamerica.ai</text>
-  </g>
-  <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:59579/a/a7cd6472ea4cbcd228d7296725b995c7.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
-</figure>
 <section>
-<h2>Answer</h2>
-<p>In the 12 weeks I could reconstruct (claims weeks ending 2026-08-15 to 2026-10-31), the advance figure was changed in the following week's release <strong>11 times out of 12 (92%)</strong>. Every revision was zero or upward: mean <strong>+1,083 claims</strong>, range 0 to +2,000, about 0.5% of the ~200,000 level. That is far smaller than typical week-to-week moves (2k to 9k) and consensus misses (about 4k to 5k), so the revision by itself is too small to matter for rate-cut pricing. Rare exceptions exist (a 17,000 downward revision in May 2023 from Massachusetts reporting corrections).</p>
+<h2>Summary</h2>
+<p>Across 882 weeks since 2010, the first print of seasonally adjusted initial claims was changed in the following week's release in 681 weeks (77%). Revisions skew upward: 583 of 681 (86%) were increases. The mean absolute revision was 4,063 (0.9% of the level), but the median was only 2,000. Since 2022 (256 weeks, 201 revised, 79%) the median is 1,000 and the mean absolute revision is 2,164. Revisions of 5,000 or more occurred in 106 of 882 weeks (12%), and 10,000 or more in 38 (4%). Since 2022 only 12 weeks hit 5,000.</p><p>For comparison, the average absolute week-to-week change in first prints since 2022 is about 9,900 on a level near 219,000. A typical revision is therefore about a fifth of a typical headline move, and the median revision is a tenth of it. Rate-cut odds respond to the trend in the four-week average and to payrolls and unemployment, not to a 1-2k restatement. A revision matters only in rare tail weeks, when it can flip a threshold such as 230k or 250k.</p>
 </section>
 <section>
-<h2>Data</h2>
-<input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><table><tr><th><label class="srth" for="s2-t1-s1">Claims week ending<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s2">Advance<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">Revised next week<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">Change<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>Aug 15</td><td>206k</td><td>207k</td><td>+1k</td></tr><tr><td>Aug 22</td><td>203k</td><td>204k</td><td>+1k</td></tr><tr><td>Aug 29</td><td>206k</td><td>207k</td><td>+1k</td></tr><tr><td>Sep 5</td><td>206k</td><td>206k</td><td>0</td></tr><tr><td>Sep 12</td><td>196k</td><td>198k</td><td>+2k</td></tr><tr><td>Sep 19</td><td>197k</td><td>198k</td><td>+1k</td></tr><tr><td>Sep 26</td><td>197k</td><td>199k</td><td>+2k</td></tr><tr><td>Oct 3</td><td>197k</td><td>198k</td><td>+1k</td></tr><tr><td>Oct 10</td><td>199k</td><td>200k</td><td>+1k</td></tr><tr><td>Oct 17</td><td>194k</td><td>195k</td><td>+1k</td></tr><tr><td>Oct 24</td><td>194k</td><td>195k</td><td>+1k</td></tr><tr><td>Oct 31</td><td>189k</td><td>191k</td><td>+2k</td></tr></tbody><tbody class="srt s1"><tr><td>Oct 31</td><td>189k</td><td>191k</td><td>+2k</td></tr><tr><td>Aug 29</td><td>206k</td><td>207k</td><td>+1k</td></tr><tr><td>Sep 26</td><td>197k</td><td>199k</td><td>+2k</td></tr><tr><td>Oct 24</td><td>194k</td><td>195k</td><td>+1k</td></tr><tr><td>Aug 22</td><td>203k</td><td>204k</td><td>+1k</td></tr><tr><td>Sep 19</td><td>197k</td><td>198k</td><td>+1k</td></tr><tr><td>Oct 17</td><td>194k</td><td>195k</td><td>+1k</td></tr><tr><td>Aug 15</td><td>206k</td><td>207k</td><td>+1k</td></tr><tr><td>Sep 12</td><td>196k</td><td>198k</td><td>+2k</td></tr><tr><td>Oct 10</td><td>199k</td><td>200k</td><td>+1k</td></tr><tr><td>Sep 5</td><td>206k</td><td>206k</td><td>0</td></tr><tr><td>Oct 3</td><td>197k</td><td>198k</td><td>+1k</td></tr></tbody><tbody class="srt s2"><tr><td>Aug 15</td><td>206k</td><td>207k</td><td>+1k</td></tr><tr><td>Aug 29</td><td>206k</td><td>207k</td><td>+1k</td></tr><tr><td>Sep 5</td><td>206k</td><td>206k</td><td>0</td></tr><tr><td>Aug 22</td><td>203k</td><td>204k</td><td>+1k</td></tr><tr><td>Oct 10</td><td>199k</td><td>200k</td><td>+1k</td></tr><tr><td>Sep 19</td><td>197k</td><td>198k</td><td>+1k</td></tr><tr><td>Sep 26</td><td>197k</td><td>199k</td><td>+2k</td></tr><tr><td>Oct 3</td><td>197k</td><td>198k</td><td>+1k</td></tr><tr><td>Sep 12</td><td>196k</td><td>198k</td><td>+2k</td></tr><tr><td>Oct 17</td><td>194k</td><td>195k</td><td>+1k</td></tr><tr><td>Oct 24</td><td>194k</td><td>195k</td><td>+1k</td></tr><tr><td>Oct 31</td><td>189k</td><td>191k</td><td>+2k</td></tr></tbody><tbody class="srt s3"><tr><td>Aug 15</td><td>206k</td><td>207k</td><td>+1k</td></tr><tr><td>Aug 29</td><td>206k</td><td>207k</td><td>+1k</td></tr><tr><td>Sep 5</td><td>206k</td><td>206k</td><td>0</td></tr><tr><td>Aug 22</td><td>203k</td><td>204k</td><td>+1k</td></tr><tr><td>Oct 10</td><td>199k</td><td>200k</td><td>+1k</td></tr><tr><td>Sep 26</td><td>197k</td><td>199k</td><td>+2k</td></tr><tr><td>Sep 12</td><td>196k</td><td>198k</td><td>+2k</td></tr><tr><td>Sep 19</td><td>197k</td><td>198k</td><td>+1k</td></tr><tr><td>Oct 3</td><td>197k</td><td>198k</td><td>+1k</td></tr><tr><td>Oct 17</td><td>194k</td><td>195k</td><td>+1k</td></tr><tr><td>Oct 24</td><td>194k</td><td>195k</td><td>+1k</td></tr><tr><td>Oct 31</td><td>189k</td><td>191k</td><td>+2k</td></tr></tbody><tbody class="srt s4"><tr><td>Sep 12</td><td>196k</td><td>198k</td><td>+2k</td></tr><tr><td>Sep 26</td><td>197k</td><td>199k</td><td>+2k</td></tr><tr><td>Oct 31</td><td>189k</td><td>191k</td><td>+2k</td></tr><tr><td>Aug 15</td><td>206k</td><td>207k</td><td>+1k</td></tr><tr><td>Aug 22</td><td>203k</td><td>204k</td><td>+1k</td></tr><tr><td>Aug 29</td><td>206k</td><td>207k</td><td>+1k</td></tr><tr><td>Sep 19</td><td>197k</td><td>198k</td><td>+1k</td></tr><tr><td>Oct 3</td><td>197k</td><td>198k</td><td>+1k</td></tr><tr><td>Oct 10</td><td>199k</td><td>200k</td><td>+1k</td></tr><tr><td>Oct 17</td><td>194k</td><td>195k</td><td>+1k</td></tr><tr><td>Oct 24</td><td>194k</td><td>195k</td><td>+1k</td></tr><tr><td>Sep 5</td><td>206k</td><td>206k</td><td>0</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>Advance = last row of that Thursday's ALFRED vintage; revised = same week in the next Thursday's vintage. Cross-checks: FXStreet reports Nov 7 week 200k vs prior week 191k (revised from 189k); Yahoo reports 197k on Oct 1 vs 198k prior (my vintages: Sep 19 week 198k, consistent). The Nov 7 print of 200k is revised on Nov 19. The warehouse (econ.fred_indicators ICSA) holds only current values, which match the revised numbers but carry no vintages.</p>
-</section>
-<section>
-<h2>Why it likely does not matter for cut odds</h2>
-<ul><li>The revision (about 1k) is a fraction of the weekly change in the advance level and of consensus misses (e.g. 197k vs 201k forecast on Oct 1; 200k vs 195k on Nov 12).</li><li>Revisions are consistently small and upward (late state filings), a predictable bias, so it is largely priced into how traders read the prior week.</li><li>Rate expectations are driven mainly by payrolls, unemployment rate and inflation; claims near 190-200k signal low layoffs regardless of a 1k revision. Pages fetched show hawkish chatter (10-year near 5.1%), so cut odds are being set by inflation more than claims.</li><li>Caveats: 12-week sample; annual seasonal-factor revisions and state reporting corrections can be much larger; I did not regress market-implied cut probabilities on claims surprises, so 'does not matter' is an inference from magnitudes, not a measured market response.</li></ul>
-</section>
-<section>
-<h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Long-history or full-sample frequency</strong>: Warehouse holds only current ICSA values, no vintages; ALFRED multi-vintage fetches timed out, so sample is 12 weeks (Aug-Nov 2026). March seasonal-factor revisions excluded.</li></ul>
+<h2>Method and caveats</h2>
+<p>First print is the row with the smallest realtime_start for each week; the next-week value is the first later vintage within 8 days. Weeks with no such row were not revised. The mean-revision figure (+1,875 overall, +801 since 2022) shows the bias: early prints understate claims because late-reporting states are added afterward. The 294,000 maximum falls in the pandemic period or a seasonal-factor restatement and inflates the overall mean, so the median and the since-2022 figures are the better guide. I did not measure pricing directly: no fed funds futures series was tested against the revisions, so the 'too small to matter' conclusion rests on size relative to normal weekly moves, not on an observed market reaction. I did not fetch outside literature on claims revisions or search for dissent on this point.</p>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>1 warehouse call ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 15 rows — 3419 ms</summary><pre><code>SELECT date, value FROM econ.fred_indicators WHERE series='ICSA' AND date &gt;= DATE '2026-08-01' ORDER BY date</code></pre></details>
+<p>3 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 1 rows — 2176 ms</summary><pre><code>WITH f AS (SELECT &quot;date&quot;, MIN(realtime_start) AS rs FROM econ.claims_revision_vintages WHERE series='ICSA' AND &quot;date&quot;&gt;='2010-01-01' GROUP BY &quot;date&quot;),
+fp AS (SELECT v.&quot;date&quot;, v.value AS fpv, v.realtime_start AS rs FROM econ.claims_revision_vintages v JOIN f ON v.&quot;date&quot;=f.&quot;date&quot; AND v.realtime_start=f.rs WHERE v.series='ICSA'),
+sv AS (SELECT fp.&quot;date&quot;, fp.fpv, v.value AS sec FROM fp JOIN econ.claims_revision_vintages v ON v.series='ICSA' AND v.&quot;date&quot;=fp.&quot;date&quot; AND v.realtime_start&gt;fp.rs AND TIMESTAMPDIFF(DAY, fp.rs, v.realtime_start)&lt;=8)
+SELECT (SELECT COUNT(*) FROM fp) AS n_weeks, COUNT(*) AS n_revised, AVG(sec-fpv) AS mean_rev, AVG(ABS(sec-fpv)) AS mean_abs, quantile_cont(ABS(sec-fpv),0.5) AS med_abs, quantile_cont(ABS(sec-fpv),0.9) AS p90, MAX(ABS(sec-fpv)) AS mx, AVG(ABS(sec-fpv)/fpv)*100 AS mean_pct, SUM(CASE WHEN sec&gt;fpv THEN 1 ELSE 0 END) AS up, SUM(CASE WHEN ABS(sec-fpv)&gt;=5000 THEN 1 ELSE 0 END) AS ge5k, SUM(CASE WHEN ABS(sec-fpv)&gt;=10000 THEN 1 ELSE 0 END) AS ge10k FROM sv</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1879 ms</summary><pre><code>WITH f AS (SELECT &quot;date&quot;, MIN(realtime_start) AS rs FROM econ.claims_revision_vintages WHERE series='ICSA' AND &quot;date&quot;&gt;='2022-01-01' GROUP BY &quot;date&quot;),
+fp AS (SELECT v.&quot;date&quot;, v.value AS fpv, v.realtime_start AS rs FROM econ.claims_revision_vintages v JOIN f ON v.&quot;date&quot;=f.&quot;date&quot; AND v.realtime_start=f.rs WHERE v.series='ICSA'),
+sv AS (SELECT fp.&quot;date&quot;, fp.fpv, v.value AS sec FROM fp JOIN econ.claims_revision_vintages v ON v.series='ICSA' AND v.&quot;date&quot;=fp.&quot;date&quot; AND v.realtime_start&gt;fp.rs AND TIMESTAMPDIFF(DAY, fp.rs, v.realtime_start)&lt;=8)
+SELECT (SELECT COUNT(*) FROM fp) AS n_weeks, COUNT(*) AS n_revised, AVG(sec-fpv) AS mean_rev, AVG(ABS(sec-fpv)) AS mean_abs, quantile_cont(ABS(sec-fpv),0.5) AS med_abs, MAX(ABS(sec-fpv)) AS mx, SUM(CASE WHEN ABS(sec-fpv)&gt;=5000 THEN 1 ELSE 0 END) AS ge5k FROM sv</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 883 ms</summary><pre><code>WITH f AS (SELECT &quot;date&quot;, MIN(realtime_start) AS rs FROM econ.claims_revision_vintages WHERE series='ICSA' AND &quot;date&quot;&gt;='2022-01-01' GROUP BY &quot;date&quot;),
+fp AS (SELECT v.&quot;date&quot; AS d, v.value AS fpv FROM econ.claims_revision_vintages v JOIN f ON v.&quot;date&quot;=f.&quot;date&quot; AND v.realtime_start=f.rs WHERE v.series='ICSA'),
+l AS (SELECT d, fpv, fpv-LAG(fpv) OVER (ORDER BY d) AS ch FROM fp)
+SELECT AVG(ABS(ch)) AS mean_abs_wk_change, quantile_cont(ABS(ch),0.5) AS med, AVG(fpv) AS avg_level, COUNT(*) AS n FROM l</code></pre></details>
 
-</section>
-<section class="sources">
-<h2>Sources</h2>
-<ol>
-<li><a href="https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=ICSA&amp;vintage_date=2026-11-12">ALFRED ICSA vintage CSVs (fetched 2026-11-16)</a></li>
-<li><a href="https://www.fxstreet.com/news/us-initial-jobless-claims-rose-to-200k-last-week-202611121337">FXStreet, claims 200K week ending Nov 7</a></li>
-<li><a href="https://finance.yahoo.com/economy/articles/us-initial-jobless-claims-fall-125455228.html">Yahoo Finance, claims 197,000 Oct 1 2026</a></li>
-<li><a href="https://investinglive.com/news/us-initial-jobless-claims-229k-versus-245k-estimate-20230525">investinglive, May 2023 17k revision</a></li>
-<li><a href="https://fred.stlouisfed.org/series/ICSA">AskAmerica econ.fred_indicators ICSA</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT &quot;date&quot;, &quot;value&quot; FROM econ.fred_indicators WHERE series='ICSA' AND &quot;date&quot; &gt;= DATE '2026-08-01' ORDER BY &quot;date&quot;</code></pre></details></li>
-</ol>
 </section>
 <footer>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>

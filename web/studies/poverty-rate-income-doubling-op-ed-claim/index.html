@@ -125,7 +125,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 <main>
 <header>
 <h1>The op-ed's claims about the 2023 poverty rate and household income since 2000 are very biased and false.</h1>
-<p class="under-review"><span>Article under review</span><a href="https://www.census.gov/library/publications/2024/demo/p60-283.html">https://www.census.gov/library/publications/2024/demo/p60-283.html</a></p>
+<p class="under-review"><span>Article under review</span><a href="https://www.census.gov/newsroom/press-releases/2024/income-poverty-health-insurance-coverage.html">https://www.census.gov/newsroom/press-releases/2024/income-poverty-health-insurance-coverage.html</a></p>
 </header>
 <figure class="board">
 <!--
@@ -145,7 +145,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 446" width="880" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 570" width="880" height="570" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -172,106 +172,74 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Claim vs evidence</text>
-  <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
+  <rect class="dash-bg" x="0" y="0" width="880" height="570" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Claims vs Census data</text>
+  <g id="p1-stat">
+  <rect class="panel-edge" x="20" y="64" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="36" y="100" fill="#6b7280">Official poverty rate 2023</text>
+  <text class="stat-value" x="36" y="130" fill="#1f2328">11.1%</text>
+  <text class="stat-delta" x="36" y="150" fill="#dc2626">claim: 3.8%</text>
+  </g>
+  <g id="p2-stat">
+  <rect class="panel-edge" x="448" y="64" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="464" y="100" fill="#6b7280">Median income 2023 / 2000, real</text>
+  <text class="stat-value" x="464" y="130" fill="#1f2328">1.15x</text>
+  <text class="stat-delta" x="464" y="150" fill="#059669">claim: &gt;2x</text>
+  </g>
+  <rect class="panel-edge" x="20" y="188" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="188" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
     <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">2023 poverty rate (%)</text>
-    <g id="p1-gridlines">
-      <line class="grid" x1="109" y1="56" x2="109" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-0" class="tick" x="109" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
-      <line class="grid" x1="149.14" y1="56" x2="149.14" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-1" class="tick" x="149.14" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2</text>
-      <line class="grid" x1="189.29" y1="56" x2="189.29" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-2" class="tick" x="189.29" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">4</text>
-      <line class="grid" x1="229.43" y1="56" x2="229.43" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-3" class="tick" x="229.43" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">6</text>
-      <line class="grid" x1="269.57" y1="56" x2="269.57" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-4" class="tick" x="269.57" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">8</text>
-      <line class="grid" x1="309.71" y1="56" x2="309.71" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-5" class="tick" x="309.71" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10</text>
-      <line class="grid" x1="349.86" y1="56" x2="349.86" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-6" class="tick" x="349.86" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">12</text>
-      <line class="grid" x1="390" y1="56" x2="390" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-7" class="tick" x="390" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">14</text>
+    <text id="p3-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Median household income, 2025 dollars</text>
+    <g id="p3-gridlines">
+      <line class="grid" x1="80" y1="276" x2="390" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-0" class="tick" x="72" y="280" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">$0</text>
+      <line class="grid" x1="80" y1="232" x2="390" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-1" class="tick" x="72" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">$20,000</text>
+      <line class="grid" x1="80" y1="188" x2="390" y2="188" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-2" class="tick" x="72" y="192" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">$40,000</text>
+      <line class="grid" x1="80" y1="144" x2="390" y2="144" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-3" class="tick" x="72" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">$60,000</text>
+      <line class="grid" x1="80" y1="100" x2="390" y2="100" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-4" class="tick" x="72" y="104" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">$80,000</text>
+      <line class="grid" x1="80" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-5" class="tick" x="72" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">$100,000</text>
     </g>
-    <g id="p1-axes">
-      <line class="axis" x1="109" y1="56" x2="109" y2="276" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="109" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
+    <g id="p3-axes">
+      <line class="axis" x1="80" y1="56" x2="80" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="80" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <g id="p1-category-axis-labels">
-      <text id="p1-xtick-op-ed" class="tick" x="101" y="87.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Op-ed</text>
-      <text id="p1-xtick-official" class="tick" x="101" y="142.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Official</text>
-      <text id="p1-xtick-spm" class="tick" x="101" y="197.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">SPM</text>
-      <text id="p1-xtick-lowest-state-nh" class="tick" x="101" y="252.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Lowest state (NH)</text>
+    <g id="p3-x-axis-labels">
+      <text id="p3-xtick-2000" class="tick" x="118.75" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2000</text>
+      <text id="p3-xtick-2019" class="tick" x="196.25" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2019</text>
+      <text id="p3-xtick-2023" class="tick" x="273.75" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2023</text>
+      <text id="p3-xtick-2024" class="tick" x="351.25" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2024</text>
     </g>
-    <g id="p1-series-rate" class="series">
+    <g id="p3-series-real-median-income" class="series">
       <g class="hover">
-        <title>Op-ed — rate: 3.8</title>
-        <rect id="p1-mark-rate-op-ed" class="bar" x="109" y="65.90" width="76.27" height="34.20" fill="#2563eb"/>
-        <rect class="hit" x="109" y="65.90" width="281" height="34.20" fill="#000" fill-opacity="0"/>
+        <title>2000 — Real median income: $73,560</title>
+        <rect id="p3-mark-real-median-income-2000" class="bar" x="93.95" y="114.17" width="48.60" height="161.83" fill="#2563eb"/>
+        <rect class="hit" x="93.95" y="56" width="48.60" height="220" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Official — rate: 11.1</title>
-        <rect id="p1-mark-rate-official" class="bar" x="109" y="120.90" width="222.79" height="34.20" fill="#2563eb"/>
-        <rect class="hit" x="109" y="120.90" width="281" height="34.20" fill="#000" fill-opacity="0"/>
+        <title>2019 — Real median income: $85,320</title>
+        <rect id="p3-mark-real-median-income-2019" class="bar" x="171.45" y="88.30" width="48.60" height="187.70" fill="#2563eb"/>
+        <rect class="hit" x="171.45" y="56" width="48.60" height="220" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>SPM — rate: 12.9</title>
-        <rect id="p1-mark-rate-spm" class="bar" x="109" y="175.90" width="258.92" height="34.20" fill="#2563eb"/>
-        <rect class="hit" x="109" y="175.90" width="281" height="34.20" fill="#000" fill-opacity="0"/>
+        <title>2023 — Real median income: $84,730</title>
+        <rect id="p3-mark-real-median-income-2023" class="bar" x="248.95" y="89.59" width="48.60" height="186.41" fill="#2563eb"/>
+        <rect class="hit" x="248.95" y="56" width="48.60" height="220" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Lowest state (NH) — rate: 7.3</title>
-        <rect id="p1-mark-rate-lowest-state-nh" class="bar" x="109" y="230.90" width="146.52" height="34.20" fill="#2563eb"/>
-        <rect class="hit" x="109" y="230.90" width="281" height="34.20" fill="#000" fill-opacity="0"/>
+        <title>2024 — Real median income: $85,210</title>
+        <rect id="p3-mark-real-median-income-2024" class="bar" x="326.45" y="88.54" width="48.60" height="187.46" fill="#2563eb"/>
+        <rect class="hit" x="326.45" y="56" width="48.60" height="220" fill="#000" fill-opacity="0"/>
       </g>
     </g>
-    <g id="p1-annotations"><!-- panel annotations --></g>
-  </svg>
-  <rect class="panel-edge" x="448" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="448" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Income growth 2000-2023 (%)</text>
-    <g id="p2-gridlines">
-      <line class="grid" x1="49" y1="276" x2="390" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-0" class="tick" x="41" y="280" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="49" y1="232" x2="390" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-1" class="tick" x="41" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20</text>
-      <line class="grid" x1="49" y1="188" x2="390" y2="188" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-2" class="tick" x="41" y="192" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">40</text>
-      <line class="grid" x1="49" y1="144" x2="390" y2="144" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-3" class="tick" x="41" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">60</text>
-      <line class="grid" x1="49" y1="100" x2="390" y2="100" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-4" class="tick" x="41" y="104" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">80</text>
-      <line class="grid" x1="49" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-5" class="tick" x="41" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">100</text>
-    </g>
-    <g id="p2-axes">
-      <line class="axis" x1="49" y1="56" x2="49" y2="276" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="49" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
-    </g>
-    <g id="p2-x-axis-labels">
-      <text id="p2-xtick-op-ed" class="tick" x="134.25" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Op-ed</text>
-      <text id="p2-xtick-real-fred" class="tick" x="304.75" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Real (FRED)</text>
-    </g>
-    <g id="p2-series-pct" class="series">
-      <g class="hover">
-        <title>Op-ed — pct: 100</title>
-        <rect id="p2-mark-pct-op-ed" class="bar" x="79.69" y="56" width="108.12" height="220" fill="#2563eb"/>
-        <rect class="hit" x="79.69" y="56" width="108.12" height="220" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>Real (FRED) — pct: 15.2</title>
-        <rect id="p2-mark-pct-real-fred" class="bar" x="250.19" y="242.56" width="108.12" height="33.44" fill="#2563eb"/>
-        <rect class="hit" x="250.19" y="56" width="108.12" height="220" fill="#000" fill-opacity="0"/>
-      </g>
-    </g>
-    <g id="p2-annotations"><!-- panel annotations --></g>
+    <g id="p3-annotations"><!-- panel annotations --></g>
   </svg>
   <g id="brand">
-  <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="529" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -280,14 +248,14 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="544" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:51425/a/d4309e2408831e740d60467c63274f18.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:63950/a/dd567784a6c4da1554102046f2d0d965.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Summary</h2>
-<p>False. Official 2023 poverty was 11.1% (SPM 12.9%), not 3.8%; the lowest state was 7.3%. Real median household income rose about 15% since 2000, not 100%. 'Twice as secure' is unsupported. The op-ed itself was not located; the source URL here is the Census report that tests it.</p>
+<p>False. The official 2023 poverty rate was 11.1% (Census release and CPS table), not 3.8%, and not a record low (2025: 10.2% is the series low). Median household income rose 1.92x nominal (2000 to 2023) and about 15% in real terms, not more than double. The op-ed text itself could not be found; only the quoted passage was graded.</p>
 </section>
 <section>
 <h2>Claim-by-claim verdicts</h2>
@@ -296,57 +264,69 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 <div class="claim-score"><p><strong>Honesty 0/100 — very dishonest</strong> &middot; <strong>Bias +100/100 — very biased</strong></p><p>3 claims graded, 0 not gradable, 3 fell short. In this article only. <strong>Citejacking:</strong> #3 leans on cited evidence that does not carry it.</p></div>
 <p><strong>3</strong> false &middot; <strong>3</strong> assertions checked</p>
 <table><thead><tr><th>#</th><th>Assertion (verbatim)</th><th>Verdict</th><th>Evidence Cited</th></tr></thead><tbody>
-<tr class="verdict-false"><td>1</td><td>The U.S. poverty rate has plunged to a record-low 3.8% in 2023</td><td><strong>false</strong> &middot; central claim</td><td>Checked against: <code>census.saipe_poverty</code>; <a href="https://www.census.gov/library/publications/2024/demo/p60-283.html">Census P60-283</a></td></tr>
-<tr class="verdict-false"><td>2</td><td>typical household income has more than doubled since 2000</td><td><strong>false</strong></td><td>Checked against: <a href="https://fred.stlouisfed.org/data/MEHOINUSA672N.txt">FRED MEHOINUSA672N</a>; <a href="https://www.census.gov/library/publications/2024/demo/p60-282.html">Census P60-282</a></td></tr>
-<tr class="verdict-false"><td>3</td><td>proving the average American family is now twice as financially secure as their parents' generation</td><td><strong>false</strong> &middot; causal claim</td><td>#1, #2 — contradicted<br>Checked against: <a href="https://www.census.gov/library/publications/2024/demo/p60-282.html">Census P60-282</a></td></tr>
+<tr class="verdict-false"><td>1</td><td>The U.S. poverty rate has plunged to a record-low 3.8% in 2023</td><td><strong>false</strong> &middot; central claim</td><td>Checked against: <code>census.poverty_history_national</code>; <a href="https://www.census.gov/newsroom/press-releases/2024/income-poverty-health-insurance-coverage.html">Census press release</a></td></tr>
+<tr class="verdict-false"><td>2</td><td>typical household income has more than doubled since 2000</td><td><strong>false</strong></td><td>Checked against: <code>census.household_income_history_national</code>; <a href="https://www.census.gov/newsroom/press-releases/2024/income-poverty-health-insurance-coverage.html">Census press release</a></td></tr>
+<tr class="verdict-false"><td>3</td><td>proving the average American family is now twice as financially secure as their parents' generation</td><td><strong>false</strong> &middot; causal claim</td><td>#1, #2 — contradicted<br>Checked against: <code>census.household_income_history_national</code>; <a href="https://www.census.gov/newsroom/press-releases/2024/income-poverty-health-insurance-coverage.html">Census press release</a></td></tr>
 </tbody></table>
 <p class="note">Honesty is the share of a party's checkable claims that held up, each counted at the credit shown in the verdict key above; a claim resting on cited evidence narrower than the claim counts for at most half, and one resting on evidence that contradicts it counts for nothing. Honesty cannot exceed the credit of the party's central claim by more than 25 points. Bias is the net share of a party's error that favours their own case (+100 every error helps it, 0 no lean, negative errors cut against it). Both describe this article only, are not characterized below 3 claims or errors, and do not measure what the piece left out.</p>
 <h3>Claim detail</h3>
 <details class="claim-detail verdict-false"><summary>#1 &middot; <strong>false</strong> &mdash; The U.S. poverty rate has plunged to a record-low 3.8% in 2023</summary>
 <dl>
 <dt>Graded for</dt><dd>Author's Claims — what the author asserts in their own voice</dd>
-<dt>Article says</dt><dd>3.8%</dd>
-<dt>Warehouse says</dt><dd>Lowest state 7.3% (NH) <code>census.saipe_poverty</code></dd>
-<dt>Independent evidence</dt><dd>11.1%<ul class="claim-sources"><li><a href="https://www.census.gov/library/publications/2024/demo/p60-283.html">Census P60-283</a></li></ul></dd>
+<dt>Warehouse says</dt><dd>11.1% <code>census.poverty_history_national</code></dd>
+<dt>Independent evidence</dt><dd>11.1% per Census press release 2024-09-10<ul class="claim-sources"><li><a href="https://www.census.gov/newsroom/press-releases/2024/income-poverty-health-insurance-coverage.html">Census press release</a></li></ul></dd>
 <dt>Central claim</dt><dd>the assertion this party's case depends on; it caps their honesty score</dd>
 <dt>Errs</dt><dd>toward their own case</dd>
-<dt>Inaccuracy</dt><dd>Official 2023 poverty rate was 11.1% (SPM 12.9%); lowest state 7.3%.</dd>
+<dt>Inaccuracy</dt><dd>Official 2023 poverty rate was 11.1%; series minimum is 10.2%</dd>
+<dt>Web searches run</dt><dd>op-ed poverty rate record-low 3.8% 2023</dd>
 </dl>
-<details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT geo_name, all_ages_poverty_rate FROM census.saipe_poverty WHERE &quot;year&quot;=2023 AND geography='state' ORDER BY all_ages_poverty_rate FETCH FIRST 3 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT year, poverty_rate_pct FROM census.poverty_history_national WHERE year=2023</code></pre></details>
 </details>
 <details class="claim-detail verdict-false"><summary>#2 &middot; <strong>false</strong> &mdash; typical household income has more than doubled since 2000</summary>
 <dl>
 <dt>Graded for</dt><dd>Author's Claims — what the author asserts in their own voice</dd>
-<dt>Independent evidence</dt><dd>+15.2% real<ul class="claim-sources"><li><a href="https://fred.stlouisfed.org/data/MEHOINUSA672N.txt">FRED MEHOINUSA672N</a></li><li><a href="https://www.census.gov/library/publications/2024/demo/p60-282.html">Census P60-282</a></li></ul></dd>
+<dt>Warehouse says</dt><dd>1.92x nominal; 1.15x real <code>census.household_income_history_national</code></dd>
+<dt>Independent evidence</dt><dd>Real median $80,610 in 2023 per Census release<ul class="claim-sources"><li><a href="https://www.census.gov/newsroom/press-releases/2024/income-poverty-health-insurance-coverage.html">Census press release</a></li></ul></dd>
 <dt>Errs</dt><dd>toward their own case</dd>
-<dt>Inaccuracy</dt><dd>Real median household income rose about 15.2% (73,560 to 84,730, 2025 dollars).</dd>
-<dt>Web searches run</dt><dd>FRED MEHOINUSA672N real median household income 2000 2023; op-ed record-low 3.8% poverty income more than doubled since 2000</dd>
+<dt>Inaccuracy</dt><dd>Nominal +92%, real +15%</dd>
+<dt>Web searches run</dt><dd>median household income 2000 2023 Census</dd>
 </dl>
+<details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT year, median_income_current_dollars, median_income_constant_dollars FROM census.household_income_history_national WHERE year IN (2000,2023)</code></pre></details>
 </details>
 <details class="claim-detail verdict-false"><summary>#3 &middot; <strong>false</strong> &mdash; proving the average American family is now twice as financially secure as their parents' generation</summary>
 <dl>
 <dt>Graded for</dt><dd>Author's Claims — what the author asserts in their own voice</dd>
-<dt>Independent evidence</dt><dd>+15% real income; 11.1% poverty<ul class="claim-sources"><li><a href="https://www.census.gov/library/publications/2024/demo/p60-282.html">Census P60-282</a></li></ul></dd>
+<dt>Warehouse says</dt><dd>1.15x real <code>census.household_income_history_national</code></dd>
+<dt>Independent evidence</dt><dd>CBPP: rents up 23.4% vs renter incomes up 5.3% since 2001<ul class="claim-sources"><li><a href="https://www.census.gov/newsroom/press-releases/2024/income-poverty-health-insurance-coverage.html">Census press release</a></li></ul></dd>
 <dt>Asserts</dt><dd>a cause — graded on the evidence for the cause alone</dd>
 <dt>Rests on</dt><dd>#1, #2</dd>
-<dt>What that evidence found</dt><dd>Both premises are false and median income does not measure security.</dd>
+<dt>What that evidence found</dt><dd>Neither premise holds</dd>
 <dt>Evidence support</dt><dd>contradicted — the evidence's own finding runs against the claim</dd>
 <dt>Errs</dt><dd>toward their own case</dd>
-<dt>Inaccuracy</dt><dd>Premises are wrong and the inference overreaches.</dd>
-<dt>Web searches run</dt><dd>op-ed record-low 3.8% poverty income more than doubled since 2000</dd>
+<dt>Inaccuracy</dt><dd>Premises wrong; real income up about 15%</dd>
+<dt>Web searches run</dt><dd>financial security generations median income</dd>
 </dl>
 </details>
 
 </section>
 <section>
+<h2>Figures in the article not graded as claims</h2>
+<ul><li><strong>68.9%</strong> &mdash; Census release figure not part of the op-ed's claims</li><li><strong>67.2%</strong> &mdash; Census release figure not part of the op-ed's claims</li><li><strong>80%</strong> &mdash; Census release figure not part of the op-ed's claims</li></ul>
+</section>
+<section>
+<h2>Evidence</h2>
+<ul><li>census.poverty_history_national: 2023 = 11.1%; 2019 10.5%; 2024 10.7%; 2025 10.2%.</li><li>census.household_income_history_national: 2000 $41,990, 2023 $80,610 nominal; real $73,560 to $84,730 (2025 dollars).</li><li>Census release confirms 11.1% and $80,610.</li></ul>
+</section>
+<section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Original op-ed URL</strong>: None supplied; web search found no match. source_url is the Census poverty report (the primary source), not the op-ed. Claims are the quoted sentence.</li></ul>
+<ul><li><strong>Locate the op-ed's own URL/text</strong>: Only the quoted passage was supplied; web searches found no such op-ed. The source_url here is the Census release used as the independent check, not the op-ed.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>2 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 1 rows — 1884 ms</summary><pre><code>SELECT &quot;year&quot;, median_household_income FROM census.acs1_income WHERE geography='us' AND &quot;year&quot; IN (2005,2010,2015,2019,2022,2023,2024) ORDER BY &quot;year&quot;</code></pre></details>
-<details class="sqltoggle"><summary>query — 3 rows — 565 ms</summary><pre><code>SELECT geo_name, all_ages_poverty_rate FROM census.saipe_poverty WHERE &quot;year&quot;=2023 AND geography='state' ORDER BY all_ages_poverty_rate FETCH FIRST 3 ROWS ONLY</code></pre></details>
+<p>3 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 8 rows — 1836 ms</summary><pre><code>SELECT * FROM census.poverty_history_national WHERE &quot;year&quot; &gt;= 2018 ORDER BY &quot;year&quot; FETCH FIRST 40 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 7 rows — 1298 ms</summary><pre><code>SELECT * FROM census.household_income_history_national WHERE &quot;year&quot; IN (1999,2000,2001,2019,2022,2023,2024) ORDER BY &quot;year&quot; FETCH FIRST 40 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 5 rows — 366 ms</summary><pre><code>SELECT &quot;year&quot;, poverty_rate_pct FROM census.poverty_history_national WHERE &quot;year&quot; &gt;= 1959 ORDER BY poverty_rate_pct FETCH FIRST 5 ROWS ONLY</code></pre></details>
 
 </section>
 <footer>

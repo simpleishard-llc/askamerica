@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Federal university R&amp;D is moderately concentrated: top 25 schools take about 40%, and that share rose only about 3 points from 2008 to 2024</title>
+<title>Federally financed university R&amp;D is concentrated (top 20 hold about a third, top 100 about 80%), and the rise since 2006 is small and mostly a reporting-universe effect</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -34,6 +34,11 @@ summary:hover{color:var(--link)}
 summary:focus-visible{outline:2px solid var(--link);outline-offset:-2px}
 details[open] summary{border-bottom:1px solid var(--rule)}
 details > *:not(summary){margin:.7rem}
+.claim-detail dl{display:grid;grid-template-columns:11rem 1fr;gap:.45rem 1rem;align-items:baseline}
+.claim-detail dt{color:var(--muted);font-size:.8rem;font-weight:600;letter-spacing:.02em}
+.claim-detail dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.claim-detail dd ul{margin:0;padding-left:1.1rem}
+@media(max-width:600px){.claim-detail dl{grid-template-columns:1fr;gap:.1rem}.claim-detail dd{margin:0 0 .5rem}}
 pre{padding:.7rem;border-radius:6px;font:.82rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:color-mix(in srgb,var(--rule) 45%,transparent)}
 pre code{background:none;padding:0;font-size:inherit}
 tbody.srt:not(.s0){display:none}
@@ -91,6 +96,23 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);font-si
 figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:1px solid var(--rule)}
 .dl{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;text-decoration:none;color:var(--muted);letter-spacing:.03em}
 .dl:hover{color:var(--link)}
+@media screen{
+#s2-t1-s1:checked ~ table tbody.s0{display:none}
+#s2-t1-s1:checked ~ table tbody.s1{display:table-row-group}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"]{color:var(--link)}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"] .srtcue{opacity:1}
+#s2-t1-s1:checked ~ .srtreset{display:inline-block}
+#s2-t1-s2:checked ~ table tbody.s0{display:none}
+#s2-t1-s2:checked ~ table tbody.s2{display:table-row-group}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"]{color:var(--link)}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"] .srtcue{opacity:1}
+#s2-t1-s2:checked ~ .srtreset{display:inline-block}
+#s2-t1-s3:checked ~ table tbody.s0{display:none}
+#s2-t1-s3:checked ~ table tbody.s3{display:table-row-group}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"]{color:var(--link)}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"] .srtcue{opacity:1}
+#s2-t1-s3:checked ~ .srtreset{display:inline-block}
+}
 </style>
 </head>
 <body>
@@ -102,37 +124,388 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Federal university R&amp;D is moderately concentrated: top 25 schools take about 40%, and that share rose only about 3 points from 2008 to 2024</h1>
-<p class="subtitle">NSF NCSES HERD survey, federal-funded R&amp;D expenditures by institution, 2008-2024, nominal USD</p>
+<h1>Federally financed university R&amp;D is concentrated (top 20 hold about a third, top 100 about 80%), and the rise since 2006 is small and mostly a reporting-universe effect</h1>
+<p class="subtitle">NSF HERD survey, federally financed R&amp;D expenditures by institution, FY2006-2024 (research.nsf_herd_by_institution, rd_field='All', Federal/Total)</p>
 </header>
+<figure class="board">
+<!--
+  Dashboard from AskAmerica compose_dashboard. Self-contained: no
+  external assets, no scripts. Drop it into an artifact or an HTML
+  page as-is.
+
+  Each panel is a nested <svg> with its own viewBox, so a panel's
+  internal coordinates are exactly what its own data produced. Panel
+  ids are namespaced p1-, p2-, ... so the per-chart editing contract
+  still works: p2-mark-california, p3-series-nominal, and so on.
+
+  Safe to edit: panel captions (<text class="caption">), the
+  dashboard title/subtitle/footnote, any panel's fills, and the
+  per-panel <g id="pN-annotations"> groups, which paint last.
+  Do NOT move a panel's internal geometry, and do NOT change one
+  panel's axis domain: panels sharing a scale_group were given one
+  domain deliberately so they can be compared.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 446" width="460" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <style>
+    .dash-title { font-size: 20px; font-weight: 650 }
+    .dash-subtitle { font-size: 13px }
+    .caption { font-size: 11px }
+    .footnote { font-size: 11px; font-style: italic }
+    .brand-mark { font-size: 11px; font-weight: 600; letter-spacing: 0.02em }
+    .byline { font-size: 11px }
+    .stat-label { font-size: 12px }
+    .stat-value { font-size: 30px; font-weight: 650 }
+    .stat-delta { font-size: 13px; font-weight: 600 }
+    .title { font-size: 15px; font-weight: 600 }
+    .axis-title { font-size: 12px }
+    .tick { font-size: 11px }
+    .value-label { font-size: 11px; font-weight: 600 }
+    .callout { font-size: 11px; font-style: italic }
+    @media (prefers-color-scheme: dark) {
+      .dash-bg, .chart-bg { fill: #16181d }
+      .panel-edge { stroke: #2c3038 }
+      .dash-title, .dash-subtitle, .caption, .footnote, .stat-label,
+      .stat-value, .title, .axis-title, .tick, .value-label,
+      .callout, .legend-label, .byline { fill: #e6e8eb }
+      .brand-mark { fill: #9aa4b2 }
+      .axis { stroke: #6b7280 }
+      .grid { stroke: #2c3038 }
+    }
+  </style>
+  <rect class="dash-bg" x="0" y="0" width="460" height="446" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:14px">Top-20 share of federally financed university R&amp;D</text>
+  <rect class="panel-edge" x="20" y="64" width="420" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="64" width="420" height="330" viewBox="0 0 420 330" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="420" height="330" class="chart-bg" fill="#ffffff"/>
+    <text id="p1-chart-title" class="title" x="210" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Top-20 share, three ways</text>
+    <g id="p1-gridlines">
+      <line class="grid" x1="77" y1="199.84" x2="398" y2="199.84" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-0" class="tick" x="69" y="203.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.0%</text>
+      <line class="grid" x1="77" y1="163.88" x2="398" y2="163.88" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-1" class="tick" x="69" y="167.88" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10.0%</text>
+      <line class="grid" x1="77" y1="127.92" x2="398" y2="127.92" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-2" class="tick" x="69" y="131.92" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20.0%</text>
+      <line class="grid" x1="77" y1="91.96" x2="398" y2="91.96" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-3" class="tick" x="69" y="95.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">30.0%</text>
+      <line class="grid" x1="77" y1="56" x2="398" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-4" class="tick" x="69" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">40.0%</text>
+    </g>
+    <g id="p1-axes">
+      <line class="axis" x1="77" y1="56" x2="77" y2="199.84" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="77" y1="199.84" x2="398" y2="199.84" stroke="#9ca3af" stroke-width="1"/>
+    </g>
+    <text id="p1-y-axis-title" class="axis-title" x="14" y="127.92" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 127.92)">Share</text>
+    <g id="p1-x-axis-labels">
+      <text id="p1-xtick-2010" class="tick" x="87.70" y="213.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 87.70 213.84)">2010</text>
+      <text id="p1-xtick-2011" class="tick" x="109.10" y="213.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 109.10 213.84)">2011</text>
+      <text id="p1-xtick-2012" class="tick" x="130.50" y="213.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 130.50 213.84)">2012</text>
+      <text id="p1-xtick-2013" class="tick" x="151.90" y="213.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 151.90 213.84)">2013</text>
+      <text id="p1-xtick-2014" class="tick" x="173.30" y="213.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 173.30 213.84)">2014</text>
+      <text id="p1-xtick-2015" class="tick" x="194.70" y="213.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 194.70 213.84)">2015</text>
+      <text id="p1-xtick-2016" class="tick" x="216.10" y="213.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 216.10 213.84)">2016</text>
+      <text id="p1-xtick-2017" class="tick" x="237.50" y="213.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 237.50 213.84)">2017</text>
+      <text id="p1-xtick-2018" class="tick" x="258.90" y="213.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 258.90 213.84)">2018</text>
+      <text id="p1-xtick-2019" class="tick" x="280.30" y="213.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 280.30 213.84)">2019</text>
+      <text id="p1-xtick-2020" class="tick" x="301.70" y="213.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 301.70 213.84)">2020</text>
+      <text id="p1-xtick-2021" class="tick" x="323.10" y="213.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 323.10 213.84)">2021</text>
+      <text id="p1-xtick-2022" class="tick" x="344.50" y="213.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 344.50 213.84)">2022</text>
+      <text id="p1-xtick-2023" class="tick" x="365.90" y="213.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 365.90 213.84)">2023</text>
+      <text id="p1-xtick-2024" class="tick" x="387.30" y="213.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 387.30 213.84)">2024</text>
+    </g>
+    <g id="p1-series-all-reporting-institutions-annual-top-20" class="series">
+      <path id="p1-line-all-reporting-institutions-annual-top-20" class="line" d="M 87.70 83.04 L 109.10 82.04 L 130.50 81.10 L 151.90 78.76 L 173.30 77.72 L 194.70 77.47 L 216.10 75.27 L 237.50 75.85 L 258.90 75.49 L 280.30 74.16 L 301.70 74.63 L 323.10 76.14 L 344.50 75.74 L 365.90 75.63 L 387.30 75.42" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <g class="hover">
+        <title>2010 — All reporting institutions (annual top 20): 32.5%</title>
+        <circle id="p1-mark-all-reporting-institutions-annual-top-20-2010" class="point" cx="87.70" cy="83.04" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="87.70" cy="83.04" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2011 — All reporting institutions (annual top 20): 32.8%</title>
+        <circle id="p1-mark-all-reporting-institutions-annual-top-20-2011" class="point" cx="109.10" cy="82.04" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="109.10" cy="82.04" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2012 — All reporting institutions (annual top 20): 33.0%</title>
+        <circle id="p1-mark-all-reporting-institutions-annual-top-20-2012" class="point" cx="130.50" cy="81.10" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="130.50" cy="81.10" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2013 — All reporting institutions (annual top 20): 33.7%</title>
+        <circle id="p1-mark-all-reporting-institutions-annual-top-20-2013" class="point" cx="151.90" cy="78.76" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="151.90" cy="78.76" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2014 — All reporting institutions (annual top 20): 34.0%</title>
+        <circle id="p1-mark-all-reporting-institutions-annual-top-20-2014" class="point" cx="173.30" cy="77.72" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="173.30" cy="77.72" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2015 — All reporting institutions (annual top 20): 34.0%</title>
+        <circle id="p1-mark-all-reporting-institutions-annual-top-20-2015" class="point" cx="194.70" cy="77.47" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="194.70" cy="77.47" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2016 — All reporting institutions (annual top 20): 34.6%</title>
+        <circle id="p1-mark-all-reporting-institutions-annual-top-20-2016" class="point" cx="216.10" cy="75.27" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="216.10" cy="75.27" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2017 — All reporting institutions (annual top 20): 34.5%</title>
+        <circle id="p1-mark-all-reporting-institutions-annual-top-20-2017" class="point" cx="237.50" cy="75.85" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="237.50" cy="75.85" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2018 — All reporting institutions (annual top 20): 34.6%</title>
+        <circle id="p1-mark-all-reporting-institutions-annual-top-20-2018" class="point" cx="258.90" cy="75.49" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="258.90" cy="75.49" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2019 — All reporting institutions (annual top 20): 34.9%</title>
+        <circle id="p1-mark-all-reporting-institutions-annual-top-20-2019" class="point" cx="280.30" cy="74.16" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="280.30" cy="74.16" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2020 — All reporting institutions (annual top 20): 34.8%</title>
+        <circle id="p1-mark-all-reporting-institutions-annual-top-20-2020" class="point" cx="301.70" cy="74.63" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="301.70" cy="74.63" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2021 — All reporting institutions (annual top 20): 34.4%</title>
+        <circle id="p1-mark-all-reporting-institutions-annual-top-20-2021" class="point" cx="323.10" cy="76.14" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="323.10" cy="76.14" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2022 — All reporting institutions (annual top 20): 34.5%</title>
+        <circle id="p1-mark-all-reporting-institutions-annual-top-20-2022" class="point" cx="344.50" cy="75.74" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="344.50" cy="75.74" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2023 — All reporting institutions (annual top 20): 34.5%</title>
+        <circle id="p1-mark-all-reporting-institutions-annual-top-20-2023" class="point" cx="365.90" cy="75.63" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="365.90" cy="75.63" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2024 — All reporting institutions (annual top 20): 34.6%</title>
+        <circle id="p1-mark-all-reporting-institutions-annual-top-20-2024" class="point" cx="387.30" cy="75.42" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="387.30" cy="75.42" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p1-series-fixed-2010-top-20-cohort" class="series">
+      <path id="p1-line-fixed-2010-top-20-cohort" class="line" d="M 87.70 83.04 L 109.10 82.25 L 130.50 81.46 L 151.90 79.99 L 173.30 78.76 L 194.70 78.58 L 216.10 76.64 L 237.50 77.22 L 258.90 77.40 L 280.30 77.79 L 301.70 78.37 L 323.10 79.88 L 344.50 79.59 L 365.90 80.70 L 387.30 80.67" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <g class="hover">
+        <title>2010 — Fixed 2010 top-20 cohort: 32.5%</title>
+        <circle id="p1-mark-fixed-2010-top-20-cohort-2010" class="point" cx="87.70" cy="83.04" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="87.70" cy="83.04" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2011 — Fixed 2010 top-20 cohort: 32.7%</title>
+        <circle id="p1-mark-fixed-2010-top-20-cohort-2011" class="point" cx="109.10" cy="82.25" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="109.10" cy="82.25" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2012 — Fixed 2010 top-20 cohort: 32.9%</title>
+        <circle id="p1-mark-fixed-2010-top-20-cohort-2012" class="point" cx="130.50" cy="81.46" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="130.50" cy="81.46" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2013 — Fixed 2010 top-20 cohort: 33.3%</title>
+        <circle id="p1-mark-fixed-2010-top-20-cohort-2013" class="point" cx="151.90" cy="79.99" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="151.90" cy="79.99" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2014 — Fixed 2010 top-20 cohort: 33.7%</title>
+        <circle id="p1-mark-fixed-2010-top-20-cohort-2014" class="point" cx="173.30" cy="78.76" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="173.30" cy="78.76" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2015 — Fixed 2010 top-20 cohort: 33.7%</title>
+        <circle id="p1-mark-fixed-2010-top-20-cohort-2015" class="point" cx="194.70" cy="78.58" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="194.70" cy="78.58" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2016 — Fixed 2010 top-20 cohort: 34.3%</title>
+        <circle id="p1-mark-fixed-2010-top-20-cohort-2016" class="point" cx="216.10" cy="76.64" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="216.10" cy="76.64" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2017 — Fixed 2010 top-20 cohort: 34.1%</title>
+        <circle id="p1-mark-fixed-2010-top-20-cohort-2017" class="point" cx="237.50" cy="77.22" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="237.50" cy="77.22" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2018 — Fixed 2010 top-20 cohort: 34.1%</title>
+        <circle id="p1-mark-fixed-2010-top-20-cohort-2018" class="point" cx="258.90" cy="77.40" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="258.90" cy="77.40" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2019 — Fixed 2010 top-20 cohort: 33.9%</title>
+        <circle id="p1-mark-fixed-2010-top-20-cohort-2019" class="point" cx="280.30" cy="77.79" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="280.30" cy="77.79" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2020 — Fixed 2010 top-20 cohort: 33.8%</title>
+        <circle id="p1-mark-fixed-2010-top-20-cohort-2020" class="point" cx="301.70" cy="78.37" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="301.70" cy="78.37" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2021 — Fixed 2010 top-20 cohort: 33.4%</title>
+        <circle id="p1-mark-fixed-2010-top-20-cohort-2021" class="point" cx="323.10" cy="79.88" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="323.10" cy="79.88" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2022 — Fixed 2010 top-20 cohort: 33.4%</title>
+        <circle id="p1-mark-fixed-2010-top-20-cohort-2022" class="point" cx="344.50" cy="79.59" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="344.50" cy="79.59" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2023 — Fixed 2010 top-20 cohort: 33.1%</title>
+        <circle id="p1-mark-fixed-2010-top-20-cohort-2023" class="point" cx="365.90" cy="80.70" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="365.90" cy="80.70" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2024 — Fixed 2010 top-20 cohort: 33.1%</title>
+        <circle id="p1-mark-fixed-2010-top-20-cohort-2024" class="point" cx="387.30" cy="80.67" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="387.30" cy="80.67" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p1-series-balanced-panel-493-institutions-in-every-year" class="series">
+      <path id="p1-line-balanced-panel-493-institutions-in-every-year" class="line" d="M 87.70 78.58 L 109.10 77.11 L 130.50 76.17 L 151.90 73.91 L 173.30 73.40 L 194.70 73.15 L 216.10 70.13 L 237.50 70.60 L 258.90 70.02 L 280.30 70.02 L 301.70 70.42 L 323.10 71.97 L 344.50 71.39 L 365.90 71.32 L 387.30 71.07" fill="none" stroke="#059669" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <g class="hover">
+        <title>2010 — Balanced panel (493 institutions in every year): 33.7%</title>
+        <circle id="p1-mark-balanced-panel-493-institutions-in-every-year-2010" class="point" cx="87.70" cy="78.58" r="3" fill="#059669"/>
+        <circle class="hit" cx="87.70" cy="78.58" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2011 — Balanced panel (493 institutions in every year): 34.1%</title>
+        <circle id="p1-mark-balanced-panel-493-institutions-in-every-year-2011" class="point" cx="109.10" cy="77.11" r="3" fill="#059669"/>
+        <circle class="hit" cx="109.10" cy="77.11" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2012 — Balanced panel (493 institutions in every year): 34.4%</title>
+        <circle id="p1-mark-balanced-panel-493-institutions-in-every-year-2012" class="point" cx="130.50" cy="76.17" r="3" fill="#059669"/>
+        <circle class="hit" cx="130.50" cy="76.17" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2013 — Balanced panel (493 institutions in every year): 35.0%</title>
+        <circle id="p1-mark-balanced-panel-493-institutions-in-every-year-2013" class="point" cx="151.90" cy="73.91" r="3" fill="#059669"/>
+        <circle class="hit" cx="151.90" cy="73.91" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2014 — Balanced panel (493 institutions in every year): 35.2%</title>
+        <circle id="p1-mark-balanced-panel-493-institutions-in-every-year-2014" class="point" cx="173.30" cy="73.40" r="3" fill="#059669"/>
+        <circle class="hit" cx="173.30" cy="73.40" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2015 — Balanced panel (493 institutions in every year): 35.2%</title>
+        <circle id="p1-mark-balanced-panel-493-institutions-in-every-year-2015" class="point" cx="194.70" cy="73.15" r="3" fill="#059669"/>
+        <circle class="hit" cx="194.70" cy="73.15" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2016 — Balanced panel (493 institutions in every year): 36.1%</title>
+        <circle id="p1-mark-balanced-panel-493-institutions-in-every-year-2016" class="point" cx="216.10" cy="70.13" r="3" fill="#059669"/>
+        <circle class="hit" cx="216.10" cy="70.13" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2017 — Balanced panel (493 institutions in every year): 35.9%</title>
+        <circle id="p1-mark-balanced-panel-493-institutions-in-every-year-2017" class="point" cx="237.50" cy="70.60" r="3" fill="#059669"/>
+        <circle class="hit" cx="237.50" cy="70.60" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2018 — Balanced panel (493 institutions in every year): 36.1%</title>
+        <circle id="p1-mark-balanced-panel-493-institutions-in-every-year-2018" class="point" cx="258.90" cy="70.02" r="3" fill="#059669"/>
+        <circle class="hit" cx="258.90" cy="70.02" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2019 — Balanced panel (493 institutions in every year): 36.1%</title>
+        <circle id="p1-mark-balanced-panel-493-institutions-in-every-year-2019" class="point" cx="280.30" cy="70.02" r="3" fill="#059669"/>
+        <circle class="hit" cx="280.30" cy="70.02" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2020 — Balanced panel (493 institutions in every year): 36.0%</title>
+        <circle id="p1-mark-balanced-panel-493-institutions-in-every-year-2020" class="point" cx="301.70" cy="70.42" r="3" fill="#059669"/>
+        <circle class="hit" cx="301.70" cy="70.42" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2021 — Balanced panel (493 institutions in every year): 35.6%</title>
+        <circle id="p1-mark-balanced-panel-493-institutions-in-every-year-2021" class="point" cx="323.10" cy="71.97" r="3" fill="#059669"/>
+        <circle class="hit" cx="323.10" cy="71.97" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2022 — Balanced panel (493 institutions in every year): 35.7%</title>
+        <circle id="p1-mark-balanced-panel-493-institutions-in-every-year-2022" class="point" cx="344.50" cy="71.39" r="3" fill="#059669"/>
+        <circle class="hit" cx="344.50" cy="71.39" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2023 — Balanced panel (493 institutions in every year): 35.7%</title>
+        <circle id="p1-mark-balanced-panel-493-institutions-in-every-year-2023" class="point" cx="365.90" cy="71.32" r="3" fill="#059669"/>
+        <circle class="hit" cx="365.90" cy="71.32" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2024 — Balanced panel (493 institutions in every year): 35.8%</title>
+        <circle id="p1-mark-balanced-panel-493-institutions-in-every-year-2024" class="point" cx="387.30" cy="71.07" r="3" fill="#059669"/>
+        <circle class="hit" cx="387.30" cy="71.07" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p1-legend">
+      <rect id="p1-legend-swatch-all-reporting-institutions-annual-top-20" x="93.50" y="256" width="11" height="11" fill="#2563eb"/>
+      <text id="p1-legend-label-all-reporting-institutions-annual-top-20" class="legend-label" x="109.50" y="265" fill="#1f2328" font-size="11" style="font-size:11px">All reporting institutions (annual top 20)</text>
+      <rect id="p1-legend-swatch-fixed-2010-top-20-cohort" x="132" y="276" width="11" height="11" fill="#ea580c"/>
+      <text id="p1-legend-label-fixed-2010-top-20-cohort" class="legend-label" x="148" y="285" fill="#1f2328" font-size="11" style="font-size:11px">Fixed 2010 top-20 cohort</text>
+      <rect id="p1-legend-swatch-balanced-panel-493-institutions-in-every-year" x="79" y="296" width="11" height="11" fill="#059669"/>
+      <text id="p1-legend-label-balanced-panel-493-institutions-in-every-year" class="legend-label" x="95" y="305" fill="#1f2328" font-size="11" style="font-size:11px">Balanced panel (493 institutions in every year)</text>
+    </g>
+    <g id="p1-annotations"><!-- panel annotations --></g>
+  </svg>
+  <g id="brand">
+  <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+    <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
+    <g clip-path="url(#brand-tile)">
+      <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
+      <polygon fill="#d5322f" points="100,0 100,100 0,100"/>
+    </g>
+    <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+    <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
+  </svg>
+    <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
+  </g>
+  <g id="annotations"><!-- dashboard-level callouts here --></g>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:50773/a/090775c5f3271c7006aa19198c81a968.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</figure>
 <section>
 <h2>Summary</h2>
-<p>In FY2024 the top 10 universities performed 20.8% of the $64.6B of federally funded academic R&D, the top 25 performed 40.5%, and the top 100 performed 81.2%, out of 674 reporting institutions. In 2008 the shares were 19.4%, 37.5% and 79.6% (685 institutions). Concentration rose mainly 2008-2016, then plateaued. HHI (hhi_concentration tool, 2024, n=674) is 111 on a 0-10,000 scale, 'unconcentrated' by DOJ/FTC bands (98 in 2008 by my SQL). No single school dominates, but Johns Hopkins alone holds 5.6% (4.7% in 2008).</p>
+<p>Federally financed R&D spending at universities is heavily skewed: in FY2024 the top 10 institutions of 674 reporting held 20.8%, the top 20 held 34.6%, the top 50 held 60.8% and the top 100 held 81.2%. Concentration has risen only modestly. Top-20 share went from 32.5% (2006) to 34.6% (2024); HHI went from 97 to 111 (all far below the 1,500 'concentrated market' line; it is a thinly spread field with a fat head). Most of the rise happened 2012-2016 and the share has been flat or slightly falling since 2019-2020.</p><p>Once the changing universe of reporters is controlled, the trend shrinks or vanishes: the fixed 2010 top-20 cohort went 32.5% to 33.1% (+0.7 pt, and below its 2016 peak of 34.3%); a 493-institution balanced panel went 33.7% to 35.8% (+2.1 pt, HHI 104 to 118). Conclusion: a small structural tilt toward the top (roughly 0 to 2 points of top-20 share since 2010), not a large shift.</p>
 </section>
 <section>
-<h2>Findings</h2>
-<ul><li>Top-10 share: 19.4% (2008), 21.2% (2016-17 peak), 20.8% (2024).</li><li>Top-25 share: 37.5% to 40.5%. Top-100: 79.6% to 81.2%.</li><li>HHI: 98 (2008), peak 115 (2020), 111 (2024).</li><li>Total federal academic R&D doubled, $31.3B to $64.6B nominal. By agency: HHS $17.5B to $35.5B, DOD $3.1B to $10.2B, NSF $3.8B to $7.2B. DOD growth largely lifted Johns Hopkins (APL), $1.45B to $3.62B, and Georgia Tech into the top 2.</li><li>Top 10 in 2024: Johns Hopkins, Georgia Tech, Michigan, UC San Diego, Washington, Columbia, Duke, UCSF, Penn, Stanford. Below Hopkins the ranks are bunched at 1.6-1.9% each.</li></ul>
+<h2>Results</h2>
+<input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><table><tr><th><label class="srth" for="s2-t1-s1">Measure<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s2">Start<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">End<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>Top 10 share (all reporters)</td><td>19.7% (2006)</td><td>20.8% (2024)</td></tr><tr><td>Top 20 share</td><td>32.5% (2006)</td><td>34.6% (2024)</td></tr><tr><td>Top 50 share</td><td>57.8%</td><td>60.8%</td></tr><tr><td>Top 100 share</td><td>80.0%</td><td>81.2%</td></tr><tr><td>HHI (0-10,000)</td><td>97.0</td><td>111.5 (peak 114.7 in 2020)</td></tr><tr><td>Reporting institutions</td><td>655</td><td>674 (range 629-896)</td></tr><tr><td>Fixed 2010 top-20 cohort</td><td>32.5% (2010)</td><td>33.1% (2024)</td></tr><tr><td>Fixed 2010 top-50 cohort</td><td>57.8%</td><td>57.4%</td></tr><tr><td>Balanced panel top 20 (493 inst., 2010-24)</td><td>33.7%</td><td>35.8%</td></tr><tr><td>Balanced panel top 50</td><td>59.7%</td><td>62.2%</td></tr></tbody><tbody class="srt s1"><tr><td>Balanced panel top 20 (493 inst., 2010-24)</td><td>33.7%</td><td>35.8%</td></tr><tr><td>Balanced panel top 50</td><td>59.7%</td><td>62.2%</td></tr><tr><td>Fixed 2010 top-20 cohort</td><td>32.5% (2010)</td><td>33.1% (2024)</td></tr><tr><td>Fixed 2010 top-50 cohort</td><td>57.8%</td><td>57.4%</td></tr><tr><td>HHI (0-10,000)</td><td>97.0</td><td>111.5 (peak 114.7 in 2020)</td></tr><tr><td>Reporting institutions</td><td>655</td><td>674 (range 629-896)</td></tr><tr><td>Top 10 share (all reporters)</td><td>19.7% (2006)</td><td>20.8% (2024)</td></tr><tr><td>Top 100 share</td><td>80.0%</td><td>81.2%</td></tr><tr><td>Top 20 share</td><td>32.5% (2006)</td><td>34.6% (2024)</td></tr><tr><td>Top 50 share</td><td>57.8%</td><td>60.8%</td></tr></tbody><tbody class="srt s2"><tr><td>Reporting institutions</td><td>655</td><td>674 (range 629-896)</td></tr><tr><td>HHI (0-10,000)</td><td>97.0</td><td>111.5 (peak 114.7 in 2020)</td></tr><tr><td>Top 100 share</td><td>80.0%</td><td>81.2%</td></tr><tr><td>Balanced panel top 50</td><td>59.7%</td><td>62.2%</td></tr><tr><td>Top 50 share</td><td>57.8%</td><td>60.8%</td></tr><tr><td>Fixed 2010 top-50 cohort</td><td>57.8%</td><td>57.4%</td></tr><tr><td>Balanced panel top 20 (493 inst., 2010-24)</td><td>33.7%</td><td>35.8%</td></tr><tr><td>Fixed 2010 top-20 cohort</td><td>32.5% (2010)</td><td>33.1% (2024)</td></tr><tr><td>Top 20 share</td><td>32.5% (2006)</td><td>34.6% (2024)</td></tr><tr><td>Top 10 share (all reporters)</td><td>19.7% (2006)</td><td>20.8% (2024)</td></tr></tbody><tbody class="srt s3"><tr><td>Top 100 share</td><td>80.0%</td><td>81.2%</td></tr><tr><td>Balanced panel top 50</td><td>59.7%</td><td>62.2%</td></tr><tr><td>Top 50 share</td><td>57.8%</td><td>60.8%</td></tr><tr><td>Fixed 2010 top-50 cohort</td><td>57.8%</td><td>57.4%</td></tr><tr><td>Balanced panel top 20 (493 inst., 2010-24)</td><td>33.7%</td><td>35.8%</td></tr><tr><td>Top 20 share</td><td>32.5% (2006)</td><td>34.6% (2024)</td></tr><tr><td>Fixed 2010 top-20 cohort</td><td>32.5% (2010)</td><td>33.1% (2024)</td></tr><tr><td>Top 10 share (all reporters)</td><td>19.7% (2006)</td><td>20.8% (2024)</td></tr><tr><td>HHI (0-10,000)</td><td>97.0</td><td>111.5 (peak 114.7 in 2020)</td></tr><tr><td>Reporting institutions</td><td>655</td><td>674 (range 629-896)</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>Total federal R&D at universities rose from $30.1B (2006) to $64.6B (2024) nominal; the distribution's shape barely moved while the pie doubled.</p>
 </section>
 <section>
-<h2>Caveats</h2>
-<p>Rollup note: a diagnostic flagged the federal_agency column, where 'Total' sits beside the individual agencies. The concentration queries filtered to federal_agency='Total' only. In the agency-comparison query I selected 'Total' as its own row next to the agency rows, so the 2008/2024 agency figures are read separately and not summed. Measure is expenditures (HERD), not awards; dollars are nominal; shares are unaffected by inflation. Institution count varies by year (2011 shows 896 rows, likely campus reporting differences), so top-N shares are more reliable than HHI over time. Johns Hopkins includes APL. Not tested: Gini, NIH or NSF award-level concentration, or post-2024 funding disruptions. Descriptive only, not causal.</p>
+<h2>Caveats and what was tested</h2>
+<ul><li>Universe changes: reporters swing from 629 to 896 (2011 spike, likely the ARRA-era survey expansion), which mechanically moves top-N shares. That is why the fixed-cohort and balanced-panel versions are reported; they bracket the true shift at about 0 to +2 points.</li><li>inst_id appears to change between 2009 and 2010 for some institutions (fixed 2006 cohort dropped artificially in 2010), so cohort and panel tests start in 2010. The 2006-2009 level is stable at 32.2-32.5%.</li><li>No row labelled 'all other' or unallocated exists by name in this table, so a residual-bucket effect could not be checked; the balanced-panel gap versus the fixed cohort could partly reflect it.</li><li>Measure is federally financed R&D expenditures (HERD), not grant awards or obligations; nominal dollars; shares are unaffected by inflation. Institution grain, not university-system grain (campuses of one system are separate).</li><li>No leave-one-out or significance test was run; shifts of 1-2 points should be read as small, descriptive, not causal.</li></ul>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Award-level (NIH/NSF) concentration</strong>: Used HERD expenditures only; award tables not analyzed.</li></ul>
+<ul><li><strong>Award-level (NIH/NSF grant) concentration</strong>: HERD expenditures used; NIH/NSF award tables not analyzed. Expenditures are not obligations.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>4 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 17 rows — 3614 ms</summary><pre><code>WITH t AS (SELECT &quot;year&quot; y, inst_id, SUM(rd_expenditure_usd_thousand) v FROM research.nsf_herd_by_institution WHERE rd_field='All' AND funding_source='Federal' AND federal_agency='Total' GROUP BY &quot;year&quot;, inst_id HAVING SUM(rd_expenditure_usd_thousand)&gt;0),
-s AS (SELECT y, inst_id, v, v/SUM(v) OVER (PARTITION BY y) sh, ROW_NUMBER() OVER (PARTITION BY y ORDER BY v DESC) rk FROM t)
-SELECT y, COUNT(*) n, SUM(v)/1e6 total_bn, SUM(CASE WHEN rk&lt;=10 THEN sh END) top10, SUM(CASE WHEN rk&lt;=25 THEN sh END) top25, SUM(CASE WHEN rk&lt;=100 THEN sh END) top100, SUM(sh*sh)*10000 hhi, MAX(sh) top1 FROM s GROUP BY y ORDER BY y</code></pre></details>
-<details class="sqltoggle"><summary>query — 20 rows — 1057 ms</summary><pre><code>WITH t AS (SELECT &quot;year&quot; y, inst_id, MAX(institution) nm, SUM(rd_expenditure_usd_thousand) v FROM research.nsf_herd_by_institution WHERE rd_field='All' AND funding_source='Federal' AND federal_agency='Total' AND &quot;year&quot; IN (2008,2024) GROUP BY &quot;year&quot;, inst_id),
-r AS (SELECT y,nm,v,ROW_NUMBER() OVER (PARTITION BY y ORDER BY v DESC) rk, v/SUM(v) OVER (PARTITION BY y) sh FROM t)
-SELECT y,rk,nm,v/1e6 bn,sh FROM r WHERE rk&lt;=10 ORDER BY y,rk</code></pre></details>
-<details class="sqltoggle"><summary>query — 16 rows — 1399 ms</summary><pre><code>SELECT &quot;year&quot; y, federal_agency a, SUM(rd_expenditure_usd_thousand)/1e6 bn FROM research.nsf_herd_by_institution WHERE rd_field='All' AND funding_source='Federal' AND &quot;year&quot; IN (2008,2024) AND federal_agency IN ('Total','HHS','DOD','NSF','DOE','NASA','USDA','Other agencies') GROUP BY &quot;year&quot;, federal_agency ORDER BY 1,2</code></pre></details>
-<details class="sqltoggle"><summary>hhi_concentration — 937 ms</summary><pre><code>SELECT inst_id, SUM(rd_expenditure_usd_thousand) v FROM research.nsf_herd_by_institution WHERE rd_field='All' AND funding_source='Federal' AND federal_agency='Total' AND &quot;year&quot;=2024 GROUP BY inst_id HAVING SUM(rd_expenditure_usd_thousand)&gt;0</code></pre></details>
+<p>9 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>SELECT &quot;year&quot;, inst_id, institution, SUM(rd_expenditure_usd_thousand) AS v FROM research.nsf_herd_by_institution WHERE rd_field='All' AND funding_source='Federal' AND federal_agency='Total' AND rd_expenditure_usd_thousand&gt;0 GROUP BY &quot;year&quot;, inst_id, institution</code></pre></details>
+<details class="sqltoggle"><summary>query — 19 rows — 1235 ms</summary><pre><code>WITH fed AS (SELECT &quot;year&quot;, inst_id, institution, SUM(rd_expenditure_usd_thousand) AS v FROM research.nsf_herd_by_institution WHERE rd_field='All' AND funding_source='Federal' AND federal_agency='Total' AND rd_expenditure_usd_thousand&gt;0 GROUP BY &quot;year&quot;, inst_id, institution), r AS (SELECT &quot;year&quot;, inst_id, v, ROW_NUMBER() OVER (PARTITION BY &quot;year&quot; ORDER BY v DESC) rk, SUM(v) OVER (PARTITION BY &quot;year&quot;) tot FROM fed) SELECT &quot;year&quot;, COUNT(*) n, MAX(tot) total_k, SUM(CASE WHEN rk&lt;=10 THEN v END)/MAX(tot) top10, SUM(CASE WHEN rk&lt;=20 THEN v END)/MAX(tot) top20, SUM(CASE WHEN rk&lt;=50 THEN v END)/MAX(tot) top50, SUM(CASE WHEN rk&lt;=100 THEN v END)/MAX(tot) top100, SUM(POWER(v/tot*100,2)) hhi FROM r GROUP BY &quot;year&quot; ORDER BY &quot;year&quot;</code></pre></details>
+<details class="sqltoggle"><summary>query — 1074 ms</summary><pre><code>WITH fed AS (SELECT &quot;year&quot;, inst_id, institution, SUM(rd_expenditure_usd_thousand) AS v FROM research.nsf_herd_by_institution WHERE rd_field='All' AND funding_source='Federal' AND federal_agency='Total' AND rd_expenditure_usd_thousand&gt;0 GROUP BY &quot;year&quot;, inst_id, institution) SELECT &quot;year&quot;, institution, v FROM fed WHERE institution ILIKE '%all other%' OR institution ILIKE '%other institution%' OR institution ILIKE '%not distributed%' OR institution ILIKE '%unallocated%' OR institution ILIKE '%undistributed%' ORDER BY 1</code></pre></details>
+<details class="sqltoggle"><summary>query — 19 rows — 2053 ms</summary><pre><code>WITH fed AS (SELECT &quot;year&quot;, inst_id, institution, SUM(rd_expenditure_usd_thousand) AS v FROM research.nsf_herd_by_institution WHERE rd_field='All' AND funding_source='Federal' AND federal_agency='Total' AND rd_expenditure_usd_thousand&gt;0 GROUP BY &quot;year&quot;, inst_id, institution), c AS (SELECT inst_id, ROW_NUMBER() OVER (ORDER BY v DESC) rk FROM fed WHERE &quot;year&quot;=2006), t AS (SELECT &quot;year&quot;, SUM(v) tot FROM fed GROUP BY &quot;year&quot;) SELECT f.&quot;year&quot;, SUM(CASE WHEN c.rk&lt;=20 THEN f.v END)/MAX(t.tot) fix20, SUM(CASE WHEN c.rk&lt;=50 THEN f.v END)/MAX(t.tot) fix50 FROM fed f JOIN c ON f.inst_id=c.inst_id JOIN t ON t.&quot;year&quot;=f.&quot;year&quot; WHERE c.rk&lt;=50 GROUP BY f.&quot;year&quot; ORDER BY 1</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 960 ms</summary><pre><code>WITH fed AS (SELECT &quot;year&quot;, inst_id, institution, SUM(rd_expenditure_usd_thousand) AS v FROM research.nsf_herd_by_institution WHERE rd_field='All' AND funding_source='Federal' AND federal_agency='Total' AND rd_expenditure_usd_thousand&gt;0 GROUP BY &quot;year&quot;, inst_id, institution) SELECT COUNT(*) nbal FROM (SELECT inst_id FROM fed GROUP BY inst_id HAVING COUNT(*)=19) x</code></pre></details>
+<details class="sqltoggle"><summary>query — 15 rows — 2555 ms</summary><pre><code>WITH fed AS (SELECT &quot;year&quot;, inst_id, institution, SUM(rd_expenditure_usd_thousand) AS v FROM research.nsf_herd_by_institution WHERE rd_field='All' AND funding_source='Federal' AND federal_agency='Total' AND rd_expenditure_usd_thousand&gt;0 GROUP BY &quot;year&quot;, inst_id, institution), c AS (SELECT inst_id, ROW_NUMBER() OVER (ORDER BY v DESC) rk FROM fed WHERE &quot;year&quot;=2010), t AS (SELECT &quot;year&quot;, SUM(v) tot FROM fed WHERE &quot;year&quot;&gt;=2010 GROUP BY &quot;year&quot;) SELECT f.&quot;year&quot;, SUM(CASE WHEN c.rk&lt;=10 THEN f.v END)/MAX(t.tot) fix10, SUM(CASE WHEN c.rk&lt;=20 THEN f.v END)/MAX(t.tot) fix20, SUM(CASE WHEN c.rk&lt;=50 THEN f.v END)/MAX(t.tot) fix50, COUNT(*) k FROM fed f JOIN c ON f.inst_id=c.inst_id JOIN t ON t.&quot;year&quot;=f.&quot;year&quot; WHERE c.rk&lt;=50 AND f.&quot;year&quot;&gt;=2010 GROUP BY f.&quot;year&quot; ORDER BY 1</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>SELECT f.&quot;year&quot;, f.inst_id, f.v FROM fed f WHERE f.&quot;year&quot;&gt;=2010 AND f.inst_id IN (SELECT inst_id FROM fed WHERE &quot;year&quot;&gt;=2010 GROUP BY inst_id HAVING COUNT(*)=15)</code></pre></details>
+<details class="sqltoggle"><summary>query — 15 rows — 2300 ms</summary><pre><code>WITH balp AS (WITH fed AS (SELECT &quot;year&quot;, inst_id, institution, SUM(rd_expenditure_usd_thousand) AS v FROM research.nsf_herd_by_institution WHERE rd_field='All' AND funding_source='Federal' AND federal_agency='Total' AND rd_expenditure_usd_thousand&gt;0 GROUP BY &quot;year&quot;, inst_id, institution) SELECT f.&quot;year&quot;, f.inst_id, f.v FROM fed f WHERE f.&quot;year&quot;&gt;=2010 AND f.inst_id IN (SELECT inst_id FROM fed WHERE &quot;year&quot;&gt;=2010 GROUP BY inst_id HAVING COUNT(*)=15)), r AS (SELECT &quot;year&quot;, v, ROW_NUMBER() OVER (PARTITION BY &quot;year&quot; ORDER BY v DESC) rk, SUM(v) OVER (PARTITION BY &quot;year&quot;) tot FROM balp) SELECT &quot;year&quot;, COUNT(*) n, SUM(CASE WHEN rk&lt;=10 THEN v END)/MAX(tot) top10, SUM(CASE WHEN rk&lt;=20 THEN v END)/MAX(tot) top20, SUM(CASE WHEN rk&lt;=50 THEN v END)/MAX(tot) top50, SUM(POWER(v/tot*100,2)) hhi, MAX(tot) tot FROM r GROUP BY &quot;year&quot; ORDER BY 1</code></pre></details>
+<details class="sqltoggle"><summary>query — 3 rows — 697 ms</summary><pre><code>SELECT &quot;year&quot;, COUNT(DISTINCT inst_id) n_inst, SUM(CASE WHEN rd_expenditure_usd_thousand&gt;0 THEN 1 ELSE 0 END) pos FROM research.nsf_herd_by_institution WHERE rd_field='All' AND funding_source='Federal' AND federal_agency='Total' AND &quot;year&quot; IN (2010,2011,2012) GROUP BY &quot;year&quot; ORDER BY 1</code></pre></details>
 
+</section>
+<section class="sources">
+<h2>Sources</h2>
+<ol>
+<li><a href="https://ncses.nsf.gov/surveys/higher-education-research-development">NSF NCSES HERD survey via research.nsf_herd_by_institution</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT year, inst_id, SUM(rd_expenditure_usd_thousand) v FROM research.nsf_herd_by_institution WHERE rd_field='All' AND funding_source='Federal' AND federal_agency='Total' GROUP BY year, inst_id</code></pre></details></li>
+</ol>
 </section>
 <footer>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>

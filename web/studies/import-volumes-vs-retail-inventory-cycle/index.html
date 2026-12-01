@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Port import volumes do not reliably lead retail inventory build-ups: the implied lead is 0-3 months and rests on the 2020-22 shock</title>
+<title>U.S. goods imports lead retail inventory growth by about 3 months (r about 0.6 full sample, about 0.4 excluding shocks)</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -107,7 +107,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Port import volumes do not reliably lead retail inventory build-ups: the implied lead is 0-3 months and rests on the 2020-22 shock</h1>
+<h1>U.S. goods imports lead retail inventory growth by about 3 months (r about 0.6 full sample, about 0.4 excluding shocks)</h1>
+<p class="subtitle">Year-over-year log growth, monthly, Jan 1993 - Sep 2026. Imports: BEA/Census BOPGIMP (FRED). Inventories: RETAILIMSA; sales: RSXFS (econ.fred_indicators)</p>
 </header>
 <figure class="board">
 <!--
@@ -127,7 +128,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 446" width="880" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 446" width="460" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -154,211 +155,400 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Import vs retail-inventory lead-lag correlations</text>
-  <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Correlation by lag (months import leads)</text>
+  <rect class="dash-bg" x="0" y="0" width="460" height="446" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:13px">Correlation of import growth (t) with retail inventory …</text>
+  <rect class="panel-edge" x="20" y="64" width="420" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="64" width="420" height="330" viewBox="0 0 420 330" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="420" height="330" class="chart-bg" fill="#ffffff"/>
+    <text id="p1-chart-title" class="title" x="210" y="26" fill="#1f2328" font-size="14" style="font-size:14px" font-weight="600" text-anchor="middle">Lag correlation by window (months imports lead)</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="69" y1="198" x2="390" y2="198" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-0" class="tick" x="61" y="202" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.8</text>
-      <line class="grid" x1="69" y1="180.25" x2="390" y2="180.25" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-1" class="tick" x="61" y="184.25" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.6</text>
-      <line class="grid" x1="69" y1="162.50" x2="390" y2="162.50" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-2" class="tick" x="61" y="166.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.4</text>
-      <line class="grid" x1="69" y1="144.75" x2="390" y2="144.75" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-3" class="tick" x="61" y="148.75" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.2</text>
-      <line class="grid" x1="69" y1="127" x2="390" y2="127" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-4" class="tick" x="61" y="131" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.0</text>
-      <line class="grid" x1="69" y1="109.25" x2="390" y2="109.25" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-5" class="tick" x="61" y="113.25" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.2</text>
-      <line class="grid" x1="69" y1="91.50" x2="390" y2="91.50" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-6" class="tick" x="61" y="95.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.4</text>
-      <line class="grid" x1="69" y1="73.75" x2="390" y2="73.75" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-7" class="tick" x="61" y="77.75" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.6</text>
-      <line class="grid" x1="69" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-8" class="tick" x="61" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.8</text>
+      <line class="grid" x1="69" y1="218" x2="398" y2="218" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-0" class="tick" x="61" y="222" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.4</text>
+      <line class="grid" x1="69" y1="191" x2="398" y2="191" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-1" class="tick" x="61" y="195" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.2</text>
+      <line class="grid" x1="69" y1="164" x2="398" y2="164" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-2" class="tick" x="61" y="168" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.0</text>
+      <line class="grid" x1="69" y1="137" x2="398" y2="137" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-3" class="tick" x="61" y="141" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.2</text>
+      <line class="grid" x1="69" y1="110" x2="398" y2="110" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-4" class="tick" x="61" y="114" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.4</text>
+      <line class="grid" x1="69" y1="83" x2="398" y2="83" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-5" class="tick" x="61" y="87" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.6</text>
+      <line class="grid" x1="69" y1="56" x2="398" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-6" class="tick" x="61" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.8</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="69" y1="56" x2="69" y2="198" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="69" y1="198" x2="390" y2="198" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="69" y1="56" x2="69" y2="218" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="69" y1="218" x2="398" y2="218" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <text id="p1-x-axis-title" class="axis-title" x="229.50" y="242" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">Lag (months)</text>
-    <text id="p1-y-axis-title" class="axis-title" x="14" y="127" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 127)">Correlation</text>
+    <text id="p1-x-axis-title" class="axis-title" x="233.50" y="262" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">Lag k (months)</text>
+    <text id="p1-y-axis-title" class="axis-title" x="14" y="137" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 137)">Correlation</text>
     <g id="p1-x-axis-labels">
-      <text id="p1-xtick-0" class="tick" x="85.05" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
-      <text id="p1-xtick-1" class="tick" x="117.15" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1</text>
-      <text id="p1-xtick-2" class="tick" x="149.25" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2</text>
-      <text id="p1-xtick-3" class="tick" x="181.35" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">3</text>
-      <text id="p1-xtick-4" class="tick" x="213.45" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">4</text>
-      <text id="p1-xtick-5" class="tick" x="245.55" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">5</text>
-      <text id="p1-xtick-6" class="tick" x="277.65" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">6</text>
-      <text id="p1-xtick-8" class="tick" x="309.75" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">8</text>
-      <text id="p1-xtick-10" class="tick" x="341.85" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10</text>
-      <text id="p1-xtick-12" class="tick" x="373.95" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">12</text>
+      <text id="p1-xtick-0" class="tick" x="81.65" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
+      <text id="p1-xtick-1" class="tick" x="106.96" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1</text>
+      <text id="p1-xtick-2" class="tick" x="132.27" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2</text>
+      <text id="p1-xtick-3" class="tick" x="157.58" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">3</text>
+      <text id="p1-xtick-4" class="tick" x="182.88" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">4</text>
+      <text id="p1-xtick-5" class="tick" x="208.19" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">5</text>
+      <text id="p1-xtick-6" class="tick" x="233.50" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">6</text>
+      <text id="p1-xtick-7" class="tick" x="258.81" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">7</text>
+      <text id="p1-xtick-8" class="tick" x="284.12" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">8</text>
+      <text id="p1-xtick-9" class="tick" x="309.42" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">9</text>
+      <text id="p1-xtick-10" class="tick" x="334.73" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10</text>
+      <text id="p1-xtick-11" class="tick" x="360.04" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">11</text>
+      <text id="p1-xtick-12" class="tick" x="385.35" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">12</text>
     </g>
-    <g id="p1-series-port-teu-3m-avg-vs-inv-3m-change-2019-22-n-43" class="series">
-      <path id="p1-line-port-teu-3m-avg-vs-inv-3m-change-2019-22-n-43" class="line" d="M 85.05 68.43 L 117.15 71.98 L 149.25 80.85 L 181.35 90.61 L 213.45 98.60 L 245.55 103.04 L 277.65 103.04 L 309.75 100.38 L 341.85 90.61" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="p1-series-full-1993-2026" class="series">
+      <path id="p1-line-full-1993-2026" class="line" d="M 81.65 98.12 L 106.96 89.48 L 132.27 83.95 L 157.58 81.79 L 182.88 82.33 L 208.19 84.76 L 233.50 88.40 L 258.81 92.32 L 284.12 97.99 L 309.42 104.20 L 334.73 111.62 L 360.04 119.86 L 385.35 128.77" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <g class="hover">
-        <title>0 — Port TEU 3m avg vs inv 3m change, 2019-22 (n~43): 0.66</title>
-        <circle id="p1-mark-port-teu-3m-avg-vs-inv-3m-change-2019-22-n-43-0" class="point" cx="85.05" cy="68.43" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="85.05" cy="68.43" r="8" fill="#000" fill-opacity="0"/>
+        <title>0 — Full 1993-2026: 0.488</title>
+        <circle id="p1-mark-full-1993-2026-0" class="point" cx="81.65" cy="98.12" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="81.65" cy="98.12" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>1 — Port TEU 3m avg vs inv 3m change, 2019-22 (n~43): 0.62</title>
-        <circle id="p1-mark-port-teu-3m-avg-vs-inv-3m-change-2019-22-n-43-1" class="point" cx="117.15" cy="71.98" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="117.15" cy="71.98" r="8" fill="#000" fill-opacity="0"/>
+        <title>1 — Full 1993-2026: 0.552</title>
+        <circle id="p1-mark-full-1993-2026-1" class="point" cx="106.96" cy="89.48" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="106.96" cy="89.48" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2 — Port TEU 3m avg vs inv 3m change, 2019-22 (n~43): 0.52</title>
-        <circle id="p1-mark-port-teu-3m-avg-vs-inv-3m-change-2019-22-n-43-2" class="point" cx="149.25" cy="80.85" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="149.25" cy="80.85" r="8" fill="#000" fill-opacity="0"/>
+        <title>2 — Full 1993-2026: 0.593</title>
+        <circle id="p1-mark-full-1993-2026-2" class="point" cx="132.27" cy="83.95" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="132.27" cy="83.95" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>3 — Port TEU 3m avg vs inv 3m change, 2019-22 (n~43): 0.41</title>
-        <circle id="p1-mark-port-teu-3m-avg-vs-inv-3m-change-2019-22-n-43-3" class="point" cx="181.35" cy="90.61" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="181.35" cy="90.61" r="8" fill="#000" fill-opacity="0"/>
+        <title>3 — Full 1993-2026: 0.609</title>
+        <circle id="p1-mark-full-1993-2026-3" class="point" cx="157.58" cy="81.79" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="157.58" cy="81.79" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>4 — Port TEU 3m avg vs inv 3m change, 2019-22 (n~43): 0.32</title>
-        <circle id="p1-mark-port-teu-3m-avg-vs-inv-3m-change-2019-22-n-43-4" class="point" cx="213.45" cy="98.60" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="213.45" cy="98.60" r="8" fill="#000" fill-opacity="0"/>
+        <title>4 — Full 1993-2026: 0.605</title>
+        <circle id="p1-mark-full-1993-2026-4" class="point" cx="182.88" cy="82.33" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="182.88" cy="82.33" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>5 — Port TEU 3m avg vs inv 3m change, 2019-22 (n~43): 0.27</title>
-        <circle id="p1-mark-port-teu-3m-avg-vs-inv-3m-change-2019-22-n-43-5" class="point" cx="245.55" cy="103.04" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="245.55" cy="103.04" r="8" fill="#000" fill-opacity="0"/>
+        <title>5 — Full 1993-2026: 0.587</title>
+        <circle id="p1-mark-full-1993-2026-5" class="point" cx="208.19" cy="84.76" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="208.19" cy="84.76" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>6 — Port TEU 3m avg vs inv 3m change, 2019-22 (n~43): 0.27</title>
-        <circle id="p1-mark-port-teu-3m-avg-vs-inv-3m-change-2019-22-n-43-6" class="point" cx="277.65" cy="103.04" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="277.65" cy="103.04" r="8" fill="#000" fill-opacity="0"/>
+        <title>6 — Full 1993-2026: 0.56</title>
+        <circle id="p1-mark-full-1993-2026-6" class="point" cx="233.50" cy="88.40" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="233.50" cy="88.40" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>8 — Port TEU 3m avg vs inv 3m change, 2019-22 (n~43): 0.3</title>
-        <circle id="p1-mark-port-teu-3m-avg-vs-inv-3m-change-2019-22-n-43-8" class="point" cx="309.75" cy="100.38" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="309.75" cy="100.38" r="8" fill="#000" fill-opacity="0"/>
+        <title>7 — Full 1993-2026: 0.531</title>
+        <circle id="p1-mark-full-1993-2026-7" class="point" cx="258.81" cy="92.32" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="258.81" cy="92.32" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>10 — Port TEU 3m avg vs inv 3m change, 2019-22 (n~43): 0.41</title>
-        <circle id="p1-mark-port-teu-3m-avg-vs-inv-3m-change-2019-22-n-43-10" class="point" cx="341.85" cy="90.61" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="341.85" cy="90.61" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-    </g>
-    <g id="p1-series-customs-imports-yoy-vs-inv-yoy-2014-19" class="series">
-      <path id="p1-line-customs-imports-yoy-vs-inv-yoy-2014-19" class="line" d="M 85.05 144.75 L 117.15 142.98 L 149.25 145.64 L 181.35 147.41 L 213.45 148.30 L 245.55 145.64 L 277.65 139.43 L 309.75 129.66 L 341.85 112.80 L 373.95 100.38" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-      <g class="hover">
-        <title>0 — Customs imports YoY vs inv YoY, 2014-19: -0.2</title>
-        <circle id="p1-mark-customs-imports-yoy-vs-inv-yoy-2014-19-0" class="point" cx="85.05" cy="144.75" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="85.05" cy="144.75" r="8" fill="#000" fill-opacity="0"/>
+        <title>8 — Full 1993-2026: 0.489</title>
+        <circle id="p1-mark-full-1993-2026-8" class="point" cx="284.12" cy="97.99" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="284.12" cy="97.99" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>1 — Customs imports YoY vs inv YoY, 2014-19: -0.18</title>
-        <circle id="p1-mark-customs-imports-yoy-vs-inv-yoy-2014-19-1" class="point" cx="117.15" cy="142.98" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="117.15" cy="142.98" r="8" fill="#000" fill-opacity="0"/>
+        <title>9 — Full 1993-2026: 0.443</title>
+        <circle id="p1-mark-full-1993-2026-9" class="point" cx="309.42" cy="104.20" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="309.42" cy="104.20" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2 — Customs imports YoY vs inv YoY, 2014-19: -0.21</title>
-        <circle id="p1-mark-customs-imports-yoy-vs-inv-yoy-2014-19-2" class="point" cx="149.25" cy="145.64" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="149.25" cy="145.64" r="8" fill="#000" fill-opacity="0"/>
+        <title>10 — Full 1993-2026: 0.388</title>
+        <circle id="p1-mark-full-1993-2026-10" class="point" cx="334.73" cy="111.62" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="334.73" cy="111.62" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>3 — Customs imports YoY vs inv YoY, 2014-19: -0.23</title>
-        <circle id="p1-mark-customs-imports-yoy-vs-inv-yoy-2014-19-3" class="point" cx="181.35" cy="147.41" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="181.35" cy="147.41" r="8" fill="#000" fill-opacity="0"/>
+        <title>11 — Full 1993-2026: 0.327</title>
+        <circle id="p1-mark-full-1993-2026-11" class="point" cx="360.04" cy="119.86" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="360.04" cy="119.86" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>4 — Customs imports YoY vs inv YoY, 2014-19: -0.24</title>
-        <circle id="p1-mark-customs-imports-yoy-vs-inv-yoy-2014-19-4" class="point" cx="213.45" cy="148.30" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="213.45" cy="148.30" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>5 — Customs imports YoY vs inv YoY, 2014-19: -0.21</title>
-        <circle id="p1-mark-customs-imports-yoy-vs-inv-yoy-2014-19-5" class="point" cx="245.55" cy="145.64" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="245.55" cy="145.64" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>6 — Customs imports YoY vs inv YoY, 2014-19: -0.14</title>
-        <circle id="p1-mark-customs-imports-yoy-vs-inv-yoy-2014-19-6" class="point" cx="277.65" cy="139.43" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="277.65" cy="139.43" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>8 — Customs imports YoY vs inv YoY, 2014-19: -0.03</title>
-        <circle id="p1-mark-customs-imports-yoy-vs-inv-yoy-2014-19-8" class="point" cx="309.75" cy="129.66" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="309.75" cy="129.66" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>10 — Customs imports YoY vs inv YoY, 2014-19: 0.16</title>
-        <circle id="p1-mark-customs-imports-yoy-vs-inv-yoy-2014-19-10" class="point" cx="341.85" cy="112.80" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="341.85" cy="112.80" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>12 — Customs imports YoY vs inv YoY, 2014-19: 0.3</title>
-        <circle id="p1-mark-customs-imports-yoy-vs-inv-yoy-2014-19-12" class="point" cx="373.95" cy="100.38" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="373.95" cy="100.38" r="8" fill="#000" fill-opacity="0"/>
+        <title>12 — Full 1993-2026: 0.261</title>
+        <circle id="p1-mark-full-1993-2026-12" class="point" cx="385.35" cy="128.77" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="385.35" cy="128.77" r="8" fill="#000" fill-opacity="0"/>
       </g>
     </g>
-    <g id="p1-series-customs-imports-yoy-vs-inv-yoy-2023-25" class="series">
-      <path id="p1-line-customs-imports-yoy-vs-inv-yoy-2023-25" class="line" d="M 85.05 98.60 L 117.15 109.25 L 149.25 117.24 L 181.35 131.44 L 213.45 145.64 L 245.55 164.28 L 277.65 173.15 L 309.75 189.13 L 341.85 185.58 L 373.95 182.03" fill="none" stroke="#059669" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="p1-series-pre-2020" class="series">
+      <path id="p1-line-pre-2020" class="line" d="M 81.65 84.62 L 106.96 78.01 L 132.27 73.42 L 157.58 71.26 L 182.88 71.80 L 208.19 74.77 L 233.50 79.89 L 258.81 87.19 L 284.12 96.77 L 309.42 107.57 L 334.73 119.32 L 360.04 131.20 L 385.35 143.21" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <g class="hover">
-        <title>0 — Customs imports YoY vs inv YoY, 2023-25: 0.32</title>
-        <circle id="p1-mark-customs-imports-yoy-vs-inv-yoy-2023-25-0" class="point" cx="85.05" cy="98.60" r="3" fill="#059669"/>
-        <circle class="hit" cx="85.05" cy="98.60" r="8" fill="#000" fill-opacity="0"/>
+        <title>0 — Pre-2020: 0.588</title>
+        <circle id="p1-mark-pre-2020-0" class="point" cx="81.65" cy="84.62" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="81.65" cy="84.62" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>1 — Customs imports YoY vs inv YoY, 2023-25: 0.2</title>
-        <circle id="p1-mark-customs-imports-yoy-vs-inv-yoy-2023-25-1" class="point" cx="117.15" cy="109.25" r="3" fill="#059669"/>
-        <circle class="hit" cx="117.15" cy="109.25" r="8" fill="#000" fill-opacity="0"/>
+        <title>1 — Pre-2020: 0.637</title>
+        <circle id="p1-mark-pre-2020-1" class="point" cx="106.96" cy="78.01" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="106.96" cy="78.01" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2 — Customs imports YoY vs inv YoY, 2023-25: 0.11</title>
-        <circle id="p1-mark-customs-imports-yoy-vs-inv-yoy-2023-25-2" class="point" cx="149.25" cy="117.24" r="3" fill="#059669"/>
-        <circle class="hit" cx="149.25" cy="117.24" r="8" fill="#000" fill-opacity="0"/>
+        <title>2 — Pre-2020: 0.671</title>
+        <circle id="p1-mark-pre-2020-2" class="point" cx="132.27" cy="73.42" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="132.27" cy="73.42" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>3 — Customs imports YoY vs inv YoY, 2023-25: -0.05</title>
-        <circle id="p1-mark-customs-imports-yoy-vs-inv-yoy-2023-25-3" class="point" cx="181.35" cy="131.44" r="3" fill="#059669"/>
-        <circle class="hit" cx="181.35" cy="131.44" r="8" fill="#000" fill-opacity="0"/>
+        <title>3 — Pre-2020: 0.687</title>
+        <circle id="p1-mark-pre-2020-3" class="point" cx="157.58" cy="71.26" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="157.58" cy="71.26" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>4 — Customs imports YoY vs inv YoY, 2023-25: -0.21</title>
-        <circle id="p1-mark-customs-imports-yoy-vs-inv-yoy-2023-25-4" class="point" cx="213.45" cy="145.64" r="3" fill="#059669"/>
-        <circle class="hit" cx="213.45" cy="145.64" r="8" fill="#000" fill-opacity="0"/>
+        <title>4 — Pre-2020: 0.683</title>
+        <circle id="p1-mark-pre-2020-4" class="point" cx="182.88" cy="71.80" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="182.88" cy="71.80" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>5 — Customs imports YoY vs inv YoY, 2023-25: -0.42</title>
-        <circle id="p1-mark-customs-imports-yoy-vs-inv-yoy-2023-25-5" class="point" cx="245.55" cy="164.28" r="3" fill="#059669"/>
-        <circle class="hit" cx="245.55" cy="164.28" r="8" fill="#000" fill-opacity="0"/>
+        <title>5 — Pre-2020: 0.661</title>
+        <circle id="p1-mark-pre-2020-5" class="point" cx="208.19" cy="74.77" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="208.19" cy="74.77" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>6 — Customs imports YoY vs inv YoY, 2023-25: -0.52</title>
-        <circle id="p1-mark-customs-imports-yoy-vs-inv-yoy-2023-25-6" class="point" cx="277.65" cy="173.15" r="3" fill="#059669"/>
-        <circle class="hit" cx="277.65" cy="173.15" r="8" fill="#000" fill-opacity="0"/>
+        <title>6 — Pre-2020: 0.623</title>
+        <circle id="p1-mark-pre-2020-6" class="point" cx="233.50" cy="79.89" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="233.50" cy="79.89" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>8 — Customs imports YoY vs inv YoY, 2023-25: -0.7</title>
-        <circle id="p1-mark-customs-imports-yoy-vs-inv-yoy-2023-25-8" class="point" cx="309.75" cy="189.13" r="3" fill="#059669"/>
-        <circle class="hit" cx="309.75" cy="189.13" r="8" fill="#000" fill-opacity="0"/>
+        <title>7 — Pre-2020: 0.569</title>
+        <circle id="p1-mark-pre-2020-7" class="point" cx="258.81" cy="87.19" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="258.81" cy="87.19" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>10 — Customs imports YoY vs inv YoY, 2023-25: -0.66</title>
-        <circle id="p1-mark-customs-imports-yoy-vs-inv-yoy-2023-25-10" class="point" cx="341.85" cy="185.58" r="3" fill="#059669"/>
-        <circle class="hit" cx="341.85" cy="185.58" r="8" fill="#000" fill-opacity="0"/>
+        <title>8 — Pre-2020: 0.498</title>
+        <circle id="p1-mark-pre-2020-8" class="point" cx="284.12" cy="96.77" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="284.12" cy="96.77" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>12 — Customs imports YoY vs inv YoY, 2023-25: -0.62</title>
-        <circle id="p1-mark-customs-imports-yoy-vs-inv-yoy-2023-25-12" class="point" cx="373.95" cy="182.03" r="3" fill="#059669"/>
-        <circle class="hit" cx="373.95" cy="182.03" r="8" fill="#000" fill-opacity="0"/>
+        <title>9 — Pre-2020: 0.418</title>
+        <circle id="p1-mark-pre-2020-9" class="point" cx="309.42" cy="107.57" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="309.42" cy="107.57" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>10 — Pre-2020: 0.331</title>
+        <circle id="p1-mark-pre-2020-10" class="point" cx="334.73" cy="119.32" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="334.73" cy="119.32" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>11 — Pre-2020: 0.243</title>
+        <circle id="p1-mark-pre-2020-11" class="point" cx="360.04" cy="131.20" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="360.04" cy="131.20" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>12 — Pre-2020: 0.154</title>
+        <circle id="p1-mark-pre-2020-12" class="point" cx="385.35" cy="143.21" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="385.35" cy="143.21" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p1-series-excl-2008-10-and-2020-21" class="series">
+      <path id="p1-line-excl-2008-10-and-2020-21" class="line" d="M 81.65 115.27 L 106.96 111.76 L 132.27 109.60 L 157.58 110.14 L 182.88 112.57 L 208.19 117.02 L 233.50 122.96 L 258.81 128.63 L 284.12 136.06 L 309.42 143.89 L 334.73 151.72 L 360.04 159.68 L 385.35 167.11" fill="none" stroke="#059669" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <g class="hover">
+        <title>0 — Excl. 2008-10 and 2020-21: 0.361</title>
+        <circle id="p1-mark-excl-2008-10-and-2020-21-0" class="point" cx="81.65" cy="115.27" r="3" fill="#059669"/>
+        <circle class="hit" cx="81.65" cy="115.27" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>1 — Excl. 2008-10 and 2020-21: 0.387</title>
+        <circle id="p1-mark-excl-2008-10-and-2020-21-1" class="point" cx="106.96" cy="111.76" r="3" fill="#059669"/>
+        <circle class="hit" cx="106.96" cy="111.76" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2 — Excl. 2008-10 and 2020-21: 0.403</title>
+        <circle id="p1-mark-excl-2008-10-and-2020-21-2" class="point" cx="132.27" cy="109.60" r="3" fill="#059669"/>
+        <circle class="hit" cx="132.27" cy="109.60" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>3 — Excl. 2008-10 and 2020-21: 0.399</title>
+        <circle id="p1-mark-excl-2008-10-and-2020-21-3" class="point" cx="157.58" cy="110.14" r="3" fill="#059669"/>
+        <circle class="hit" cx="157.58" cy="110.14" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>4 — Excl. 2008-10 and 2020-21: 0.381</title>
+        <circle id="p1-mark-excl-2008-10-and-2020-21-4" class="point" cx="182.88" cy="112.57" r="3" fill="#059669"/>
+        <circle class="hit" cx="182.88" cy="112.57" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>5 — Excl. 2008-10 and 2020-21: 0.348</title>
+        <circle id="p1-mark-excl-2008-10-and-2020-21-5" class="point" cx="208.19" cy="117.02" r="3" fill="#059669"/>
+        <circle class="hit" cx="208.19" cy="117.02" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>6 — Excl. 2008-10 and 2020-21: 0.304</title>
+        <circle id="p1-mark-excl-2008-10-and-2020-21-6" class="point" cx="233.50" cy="122.96" r="3" fill="#059669"/>
+        <circle class="hit" cx="233.50" cy="122.96" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>7 — Excl. 2008-10 and 2020-21: 0.262</title>
+        <circle id="p1-mark-excl-2008-10-and-2020-21-7" class="point" cx="258.81" cy="128.63" r="3" fill="#059669"/>
+        <circle class="hit" cx="258.81" cy="128.63" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>8 — Excl. 2008-10 and 2020-21: 0.207</title>
+        <circle id="p1-mark-excl-2008-10-and-2020-21-8" class="point" cx="284.12" cy="136.06" r="3" fill="#059669"/>
+        <circle class="hit" cx="284.12" cy="136.06" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>9 — Excl. 2008-10 and 2020-21: 0.149</title>
+        <circle id="p1-mark-excl-2008-10-and-2020-21-9" class="point" cx="309.42" cy="143.89" r="3" fill="#059669"/>
+        <circle class="hit" cx="309.42" cy="143.89" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>10 — Excl. 2008-10 and 2020-21: 0.091</title>
+        <circle id="p1-mark-excl-2008-10-and-2020-21-10" class="point" cx="334.73" cy="151.72" r="3" fill="#059669"/>
+        <circle class="hit" cx="334.73" cy="151.72" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>11 — Excl. 2008-10 and 2020-21: 0.032</title>
+        <circle id="p1-mark-excl-2008-10-and-2020-21-11" class="point" cx="360.04" cy="159.68" r="3" fill="#059669"/>
+        <circle class="hit" cx="360.04" cy="159.68" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>12 — Excl. 2008-10 and 2020-21: -0.023</title>
+        <circle id="p1-mark-excl-2008-10-and-2020-21-12" class="point" cx="385.35" cy="167.11" r="3" fill="#059669"/>
+        <circle class="hit" cx="385.35" cy="167.11" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p1-series-post-2022" class="series">
+      <path id="p1-line-post-2022" class="line" d="M 81.65 116.21 L 106.96 108.11 L 132.27 102.17 L 157.58 102.44 L 182.88 105.14 L 208.19 110.95 L 233.50 120.53 L 258.81 130.52 L 284.12 142.13 L 309.42 155.90 L 334.73 169.40 L 360.04 181.01 L 385.35 184.79" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <g class="hover">
+        <title>0 — Post-2022: 0.354</title>
+        <circle id="p1-mark-post-2022-0" class="point" cx="81.65" cy="116.21" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="81.65" cy="116.21" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>1 — Post-2022: 0.414</title>
+        <circle id="p1-mark-post-2022-1" class="point" cx="106.96" cy="108.11" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="106.96" cy="108.11" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2 — Post-2022: 0.458</title>
+        <circle id="p1-mark-post-2022-2" class="point" cx="132.27" cy="102.17" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="132.27" cy="102.17" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>3 — Post-2022: 0.456</title>
+        <circle id="p1-mark-post-2022-3" class="point" cx="157.58" cy="102.44" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="157.58" cy="102.44" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>4 — Post-2022: 0.436</title>
+        <circle id="p1-mark-post-2022-4" class="point" cx="182.88" cy="105.14" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="182.88" cy="105.14" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>5 — Post-2022: 0.393</title>
+        <circle id="p1-mark-post-2022-5" class="point" cx="208.19" cy="110.95" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="208.19" cy="110.95" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>6 — Post-2022: 0.322</title>
+        <circle id="p1-mark-post-2022-6" class="point" cx="233.50" cy="120.53" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="233.50" cy="120.53" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>7 — Post-2022: 0.248</title>
+        <circle id="p1-mark-post-2022-7" class="point" cx="258.81" cy="130.52" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="258.81" cy="130.52" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>8 — Post-2022: 0.162</title>
+        <circle id="p1-mark-post-2022-8" class="point" cx="284.12" cy="142.13" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="284.12" cy="142.13" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>9 — Post-2022: 0.06</title>
+        <circle id="p1-mark-post-2022-9" class="point" cx="309.42" cy="155.90" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="309.42" cy="155.90" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>10 — Post-2022: -0.04</title>
+        <circle id="p1-mark-post-2022-10" class="point" cx="334.73" cy="169.40" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="334.73" cy="169.40" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>11 — Post-2022: -0.126</title>
+        <circle id="p1-mark-post-2022-11" class="point" cx="360.04" cy="181.01" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="360.04" cy="181.01" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>12 — Post-2022: -0.154</title>
+        <circle id="p1-mark-post-2022-12" class="point" cx="385.35" cy="184.79" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="385.35" cy="184.79" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p1-series-reverse-inventories-lead-imports" class="series">
+      <path id="p1-line-reverse-inventories-lead-imports" class="line" d="M 81.65 98.12 L 106.96 109.33 L 132.27 120.80 L 157.58 132.14 L 182.88 142.94 L 208.19 154.42 L 233.50 165.35 L 258.81 175.34 L 284.12 184.25 L 309.42 192.08 L 334.73 198.43 L 360.04 202.48 L 385.35 204.10" fill="none" stroke="#dc2626" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <g class="hover">
+        <title>0 — Reverse: inventories lead imports: 0.488</title>
+        <circle id="p1-mark-reverse-inventories-lead-imports-0" class="point" cx="81.65" cy="98.12" r="3" fill="#dc2626"/>
+        <circle class="hit" cx="81.65" cy="98.12" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>1 — Reverse: inventories lead imports: 0.405</title>
+        <circle id="p1-mark-reverse-inventories-lead-imports-1" class="point" cx="106.96" cy="109.33" r="3" fill="#dc2626"/>
+        <circle class="hit" cx="106.96" cy="109.33" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2 — Reverse: inventories lead imports: 0.32</title>
+        <circle id="p1-mark-reverse-inventories-lead-imports-2" class="point" cx="132.27" cy="120.80" r="3" fill="#dc2626"/>
+        <circle class="hit" cx="132.27" cy="120.80" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>3 — Reverse: inventories lead imports: 0.236</title>
+        <circle id="p1-mark-reverse-inventories-lead-imports-3" class="point" cx="157.58" cy="132.14" r="3" fill="#dc2626"/>
+        <circle class="hit" cx="157.58" cy="132.14" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>4 — Reverse: inventories lead imports: 0.156</title>
+        <circle id="p1-mark-reverse-inventories-lead-imports-4" class="point" cx="182.88" cy="142.94" r="3" fill="#dc2626"/>
+        <circle class="hit" cx="182.88" cy="142.94" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>5 — Reverse: inventories lead imports: 0.071</title>
+        <circle id="p1-mark-reverse-inventories-lead-imports-5" class="point" cx="208.19" cy="154.42" r="3" fill="#dc2626"/>
+        <circle class="hit" cx="208.19" cy="154.42" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>6 — Reverse: inventories lead imports: -0.01</title>
+        <circle id="p1-mark-reverse-inventories-lead-imports-6" class="point" cx="233.50" cy="165.35" r="3" fill="#dc2626"/>
+        <circle class="hit" cx="233.50" cy="165.35" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>7 — Reverse: inventories lead imports: -0.084</title>
+        <circle id="p1-mark-reverse-inventories-lead-imports-7" class="point" cx="258.81" cy="175.34" r="3" fill="#dc2626"/>
+        <circle class="hit" cx="258.81" cy="175.34" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>8 — Reverse: inventories lead imports: -0.15</title>
+        <circle id="p1-mark-reverse-inventories-lead-imports-8" class="point" cx="284.12" cy="184.25" r="3" fill="#dc2626"/>
+        <circle class="hit" cx="284.12" cy="184.25" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>9 — Reverse: inventories lead imports: -0.208</title>
+        <circle id="p1-mark-reverse-inventories-lead-imports-9" class="point" cx="309.42" cy="192.08" r="3" fill="#dc2626"/>
+        <circle class="hit" cx="309.42" cy="192.08" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>10 — Reverse: inventories lead imports: -0.255</title>
+        <circle id="p1-mark-reverse-inventories-lead-imports-10" class="point" cx="334.73" cy="198.43" r="3" fill="#dc2626"/>
+        <circle class="hit" cx="334.73" cy="198.43" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>11 — Reverse: inventories lead imports: -0.285</title>
+        <circle id="p1-mark-reverse-inventories-lead-imports-11" class="point" cx="360.04" cy="202.48" r="3" fill="#dc2626"/>
+        <circle class="hit" cx="360.04" cy="202.48" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>12 — Reverse: inventories lead imports: -0.297</title>
+        <circle id="p1-mark-reverse-inventories-lead-imports-12" class="point" cx="385.35" cy="204.10" r="3" fill="#dc2626"/>
+        <circle class="hit" cx="385.35" cy="204.10" r="8" fill="#000" fill-opacity="0"/>
       </g>
     </g>
     <g id="p1-legend">
-      <rect id="p1-legend-swatch-port-teu-3m-avg-vs-inv-3m-change-2019-22-n-43" x="59.50" y="256" width="11" height="11" fill="#2563eb"/>
-      <text id="p1-legend-label-port-teu-3m-avg-vs-inv-3m-change-2019-22-n-43" class="legend-label" x="75.50" y="265" fill="#1f2328" font-size="11" style="font-size:11px">Port TEU 3m avg vs inv 3m change, 2019-22 (n~43)</text>
-      <rect id="p1-legend-swatch-customs-imports-yoy-vs-inv-yoy-2014-19" x="83.50" y="276" width="11" height="11" fill="#ea580c"/>
-      <text id="p1-legend-label-customs-imports-yoy-vs-inv-yoy-2014-19" class="legend-label" x="99.50" y="285" fill="#1f2328" font-size="11" style="font-size:11px">Customs imports YoY vs inv YoY, 2014-19</text>
-      <rect id="p1-legend-swatch-customs-imports-yoy-vs-inv-yoy-2023-25" x="83.50" y="296" width="11" height="11" fill="#059669"/>
-      <text id="p1-legend-label-customs-imports-yoy-vs-inv-yoy-2023-25" class="legend-label" x="99.50" y="305" fill="#1f2328" font-size="11" style="font-size:11px">Customs imports YoY vs inv YoY, 2023-25</text>
+      <rect id="p1-legend-swatch-full-1993-2026" x="27.50" y="276" width="11" height="11" fill="#2563eb"/>
+      <text id="p1-legend-label-full-1993-2026" class="legend-label" x="43.50" y="285" fill="#1f2328" font-size="11" style="font-size:11px">Full 1993-2026</text>
+      <rect id="p1-legend-swatch-pre-2020" x="143.50" y="276" width="11" height="11" fill="#ea580c"/>
+      <text id="p1-legend-label-pre-2020" class="legend-label" x="159.50" y="285" fill="#1f2328" font-size="11" style="font-size:11px">Pre-2020</text>
+      <rect id="p1-legend-swatch-excl-2008-10-and-2020-21" x="226.50" y="276" width="11" height="11" fill="#059669"/>
+      <text id="p1-legend-label-excl-2008-10-and-2020-21" class="legend-label" x="242.50" y="285" fill="#1f2328" font-size="11" style="font-size:11px">Excl. 2008-10 and 2020-21</text>
+      <rect id="p1-legend-swatch-post-2022" x="68.50" y="296" width="11" height="11" fill="#7c3aed"/>
+      <text id="p1-legend-label-post-2022" class="legend-label" x="84.50" y="305" fill="#1f2328" font-size="11" style="font-size:11px">Post-2022</text>
+      <rect id="p1-legend-swatch-reverse-inventories-lead-imports" x="157.50" y="296" width="11" height="11" fill="#dc2626"/>
+      <text id="p1-legend-label-reverse-inventories-lead-imports" class="legend-label" x="173.50" y="305" fill="#1f2328" font-size="11" style="font-size:11px">Reverse: inventories lead imports</text>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
   </svg>
@@ -375,28 +565,57 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:58432/a/89715d91df07fc1fbe1d7d557850b649.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:58547/a/5dccdf2b90fd4802f4071aae029b6c86.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Summary</h2>
-<p>There is no stable, measurable lead. In the one window with real port data (BTS container TEUs, Jan 2019 - Oct 2022), import volume correlates most strongly with retail inventory changes at lag 0-1 months (r about 0.66 / 0.62), fading to about 0.3-0.4 beyond 3 months. That is a short lead of roughly 0-2 months and it is driven by the 2020-22 pandemic V-shape. With the longer customs-value proxy (2014-2025), the sign and lag flip across sub-periods (2014-19: slightly negative at short lags; 2023-25: strongly negative at 6-10 months), so no regime-independent lead exists in this data.</p>
+<p>Import growth leads retail inventory growth by roughly <strong>2 to 4 months, peaking at 3</strong>. The peak holds in every window tested: r = 0.61 for 1993-2026, 0.69 before 2020, 0.40 excluding the 2008-10 and 2020-21 shocks, and 0.46 since 2022. The relationship is a broad plateau, not a sharp spike, so call it a one-to-two-quarter lead. Strength is moderate once shocks are removed (r about 0.4, about 16% of variance).</p>
 </section>
 <section>
-<h2>What was computed</h2>
-<ul><li>Retail inventories: FRED RETAILIMSA (Census, seasonally adjusted), 2013-2025 months.</li><li>Port volumes: transport.bts_port_teu, 9 ports, imports plus exports combined, 46 months only (source stopped Oct 2022). Correlated 3-month average TEU with the 3-month change in inventories: r=0.66 at lag 0, 0.62 lag 1, 0.52 lag 2, 0.41 lag 3. Total TEU level vs inventory level peaks flat (0.55-0.62) at all lags, i.e. shared trend, not a lead.</li><li>Long proxy: econ.trade_imports total customs value (country rows only, excluding HS 27 energy), not seasonally adjusted, so I used 12-month log growth of both series. Full 2014-25 correlations rise monotonically to 0.51 at lag 12, a classic shared-trend and overlapping-window artifact, not a lead. Sub-periods disagree (see chart).</li></ul>
+<h2>Method</h2>
+<p>Monthly goods imports (BOPGIMP, 1992-2026) were fetched from FRED because the warehouse import table (econ.trade_imports) starts in 2013. Retail inventories (RETAILIMSA) and retail sales (RSXFS) come from the warehouse. All series were converted to 12-month log growth to avoid spurious trend correlation, then correlated at lags 0-18 months (n about 400). Port TEU data (transport.bts_port_teu) stop in Oct 2022, so total goods import value is the proxy for port volumes; it includes air freight and is in dollars, not containers.</p>
+</section>
+<section>
+<h2>Robustness</h2>
+<ul><li><strong>Direction:</strong> the reverse (inventories leading imports) is weaker and falls to zero or negative at lags beyond 5 months, so the lead is one-sided.</li><li><strong>Common driver:</strong> controlling for contemporaneous retail sales growth, the partial correlation at 3 months is 0.55 (full) and 0.39 (pre-2020, excluding 2008-10), down from 0.61 and 0.47. Sales explain part, not most, of it.</li><li><strong>Shocks:</strong> excluding 2008-10 and 2020-21 cuts the peak to 0.40 but leaves it at 2-3 months. After 2022 the peak is still 2-3 months.</li></ul>
 </section>
 <section>
 <h2>Caveats</h2>
-<ul><li>Customs value is dollars at all ports and goods (not TEUs, not retail goods only); inventories include autos and are in dollars. Prices muddy both.</li><li>TEU data includes exports and covers only top ports; n is about 43 with strong autocorrelation, so no meaningful significance; I did not run a leave-one-out or Granger test.</li><li>Correlation is not predictive lead: contemporaneous sign at lag 0 being highest means inventories and imports co-moved, not that imports led.</li><li>NRF/Hackett Port Tracker, which forecasts import lead into inventories (often cited as roughly 1-3 months transit plus processing), is not available as a bulk series; I did not verify it externally.</li></ul>
+<p>Correlation, not causation; imports and inventories share the business cycle. Overlapping 12-month growth rates are autocorrelated, so p-values are overstated and only the lag location and size should be read. Not a leave-one-out or Granger test. Values are current revised vintages. Dollar values include price effects. Industry-standard port trackers (NRF/Hackett) have no free bulk series.</p>
+</section>
+<section>
+<h2>What This Report Does Not Answer</h2>
+<ul><li><strong>Port volumes specifically</strong>: Port TEU data end Oct 2022; used national goods import value as proxy.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>4 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 3 rows — 18578 ms</summary><pre><code>select series, min(&quot;date&quot;) a, max(&quot;date&quot;) b, count(*) n from econ.fred_indicators where series in ('RETAILIMSA','RETAILIRSA','RSXFS','IMPGS','BOPGIMP') group by series</code></pre></details>
-<details class="sqltoggle"><summary>query — 156 rows — 16759 ms</summary><pre><code>select year, month, sum(value_usd)/1e9 imp_bn from econ.trade_imports where geo_level='country' and hs2 not in ('27') group by year, month order by year, month</code></pre></details>
-<details class="sqltoggle"><summary>query — 329 rows — 5332 ms</summary><pre><code>select &quot;date&quot;, series, &quot;value&quot; from econ.fred_indicators where series in ('RETAILIMSA','RSXFS') and &quot;date&quot;&gt;='2013-01-01' order by series,&quot;date&quot;</code></pre></details>
-<details class="sqltoggle"><summary>query — 46 rows — 756 ms</summary><pre><code>select report_date, type, sum(teu) t, count(*) n from transport.bts_port_teu group by report_date, type order by report_date</code></pre></details>
+<p>9 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 3 rows — 4139 ms</summary><pre><code>SELECT series, MIN(&quot;date&quot;) mn, MAX(&quot;date&quot;) mx, COUNT(*) n FROM econ.fred_indicators WHERE series IN ('RETAILIMSA','RSXFS','IMPGS','BOPGIMP','IMPGSC1','AISRSA','RETAILIRSA') GROUP BY series</code></pre></details>
+<details class="sqltoggle"><summary>query — 3365 ms</summary><pre><code>SELECT DISTINCT series FROM econ.fred_indicators WHERE series LIKE '%IMP%' OR series LIKE 'BOP%' OR series LIKE '%TRADE%' FETCH FIRST 50 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 418 rows — 3287 ms</summary><pre><code>SELECT &quot;date&quot;, MAX(CASE WHEN series='RETAILIMSA' THEN &quot;value&quot; END) inv, MAX(CASE WHEN series='RSXFS' THEN &quot;value&quot; END) sales FROM econ.fred_indicators WHERE series IN ('RETAILIMSA','RSXFS') GROUP BY &quot;date&quot; ORDER BY &quot;date&quot;</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 2 ms</summary><pre><code>SELECT idx, v FROM (VALUES (0,42450),(1,42447),(2,43066),(3,43723),(4,44123),(5,44637),(6,45185),(7,45368),(8,45495),(9,46352),(10,46233),(11,47449),(12,46412),(13,46169),(14,49751),(15,49263),(16,48503),(17,49034),(18,48896),(19,48581),(20,50286),(21,51285),(22,50701),(23,50514),(24,50763),(25,51888),(26,53651),(27,53395),(28,54048),(29,55758),(30,56107),(31,57482),(32,57752),(33,57875),(34,59923),(35,60047),(36,61020),(37,60518),(38,62429),(39,63065),(40,63162),(41,63682),(42,62432),(43,62285),(44,62968),(45,62133),(46,62449),(47,63230),(48,64561),(49,64736),(50,65148),(51,66394),(52,67582),(53,66094),(54,66427),(55,67973),(56,67967),(57,67376),(58,68512),(59,70342),(60,70715),(61,71506),(62,71988),(63,72399),(64,72634),(65,72263),(66,73263),(67,73400),(68,74311),(69,74475),(70,73836),(71,76004),(72,75516),(73,74929),(74,77222),(75,76717),(76,76566),(77,75214),(78,74934),(79,76334),(80,76586),(81,78376),(82,78701),(83,77542),(84,78666),(85,80822),(86,80454),(87,81456),(88,83443),(89,86443),(90,87680),(91,88628),(92,89638),(93,90500),(94,92682),(95,95180),(96,95862),(97,98656),(98,100882),(99,99963),(100,99899),(101,103626),(102,103562),(103,103952),(104,107044),(105,106580),(106,105740),(107,105956),(108,106733),(109,101577),(110,103066),(111,99367),(112,96512),(113,96192),(114,94588),(115,93402),(116,91869),(117,92171),(118,90822),(119,87402),(120,90245),(121,92352),(122,92325),(123,97013),(124,97436),(125,98922),(126,98271),(127,100759),(128,100425),(129,97925),(130,103108),(131,104501),(132,103371),(133,102840),(134,106559),(135,104457),(136,103919),(137,104832),(138,106147),(139,103341),(140,107017),(141,108228),(142,109015),(143,112364),(144,112110),(145,115470),(146,120017),(147,119993),(148,122040),(149,125965),(150,124614),(151,125914),(152,126035),(153,130495),(154,133644),(155,132053),(156,133860),(157,136644),(158,132668),(159,139028),(160,137471),(161,139360),(162,139298),(163,141058),(164,145862),(165,150612),(166,148662),(167,151296),(168,154855),(169,150436),(170,152762),(171,153300),(172,157124),(173,157467),(174,158363),(175,162167),(176,160014),(177,155327),(178,156144),(179,160234),(180,157970),(181,156951),(182,164681),(183,162341),(184,163599),(185,165280),(186,166277),(187,165910),(188,167436),(189,169470),(190,173980),(191,172452),(192,178289),(193,183250),(194,178852),(195,186523),(196,186839),(197,190071),(198,197785),(199,189366),(200,179683),(201,176777),(202,152703),(203,141149),(204,130870),(205,123402),(206,123437),(207,122124),(208,120129),(209,123788),(210,131576),(211,130616),(212,138039),(213,141186),(214,145332),(215,149527),(216,148319),(217,152565),(218,156040),(219,155845),(220,160141),(221,164456),(222,161613),(223,166459),(224,165935),(225,167399),(226,167024),(227,173155),(228,181172),(229,176720),(230,183794),(231,183646),(232,188108),(233,188224),(234,188519),(235,188399),(236,188572),(237,189614),(238,189764),(239,193353),(240,194081),(241,188995),(242,198986),(243,194615),(244,193313),(245,191132),(246,189868),(247,189461),(248,190996),(249,188161),(250,194364),(251,189778),(252,191961),(253,195039),(254,186153),(255,190339),(256,192993),(257,188907),(258,189978),(259,190405),(260,193379),(261,193256),(262,191472),(263,190364),(264,193634),(265,194747),(266,201050),(267,202461),(268,200362),(269,198416),(270,199403),(271,198438),(272,200050),(273,200191),(274,197007),(275,199720),(276,192301),(277,185557),(278,199997),(279,191982),(280,189253),(281,192581),(282,189639),(283,190707),(284,188714),(285,185909),(286,183412),(287,183198),(288,178992),(289,183825),(290,176684),(291,179656),(292,181784),(293,185843),(294,185349),(295,186137),(296,184790),(297,185115),(298,188875),(299,190144),(300,194722),(301,191868),(302,192666),(303,195224),(304,193486),(305,194399),(306,192986),(307,193142),(308,195290),(309,198300),(310,204998),(311,209264),(312,208161),(313,212102),(314,210066),(315,211698),(316,210426),(317,211157),(318,214042),(319,214016),(320,216970),(321,218705),(322,212631),(323,215687),(324,210577),(325,210981),(326,212445),(327,210588),(328,215971),(329,211063),(330,211175),(331,211311),(332,206127),(333,203846),(334,201758),(335,206516),(336,203448),(337,200104),(338,192213),(339,169414),(340,166819),(341,175398),(342,195985),(343,202043),(344,201913),(345,207830),(346,214373),(347,217188),(348,219946),(349,218896),(350,231074),(351,229530),(352,232372),(353,238089),(354,234617),(355,240106),(356,238772),(357,244418),(358,259616),(359,261606),(360,262778),(361,264292),(362,289302),(363,280584),(364,281925),(365,281601),(366,271727),(367,272569),(368,269325),(369,275391),(370,258647),(371,262000),(372,265269),(373,259377),(374,253294),(375,261036),(376,255078),(377,253023),(378,256767),(379,257739),(380,260406),(381,264532),(382,258403),(383,259796),(384,260766),(385,265021),(386,261215),(387,271925),(388,269289),(389,272262),(390,278736),(391,275984),(392,285682),(393,273795),(394,283779),(395,294061),(396,325808),(397,323674),(398,342316),(399,276502),(400,274558),(401,264739),(402,281965),(403,266587),(404,274362),(405,261178),(406,276354),(407,283497),(408,276984),(409,288589),(410,298617),(411,305074),(412,317321),(413,309220),(414,325053),(415,342477),(416,346879)) t(idx,v)</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>SELECT ROW_NUMBER() OVER (ORDER BY &quot;date&quot;) - 1 AS idx, &quot;date&quot; d, MAX(CASE WHEN series='RETAILIMSA' THEN &quot;value&quot; END) inv, MAX(CASE WHEN series='RSXFS' THEN &quot;value&quot; END) sales FROM econ.fred_indicators WHERE series IN ('RETAILIMSA','RSXFS') AND &quot;date&quot; &lt;= '2026-09-01' GROUP BY &quot;date&quot;</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 3 ms</summary><pre><code>SELECT f.idx, f.d, LN(f.inv/f0.inv) gi, LN(f.sales/f0.sales) gs, LN(i.v/i0.v) gm FROM fr f JOIN fr f0 ON f0.idx=f.idx-12 JOIN imp i ON i.idx=f.idx JOIN imp i0 ON i0.idx=f.idx-12</code></pre></details>
+<details class="sqltoggle"><summary>query — 15 rows — 12562 ms</summary><pre><code>WITH g AS (WITH fr AS (SELECT ROW_NUMBER() OVER (ORDER BY &quot;date&quot;) - 1 AS idx, &quot;date&quot; d, MAX(CASE WHEN series='RETAILIMSA' THEN &quot;value&quot; END) inv, MAX(CASE WHEN series='RSXFS' THEN &quot;value&quot; END) sales FROM econ.fred_indicators WHERE series IN ('RETAILIMSA','RSXFS') AND &quot;date&quot; &lt;= '2026-09-01' GROUP BY &quot;date&quot;), imp AS (SELECT idx, v FROM (VALUES (0,42450),(1,42447),(2,43066),(3,43723),(4,44123),(5,44637),(6,45185),(7,45368),(8,45495),(9,46352),(10,46233),(11,47449),(12,46412),(13,46169),(14,49751),(15,49263),(16,48503),(17,49034),(18,48896),(19,48581),(20,50286),(21,51285),(22,50701),(23,50514),(24,50763),(25,51888),(26,53651),(27,53395),(28,54048),(29,55758),(30,56107),(31,57482),(32,57752),(33,57875),(34,59923),(35,60047),(36,61020),(37,60518),(38,62429),(39,63065),(40,63162),(41,63682),(42,62432),(43,62285),(44,62968),(45,62133),(46,62449),(47,63230),(48,64561),(49,64736),(50,65148),(51,66394),(52,67582),(53,66094),(54,66427),(55,67973),(56,67967),(57,67376),(58,68512),(59,70342),(60,70715),(61,71506),(62,71988),(63,72399),(64,72634),(65,72263),(66,73263),(67,73400),(68,74311),(69,74475),(70,73836),(71,76004),(72,75516),(73,74929),(74,77222),(75,76717),(76,76566),(77,75214),(78,74934),(79,76334),(80,76586),(81,78376),(82,78701),(83,77542),(84,78666),(85,80822),(86,80454),(87,81456),(88,83443),(89,86443),(90,87680),(91,88628),(92,89638),(93,90500),(94,92682),(95,95180),(96,95862),(97,98656),(98,100882),(99,99963),(100,99899),(101,103626),(102,103562),(103,103952),(104,107044),(105,106580),(106,105740),(107,105956),(108,106733),(109,101577),(110,103066),(111,99367),(112,96512),(113,96192),(114,94588),(115,93402),(116,91869),(117,92171),(118,90822),(119,87402),(120,90245),(121,92352),(122,92325),(123,97013),(124,97436),(125,98922),(126,98271),(127,100759),(128,100425),(129,97925),(130,103108),(131,104501),(132,103371),(133,102840),(134,106559),(135,104457),(136,103919),(137,104832),(138,106147),(139,103341),(140,107017),(141,108228),(142,109015),(143,112364),(144,112110),(145,115470),(146,120017),(147,119993),(148,122040),(149,125965),(150,124614),(151,125914),(152,126035),(153,130495),(154,133644),(155,132053),(156,133860),(157,136644),(158,132668),(159,139028),(160,137471),(161,139360),(162,139298),(163,141058),(164,145862),(165,150612),(166,148662),(167,151296),(168,154855),(169,150436),(170,152762),(171,153300),(172,157124),(173,157467),(174,158363),(175,162167),(176,160014),(177,155327),(178,156144),(179,160234),(180,157970),(181,156951),(182,164681),(183,162341),(184,163599),(185,165280),(186,166277),(187,165910),(188,167436),(189,169470),(190,173980),(191,172452),(192,178289),(193,183250),(194,178852),(195,186523),(196,186839),(197,190071),(198,197785),(199,189366),(200,179683),(201,176777),(202,152703),(203,141149),(204,130870),(205,123402),(206,123437),(207,122124),(208,120129),(209,123788),(210,131576),(211,130616),(212,138039),(213,141186),(214,145332),(215,149527),(216,148319),(217,152565),(218,156040),(219,155845),(220,160141),(221,164456),(222,161613),(223,166459),(224,165935),(225,167399),(226,167024),(227,173155),(228,181172),(229,176720),(230,183794),(231,183646),(232,188108),(233,188224),(234,188519),(235,188399),(236,188572),(237,189614),(238,189764),(239,193353),(240,194081),(241,188995),(242,198986),(243,194615),(244,193313),(245,191132),(246,189868),(247,189461),(248,190996),(249,188161),(250,194364),(251,189778),(252,191961),(253,195039),(254,186153),(255,190339),(256,192993),(257,188907),(258,189978),(259,190405),(260,193379),(261,193256),(262,191472),(263,190364),(264,193634),(265,194747),(266,201050),(267,202461),(268,200362),(269,198416),(270,199403),(271,198438),(272,200050),(273,200191),(274,197007),(275,199720),(276,192301),(277,185557),(278,199997),(279,191982),(280,189253),(281,192581),(282,189639),(283,190707),(284,188714),(285,185909),(286,183412),(287,183198),(288,178992),(289,183825),(290,176684),(291,179656),(292,181784),(293,185843),(294,185349),(295,186137),(296,184790),(297,185115),(298,188875),(299,190144),(300,194722),(301,191868),(302,192666),(303,195224),(304,193486),(305,194399),(306,192986),(307,193142),(308,195290),(309,198300),(310,204998),(311,209264),(312,208161),(313,212102),(314,210066),(315,211698),(316,210426),(317,211157),(318,214042),(319,214016),(320,216970),(321,218705),(322,212631),(323,215687),(324,210577),(325,210981),(326,212445),(327,210588),(328,215971),(329,211063),(330,211175),(331,211311),(332,206127),(333,203846),(334,201758),(335,206516),(336,203448),(337,200104),(338,192213),(339,169414),(340,166819),(341,175398),(342,195985),(343,202043),(344,201913),(345,207830),(346,214373),(347,217188),(348,219946),(349,218896),(350,231074),(351,229530),(352,232372),(353,238089),(354,234617),(355,240106),(356,238772),(357,244418),(358,259616),(359,261606),(360,262778),(361,264292),(362,289302),(363,280584),(364,281925),(365,281601),(366,271727),(367,272569),(368,269325),(369,275391),(370,258647),(371,262000),(372,265269),(373,259377),(374,253294),(375,261036),(376,255078),(377,253023),(378,256767),(379,257739),(380,260406),(381,264532),(382,258403),(383,259796),(384,260766),(385,265021),(386,261215),(387,271925),(388,269289),(389,272262),(390,278736),(391,275984),(392,285682),(393,273795),(394,283779),(395,294061),(396,325808),(397,323674),(398,342316),(399,276502),(400,274558),(401,264739),(402,281965),(403,266587),(404,274362),(405,261178),(406,276354),(407,283497),(408,276984),(409,288589),(410,298617),(411,305074),(412,317321),(413,309220),(414,325053),(415,342477),(416,346879)) t(idx,v)) SELECT f.idx, f.d, LN(f.inv/f0.inv) gi, LN(f.sales/f0.sales) gs, LN(i.v/i0.v) gm FROM fr f JOIN fr f0 ON f0.idx=f.idx-12 JOIN imp i ON i.idx=f.idx JOIN imp i0 ON i0.idx=f.idx-12) SELECT k.k,
+ corr(a.gm,b.gi) full_f, COUNT(*) n_full,
+ corr(CASE WHEN a.d NOT BETWEEN DATE '2008-01-01' AND DATE '2010-12-01' AND a.d NOT BETWEEN DATE '2020-01-01' AND DATE '2021-12-01' AND b.d NOT BETWEEN DATE '2008-01-01' AND DATE '2010-12-01' AND b.d NOT BETWEEN DATE '2020-01-01' AND DATE '2021-12-01' THEN a.gm END, CASE WHEN a.d NOT BETWEEN DATE '2008-01-01' AND DATE '2010-12-01' AND a.d NOT BETWEEN DATE '2020-01-01' AND DATE '2021-12-01' AND b.d NOT BETWEEN DATE '2008-01-01' AND DATE '2010-12-01' AND b.d NOT BETWEEN DATE '2020-01-01' AND DATE '2021-12-01' THEN b.gi END) ex_shock,
+ corr(CASE WHEN b.d &lt; DATE '2020-01-01' THEN a.gm END, CASE WHEN b.d &lt; DATE '2020-01-01' THEN b.gi END) pre2020,
+ corr(CASE WHEN a.d &gt;= DATE '2022-01-01' THEN a.gm END, CASE WHEN a.d &gt;= DATE '2022-01-01' THEN b.gi END) post2022,
+ corr(a.gi,b.gm) reverse_inv_leads_imp
+FROM (VALUES (0),(1),(2),(3),(4),(5),(6),(7),(8),(9),(10),(11),(12),(15),(18)) k(k)
+JOIN g a ON 1=1 JOIN g b ON b.idx=a.idx+k.k
+GROUP BY k.k ORDER BY k.k</code></pre></details>
+<details class="sqltoggle"><summary>partial_correlation — 11553 ms</summary><pre><code>WITH g AS (WITH fr AS (SELECT ROW_NUMBER() OVER (ORDER BY &quot;date&quot;) - 1 AS idx, &quot;date&quot; d, MAX(CASE WHEN series='RETAILIMSA' THEN &quot;value&quot; END) inv, MAX(CASE WHEN series='RSXFS' THEN &quot;value&quot; END) sales FROM econ.fred_indicators WHERE series IN ('RETAILIMSA','RSXFS') AND &quot;date&quot; &lt;= '2026-09-01' GROUP BY &quot;date&quot;), imp AS (SELECT idx, v FROM (VALUES (0,42450),(1,42447),(2,43066),(3,43723),(4,44123),(5,44637),(6,45185),(7,45368),(8,45495),(9,46352),(10,46233),(11,47449),(12,46412),(13,46169),(14,49751),(15,49263),(16,48503),(17,49034),(18,48896),(19,48581),(20,50286),(21,51285),(22,50701),(23,50514),(24,50763),(25,51888),(26,53651),(27,53395),(28,54048),(29,55758),(30,56107),(31,57482),(32,57752),(33,57875),(34,59923),(35,60047),(36,61020),(37,60518),(38,62429),(39,63065),(40,63162),(41,63682),(42,62432),(43,62285),(44,62968),(45,62133),(46,62449),(47,63230),(48,64561),(49,64736),(50,65148),(51,66394),(52,67582),(53,66094),(54,66427),(55,67973),(56,67967),(57,67376),(58,68512),(59,70342),(60,70715),(61,71506),(62,71988),(63,72399),(64,72634),(65,72263),(66,73263),(67,73400),(68,74311),(69,74475),(70,73836),(71,76004),(72,75516),(73,74929),(74,77222),(75,76717),(76,76566),(77,75214),(78,74934),(79,76334),(80,76586),(81,78376),(82,78701),(83,77542),(84,78666),(85,80822),(86,80454),(87,81456),(88,83443),(89,86443),(90,87680),(91,88628),(92,89638),(93,90500),(94,92682),(95,95180),(96,95862),(97,98656),(98,100882),(99,99963),(100,99899),(101,103626),(102,103562),(103,103952),(104,107044),(105,106580),(106,105740),(107,105956),(108,106733),(109,101577),(110,103066),(111,99367),(112,96512),(113,96192),(114,94588),(115,93402),(116,91869),(117,92171),(118,90822),(119,87402),(120,90245),(121,92352),(122,92325),(123,97013),(124,97436),(125,98922),(126,98271),(127,100759),(128,100425),(129,97925),(130,103108),(131,104501),(132,103371),(133,102840),(134,106559),(135,104457),(136,103919),(137,104832),(138,106147),(139,103341),(140,107017),(141,108228),(142,109015),(143,112364),(144,112110),(145,115470),(146,120017),(147,119993),(148,122040),(149,125965),(150,124614),(151,125914),(152,126035),(153,130495),(154,133644),(155,132053),(156,133860),(157,136644),(158,132668),(159,139028),(160,137471),(161,139360),(162,139298),(163,141058),(164,145862),(165,150612),(166,148662),(167,151296),(168,154855),(169,150436),(170,152762),(171,153300),(172,157124),(173,157467),(174,158363),(175,162167),(176,160014),(177,155327),(178,156144),(179,160234),(180,157970),(181,156951),(182,164681),(183,162341),(184,163599),(185,165280),(186,166277),(187,165910),(188,167436),(189,169470),(190,173980),(191,172452),(192,178289),(193,183250),(194,178852),(195,186523),(196,186839),(197,190071),(198,197785),(199,189366),(200,179683),(201,176777),(202,152703),(203,141149),(204,130870),(205,123402),(206,123437),(207,122124),(208,120129),(209,123788),(210,131576),(211,130616),(212,138039),(213,141186),(214,145332),(215,149527),(216,148319),(217,152565),(218,156040),(219,155845),(220,160141),(221,164456),(222,161613),(223,166459),(224,165935),(225,167399),(226,167024),(227,173155),(228,181172),(229,176720),(230,183794),(231,183646),(232,188108),(233,188224),(234,188519),(235,188399),(236,188572),(237,189614),(238,189764),(239,193353),(240,194081),(241,188995),(242,198986),(243,194615),(244,193313),(245,191132),(246,189868),(247,189461),(248,190996),(249,188161),(250,194364),(251,189778),(252,191961),(253,195039),(254,186153),(255,190339),(256,192993),(257,188907),(258,189978),(259,190405),(260,193379),(261,193256),(262,191472),(263,190364),(264,193634),(265,194747),(266,201050),(267,202461),(268,200362),(269,198416),(270,199403),(271,198438),(272,200050),(273,200191),(274,197007),(275,199720),(276,192301),(277,185557),(278,199997),(279,191982),(280,189253),(281,192581),(282,189639),(283,190707),(284,188714),(285,185909),(286,183412),(287,183198),(288,178992),(289,183825),(290,176684),(291,179656),(292,181784),(293,185843),(294,185349),(295,186137),(296,184790),(297,185115),(298,188875),(299,190144),(300,194722),(301,191868),(302,192666),(303,195224),(304,193486),(305,194399),(306,192986),(307,193142),(308,195290),(309,198300),(310,204998),(311,209264),(312,208161),(313,212102),(314,210066),(315,211698),(316,210426),(317,211157),(318,214042),(319,214016),(320,216970),(321,218705),(322,212631),(323,215687),(324,210577),(325,210981),(326,212445),(327,210588),(328,215971),(329,211063),(330,211175),(331,211311),(332,206127),(333,203846),(334,201758),(335,206516),(336,203448),(337,200104),(338,192213),(339,169414),(340,166819),(341,175398),(342,195985),(343,202043),(344,201913),(345,207830),(346,214373),(347,217188),(348,219946),(349,218896),(350,231074),(351,229530),(352,232372),(353,238089),(354,234617),(355,240106),(356,238772),(357,244418),(358,259616),(359,261606),(360,262778),(361,264292),(362,289302),(363,280584),(364,281925),(365,281601),(366,271727),(367,272569),(368,269325),(369,275391),(370,258647),(371,262000),(372,265269),(373,259377),(374,253294),(375,261036),(376,255078),(377,253023),(378,256767),(379,257739),(380,260406),(381,264532),(382,258403),(383,259796),(384,260766),(385,265021),(386,261215),(387,271925),(388,269289),(389,272262),(390,278736),(391,275984),(392,285682),(393,273795),(394,283779),(395,294061),(396,325808),(397,323674),(398,342316),(399,276502),(400,274558),(401,264739),(402,281965),(403,266587),(404,274362),(405,261178),(406,276354),(407,283497),(408,276984),(409,288589),(410,298617),(411,305074),(412,317321),(413,309220),(414,325053),(415,342477),(416,346879)) t(idx,v)) SELECT f.idx, f.d, LN(f.inv/f0.inv) gi, LN(f.sales/f0.sales) gs, LN(i.v/i0.v) gm FROM fr f JOIN fr f0 ON f0.idx=f.idx-12 JOIN imp i ON i.idx=f.idx JOIN imp i0 ON i0.idx=f.idx-12) SELECT a.gm x, b.gi y, b.gs s FROM g a JOIN g b ON b.idx=a.idx+3</code></pre></details>
+<details class="sqltoggle"><summary>partial_correlation — 12416 ms</summary><pre><code>WITH g AS (WITH fr AS (SELECT ROW_NUMBER() OVER (ORDER BY &quot;date&quot;) - 1 AS idx, &quot;date&quot; d, MAX(CASE WHEN series='RETAILIMSA' THEN &quot;value&quot; END) inv, MAX(CASE WHEN series='RSXFS' THEN &quot;value&quot; END) sales FROM econ.fred_indicators WHERE series IN ('RETAILIMSA','RSXFS') AND &quot;date&quot; &lt;= '2026-09-01' GROUP BY &quot;date&quot;), imp AS (SELECT idx, v FROM (VALUES (0,42450),(1,42447),(2,43066),(3,43723),(4,44123),(5,44637),(6,45185),(7,45368),(8,45495),(9,46352),(10,46233),(11,47449),(12,46412),(13,46169),(14,49751),(15,49263),(16,48503),(17,49034),(18,48896),(19,48581),(20,50286),(21,51285),(22,50701),(23,50514),(24,50763),(25,51888),(26,53651),(27,53395),(28,54048),(29,55758),(30,56107),(31,57482),(32,57752),(33,57875),(34,59923),(35,60047),(36,61020),(37,60518),(38,62429),(39,63065),(40,63162),(41,63682),(42,62432),(43,62285),(44,62968),(45,62133),(46,62449),(47,63230),(48,64561),(49,64736),(50,65148),(51,66394),(52,67582),(53,66094),(54,66427),(55,67973),(56,67967),(57,67376),(58,68512),(59,70342),(60,70715),(61,71506),(62,71988),(63,72399),(64,72634),(65,72263),(66,73263),(67,73400),(68,74311),(69,74475),(70,73836),(71,76004),(72,75516),(73,74929),(74,77222),(75,76717),(76,76566),(77,75214),(78,74934),(79,76334),(80,76586),(81,78376),(82,78701),(83,77542),(84,78666),(85,80822),(86,80454),(87,81456),(88,83443),(89,86443),(90,87680),(91,88628),(92,89638),(93,90500),(94,92682),(95,95180),(96,95862),(97,98656),(98,100882),(99,99963),(100,99899),(101,103626),(102,103562),(103,103952),(104,107044),(105,106580),(106,105740),(107,105956),(108,106733),(109,101577),(110,103066),(111,99367),(112,96512),(113,96192),(114,94588),(115,93402),(116,91869),(117,92171),(118,90822),(119,87402),(120,90245),(121,92352),(122,92325),(123,97013),(124,97436),(125,98922),(126,98271),(127,100759),(128,100425),(129,97925),(130,103108),(131,104501),(132,103371),(133,102840),(134,106559),(135,104457),(136,103919),(137,104832),(138,106147),(139,103341),(140,107017),(141,108228),(142,109015),(143,112364),(144,112110),(145,115470),(146,120017),(147,119993),(148,122040),(149,125965),(150,124614),(151,125914),(152,126035),(153,130495),(154,133644),(155,132053),(156,133860),(157,136644),(158,132668),(159,139028),(160,137471),(161,139360),(162,139298),(163,141058),(164,145862),(165,150612),(166,148662),(167,151296),(168,154855),(169,150436),(170,152762),(171,153300),(172,157124),(173,157467),(174,158363),(175,162167),(176,160014),(177,155327),(178,156144),(179,160234),(180,157970),(181,156951),(182,164681),(183,162341),(184,163599),(185,165280),(186,166277),(187,165910),(188,167436),(189,169470),(190,173980),(191,172452),(192,178289),(193,183250),(194,178852),(195,186523),(196,186839),(197,190071),(198,197785),(199,189366),(200,179683),(201,176777),(202,152703),(203,141149),(204,130870),(205,123402),(206,123437),(207,122124),(208,120129),(209,123788),(210,131576),(211,130616),(212,138039),(213,141186),(214,145332),(215,149527),(216,148319),(217,152565),(218,156040),(219,155845),(220,160141),(221,164456),(222,161613),(223,166459),(224,165935),(225,167399),(226,167024),(227,173155),(228,181172),(229,176720),(230,183794),(231,183646),(232,188108),(233,188224),(234,188519),(235,188399),(236,188572),(237,189614),(238,189764),(239,193353),(240,194081),(241,188995),(242,198986),(243,194615),(244,193313),(245,191132),(246,189868),(247,189461),(248,190996),(249,188161),(250,194364),(251,189778),(252,191961),(253,195039),(254,186153),(255,190339),(256,192993),(257,188907),(258,189978),(259,190405),(260,193379),(261,193256),(262,191472),(263,190364),(264,193634),(265,194747),(266,201050),(267,202461),(268,200362),(269,198416),(270,199403),(271,198438),(272,200050),(273,200191),(274,197007),(275,199720),(276,192301),(277,185557),(278,199997),(279,191982),(280,189253),(281,192581),(282,189639),(283,190707),(284,188714),(285,185909),(286,183412),(287,183198),(288,178992),(289,183825),(290,176684),(291,179656),(292,181784),(293,185843),(294,185349),(295,186137),(296,184790),(297,185115),(298,188875),(299,190144),(300,194722),(301,191868),(302,192666),(303,195224),(304,193486),(305,194399),(306,192986),(307,193142),(308,195290),(309,198300),(310,204998),(311,209264),(312,208161),(313,212102),(314,210066),(315,211698),(316,210426),(317,211157),(318,214042),(319,214016),(320,216970),(321,218705),(322,212631),(323,215687),(324,210577),(325,210981),(326,212445),(327,210588),(328,215971),(329,211063),(330,211175),(331,211311),(332,206127),(333,203846),(334,201758),(335,206516),(336,203448),(337,200104),(338,192213),(339,169414),(340,166819),(341,175398),(342,195985),(343,202043),(344,201913),(345,207830),(346,214373),(347,217188),(348,219946),(349,218896),(350,231074),(351,229530),(352,232372),(353,238089),(354,234617),(355,240106),(356,238772),(357,244418),(358,259616),(359,261606),(360,262778),(361,264292),(362,289302),(363,280584),(364,281925),(365,281601),(366,271727),(367,272569),(368,269325),(369,275391),(370,258647),(371,262000),(372,265269),(373,259377),(374,253294),(375,261036),(376,255078),(377,253023),(378,256767),(379,257739),(380,260406),(381,264532),(382,258403),(383,259796),(384,260766),(385,265021),(386,261215),(387,271925),(388,269289),(389,272262),(390,278736),(391,275984),(392,285682),(393,273795),(394,283779),(395,294061),(396,325808),(397,323674),(398,342316),(399,276502),(400,274558),(401,264739),(402,281965),(403,266587),(404,274362),(405,261178),(406,276354),(407,283497),(408,276984),(409,288589),(410,298617),(411,305074),(412,317321),(413,309220),(414,325053),(415,342477),(416,346879)) t(idx,v)) SELECT f.idx, f.d, LN(f.inv/f0.inv) gi, LN(f.sales/f0.sales) gs, LN(i.v/i0.v) gm FROM fr f JOIN fr f0 ON f0.idx=f.idx-12 JOIN imp i ON i.idx=f.idx JOIN imp i0 ON i0.idx=f.idx-12) SELECT a.gm x, b.gi y, b.gs s FROM g a JOIN g b ON b.idx=a.idx+3 WHERE b.d &lt; DATE '2020-01-01' AND NOT (a.d BETWEEN DATE '2008-01-01' AND DATE '2010-12-01') AND NOT (b.d BETWEEN DATE '2008-01-01' AND DATE '2010-12-01')</code></pre></details>
 
+</section>
+<section class="sources">
+<h2>Sources</h2>
+<ol>
+<li><a href="https://fred.stlouisfed.org/series/BOPGIMP">FRED BOPGIMP goods imports (BEA/Census)</a> <span class="note">— fetched 2026-12-01</span></li>
+<li><a href="https://fred.stlouisfed.org/series/RETAILIMSA">econ.fred_indicators RETAILIMSA, RSXFS</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT series, &quot;date&quot;, &quot;value&quot; FROM econ.fred_indicators WHERE series IN ('RETAILIMSA','RSXFS')</code></pre></details></li>
+<li><a href="https://www.bts.gov/browse-statistical-products-and-data/port-performance-freight-statistics-program">transport.bts_port_teu (coverage 2019-2022 only)</a></li>
+</ol>
 </section>
 <footer>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
