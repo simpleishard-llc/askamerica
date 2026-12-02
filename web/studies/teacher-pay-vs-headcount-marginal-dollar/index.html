@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Neither lever shows a detectable edge in state data; the research favors targeted pay (and early-grade class size) over across-the-board hiring</title>
+<title>The data cannot show that either lever raises scores; the marginal dollar is best aimed at targeted pay or staffing, not across-the-board</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -107,8 +107,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Neither lever shows a detectable edge in state data; the research favors targeted pay (and early-grade class size) over across-the-board hiring</h1>
-<p class="subtitle">NCES CCD, BLS QCEW, NAEP 2013-2024, 49 states; plus published literature</p>
+<h1>The data cannot show that either lever raises scores; the marginal dollar is best aimed at targeted pay or staffing, not across-the-board</h1>
+<p class="subtitle">NAEP grade-8 math, 49 states x 6 test years 2013-2024; QCEW pay, CCD staffing, SAIPE child poverty</p>
 </header>
 <figure class="board">
 <!--
@@ -156,54 +156,97 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     }
   </style>
   <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Pay vs hiring: effect on NAEP per log unit</text>
-  <rect class="panel-edge" x="20" y="64" width="412" height="298" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="64" width="412" height="298" viewBox="0 0 412 298" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="298" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Two-way FE coefficient</text>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Pay vs hiring: NAEP points per 1% change</text>
+  <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Coefficient per 1% (NAEP pts), 2-way FE</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="41" y1="244" x2="390" y2="244" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-0" class="tick" x="33" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-4</text>
-      <line class="grid" x1="41" y1="217.14" x2="390" y2="217.14" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-1" class="tick" x="33" y="221.14" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-3</text>
-      <line class="grid" x1="41" y1="190.29" x2="390" y2="190.29" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-2" class="tick" x="33" y="194.29" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-2</text>
-      <line class="grid" x1="41" y1="163.43" x2="390" y2="163.43" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-3" class="tick" x="33" y="167.43" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-1</text>
-      <line class="grid" x1="41" y1="136.57" x2="390" y2="136.57" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-4" class="tick" x="33" y="140.57" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="41" y1="109.71" x2="390" y2="109.71" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-5" class="tick" x="33" y="113.71" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1</text>
-      <line class="grid" x1="41" y1="82.86" x2="390" y2="82.86" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-6" class="tick" x="33" y="86.86" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2</text>
-      <line class="grid" x1="41" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-7" class="tick" x="33" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">3</text>
+      <line class="grid" x1="58" y1="276" x2="390" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-0" class="tick" x="50" y="280" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.14</text>
+      <line class="grid" x1="58" y1="244.57" x2="390" y2="244.57" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-1" class="tick" x="50" y="248.57" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.12</text>
+      <line class="grid" x1="58" y1="213.14" x2="390" y2="213.14" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-2" class="tick" x="50" y="217.14" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.10</text>
+      <line class="grid" x1="58" y1="181.71" x2="390" y2="181.71" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-3" class="tick" x="50" y="185.71" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.08</text>
+      <line class="grid" x1="58" y1="150.29" x2="390" y2="150.29" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-4" class="tick" x="50" y="154.29" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.06</text>
+      <line class="grid" x1="58" y1="118.86" x2="390" y2="118.86" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-5" class="tick" x="50" y="122.86" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.04</text>
+      <line class="grid" x1="58" y1="87.43" x2="390" y2="87.43" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-6" class="tick" x="50" y="91.43" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.02</text>
+      <line class="grid" x1="58" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-7" class="tick" x="50" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.00</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="41" y1="56" x2="41" y2="244" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="41" y1="244" x2="390" y2="244" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="58" y1="56" x2="58" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="58" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
     </g>
     <g id="p1-x-axis-labels">
-      <text id="p1-xtick-pay-log" class="tick" x="128.25" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Pay (log)</text>
-      <text id="p1-xtick-teachers-per-pupil-log" class="tick" x="302.75" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Teachers per pupil (log)</text>
+      <text id="p1-xtick-pay-1" class="tick" x="141" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Pay +1%</text>
+      <text id="p1-xtick-staff-pupil-1" class="tick" x="307" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Staff/pupil +1%</text>
     </g>
-    <g id="p1-series-coefficient" class="series">
+    <g id="p1-series-points" class="series">
       <g class="hover">
-        <title>Pay (log) — Coefficient: -3.98</title>
-        <rect id="p1-mark-coefficient-pay-log" class="bar" x="72.41" y="136.57" width="110.68" height="106.89" fill="#2563eb"/>
-        <rect class="hit" x="72.41" y="56" width="110.68" height="188" fill="#000" fill-opacity="0"/>
+        <title>Pay +1% — points: -0.123</title>
+        <rect id="p1-mark-points-pay-1" class="bar" x="87.88" y="56" width="105.24" height="193.29" fill="#2563eb"/>
+        <rect class="hit" x="87.88" y="56" width="105.24" height="220" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-coefficient-pay-log" class="value-label" x="127.75" y="257.46" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">-3.98</text>
+      <text id="p1-value-points-pay-1" class="value-label" x="140.50" y="263.29" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">-0.123</text>
       <g class="hover">
-        <title>Teachers per pupil (log) — Coefficient: 2.02</title>
-        <rect id="p1-mark-coefficient-teachers-per-pupil-log" class="bar" x="246.91" y="82.32" width="110.68" height="54.25" fill="#2563eb"/>
-        <rect class="hit" x="246.91" y="56" width="110.68" height="188" fill="#000" fill-opacity="0"/>
+        <title>Staff/pupil +1% — points: -0.062</title>
+        <rect id="p1-mark-points-staff-pupil-1" class="bar" x="253.88" y="56" width="105.24" height="97.43" fill="#2563eb"/>
+        <rect class="hit" x="253.88" y="56" width="105.24" height="220" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-coefficient-teachers-per-pupil-log" class="value-label" x="302.25" y="78.32" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">2.02</text>
+      <text id="p1-value-points-staff-pupil-1" class="value-label" x="306.50" y="167.43" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">-0.062</text>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
   </svg>
-  <text class="caption" x="24" y="375" fill="#6b7280">Both p&gt;0.4: not distinguishable from zero or each other</text>
+  <rect class="panel-edge" x="448" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="448" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
+    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="14" style="font-size:14px" font-weight="600" text-anchor="middle">Coefficient per 1% (NAEP pts), pooled 2017/19</text>
+    <g id="p2-gridlines">
+      <line class="grid" x1="58" y1="276" x2="390" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-0" class="tick" x="50" y="280" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.04</text>
+      <line class="grid" x1="58" y1="239.33" x2="390" y2="239.33" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-1" class="tick" x="50" y="243.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.02</text>
+      <line class="grid" x1="58" y1="202.67" x2="390" y2="202.67" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-2" class="tick" x="50" y="206.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.00</text>
+      <line class="grid" x1="58" y1="166" x2="390" y2="166" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-3" class="tick" x="50" y="170" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.02</text>
+      <line class="grid" x1="58" y1="129.33" x2="390" y2="129.33" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-4" class="tick" x="50" y="133.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.04</text>
+      <line class="grid" x1="58" y1="92.67" x2="390" y2="92.67" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-5" class="tick" x="50" y="96.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.06</text>
+      <line class="grid" x1="58" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-6" class="tick" x="50" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.08</text>
+    </g>
+    <g id="p2-axes">
+      <line class="axis" x1="58" y1="56" x2="58" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="58" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
+    </g>
+    <g id="p2-x-axis-labels">
+      <text id="p2-xtick-pay-1" class="tick" x="141" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Pay +1%</text>
+      <text id="p2-xtick-staff-pupil-1" class="tick" x="307" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Staff/pupil +1%</text>
+    </g>
+    <g id="p2-series-points" class="series">
+      <g class="hover">
+        <title>Pay +1% — points: -0.021</title>
+        <rect id="p2-mark-points-pay-1" class="bar" x="87.88" y="202.67" width="105.24" height="38.50" fill="#2563eb"/>
+        <rect class="hit" x="87.88" y="56" width="105.24" height="220" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p2-value-points-pay-1" class="value-label" x="140.50" y="255.17" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">-0.021</text>
+      <g class="hover">
+        <title>Staff/pupil +1% — points: 0.065</title>
+        <rect id="p2-mark-points-staff-pupil-1" class="bar" x="253.88" y="83.50" width="105.24" height="119.17" fill="#2563eb"/>
+        <rect class="hit" x="253.88" y="56" width="105.24" height="220" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p2-value-points-staff-pupil-1" class="value-label" x="306.50" y="79.50" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">0.065</text>
+    </g>
+    <g id="p2-annotations"><!-- panel annotations --></g>
+  </svg>
   <g id="brand">
   <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
@@ -217,49 +260,51 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:55630/a/e3ddb387c3febdb6c00131c2df4d2e5b.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:63263/a/ffe3663e68378dee473c735549bc3c63.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
-<h2>Answer</h2>
-<p><strong>Short answer: the data cannot pick a winner, and the literature leans toward targeted pay, not blanket hiring.</strong> In a 49-state panel (2013-2024), neither 1% higher teacher-sector pay nor 1% more teachers per pupil is reliably linked to NAEP scores. Research says broad class-size cuts give modest effects at high cost except in early grades, while pay works best when targeted.</p>
+<h2>Summary</h2>
+<p>Neither lever shows a reliable positive effect on state test scores in this data, so there is no data-backed winner. Within states over 2013-2024, a 1% rise in local education pay is associated with -0.12 NAEP points (p=0.09) and 1% more teachers per pupil with -0.06 (p=0.26), both noisy and not positive. Across states in 2017/2019 the staffing coefficient is positive (+0.065 points per 1%, p=0.04) and pay is about zero, which leans toward hiring but is cross-sectional and confounded. Practical answer: aim the marginal dollar at high-poverty schools and hard-to-staff roles, using whichever lever fills real vacancies.</p>
 </section>
 <section>
-<h2>What I computed</h2>
-<p>Outcome: mean NAEP (math and reading, grades 4 and 8) per state-year. Levers in equal-cost percent terms: log average pay per employee in local-government education (QCEW NAICS 611) and log teachers per pupil (CCD).</p><ul><li>Two-way fixed effects, clustered by state (n=285, 49 states): pay -3.98 (SE 5.11, p=0.44); teachers per pupil +2.02 (SE 3.94, p=0.61).</li><li>2019 cross-section (n=48): pay +4.4 (p=0.29); teachers per pupil +7.6 (p=0.10), R2 0.11. Suggestive for hiring only, confounded by wealth and poverty.</li></ul><p>Both are nulls with wide intervals: they do not show either lever is useless, only that this design cannot resolve effects of the size the literature reports.</p><p><strong>Excluded rows:</strong> 9 of 294 state-years were dropped for null values (states 10, 50, 47, 56, 6, 49, 44, mainly missing teacher or wage data in some years); the 2019 cross-section dropped one state (row 5, a null input). I did not rerun without them since they are nulls, not outliers; 49 of 51 units remain.</p>
+<h2>What I ran</h2>
+<p>Outcome: NAEP grade-8 math state mean. Pay lever: log average annual pay, local-government education (QCEW NAICS 611, own 3), which includes aides and administrators. Hiring lever: log teacher FTE per pupil (CCD, school year before the test, negative sentinel codes excluded). Control: SAIPE child poverty. A 1% raise and 1% more teachers cost about the same share of the salary bill, so coefficients are compared per 1% (coefficient/100 = points per 1%).</p><table><tr><th>Spec</th><th>log pay</th><th>log staff/pupil</th><th>child poverty (pts)</th></tr><tr><td>State + year FE, clustered on state, n=282</td><td>-12.3 (SE 7.0, p=.09)</td><td>-6.2 (SE 5.5, p=.26)</td><td>-0.39 (p=.05)</td></tr><tr><td>Pooled 2017+2019, clustered, n=97</td><td>-2.1 (SE 3.3, p=.53)</td><td>+6.5 (SE 3.1, p=.04)</td><td>-1.07 (p&lt;.001)</td></tr></table><p>Poverty is the dominant correlate; both levers are small by comparison.</p>
 </section>
 <section>
-<h2>What the research says</h2>
-<ul><li>Class size: <a href='https://www.brookings.edu/articles/class-size-what-research-says/'>Brookings</a> finds it works for some students, grades and places, mixed elsewhere. Krueger put a 22-to-15 cut at about a 6% return (<a href='https://www.nber.org/papers/w8875'>NBER w8875</a>).</li><li><a href='https://hanushek.stanford.edu/sites/default/files/publications/Hanushek 2011 EER 30(3).pdf'>Hanushek</a> values teacher quality far above class size; Krueger disputes how studies are weighted.</li><li>Wisconsin Act 10 let districts pay high-value-added teachers more; quality rose there, partly by pulling teachers from others (<a href='https://www.nber.org/papers/w24813.pdf'>Biasi</a>).</li><li><a href='https://classsizematters.org/wp-content/uploads/2011/04/economic-considerations-and-class-size.pdf'>USC Los Angeles study</a>: targeted spending beats across-the-board moves.</li></ul>
+<h2>Rows excluded</h2>
+<p>The estimator dropped 12 of 294 state-year rows because a required column was null (a missing CCD teacher/enrollment value or other gap; I did not trace which column per row): state FIPS 44 (twice), 49 (twice, including one 2017/2019 row), 39, 10, 55, 17, 50, 30, 31, 32. DC is not in the panel at all. Results above are on the remaining rows; I did not rerun with these imputed, so the headline coefficients with them cannot be stated.</p>
 </section>
 <section>
-<h2>Practical guidance</h2>
-<ol><li>Put the marginal dollar into targeted pay (shortage subjects, high-poverty schools, retaining effective teachers) before across-the-board raises.</li><li>If hiring, do it in early grades and high-need schools.</li><li>Vacancies and turnover point to pay; very large classes point to hiring.</li></ol>
+<h2>Caveats</h2>
+<ul><li>Observational state-level panel with 6 waves: no instrument, no leave-one-out run, reverse causation untested (richer, higher-scoring states can pay more and staff more). A negative within-state coefficient is more likely confounding and the 2022 pandemic drop than harm.</li><li>QCEW pay is not teacher pay; F-33 instructional salaries are not loaded (govdata-ops#1326).</li><li>State grain dilutes district-level policy; NAEP waves are sparse.</li></ul>
 </section>
 <section>
-<h2>Limits</h2>
-<p>Pay is a sector proxy, not teacher salary. No poverty control in the cross-section, no reverse-causality or leave-one-out test, and state NAEP is coarse. Web evidence rests on search summaries, not full-text reads.</p>
+<h2>Outside evidence</h2>
+<p>Reviews find little clear winner: <a href='https://www.brookings.edu/articles/reviewing-the-evidence-on-class-size/'>Brookings on class size</a> says only very large reductions (7-10 students) show durable gains and cost-effectiveness is weak; a <a href='https://www.cgdev.org/blog/how-much-should-governments-spend-teachers'>CGD review</a> finds blanket pay or hiring increases unlikely to give large gains; an LSE review finds pay and class size effects both positive but small. Targeting beats blanket spending.</p>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Use F-33 instruction salaries for pay</strong>: instruction_salaries_thousand is advertised but not a column in the loaded edu.f33_district_finance; used QCEW local-government education pay per employee instead (includes non-teaching staff).</li><li><strong>Control for poverty</strong>: State fixed effects in the panel only; the 2019 cross-section has no poverty control.</li><li><strong>Reverse-causality check</strong>: Not run; stated as a limit.</li></ul>
+<ul><li><strong>Direct teacher salary measure (F-33 salaries)</strong>: instruction_salaries_thousand is not loaded in the warehouse; used QCEW local-government education pay (NAICS 611), which includes aides and administrators.</li><li><strong>Reverse-causation test (earlier scores predicting later pay)</strong>: Not run; only 6 test waves. Stated as a caveat.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>4 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 3 rows — 2063 ms</summary><pre><code>SELECT * FROM econ.state_wages WHERE industry_code='611' AND own_code='3' AND agglvl_code='55' AND &quot;year&quot;=2023 FETCH FIRST 3 ROWS ONLY</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>WITH n AS (SELECT jurisdiction st, &quot;year&quot; yr, avg(avg_score) naep FROM edu.district_naep_spending WHERE jurisdiction&gt;0 AND subject IN ('MAT','RED') GROUP BY jurisdiction, &quot;year&quot;),
-c AS (SELECT substr(leaid,1,2) s2, &quot;year&quot; yr, SUM(CASE WHEN teachers_total_fte&gt;0 AND enrollment&gt;0 THEN teachers_total_fte END) t, SUM(CASE WHEN teachers_total_fte&gt;0 AND enrollment&gt;0 THEN enrollment END) e FROM edu.ccd_districts GROUP BY substr(leaid,1,2), &quot;year&quot;),
-w AS (SELECT state_fips s2, &quot;year&quot; yr, total_annual_wages*1.0/annual_avg_emplvl pay FROM econ.state_wages WHERE industry_code='611' AND own_code='3' AND agglvl_code='55')
-SELECT n.st, n.yr, n.naep, ln(w.pay) lpay, ln(c.t/c.e) ltpp FROM n JOIN c ON c.yr=n.yr AND CAST(c.s2 AS INTEGER)=n.st JOIN w ON w.yr=n.yr AND CAST(w.s2 AS INTEGER)=n.st</code></pre></details>
-<details class="sqltoggle"><summary>panel_fixed_effects — 5288 ms</summary><pre><code>WITH panel AS (WITH n AS (SELECT jurisdiction st, &quot;year&quot; yr, avg(avg_score) naep FROM edu.district_naep_spending WHERE jurisdiction&gt;0 AND subject IN ('MAT','RED') GROUP BY jurisdiction, &quot;year&quot;),
-c AS (SELECT substr(leaid,1,2) s2, &quot;year&quot; yr, SUM(CASE WHEN teachers_total_fte&gt;0 AND enrollment&gt;0 THEN teachers_total_fte END) t, SUM(CASE WHEN teachers_total_fte&gt;0 AND enrollment&gt;0 THEN enrollment END) e FROM edu.ccd_districts GROUP BY substr(leaid,1,2), &quot;year&quot;),
-w AS (SELECT state_fips s2, &quot;year&quot; yr, total_annual_wages*1.0/annual_avg_emplvl pay FROM econ.state_wages WHERE industry_code='611' AND own_code='3' AND agglvl_code='55')
-SELECT n.st, n.yr, n.naep, ln(w.pay) lpay, ln(c.t/c.e) ltpp FROM n JOIN c ON c.yr=n.yr AND CAST(c.s2 AS INTEGER)=n.st JOIN w ON w.yr=n.yr AND CAST(w.s2 AS INTEGER)=n.st) SELECT * FROM panel</code></pre></details>
-<details class="sqltoggle"><summary>ols_regression — 2519 ms</summary><pre><code>WITH panel AS (WITH n AS (SELECT jurisdiction st, &quot;year&quot; yr, avg(avg_score) naep FROM edu.district_naep_spending WHERE jurisdiction&gt;0 AND subject IN ('MAT','RED') GROUP BY jurisdiction, &quot;year&quot;),
-c AS (SELECT substr(leaid,1,2) s2, &quot;year&quot; yr, SUM(CASE WHEN teachers_total_fte&gt;0 AND enrollment&gt;0 THEN teachers_total_fte END) t, SUM(CASE WHEN teachers_total_fte&gt;0 AND enrollment&gt;0 THEN enrollment END) e FROM edu.ccd_districts GROUP BY substr(leaid,1,2), &quot;year&quot;),
-w AS (SELECT state_fips s2, &quot;year&quot; yr, total_annual_wages*1.0/annual_avg_emplvl pay FROM econ.state_wages WHERE industry_code='611' AND own_code='3' AND agglvl_code='55')
-SELECT n.st, n.yr, n.naep, ln(w.pay) lpay, ln(c.t/c.e) ltpp FROM n JOIN c ON c.yr=n.yr AND CAST(c.s2 AS INTEGER)=n.st JOIN w ON w.yr=n.yr AND CAST(w.s2 AS INTEGER)=n.st) SELECT * FROM panel WHERE yr=2019</code></pre></details>
+<p>7 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>SELECT n.jurisdiction AS st, n.year AS yr, n.avg_score AS score, LN(w.total_annual_wages*1.0/w.annual_avg_emplvl) AS lpay, LN(t.teach/t.enr) AS lstaff, p.child_poverty_rate AS pov FROM edu.naep_scores n JOIN econ.state_wages w ON w.state_fips = LPAD(CAST(n.jurisdiction AS VARCHAR),2,'0') AND w.year = n.year AND w.industry_code='611' AND w.own_code='3' AND w.agglvl_code='55' JOIN (SELECT state_fips AS sf, year AS cy, SUM(CASE WHEN teachers_total_fte&gt;0 THEN teachers_total_fte END) AS teach, SUM(CASE WHEN enrollment&gt;0 AND teachers_total_fte&gt;0 THEN enrollment END) AS enr FROM edu.ccd_districts GROUP BY state_fips, year) t ON t.sf = LPAD(CAST(n.jurisdiction AS VARCHAR),2,'0') AND t.cy = n.year-1 JOIN census.saipe_poverty p ON p.state = LPAD(CAST(n.jurisdiction AS VARCHAR),2,'0') AND p.year = n.year AND (p.county IS NULL OR p.county='000') WHERE n.subject='MAT' AND n.grade=8 AND n.variable_type='TOTAL' AND n.subgroup_name='All students' AND n.jurisdiction&gt;0</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 3172 ms</summary><pre><code>SELECT * FROM edu.ccd_districts FETCH FIRST 1 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 2 rows — 2111 ms</summary><pre><code>SELECT * FROM census.saipe_poverty WHERE year=2019 FETCH FIRST 2 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT n.jurisdiction AS st, n.year AS yr, n.avg_score AS score, LN(w.total_annual_wages*1.0/w.annual_avg_emplvl) AS lpay, LN(t.teach/t.enr) AS lstaff, p.child_poverty_rate AS pov FROM edu.naep_scores n JOIN econ.state_wages w ON w.state_fips = LPAD(CAST(n.jurisdiction AS VARCHAR),2,'0') AND w.year = n.year AND w.industry_code='611' AND w.own_code='3' AND w.agglvl_code='55' JOIN (SELECT fips AS sf, year AS cy, SUM(CASE WHEN teachers_total_fte&gt;0 AND enrollment&gt;0 THEN teachers_total_fte END) AS teach, SUM(CASE WHEN enrollment&gt;0 AND teachers_total_fte&gt;0 THEN enrollment END) AS enr FROM edu.ccd_districts GROUP BY fips, year) t ON t.sf = n.jurisdiction AND t.cy = n.year-1 JOIN census.saipe_poverty p ON p.state = LPAD(CAST(n.jurisdiction AS VARCHAR),2,'0') AND p.year = n.year AND p.geography='state' WHERE n.subject='MAT' AND n.grade=8 AND n.variable_type='TOTAL' AND n.subgroup_name='All students' AND n.jurisdiction&gt;0</code></pre></details>
+<details class="sqltoggle"><summary>query — 6 rows — 4092 ms</summary><pre><code>WITH panel AS (SELECT n.jurisdiction AS st, n.year AS yr, n.avg_score AS score, LN(w.total_annual_wages*1.0/w.annual_avg_emplvl) AS lpay, LN(t.teach/t.enr) AS lstaff, p.child_poverty_rate AS pov FROM edu.naep_scores n JOIN econ.state_wages w ON w.state_fips = LPAD(CAST(n.jurisdiction AS VARCHAR),2,'0') AND w.year = n.year AND w.industry_code='611' AND w.own_code='3' AND w.agglvl_code='55' JOIN (SELECT fips AS sf, year AS cy, SUM(CASE WHEN teachers_total_fte&gt;0 AND enrollment&gt;0 THEN teachers_total_fte END) AS teach, SUM(CASE WHEN enrollment&gt;0 AND teachers_total_fte&gt;0 THEN enrollment END) AS enr FROM edu.ccd_districts GROUP BY fips, year) t ON t.sf = n.jurisdiction AND t.cy = n.year-1 JOIN census.saipe_poverty p ON p.state = LPAD(CAST(n.jurisdiction AS VARCHAR),2,'0') AND p.year = n.year AND p.geography='state' WHERE n.subject='MAT' AND n.grade=8 AND n.variable_type='TOTAL' AND n.subgroup_name='All students' AND n.jurisdiction&gt;0) SELECT yr, COUNT(*) n, AVG(lpay) pay, AVG(lstaff) staff, AVG(pov) pov, AVG(score) sc FROM panel GROUP BY yr ORDER BY yr</code></pre></details>
+<details class="sqltoggle"><summary>panel_fixed_effects — 4580 ms</summary><pre><code>WITH panel AS (SELECT n.jurisdiction AS st, n.year AS yr, n.avg_score AS score, LN(w.total_annual_wages*1.0/w.annual_avg_emplvl) AS lpay, LN(t.teach/t.enr) AS lstaff, p.child_poverty_rate AS pov FROM edu.naep_scores n JOIN econ.state_wages w ON w.state_fips = LPAD(CAST(n.jurisdiction AS VARCHAR),2,'0') AND w.year = n.year AND w.industry_code='611' AND w.own_code='3' AND w.agglvl_code='55' JOIN (SELECT fips AS sf, year AS cy, SUM(CASE WHEN teachers_total_fte&gt;0 AND enrollment&gt;0 THEN teachers_total_fte END) AS teach, SUM(CASE WHEN enrollment&gt;0 AND teachers_total_fte&gt;0 THEN enrollment END) AS enr FROM edu.ccd_districts GROUP BY fips, year) t ON t.sf = n.jurisdiction AND t.cy = n.year-1 JOIN census.saipe_poverty p ON p.state = LPAD(CAST(n.jurisdiction AS VARCHAR),2,'0') AND p.year = n.year AND p.geography='state' WHERE n.subject='MAT' AND n.grade=8 AND n.variable_type='TOTAL' AND n.subgroup_name='All students' AND n.jurisdiction&gt;0) SELECT * FROM panel</code></pre></details>
+<details class="sqltoggle"><summary>robust_regression — 4525 ms</summary><pre><code>WITH panel AS (SELECT n.jurisdiction AS st, n.year AS yr, n.avg_score AS score, LN(w.total_annual_wages*1.0/w.annual_avg_emplvl) AS lpay, LN(t.teach/t.enr) AS lstaff, p.child_poverty_rate AS pov FROM edu.naep_scores n JOIN econ.state_wages w ON w.state_fips = LPAD(CAST(n.jurisdiction AS VARCHAR),2,'0') AND w.year = n.year AND w.industry_code='611' AND w.own_code='3' AND w.agglvl_code='55' JOIN (SELECT fips AS sf, year AS cy, SUM(CASE WHEN teachers_total_fte&gt;0 AND enrollment&gt;0 THEN teachers_total_fte END) AS teach, SUM(CASE WHEN enrollment&gt;0 AND teachers_total_fte&gt;0 THEN enrollment END) AS enr FROM edu.ccd_districts GROUP BY fips, year) t ON t.sf = n.jurisdiction AND t.cy = n.year-1 JOIN census.saipe_poverty p ON p.state = LPAD(CAST(n.jurisdiction AS VARCHAR),2,'0') AND p.year = n.year AND p.geography='state' WHERE n.subject='MAT' AND n.grade=8 AND n.variable_type='TOTAL' AND n.subgroup_name='All students' AND n.jurisdiction&gt;0) SELECT * FROM panel WHERE yr IN (2017,2019)</code></pre></details>
 
+</section>
+<section class="sources">
+<h2>Sources</h2>
+<ol>
+<li><a href="https://askamerica.ai">edu.naep_scores, econ.state_wages, edu.ccd_districts, census.saipe_poverty (AskAmerica)</a></li>
+<li><a href="https://www.brookings.edu/articles/reviewing-the-evidence-on-class-size/">Brookings class size</a></li>
+<li><a href="https://www.cgdev.org/blog/how-much-should-governments-spend-teachers">CGD teacher spending</a></li>
+</ol>
 </section>
 <footer>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>

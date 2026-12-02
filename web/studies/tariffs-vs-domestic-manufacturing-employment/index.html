@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Steel and aluminum employment rose modestly after 2018 tariffs (~4% and ~1%); appliance/washer employment is too small a slice of NAICS to see clearly, and 2025's tariffs are too recent to score</title>
+<title>Tariff-protected manufacturing industries saw small employment changes, mostly within a point or two of total manufacturing</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -14,6 +14,9 @@ h1{font-size:1.9rem;line-height:1.25;margin:0 0 .4rem;letter-spacing:-.01em}
 h2{font-size:1.15rem;margin:2.2rem 0 .6rem;letter-spacing:-.005em}
 h3{font-size:1rem;margin:1.4rem 0 .4rem}
 .subtitle{color:var(--muted);margin:0 0 1.6rem;font-size:.95rem}
+.under-review{margin:0 0 1.6rem;padding:.7rem 1rem;border:1px solid var(--rule);border-left:4px solid var(--link);border-radius:6px;overflow-wrap:anywhere}
+.under-review span{display:block;color:var(--muted);font-size:.75rem;text-transform:uppercase;letter-spacing:.06em}
+.under-review a{font-weight:600}
 .board{margin:0 0 2rem;padding:0;border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--bg)}
 .board svg{display:block;width:100%;height:auto}
 p{margin:0 0 .9rem}
@@ -31,6 +34,11 @@ summary:hover{color:var(--link)}
 summary:focus-visible{outline:2px solid var(--link);outline-offset:-2px}
 details[open] summary{border-bottom:1px solid var(--rule)}
 details > *:not(summary){margin:.7rem}
+.claim-detail dl{display:grid;grid-template-columns:11rem 1fr;gap:.45rem 1rem;align-items:baseline}
+.claim-detail dt{color:var(--muted);font-size:.8rem;font-weight:600;letter-spacing:.02em}
+.claim-detail dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.claim-detail dd ul{margin:0;padding-left:1.1rem}
+@media(max-width:600px){.claim-detail dl{grid-template-columns:1fr;gap:.1rem}.claim-detail dd{margin:0 0 .5rem}}
 pre{padding:.7rem;border-radius:6px;font:.82rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:color-mix(in srgb,var(--rule) 45%,transparent)}
 pre code{background:none;padding:0;font-size:inherit}
 tbody.srt:not(.s0){display:none}
@@ -88,6 +96,43 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);font-si
 figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:1px solid var(--rule)}
 .dl{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;text-decoration:none;color:var(--muted);letter-spacing:.03em}
 .dl:hover{color:var(--link)}
+@media screen{
+#s2-t1-s1:checked ~ table tbody.s0{display:none}
+#s2-t1-s1:checked ~ table tbody.s1{display:table-row-group}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"]{color:var(--link)}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"] .srtcue{opacity:1}
+#s2-t1-s1:checked ~ .srtreset{display:inline-block}
+#s2-t1-s2:checked ~ table tbody.s0{display:none}
+#s2-t1-s2:checked ~ table tbody.s2{display:table-row-group}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"]{color:var(--link)}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"] .srtcue{opacity:1}
+#s2-t1-s2:checked ~ .srtreset{display:inline-block}
+#s2-t1-s3:checked ~ table tbody.s0{display:none}
+#s2-t1-s3:checked ~ table tbody.s3{display:table-row-group}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"]{color:var(--link)}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"] .srtcue{opacity:1}
+#s2-t1-s3:checked ~ .srtreset{display:inline-block}
+#s2-t1-s4:checked ~ table tbody.s0{display:none}
+#s2-t1-s4:checked ~ table tbody.s4{display:table-row-group}
+#s2-t1-s4:checked ~ table label[for="s2-t1-s4"]{color:var(--link)}
+#s2-t1-s4:checked ~ table label[for="s2-t1-s4"] .srtcue{opacity:1}
+#s2-t1-s4:checked ~ .srtreset{display:inline-block}
+#s2-t1-s5:checked ~ table tbody.s0{display:none}
+#s2-t1-s5:checked ~ table tbody.s5{display:table-row-group}
+#s2-t1-s5:checked ~ table label[for="s2-t1-s5"]{color:var(--link)}
+#s2-t1-s5:checked ~ table label[for="s2-t1-s5"] .srtcue{opacity:1}
+#s2-t1-s5:checked ~ .srtreset{display:inline-block}
+#s2-t1-s6:checked ~ table tbody.s0{display:none}
+#s2-t1-s6:checked ~ table tbody.s6{display:table-row-group}
+#s2-t1-s6:checked ~ table label[for="s2-t1-s6"]{color:var(--link)}
+#s2-t1-s6:checked ~ table label[for="s2-t1-s6"] .srtcue{opacity:1}
+#s2-t1-s6:checked ~ .srtreset{display:inline-block}
+#s2-t1-s7:checked ~ table tbody.s0{display:none}
+#s2-t1-s7:checked ~ table tbody.s7{display:table-row-group}
+#s2-t1-s7:checked ~ table label[for="s2-t1-s7"]{color:var(--link)}
+#s2-t1-s7:checked ~ table label[for="s2-t1-s7"] .srtcue{opacity:1}
+#s2-t1-s7:checked ~ .srtreset{display:inline-block}
+}
 </style>
 </head>
 <body>
@@ -99,8 +144,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Steel and aluminum employment rose modestly after 2018 tariffs (~4% and ~1%); appliance/washer employment is too small a slice of NAICS to see clearly, and 2025's tariffs are too recent to score</h1>
-<p class="subtitle">BLS QCEW/CES, NAICS 3311+3312 (steel), 3313 (aluminum), 335220 (major appliances); 2015-2025</p>
+<h1>Tariff-protected manufacturing industries saw small employment changes, mostly within a point or two of total manufacturing</h1>
+<p class="subtitle">BLS CES national seasonally adjusted employment (econ.national_industry_employment); Feb 2018 to Dec 2019, and Feb 2025 to Sep 2026</p>
 </header>
 <figure class="board">
 <!--
@@ -120,7 +165,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 694" width="880" height="694" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 457" width="460" height="457" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -147,113 +192,132 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="694" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Manufacturing employment in tariff-protected industries, 2015-2025</text>
-  <text class="dash-subtitle" x="20" y="66" fill="#6b7280" style="font-size:9px">BLS QCEW private-sector employment (state sums), NAICS 3311+3312 (steel) and 3313 (aluminum); BLS CES supersector total (state_industry), M13 annual average</text>
-  <rect class="panel-edge" x="20" y="82" width="412" height="372" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="82" width="412" height="372" viewBox="0 0 412 372" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="372" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Steel and aluminum mill employment</text>
+  <rect class="dash-bg" x="0" y="0" width="460" height="457" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:13px">Employment change in tariff-protected manufacturi…</text>
+  <rect class="panel-edge" x="20" y="64" width="420" height="300" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="64" width="420" height="300" viewBox="0 0 420 300" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="420" height="300" class="chart-bg" fill="#ffffff"/>
+    <text id="p1-chart-title" class="title" x="210" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">% change in employment, two tariff episodes</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="91" y1="267.84" x2="390" y2="267.84" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-0" class="tick" x="83" y="271.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="91" y1="241.36" x2="390" y2="241.36" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-1" class="tick" x="83" y="245.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20,000</text>
-      <line class="grid" x1="91" y1="214.88" x2="390" y2="214.88" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-2" class="tick" x="83" y="218.88" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">40,000</text>
-      <line class="grid" x1="91" y1="188.40" x2="390" y2="188.40" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-3" class="tick" x="83" y="192.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">60,000</text>
-      <line class="grid" x1="91" y1="161.92" x2="390" y2="161.92" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-4" class="tick" x="83" y="165.92" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">80,000</text>
-      <line class="grid" x1="91" y1="135.44" x2="390" y2="135.44" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-5" class="tick" x="83" y="139.44" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">100,000</text>
-      <line class="grid" x1="91" y1="108.96" x2="390" y2="108.96" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-6" class="tick" x="83" y="112.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">120,000</text>
-      <line class="grid" x1="91" y1="82.48" x2="390" y2="82.48" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-7" class="tick" x="83" y="86.48" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">140,000</text>
-      <line class="grid" x1="91" y1="56.00" x2="390" y2="56.00" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-8" class="tick" x="83" y="60.00" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">160,000</text>
+      <line class="grid" x1="125" y1="56" x2="125" y2="208" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-0" class="tick" x="125" y="224" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-4.0%</text>
+      <line class="grid" x1="159.13" y1="56" x2="159.13" y2="208" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-1" class="tick" x="159.13" y="224" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-3.0%</text>
+      <line class="grid" x1="193.25" y1="56" x2="193.25" y2="208" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-2" class="tick" x="193.25" y="224" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-2.0%</text>
+      <line class="grid" x1="227.38" y1="56" x2="227.38" y2="208" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-3" class="tick" x="227.38" y="224" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-1.0%</text>
+      <line class="grid" x1="261.50" y1="56" x2="261.50" y2="208" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-4" class="tick" x="261.50" y="224" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.0%</text>
+      <line class="grid" x1="295.63" y1="56" x2="295.63" y2="208" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-5" class="tick" x="295.63" y="224" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1.0%</text>
+      <line class="grid" x1="329.75" y1="56" x2="329.75" y2="208" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-6" class="tick" x="329.75" y="224" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2.0%</text>
+      <line class="grid" x1="363.88" y1="56" x2="363.88" y2="208" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-7" class="tick" x="363.88" y="224" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">3.0%</text>
+      <line class="grid" x1="398" y1="56" x2="398" y2="208" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-8" class="tick" x="398" y="224" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">4.0%</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="91" y1="56" x2="91" y2="267.84" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="91" y1="267.84" x2="390" y2="267.84" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="261.50" y1="56" x2="261.50" y2="208" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="125" y1="208" x2="398" y2="208" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <text id="p1-x-axis-title" class="axis-title" x="240.50" y="324" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">Year</text>
-    <text id="p1-y-axis-title" class="axis-title" x="14" y="161.92" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 161.92)">Employees</text>
-    <g id="p1-x-axis-labels">
-      <text id="p1-xtick-2015" class="tick" x="104.59" y="281.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 104.59 281.84)">2015</text>
-      <text id="p1-xtick-2016" class="tick" x="131.77" y="281.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 131.77 281.84)">2016</text>
-      <text id="p1-xtick-2017" class="tick" x="158.95" y="281.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 158.95 281.84)">2017</text>
-      <text id="p1-xtick-2018" class="tick" x="186.14" y="281.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 186.14 281.84)">2018</text>
-      <text id="p1-xtick-2019" class="tick" x="213.32" y="281.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 213.32 281.84)">2019</text>
-      <text id="p1-xtick-2020" class="tick" x="240.50" y="281.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 240.50 281.84)">2020</text>
-      <text id="p1-xtick-2021" class="tick" x="267.68" y="281.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 267.68 281.84)">2021</text>
-      <text id="p1-xtick-2022" class="tick" x="294.86" y="281.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 294.86 281.84)">2022</text>
-      <text id="p1-xtick-2023" class="tick" x="322.05" y="281.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 322.05 281.84)">2023</text>
-      <text id="p1-xtick-2024" class="tick" x="349.23" y="281.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 349.23 281.84)">2024</text>
-      <text id="p1-xtick-2025" class="tick" x="376.41" y="281.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 376.41 281.84)">2025</text>
+    <text id="p1-value-axis-title" class="axis-title" x="261.50" y="252" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">% change</text>
+    <g id="p1-category-axis-labels">
+      <text id="p1-xtick-total-manufacturing" class="tick" x="117" y="70.86" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Total manufacturing</text>
+      <text id="p1-xtick-primary-metals" class="tick" x="117" y="92.57" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Primary metals</text>
+      <text id="p1-xtick-iron-steel-mills" class="tick" x="117" y="114.29" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Iron &amp; steel mills</text>
+      <text id="p1-xtick-foundries" class="tick" x="117" y="136" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Foundries</text>
+      <text id="p1-xtick-motor-vehicles" class="tick" x="117" y="157.71" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Motor vehicles</text>
+      <text id="p1-xtick-motor-vehicle-parts" class="tick" x="117" y="179.43" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Motor vehicle parts</text>
+      <text id="p1-xtick-fabricated-metals" class="tick" x="117" y="201.14" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Fabricated metals</text>
     </g>
-    <g id="p1-series-steel-naics-3311-3312" class="series">
-      <path id="p1-line-steel-naics-3311-3312" class="line" d="M 104.59 78.87 L 131.77 91.05 L 158.95 93.17 L 186.14 87.30 L 213.32 83.22 L 240.50 92.86 L 267.68 94.30 L 294.86 87.55 L 322.05 81.81 L 349.23 81.30 L 376.41 85.67" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-      <circle id="p1-mark-steel-naics-3311-3312-2015" class="point" cx="104.59" cy="78.87" r="3" fill="#2563eb"/>
-      <circle id="p1-mark-steel-naics-3311-3312-2016" class="point" cx="131.77" cy="91.05" r="3" fill="#2563eb"/>
-      <circle id="p1-mark-steel-naics-3311-3312-2017" class="point" cx="158.95" cy="93.17" r="3" fill="#2563eb"/>
-      <circle id="p1-mark-steel-naics-3311-3312-2018" class="point" cx="186.14" cy="87.30" r="3" fill="#2563eb"/>
-      <circle id="p1-mark-steel-naics-3311-3312-2019" class="point" cx="213.32" cy="83.22" r="3" fill="#2563eb"/>
-      <circle id="p1-mark-steel-naics-3311-3312-2020" class="point" cx="240.50" cy="92.86" r="3" fill="#2563eb"/>
-      <circle id="p1-mark-steel-naics-3311-3312-2021" class="point" cx="267.68" cy="94.30" r="3" fill="#2563eb"/>
-      <circle id="p1-mark-steel-naics-3311-3312-2022" class="point" cx="294.86" cy="87.55" r="3" fill="#2563eb"/>
-      <circle id="p1-mark-steel-naics-3311-3312-2023" class="point" cx="322.05" cy="81.81" r="3" fill="#2563eb"/>
-      <circle id="p1-mark-steel-naics-3311-3312-2024" class="point" cx="349.23" cy="81.30" r="3" fill="#2563eb"/>
-      <circle id="p1-mark-steel-naics-3311-3312-2025" class="point" cx="376.41" cy="85.67" r="3" fill="#2563eb"/>
+    <g id="p1-series-feb-2018-to-dec-2019" class="series">
+      <g class="hover">
+        <title>Total manufacturing — Feb 2018 to Dec 2019: 1.7%</title>
+        <rect id="p1-mark-feb-2018-to-dec-2019-total-manufacturing" class="bar" x="261.50" y="59.91" width="58.01" height="5.95" fill="#2563eb"/>
+        <rect class="hit" x="125" y="54.88" width="273" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Primary metals — Feb 2018 to Dec 2019: 1.0%</title>
+        <rect id="p1-mark-feb-2018-to-dec-2019-primary-metals" class="bar" x="261.50" y="81.62" width="34.13" height="5.95" fill="#2563eb"/>
+        <rect class="hit" x="125" y="76.60" width="273" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Iron &amp; steel mills — Feb 2018 to Dec 2019: 3.6%</title>
+        <rect id="p1-mark-feb-2018-to-dec-2019-iron-steel-mills" class="bar" x="261.50" y="103.34" width="122.85" height="5.95" fill="#2563eb"/>
+        <rect class="hit" x="125" y="98.31" width="273" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Foundries — Feb 2018 to Dec 2019: -0.9%</title>
+        <rect id="p1-mark-feb-2018-to-dec-2019-foundries" class="bar" x="230.79" y="125.05" width="30.71" height="5.95" fill="#2563eb"/>
+        <rect class="hit" x="125" y="120.03" width="273" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Motor vehicles — Feb 2018 to Dec 2019: 3.3%</title>
+        <rect id="p1-mark-feb-2018-to-dec-2019-motor-vehicles" class="bar" x="261.50" y="146.77" width="112.61" height="5.95" fill="#2563eb"/>
+        <rect class="hit" x="125" y="141.74" width="273" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Motor vehicle parts — Feb 2018 to Dec 2019: -1.8%</title>
+        <rect id="p1-mark-feb-2018-to-dec-2019-motor-vehicle-parts" class="bar" x="200.08" y="168.48" width="61.43" height="5.95" fill="#2563eb"/>
+        <rect class="hit" x="125" y="163.45" width="273" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Fabricated metals — Feb 2018 to Dec 2019: 1.4%</title>
+        <rect id="p1-mark-feb-2018-to-dec-2019-fabricated-metals" class="bar" x="261.50" y="190.19" width="47.77" height="5.95" fill="#2563eb"/>
+        <rect class="hit" x="125" y="185.17" width="273" height="16" fill="#000" fill-opacity="0"/>
+      </g>
     </g>
-    <g id="p1-series-aluminum-naics-3313" class="series">
-      <path id="p1-line-aluminum-naics-3313" class="line" d="M 104.59 192.89 L 131.77 197.75 L 158.95 194.57 L 186.14 193.30 L 213.32 190.78 L 240.50 196.43 L 267.68 195.75 L 294.86 191.30 L 322.05 191.50 L 349.23 192.91 L 376.41 193.78" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-      <circle id="p1-mark-aluminum-naics-3313-2015" class="point" cx="104.59" cy="192.89" r="3" fill="#ea580c"/>
-      <circle id="p1-mark-aluminum-naics-3313-2016" class="point" cx="131.77" cy="197.75" r="3" fill="#ea580c"/>
-      <circle id="p1-mark-aluminum-naics-3313-2017" class="point" cx="158.95" cy="194.57" r="3" fill="#ea580c"/>
-      <circle id="p1-mark-aluminum-naics-3313-2018" class="point" cx="186.14" cy="193.30" r="3" fill="#ea580c"/>
-      <circle id="p1-mark-aluminum-naics-3313-2019" class="point" cx="213.32" cy="190.78" r="3" fill="#ea580c"/>
-      <circle id="p1-mark-aluminum-naics-3313-2020" class="point" cx="240.50" cy="196.43" r="3" fill="#ea580c"/>
-      <circle id="p1-mark-aluminum-naics-3313-2021" class="point" cx="267.68" cy="195.75" r="3" fill="#ea580c"/>
-      <circle id="p1-mark-aluminum-naics-3313-2022" class="point" cx="294.86" cy="191.30" r="3" fill="#ea580c"/>
-      <circle id="p1-mark-aluminum-naics-3313-2023" class="point" cx="322.05" cy="191.50" r="3" fill="#ea580c"/>
-      <circle id="p1-mark-aluminum-naics-3313-2024" class="point" cx="349.23" cy="192.91" r="3" fill="#ea580c"/>
-      <circle id="p1-mark-aluminum-naics-3313-2025" class="point" cx="376.41" cy="193.78" r="3" fill="#ea580c"/>
+    <g id="p1-series-feb-2025-to-sep-2026" class="series">
+      <g class="hover">
+        <title>Total manufacturing — Feb 2025 to Sep 2026: -0.1%</title>
+        <rect id="p1-mark-feb-2025-to-sep-2026-total-manufacturing" class="bar" x="258.09" y="66.86" width="3.41" height="5.95" fill="#ea580c"/>
+        <rect class="hit" x="125" y="61.83" width="273" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Primary metals — Feb 2025 to Sep 2026: 1.3%</title>
+        <rect id="p1-mark-feb-2025-to-sep-2026-primary-metals" class="bar" x="261.50" y="88.57" width="44.36" height="5.95" fill="#ea580c"/>
+        <rect class="hit" x="125" y="83.55" width="273" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Iron &amp; steel mills — Feb 2025 to Sep 2026: 1.2%</title>
+        <rect id="p1-mark-feb-2025-to-sep-2026-iron-steel-mills" class="bar" x="261.50" y="110.29" width="40.95" height="5.95" fill="#ea580c"/>
+        <rect class="hit" x="125" y="105.26" width="273" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Foundries — Feb 2025 to Sep 2026: 2.1%</title>
+        <rect id="p1-mark-feb-2025-to-sep-2026-foundries" class="bar" x="261.50" y="132" width="71.66" height="5.95" fill="#ea580c"/>
+        <rect class="hit" x="125" y="126.97" width="273" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Motor vehicles — Feb 2025 to Sep 2026: 2.4%</title>
+        <rect id="p1-mark-feb-2025-to-sep-2026-motor-vehicles" class="bar" x="261.50" y="153.71" width="81.90" height="5.95" fill="#ea580c"/>
+        <rect class="hit" x="125" y="148.69" width="273" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Motor vehicle parts — Feb 2025 to Sep 2026: -3.2%</title>
+        <rect id="p1-mark-feb-2025-to-sep-2026-motor-vehicle-parts" class="bar" x="152.30" y="175.43" width="109.20" height="5.95" fill="#ea580c"/>
+        <rect class="hit" x="125" y="170.40" width="273" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Fabricated metals — Feb 2025 to Sep 2026: 2.3%</title>
+        <rect id="p1-mark-feb-2025-to-sep-2026-fabricated-metals" class="bar" x="261.50" y="197.14" width="78.49" height="5.95" fill="#ea580c"/>
+        <rect class="hit" x="125" y="192.12" width="273" height="16" fill="#000" fill-opacity="0"/>
+      </g>
     </g>
     <g id="p1-legend">
-      <rect id="p1-legend-swatch-steel-naics-3311-3312" x="48.50" y="338" width="11" height="11" fill="#2563eb"/>
-      <text id="p1-legend-label-steel-naics-3311-3312" class="legend-label" x="64.50" y="347" fill="#1f2328" font-size="11" style="font-size:11px">Steel (NAICS 3311+3312)</text>
-      <rect id="p1-legend-swatch-aluminum-naics-3313" x="217.50" y="338" width="11" height="11" fill="#ea580c"/>
-      <text id="p1-legend-label-aluminum-naics-3313" class="legend-label" x="233.50" y="347" fill="#1f2328" font-size="11" style="font-size:11px">Aluminum (NAICS 3313)</text>
+      <rect id="p1-legend-swatch-feb-2018-to-dec-2019" x="68.50" y="266" width="11" height="11" fill="#2563eb"/>
+      <text id="p1-legend-label-feb-2018-to-dec-2019" class="legend-label" x="84.50" y="275" fill="#1f2328" font-size="11" style="font-size:11px">Feb 2018 to Dec 2019</text>
+      <rect id="p1-legend-swatch-feb-2025-to-sep-2026" x="218.50" y="266" width="11" height="11" fill="#ea580c"/>
+      <text id="p1-legend-label-feb-2025-to-sep-2026" class="legend-label" x="234.50" y="275" fill="#1f2328" font-size="11" style="font-size:11px">Feb 2025 to Sep 2026</text>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
   </svg>
-  <text class="caption" x="24" y="467" fill="#6b7280">Section 232 tariffs took effect March/June 2018. Employment rose</text>
-  <text class="caption" x="24" y="480" fill="#6b7280">through 2019, dipped in the pandemic, and by 2025 sits only modestly…</text>
-  <g id="p2-stat">
-  <rect class="panel-edge" x="448" y="214" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="464" y="250" fill="#6b7280">Steel mills employment, 2017 to 2025</text>
-  <text class="stat-value" x="464" y="280" fill="#1f2328">+5,661 jobs</text>
-  <text class="stat-delta" x="464" y="300" fill="#059669">+4.3%</text>
-  </g>
-  <text class="caption" x="452" y="467" fill="#6b7280">NAICS 3311+3312, state-QCEW sum</text>
-  <g id="p3-stat">
-  <rect class="panel-edge" x="20" y="502" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="36" y="538" fill="#6b7280">Aluminum employment, 2017 to 2025</text>
-  <text class="stat-value" x="36" y="568" fill="#1f2328">+597 jobs</text>
-  <text class="stat-delta" x="36" y="588" fill="#6b7280">+1.1%</text>
-  </g>
-  <text class="caption" x="24" y="623" fill="#6b7280">NAICS 3313, state-QCEW sum</text>
-  <g id="p4-stat">
-  <rect class="panel-edge" x="448" y="502" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="464" y="538" fill="#6b7280">All U.S. manufacturing, 2017 to 2025</text>
-  <text class="stat-value" x="464" y="568" fill="#1f2328">+170,600 jobs</text>
-  <text class="stat-delta" x="464" y="588" fill="#6b7280">+1.4%</text>
-  </g>
-  <text class="caption" x="452" y="623" fill="#6b7280">All NAICS 31-33, BLS CES, same window</text>
+  <text class="footnote" x="20" y="390" fill="#6b7280">Raw before/after changes, not causal estimates. Industries not matched to</text>
+  <text class="footnote" x="20" y="404" fill="#6b7280">a control group.</text>
   <g id="brand">
-  <svg x="20" y="653" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="416" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -262,162 +326,60 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="668" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="431" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:59947/a/d2c9dc80f0c409e36ddccd426b016a53.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:50369/a/a279c01525146443c606c9f143b241ae.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Summary</h2>
-<p>Manufacturing employment in the two industries that got the clearest, longest-running tariff protection — steel (NAICS 3311+3312) and aluminum (NAICS 3313), protected by Section 232 tariffs since March/June 2018 — rose only modestly: steel employment is up roughly <strong>4.3% (~5,700 jobs)</strong> and aluminum roughly <strong>1.1% (~600 jobs)</strong> from 2017 (the last full pre-tariff year) to 2025. Most of the steel gain happened by 2019 and was partly given back in the pandemic; it has not grown much further since. Washing-machine assembly (protected by a separate, 2018 Section 201 safeguard tariff) is not separately trackable in this government data — NAICS lumps washers into a much broader "major household appliance" code — but the peer-reviewed academic study of that specific tariff (Flaaen, Hortaçsu &amp; Tintelnot, <em>American Economic Review</em>) found it created about <strong>1,800 U.S. jobs</strong> at Whirlpool (Ohio), Samsung (South Carolina) and LG (Tennessee) plants, at a cost to consumers of roughly <strong>$817,000 per job</strong>. Total U.S. manufacturing employment, meanwhile, grew about the same modest 1.4% over the same 2017-2025 window, so the protected industries did not meaningfully outperform manufacturing as a whole — and multiple independent studies (Federal Reserve Board; Cox &amp; Russ) find the steel/aluminum tariffs' input-cost increases cost roughly <strong>75,000 jobs</strong> in downstream, steel/aluminum-using manufacturing, versus perhaps 1,000-20,000 jobs gained directly in steel production, because steel-consuming industries employ far more workers than steel-producing ones.</p>
+<p>Protected industries gained or lost only a few percent. Steel mills: +3.6% (Feb 2018 to Dec 2019) and +1.2% (Feb 2025 to Sep 2026). Primary metals: +1.0% and +1.3%. Motor vehicle parts fell 1.8% and then 3.2%. Total manufacturing was +1.7% in 2018-19 and -0.1% in 2025-26. Raw changes do not isolate tariff effects.</p>
 </section>
 <section>
-<h2>Which industries actually got tariff protection</h2>
-<p>Tariff protection for manufacturing came in two separate waves:</p><ul><li><strong>2018, Section 201 safeguard tariffs</strong> (effective Feb 2018): large residential washing machines and imported solar cells/modules.</li><li><strong>2018, Section 232 national-security tariffs</strong> (effective Mar-Jun 2018): steel (25%) and aluminum (10%) imports, essentially economy-wide by country of origin.</li><li><strong>2025, expanded Section 232 tariffs</strong>: steel and aluminum tariffs doubled to 50% (June 2025), plus new or threatened Section 232 actions on autos, copper, semiconductors, lumber and pharmaceuticals.</li></ul><p>This report focuses employment measurement on steel and aluminum, the two industries with a clean NAICS code, a full pre/post period in BLS data, and no confounding broader category. Washing machines and solar cells do not have their own NAICS codes (they sit inside 335220 and 334413/334419, both far broader categories with heavy state-level data suppression), so government employment data cannot isolate them — the academic literature that used firm-level and trade data is the better source there and is cited above.</p>
+<h2>Results (thousands of jobs, BLS CES, seasonally adjusted)</h2>
+<input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s5"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s6"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s7"><table><tr><th><label class="srth" for="s2-t1-s1">Industry<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s2">Feb18<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">Dec19<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">%<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s5">Feb25<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s6">Sep26<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s7">%<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>Total manufacturing</td><td>12,551</td><td>12,760</td><td>+1.7</td><td>12,671</td><td>12,662</td><td>-0.1</td></tr><tr><td>Primary metals</td><td>377.0</td><td>380.8</td><td>+1.0</td><td>365.1</td><td>369.9</td><td>+1.3</td></tr><tr><td>Iron and steel mills</td><td>83.3</td><td>86.3</td><td>+3.6</td><td>84.2</td><td>85.2</td><td>+1.2</td></tr><tr><td>Foundries</td><td>117.7</td><td>116.6</td><td>-0.9</td><td>101.8</td><td>103.9</td><td>+2.1</td></tr><tr><td>Motor vehicles</td><td>232.4</td><td>240.1</td><td>+3.3</td><td>288.8</td><td>295.7</td><td>+2.4</td></tr><tr><td>Motor vehicle parts</td><td>594.5</td><td>583.8</td><td>-1.8</td><td>530.8</td><td>513.9</td><td>-3.2</td></tr><tr><td>Fabricated metals</td><td>1,449.5</td><td>1,470.5</td><td>+1.4</td><td>1,435.7</td><td>1,468.6</td><td>+2.3</td></tr></tbody><tbody class="srt s1"><tr><td>Fabricated metals</td><td>1,449.5</td><td>1,470.5</td><td>+1.4</td><td>1,435.7</td><td>1,468.6</td><td>+2.3</td></tr><tr><td>Foundries</td><td>117.7</td><td>116.6</td><td>-0.9</td><td>101.8</td><td>103.9</td><td>+2.1</td></tr><tr><td>Iron and steel mills</td><td>83.3</td><td>86.3</td><td>+3.6</td><td>84.2</td><td>85.2</td><td>+1.2</td></tr><tr><td>Motor vehicle parts</td><td>594.5</td><td>583.8</td><td>-1.8</td><td>530.8</td><td>513.9</td><td>-3.2</td></tr><tr><td>Motor vehicles</td><td>232.4</td><td>240.1</td><td>+3.3</td><td>288.8</td><td>295.7</td><td>+2.4</td></tr><tr><td>Primary metals</td><td>377.0</td><td>380.8</td><td>+1.0</td><td>365.1</td><td>369.9</td><td>+1.3</td></tr><tr><td>Total manufacturing</td><td>12,551</td><td>12,760</td><td>+1.7</td><td>12,671</td><td>12,662</td><td>-0.1</td></tr></tbody><tbody class="srt s2"><tr><td>Total manufacturing</td><td>12,551</td><td>12,760</td><td>+1.7</td><td>12,671</td><td>12,662</td><td>-0.1</td></tr><tr><td>Fabricated metals</td><td>1,449.5</td><td>1,470.5</td><td>+1.4</td><td>1,435.7</td><td>1,468.6</td><td>+2.3</td></tr><tr><td>Motor vehicle parts</td><td>594.5</td><td>583.8</td><td>-1.8</td><td>530.8</td><td>513.9</td><td>-3.2</td></tr><tr><td>Primary metals</td><td>377.0</td><td>380.8</td><td>+1.0</td><td>365.1</td><td>369.9</td><td>+1.3</td></tr><tr><td>Motor vehicles</td><td>232.4</td><td>240.1</td><td>+3.3</td><td>288.8</td><td>295.7</td><td>+2.4</td></tr><tr><td>Foundries</td><td>117.7</td><td>116.6</td><td>-0.9</td><td>101.8</td><td>103.9</td><td>+2.1</td></tr><tr><td>Iron and steel mills</td><td>83.3</td><td>86.3</td><td>+3.6</td><td>84.2</td><td>85.2</td><td>+1.2</td></tr></tbody><tbody class="srt s3"><tr><td>Total manufacturing</td><td>12,551</td><td>12,760</td><td>+1.7</td><td>12,671</td><td>12,662</td><td>-0.1</td></tr><tr><td>Fabricated metals</td><td>1,449.5</td><td>1,470.5</td><td>+1.4</td><td>1,435.7</td><td>1,468.6</td><td>+2.3</td></tr><tr><td>Motor vehicle parts</td><td>594.5</td><td>583.8</td><td>-1.8</td><td>530.8</td><td>513.9</td><td>-3.2</td></tr><tr><td>Primary metals</td><td>377.0</td><td>380.8</td><td>+1.0</td><td>365.1</td><td>369.9</td><td>+1.3</td></tr><tr><td>Motor vehicles</td><td>232.4</td><td>240.1</td><td>+3.3</td><td>288.8</td><td>295.7</td><td>+2.4</td></tr><tr><td>Foundries</td><td>117.7</td><td>116.6</td><td>-0.9</td><td>101.8</td><td>103.9</td><td>+2.1</td></tr><tr><td>Iron and steel mills</td><td>83.3</td><td>86.3</td><td>+3.6</td><td>84.2</td><td>85.2</td><td>+1.2</td></tr></tbody><tbody class="srt s4"><tr><td>Iron and steel mills</td><td>83.3</td><td>86.3</td><td>+3.6</td><td>84.2</td><td>85.2</td><td>+1.2</td></tr><tr><td>Motor vehicles</td><td>232.4</td><td>240.1</td><td>+3.3</td><td>288.8</td><td>295.7</td><td>+2.4</td></tr><tr><td>Total manufacturing</td><td>12,551</td><td>12,760</td><td>+1.7</td><td>12,671</td><td>12,662</td><td>-0.1</td></tr><tr><td>Fabricated metals</td><td>1,449.5</td><td>1,470.5</td><td>+1.4</td><td>1,435.7</td><td>1,468.6</td><td>+2.3</td></tr><tr><td>Primary metals</td><td>377.0</td><td>380.8</td><td>+1.0</td><td>365.1</td><td>369.9</td><td>+1.3</td></tr><tr><td>Foundries</td><td>117.7</td><td>116.6</td><td>-0.9</td><td>101.8</td><td>103.9</td><td>+2.1</td></tr><tr><td>Motor vehicle parts</td><td>594.5</td><td>583.8</td><td>-1.8</td><td>530.8</td><td>513.9</td><td>-3.2</td></tr></tbody><tbody class="srt s5"><tr><td>Total manufacturing</td><td>12,551</td><td>12,760</td><td>+1.7</td><td>12,671</td><td>12,662</td><td>-0.1</td></tr><tr><td>Fabricated metals</td><td>1,449.5</td><td>1,470.5</td><td>+1.4</td><td>1,435.7</td><td>1,468.6</td><td>+2.3</td></tr><tr><td>Motor vehicle parts</td><td>594.5</td><td>583.8</td><td>-1.8</td><td>530.8</td><td>513.9</td><td>-3.2</td></tr><tr><td>Primary metals</td><td>377.0</td><td>380.8</td><td>+1.0</td><td>365.1</td><td>369.9</td><td>+1.3</td></tr><tr><td>Motor vehicles</td><td>232.4</td><td>240.1</td><td>+3.3</td><td>288.8</td><td>295.7</td><td>+2.4</td></tr><tr><td>Foundries</td><td>117.7</td><td>116.6</td><td>-0.9</td><td>101.8</td><td>103.9</td><td>+2.1</td></tr><tr><td>Iron and steel mills</td><td>83.3</td><td>86.3</td><td>+3.6</td><td>84.2</td><td>85.2</td><td>+1.2</td></tr></tbody><tbody class="srt s6"><tr><td>Total manufacturing</td><td>12,551</td><td>12,760</td><td>+1.7</td><td>12,671</td><td>12,662</td><td>-0.1</td></tr><tr><td>Fabricated metals</td><td>1,449.5</td><td>1,470.5</td><td>+1.4</td><td>1,435.7</td><td>1,468.6</td><td>+2.3</td></tr><tr><td>Motor vehicle parts</td><td>594.5</td><td>583.8</td><td>-1.8</td><td>530.8</td><td>513.9</td><td>-3.2</td></tr><tr><td>Primary metals</td><td>377.0</td><td>380.8</td><td>+1.0</td><td>365.1</td><td>369.9</td><td>+1.3</td></tr><tr><td>Motor vehicles</td><td>232.4</td><td>240.1</td><td>+3.3</td><td>288.8</td><td>295.7</td><td>+2.4</td></tr><tr><td>Foundries</td><td>117.7</td><td>116.6</td><td>-0.9</td><td>101.8</td><td>103.9</td><td>+2.1</td></tr><tr><td>Iron and steel mills</td><td>83.3</td><td>86.3</td><td>+3.6</td><td>84.2</td><td>85.2</td><td>+1.2</td></tr></tbody><tbody class="srt s7"><tr><td>Motor vehicles</td><td>232.4</td><td>240.1</td><td>+3.3</td><td>288.8</td><td>295.7</td><td>+2.4</td></tr><tr><td>Fabricated metals</td><td>1,449.5</td><td>1,470.5</td><td>+1.4</td><td>1,435.7</td><td>1,468.6</td><td>+2.3</td></tr><tr><td>Foundries</td><td>117.7</td><td>116.6</td><td>-0.9</td><td>101.8</td><td>103.9</td><td>+2.1</td></tr><tr><td>Primary metals</td><td>377.0</td><td>380.8</td><td>+1.0</td><td>365.1</td><td>369.9</td><td>+1.3</td></tr><tr><td>Iron and steel mills</td><td>83.3</td><td>86.3</td><td>+3.6</td><td>84.2</td><td>85.2</td><td>+1.2</td></tr><tr><td>Total manufacturing</td><td>12,551</td><td>12,760</td><td>+1.7</td><td>12,671</td><td>12,662</td><td>-0.1</td></tr><tr><td>Motor vehicle parts</td><td>594.5</td><td>583.8</td><td>-1.8</td><td>530.8</td><td>513.9</td><td>-3.2</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>Windows start the month before the steel/aluminum (Mar 2018) and 2025 steel/aluminum/auto actions. The 2018-19 window ends before COVID; the 2025-26 window ends at the last month loaded for detailed series.</p>
 </section>
 <section>
-<h2>Steel and aluminum: the data</h2>
-<p>Source: BLS Quarterly Census of Employment and Wages (QCEW), private-sector employment (own_code=5), summed across all reporting states (econ.state_wages), industry codes 3311+3312 (iron/steel mills and steel pipe/tube) and 3313 (aluminum production/processing). QCEW suppresses cells for small-employer disclosure risk; roughly 20-25% of state cells for these industries are suppressed, so this sum understates BLS's own published national total by about 3-5% (confirmed by comparing against econ.national_wages, which carries BLS's true national figure, for the years that table has loaded: 2015-2016 and 2023-2025). The trend and direction of the state-sum series track the true national series closely in those overlap years, so the year-over-year change is reliable even though the absolute level is a lower bound.</p><table><tr><th>Industry</th><th>2017 (pre-tariff)</th><th>2019 (post-tariff)</th><th>2025 (latest)</th><th>Change 2017-2025</th></tr><tr><td>Steel (NAICS 3311+3312)</td><td>131,928</td><td>139,442</td><td>137,589</td><td>+5,661 (+4.3%)</td></tr><tr><td>Aluminum (NAICS 3313)</td><td>55,342</td><td>58,202</td><td>55,939</td><td>+597 (+1.1%)</td></tr><tr><td>All U.S. manufacturing (context)</td><td>12,499,600</td><td>12,849,800</td><td>12,670,200</td><td>+170,600 (+1.4%)</td></tr></table><p>Both industries gained the most in the first two years after the tariff (2017-2019: steel +5.7%, aluminum +5.2%), consistent with the tariffs' immediate protective effect, then gave back some of that gain in the 2020 pandemic downturn and have grown only slowly since — 2025 employment in both industries sits close to, but not dramatically above, where it was in 2019.</p>
-</section>
-<section>
-<h2>Why the net effect on manufacturing looks smaller than the headline steel/aluminum numbers</h2>
-<p>Steel and aluminum together employ roughly 190,000-200,000 people; industries that <em>use</em> steel and aluminum as an input (autos, machinery, appliances, construction products) employ well over 12 million. A Federal Reserve Board study, cited by economists Lydia Cox and Kadee Russ, estimated the 2018 Section 232 tariffs' higher input costs reduced employment in steel/aluminum-consuming manufacturing by about 0.6%, or roughly <strong>75,000 jobs</strong> — against maybe 1,000 to 20,000 jobs gained directly in steel and aluminum production (estimates vary by source; the USITC's 2023 study, using investment announcements, put steel investment-linked job creation as high as ~20,000). That asymmetry — a large downstream industry absorbing a small cost increase versus a small upstream industry capturing a large price increase — is the standard finding across this literature and is consistent with total manufacturing employment (+1.4%) growing no faster than the protected industries themselves over the same window.</p>
-</section>
-<section>
-<h2>2025 tariffs: too recent to measure</h2>
-<p>The June 2025 doubling of steel/aluminum tariffs to 50%, and new Section 232 actions on autos, copper, lumber, semiconductors and pharmaceuticals, are within this year's data but BLS QCEW (the industry-detail employment source used above) publishes with roughly a one-year lag, so full-year 2025 effects are not yet measurable at NAICS-industry grain. Early commentary (Cato Institute, PIIE) describes the benefits as concentrated in a small number of metals-producing regions and the costs as diffuse across steel/aluminum-consuming manufacturers and households — the same pattern seen in 2018 — but this is not yet a completed-year finding.</p>
+<h2>Caveats and literature</h2>
+<p>These are before/after changes with no control group and are not causal. Flaaen and Pierce (Fed, 2019) found more tariff-exposed manufacturing industries lost jobs relative to others, because input costs and retaliation outweighed protection. Autor, Beck, Dorn and Hanson (2024) found import tariffs neither raised nor lowered county employment. Aluminum smelting was not separately available. Industry choice matters: steel mills rose 3.6% while the broader primary metals group rose 1.0% over the same window.</p>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Washing-machine/solar employment specifically</strong>: No NAICS code isolates washing-machine or solar-panel assembly alone; 335220 (Major Household Appliance Mfg) and 334413 (Semiconductor/photovoltaic devices) are much broader categories, heavily suppressed at state grain. Used the peer-reviewed Flaaen/Hortaçsu/Tintelnot (AER) firm-level estimate for washers instead of a QCEW figure, and flagged solar as not separable in this data.</li></ul>
+<ul><li><strong>Causal attribution to tariffs</strong>: Only raw before/after changes computed; no control group. Cited literature (Flaaen-Pierce; Autor et al.) instead.</li><li><strong>Aluminum smelting separately</strong>: CES aluminum series (NAICS 3313) not in loaded codes; nonferrous and primary metals used.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>29 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 34 rows — 2112 ms</summary><pre><code>SELECT naics_code, naics_title, level FROM ref.naics WHERE naics_title ILIKE '%steel%' OR naics_title ILIKE '%aluminum%' OR naics_title ILIKE '%laundry equipment%' OR naics_title ILIKE '%solar%' OR naics_title ILIKE '%photovoltaic%' OR naics_title ILIKE '%household appliance%' ORDER BY naics_code</code></pre></details>
-<details class="sqltoggle"><summary>query — 12 rows — 925 ms</summary><pre><code>SELECT industry_code, count(*) FROM econ.state_wages WHERE industry_code IN ('331','3311','331110','3312','3313','335','3352','335220','3344','334413','2211','221114') AND &quot;year&quot;='2018' GROUP BY industry_code</code></pre></details>
-<details class="sqltoggle"><summary>query — 3 rows — 910 ms</summary><pre><code>SELECT industry_code, own_code, agglvl_code, count(*) FROM econ.state_wages WHERE industry_code IN ('331110','3313','335220') AND &quot;year&quot;='2018' GROUP BY industry_code, own_code, agglvl_code ORDER BY industry_code</code></pre></details>
-<details class="sqltoggle"><summary>query — 64 rows — 1027 ms</summary><pre><code>SELECT industry_code, &quot;year&quot;, SUM(annual_avg_emplvl) AS emp, COUNT(*) AS n_states_reported, SUM(CASE WHEN annual_avg_emplvl IS NULL THEN 1 ELSE 0 END) AS n_suppressed
-FROM econ.state_wages
-WHERE industry_code IN ('331110','3311','3312','3313','335220','334413')
-  AND own_code='5'
-  AND &quot;year&quot; IN ('2015','2016','2017','2018','2019','2020','2021','2022','2023','2024','2025')
-GROUP BY industry_code, &quot;year&quot;
-ORDER BY industry_code, &quot;year&quot;</code></pre></details>
-<details class="sqltoggle"><summary>query — 28 rows — 939 ms</summary><pre><code>SELECT industry_code, &quot;year&quot;, annual_avg_emplvl, agglvl_code FROM econ.national_wages WHERE industry_code IN ('331110','3311','3312','3313','335220','334413') AND own_code='5' AND &quot;year&quot; IN ('2015','2016','2023','2024','2025') ORDER BY industry_code, &quot;year&quot;</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 2865 ms</summary><pre><code>SELECT * FROM econ_reference.naics_sectors WHERE supersector_name ILIKE '%manufactur%'</code></pre></details>
-<details class="sqltoggle"><summary>query — 1004 ms</summary><pre><code>SELECT &quot;year&quot;, SUM(value) AS total_emp_thousands
-FROM econ.state_industry
-WHERE substring(series,1,3)='SMU'
-  AND substring(series,6,5)='00000'
-  AND substring(series,11,2)='30'
-  AND substring(series,13,6)='000000'
-  AND substring(series,19,2)='01'
-  AND period='M13'
-  AND &quot;year&quot; IN (2017,2018,2019,2020,2021,2022,2023,2024)
-GROUP BY &quot;year&quot; ORDER BY &quot;year&quot;</code></pre></details>
-<details class="sqltoggle"><summary>query — 5 rows — 1298 ms</summary><pre><code>SELECT series, &quot;year&quot;, period, value FROM econ.state_industry WHERE series ILIKE 'SMU01%30000000%' AND &quot;year&quot;=2020 LIMIT 5</code></pre></details>
-<details class="sqltoggle"><summary>query — 13 rows — 877 ms</summary><pre><code>SELECT DISTINCT period FROM econ.state_industry WHERE series='SMU01000003000000001' AND &quot;year&quot;=2020</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 26 ms</summary><pre><code>SELECT substring('SMU01000003000000001',1,3) a, substring('SMU01000003000000001',6,5) b, substring('SMU01000003000000001',11,2) c, substring('SMU01000003000000001',13,6) d, substring('SMU01000003000000001',19,2) e</code></pre></details>
-<details class="sqltoggle"><summary>query — 879 ms</summary><pre><code>SELECT &quot;year&quot;, SUM(value) AS total_emp_thousands
-FROM econ.state_industry
-WHERE substring(series,1,3)='SMU'
-  AND substring(series,6,5)='00000'
-  AND substring(series,11,2)='30'
-  AND substring(series,13,6)='000000'
-  AND substring(series,19,2)='01'
-  AND period='M13'
-  AND &quot;year&quot; = 2020
-GROUP BY &quot;year&quot;</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 845 ms</summary><pre><code>SELECT * FROM econ.state_industry WHERE series='SMU01000003000000001' AND &quot;year&quot;=2020 AND period='M13'</code></pre></details>
-<details class="sqltoggle"><summary>query — 825 ms</summary><pre><code>SELECT series, &quot;year&quot;, period, value FROM econ.state_industry
-WHERE substring(series,1,3)='SMU'
-  AND substring(series,6,5)='00000'
-  AND substring(series,11,2)='30'
-  AND substring(series,13,6)='000000'
-  AND substring(series,19,2)='01'
-  AND &quot;year&quot; = 2020 AND period='M13'</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 904 ms</summary><pre><code>SELECT series, substring(series,1,3), substring(series,6,5), substring(series,11,2), substring(series,13,6), substring(series,19,2), length(series)
-FROM econ.state_industry WHERE series='SMU01000003000000001' AND &quot;year&quot;=2020 AND period='M13'</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 998 ms</summary><pre><code>SELECT count(*) FROM econ.state_industry WHERE series='SMU01000003000000001' AND &quot;year&quot;=2020 AND period='M13' AND substring(series,1,3)='SMU'</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 871 ms</summary><pre><code>SELECT count(*) FROM econ.state_industry WHERE series='SMU01000003000000001' AND &quot;year&quot;=2020 AND period='M13' AND substring(series,19,2)='01'</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 874 ms</summary><pre><code>SELECT count(*) FROM econ.state_industry WHERE series='SMU01000003000000001' AND &quot;year&quot;=2020 AND period='M13' AND series LIKE '%01'</code></pre></details>
-<details class="sqltoggle"><summary>query — 10 rows — 1864 ms</summary><pre><code>SELECT &quot;year&quot;, SUM(value) AS total_emp_thousands, count(*) n
-FROM econ.state_industry
-WHERE series LIKE 'SMU__00000' || '30' || '000000' || '01'
-  AND period='M13'
-  AND &quot;year&quot; BETWEEN 2016 AND 2025
-GROUP BY &quot;year&quot; ORDER BY &quot;year&quot;</code></pre></details>
-<details class="sqltoggle"><summary>query — 10 rows — 930 ms</summary><pre><code>SELECT series, count(*) c FROM econ.state_industry
-WHERE series LIKE 'SMU__00000' || '30' || '000000' || '01'
-  AND period='M13' AND &quot;year&quot;=2020
-GROUP BY series ORDER BY c DESC FETCH FIRST 10 ROWS ONLY</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 873 ms</summary><pre><code>SELECT count(distinct series) FROM econ.state_industry
-WHERE series LIKE 'SMU__00000' || '30' || '000000' || '01'
-  AND period='M13' AND &quot;year&quot;=2020</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 956 ms</summary><pre><code>SELECT * FROM econ.state_industry WHERE series='SMU21000003000000001' AND &quot;year&quot;=2020 AND period='M13'</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 1014 ms</summary><pre><code>SELECT &quot;year&quot;, SUM(value) AS total_emp_thousands, count(*) n, count(distinct series) nd
-FROM econ.state_industry
-WHERE series LIKE 'SMU__0000030000000' || '01'
-  AND period='M13'
-  AND &quot;year&quot; = 2020
-GROUP BY &quot;year&quot;</code></pre></details>
-<details class="sqltoggle"><summary>query — 11 rows — 1476 ms</summary><pre><code>SELECT &quot;year&quot;, SUM(value) AS total_emp_thousands
-FROM econ.state_industry
-WHERE series LIKE 'SMU__0000030000000' || '01'
-  AND period='M13'
-  AND &quot;year&quot; BETWEEN 2015 AND 2025
-GROUP BY &quot;year&quot; ORDER BY &quot;year&quot;</code></pre></details>
-<details class="sqltoggle"><summary>query — 11 rows — 1117 ms</summary><pre><code>SELECT &quot;year&quot;, SUM(value) AS total_emp_thousands, count(*) n
-FROM econ.state_industry
-WHERE series LIKE 'SMU__000003000000001'
-  AND period='M13'
-  AND &quot;year&quot; BETWEEN 2015 AND 2025
-GROUP BY &quot;year&quot; ORDER BY &quot;year&quot;</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 923 ms</summary><pre><code>SELECT &quot;year&quot;, SUM(value) AS total_emp_thousands, count(distinct series) nd
-FROM econ.state_industry
-WHERE series LIKE 'SMU__000003000000001'
-  AND period='M13' AND &quot;year&quot;=2017
-GROUP BY &quot;year&quot;</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 837 ms</summary><pre><code>SELECT &quot;year&quot;, SUM(value) AS total_emp_thousands, count(distinct series) nd
-FROM econ.state_industry
-WHERE series LIKE 'SMU__000003000000001'
-  AND period='M13' AND &quot;year&quot;=2018
-GROUP BY &quot;year&quot;</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 830 ms</summary><pre><code>SELECT &quot;year&quot;, SUM(value) AS total_emp_thousands, count(distinct series) nd
-FROM econ.state_industry
-WHERE series LIKE 'SMU__000003000000001'
-  AND period='M13' AND &quot;year&quot;=2019
-GROUP BY &quot;year&quot;</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 919 ms</summary><pre><code>SELECT &quot;year&quot;, SUM(value) AS total_emp_thousands, count(distinct series) nd
-FROM econ.state_industry
-WHERE series LIKE 'SMU__000003000000001'
-  AND period='M13' AND &quot;year&quot;=2024
-GROUP BY &quot;year&quot;</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 1156 ms</summary><pre><code>SELECT &quot;year&quot;, SUM(value) AS total_emp_thousands, count(distinct series) nd
-FROM econ.state_industry
-WHERE series LIKE 'SMU__000003000000001'
-  AND period='M13' AND &quot;year&quot;=2025
-GROUP BY &quot;year&quot;</code></pre></details>
+<p>7 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 3 rows — 2382 ms</summary><pre><code>select * from econ.national_industry_employment where year=2024 fetch first 3 rows only</code></pre></details>
+<details class="sqltoggle"><summary>query — 206 rows — 1922 ms</summary><pre><code>select industry_code, min(year) y0, max(year) y1, count(*) n from econ.national_industry_employment where industry_code like '3%' and seasonal='S' group by industry_code order by industry_code</code></pre></details>
+<details class="sqltoggle"><summary>query — 12 rows — 2827 ms</summary><pre><code>select industry_code, 
+max(case when year=2018 and period='M02' then value end) feb18,
+max(case when year=2020 and period='M02' then value end) feb20,
+max(case when year=2024 and period='M12' then value end) dec24,
+max(case when year=2025 and period='M02' then value end) feb25,
+max(case when year=2025 and period='M08' then value end) aug25
+from econ.national_industry_employment where seasonal='S' and industry_code in ('30000000','31331000','31331100','31331400','31331500','31332000','31336000','31336100','31336300','31332100','31333000','32325000') group by industry_code order by industry_code</code></pre></details>
+<details class="sqltoggle"><summary>query — 22 rows — 798 ms</summary><pre><code>select year, period, max(value) v from econ.national_industry_employment where seasonal='S' and industry_code='30000000' and year&gt;=2025 group by year, period order by year, period</code></pre></details>
+<details class="sqltoggle"><summary>query — 15 rows — 1494 ms</summary><pre><code>select industry_code, 
+max(case when year=2025 and period='M02' then value end) feb25,
+max(case when year=2026 and period='M10' then value end) oct26,
+max(case when year=2018 and period='M02' then value end) feb18,
+max(case when year=2019 and period='M12' then value end) dec19
+from econ.national_industry_employment where seasonal='S' and industry_code in ('30000000','31331000','31331100','31331400','31331500','31332000','31332100','31333000','31336000','31336100','31336300','32325000','32311000','31337000','31334000') group by industry_code order by industry_code</code></pre></details>
+<details class="sqltoggle"><summary>query — 6 rows — 1167 ms</summary><pre><code>select industry_code, max(year*100+cast(substr(period,2) as integer)) last from econ.national_industry_employment where seasonal='S' and industry_code in ('31331100','31336100','31336300','31331500','31332100','31331400') group by industry_code</code></pre></details>
+<details class="sqltoggle"><summary>query — 8 rows — 1430 ms</summary><pre><code>select industry_code, max(case when year=2026 and period='M09' then value end) sep26, max(case when year=2025 and period='M02' then value end) feb25 from econ.national_industry_employment where seasonal='S' and industry_code in ('30000000','31331000','31331100','31336100','31336300','31331500','31332100','31331400') group by industry_code order by industry_code</code></pre></details>
 
 </section>
 <section class="sources">
 <h2>Sources</h2>
 <ol>
-<li>BLS QCEW state employment by industry (econ.state_wages)<details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT industry_code, &quot;year&quot;, SUM(annual_avg_emplvl) AS emp FROM econ.state_wages WHERE industry_code IN ('3311','3312','3313') AND own_code='5' AND &quot;year&quot; IN ('2015','2016','2017','2018','2019','2020','2021','2022','2023','2024','2025') GROUP BY industry_code, &quot;year&quot; ORDER BY industry_code, &quot;year&quot;</code></pre></details></li>
-<li>BLS QCEW true national totals, used to check state-sum understatement (econ.national_wages)<details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT industry_code, &quot;year&quot;, annual_avg_emplvl FROM econ.national_wages WHERE industry_code IN ('3311','3312','3313') AND own_code='5' AND &quot;year&quot; IN ('2015','2016','2023','2024','2025') ORDER BY industry_code, &quot;year&quot;</code></pre></details></li>
-<li>BLS CES total manufacturing employment, all states summed (econ.state_industry)<details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT &quot;year&quot;, SUM(value) AS total_emp_thousands FROM econ.state_industry WHERE series LIKE 'SMU__000003000000001' AND period='M13' AND &quot;year&quot; IN (2017,2018,2019,2024,2025) GROUP BY &quot;year&quot;</code></pre></details></li>
-<li><a href="https://www.aei.org/carpe-diem/trumps-washing-machine-tariffs-created-1800-us-jobs-but-at-a-yuge-cost-to-consumers-of-820000-job/">Flaaen, Hortaçsu &amp; Tintelnot, &quot;The Production Relocation and Price Effects of US Trade Policy: The Case of Washing Machines&quot;, American Economic Review</a> <span class="note">— AEI summary of the AER paper's 1,800-jobs / $817,000-per-job findings</span></li>
-<li><a href="https://econofact.org/steel-tariffs-and-u-s-jobs-revisited">Econofact: Steel Tariffs and U.S. Jobs Revisited (Cox &amp; Russ / Fed Board estimate of ~75,000 downstream manufacturing jobs lost)</a></li>
-<li><a href="https://www.usitc.gov/publications/332/pub5405.pdf">USITC, Economic Impact of Section 232 and 301 Tariffs on U.S. Industries (March 2023)</a></li>
-<li><a href="https://taxfoundation.org/research/all/federal/section-232-tariffs-steel-aluminum/">Tax Foundation, How the Section 232 Tariffs on Steel and Aluminum Harmed the Economy</a></li>
-<li><a href="https://www.cato.org/blog/manufacturing-employment-data-confirms-concentrated-benefits-dispersed-costs-trumps-tariffs">Cato Institute, Manufacturing Employment Data Confirm the Concentrated Benefits and Dispersed Costs of Trump's Tariffs</a></li>
-<li><a href="https://www.cfr.org/articles/guide-trumps-section-232-tariffs-nine-maps">CFR, A Guide to Trump's Section 232 Tariffs, in Maps</a></li>
+<li><a href="https://federalreserve.gov/econres/feds/disentangling-the-effects-of-the-2018-2019-tariffs-on-a-globally-connected-us-manufacturing-sector.htm">Flaaen &amp; Pierce, FEDS 2019-086</a></li>
+<li><a href="https://economics.mit.edu/sites/default/files/2024-01/Help for the Heartland - The Employment and Electoral Effects of the Trump Tariffs in the United States.pdf">Autor, Beck, Dorn, Hanson, Help for the Heartland</a></li>
+<li><a href="https://www.bls.gov/ces/">AskAmerica econ.national_industry_employment (BLS CES, seasonally adjusted)</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>select industry_code, year, period, value from econ.national_industry_employment where seasonal='S' and industry_code in ('30000000','31331000','31331100','31331500','31332000','31336100','31336300')</code></pre></details></li>
 </ol>
 </section>
 <footer>
-<p class="footnote">Steel/aluminum QCEW figures are state-sums, understated ~3-5% versus BLS's true national total due to disclosure suppression (direction/trend unaffected). Washing-machine and solar employment could not be isolated in NAICS-coded government data; the washer figure is from the peer-reviewed academic literature, not this connector. 2025 tariff effects are not yet measurable at industry grain given BLS QCEW's ~1-year publication lag.</p>
-<p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a><span class="byline">Prepared 2026-09-29</span></p>
+<p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
 </footer>
 </main>
 <aside class="printhint" aria-hidden="true">Print · <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>P</kbd></aside>

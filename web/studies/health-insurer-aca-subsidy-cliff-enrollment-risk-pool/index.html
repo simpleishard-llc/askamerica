@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ACA marketplace enrollment is down roughly 12-18% since enhanced subsidies lapsed; who left is unmeasured directly, and the public data show only a slight tilt older, with sicker-pool evidence coming from insurer pricing, not claims</title>
+<title>Marketplace enrollment is down roughly 12% (effectuated) to 18% (all individual market) since the enhanced credits lapsed, and the best available evidence says the pool that stayed is sicker</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -107,8 +107,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>ACA marketplace enrollment is down roughly 12-18% since enhanced subsidies lapsed; who left is unmeasured directly, and the public data show only a slight tilt older, with sicker-pool evidence coming from insurer pricing, not claims</h1>
-<p class="subtitle">CMS effectuated and open-enrollment files (HealthCare.gov states only for the mix), KFF, insurer 2027 filings; as of 2026-11-18</p>
+<h1>Marketplace enrollment is down roughly 12% (effectuated) to 18% (all individual market) since the enhanced credits lapsed, and the best available evidence says the pool that stayed is sicker</h1>
+<p class="subtitle">CMS effectuated enrollment (Feb 2025 vs Feb 2026); CMS open-enrollment county files, 27 HealthCare.gov states in all three years; KFF, Wakely</p>
 </header>
 <figure class="board">
 <!--
@@ -128,7 +128,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 886" width="880" height="886" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 570" width="880" height="570" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -155,196 +155,194 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="886" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">ACA marketplace: enrollment and who stayed</text>
+  <rect class="dash-bg" x="0" y="0" width="880" height="570" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">ACA marketplace shift after enhanced credits lapsed</text>
   <g id="p1-stat">
-  <rect class="panel-edge" x="20" y="198.50" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="36" y="234.50" fill="#6b7280">Effectuated enrollment, Feb 2025 to Feb 2026</text>
-  <text class="stat-value" x="36" y="264.50" fill="#1f2328">21.78M to 19.17M</text>
-  <text class="stat-delta" x="36" y="284.50" fill="#dc2626">-12.0%</text>
+  <rect class="panel-edge" x="20" y="64" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="36" y="100" fill="#6b7280">Effectuated enrollment, Feb 2025 to Feb 2026</text>
+  <text class="stat-value" x="36" y="130" fill="#1f2328">21.78M to 19.17M</text>
+  <text class="stat-delta" x="36" y="150" fill="#dc2626">-12.0%</text>
   </g>
-  <rect class="panel-edge" x="448" y="64" width="412" height="377" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="448" y="64" width="412" height="377" viewBox="0 0 412 377" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="377" class="chart-bg" fill="#ffffff"/>
-    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="9" style="font-size:9px" font-weight="600" text-anchor="middle">Change in plan selections 2025 to 2026, HealthCare.gov states, by age (%)</text>
-    <g id="p2-gridlines">
-      <line class="grid" x1="48" y1="323" x2="390" y2="323" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-0" class="tick" x="40" y="327" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-15</text>
-      <line class="grid" x1="48" y1="256.25" x2="390" y2="256.25" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-1" class="tick" x="40" y="260.25" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-10</text>
-      <line class="grid" x1="48" y1="189.50" x2="390" y2="189.50" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-2" class="tick" x="40" y="193.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-5</text>
-      <line class="grid" x1="48" y1="122.75" x2="390" y2="122.75" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-3" class="tick" x="40" y="126.75" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="48" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-4" class="tick" x="40" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">5</text>
-    </g>
-    <g id="p2-axes">
-      <line class="axis" x1="48" y1="56" x2="48" y2="323" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="48" y1="323" x2="390" y2="323" stroke="#9ca3af" stroke-width="1"/>
-    </g>
-    <g id="p2-x-axis-labels">
-      <text id="p2-xtick-0-17" class="tick" x="72.43" y="341" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0-17</text>
-      <text id="p2-xtick-18-25" class="tick" x="121.29" y="341" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">18-25</text>
-      <text id="p2-xtick-26-34" class="tick" x="170.14" y="341" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">26-34</text>
-      <text id="p2-xtick-35-44" class="tick" x="219" y="341" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">35-44</text>
-      <text id="p2-xtick-45-54" class="tick" x="267.86" y="341" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">45-54</text>
-      <text id="p2-xtick-55-64" class="tick" x="316.71" y="341" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">55-64</text>
-      <text id="p2-xtick-65" class="tick" x="365.57" y="341" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">65+</text>
-    </g>
-    <g id="p2-series-change" class="series">
-      <g class="hover">
-        <title>0-17 — % change: 4.1</title>
-        <rect id="p2-mark-change-0-17" class="bar" x="56.79" y="68.01" width="30.27" height="54.74" fill="#2563eb"/>
-        <rect class="hit" x="56.79" y="56" width="30.27" height="267" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>18-25 — % change: -11.1</title>
-        <rect id="p2-mark-change-18-25" class="bar" x="105.65" y="122.75" width="30.27" height="148.19" fill="#2563eb"/>
-        <rect class="hit" x="105.65" y="56" width="30.27" height="267" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>26-34 — % change: -12.7</title>
-        <rect id="p2-mark-change-26-34" class="bar" x="154.51" y="122.75" width="30.27" height="169.55" fill="#2563eb"/>
-        <rect class="hit" x="154.51" y="56" width="30.27" height="267" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>35-44 — % change: -6</title>
-        <rect id="p2-mark-change-35-44" class="bar" x="203.37" y="122.75" width="30.27" height="80.10" fill="#2563eb"/>
-        <rect class="hit" x="203.37" y="56" width="30.27" height="267" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>45-54 — % change: -9.1</title>
-        <rect id="p2-mark-change-45-54" class="bar" x="252.22" y="122.75" width="30.27" height="121.48" fill="#2563eb"/>
-        <rect class="hit" x="252.22" y="56" width="30.27" height="267" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>55-64 — % change: -10</title>
-        <rect id="p2-mark-change-55-64" class="bar" x="301.08" y="122.75" width="30.27" height="133.50" fill="#2563eb"/>
-        <rect class="hit" x="301.08" y="56" width="30.27" height="267" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>65+ — % change: 0.1</title>
-        <rect id="p2-mark-change-65" class="bar" x="349.94" y="121.41" width="30.27" height="1.34" fill="#2563eb"/>
-        <rect class="hit" x="349.94" y="56" width="30.27" height="267" fill="#000" fill-opacity="0"/>
-      </g>
-    </g>
-    <g id="p2-annotations"><!-- panel annotations --></g>
-  </svg>
-  <rect class="panel-edge" x="20" y="457" width="412" height="377" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="457" width="412" height="377" viewBox="0 0 412 377" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="377" class="chart-bg" fill="#ffffff"/>
-    <text id="p3-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="14" style="font-size:14px" font-weight="600" text-anchor="middle">Change in plan selections by income (% of FPL)</text>
+  <g id="p2-stat">
+  <rect class="panel-edge" x="448" y="64" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="464" y="100" fill="#6b7280">OEP plan selections, 27 HC.gov states</text>
+  <text class="stat-value" x="464" y="130" fill="#1f2328">16.66M to 15.77M</text>
+  <text class="stat-delta" x="464" y="150" fill="#dc2626">-5.4%</text>
+  </g>
+  <rect class="panel-edge" x="20" y="188" width="412" height="303" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="188" width="412" height="303" viewBox="0 0 412 303" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="303" class="chart-bg" fill="#ffffff"/>
+    <text id="p3-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="12" style="font-size:12px" font-weight="600" text-anchor="middle">Change in OEP selections 2025 to 2026, by group (%)</text>
     <g id="p3-gridlines">
-      <line class="grid" x1="64" y1="56" x2="64" y2="323" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-value-tick-0" class="tick" x="64" y="339" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-50</text>
-      <line class="grid" x1="118.33" y1="56" x2="118.33" y2="323" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-value-tick-1" class="tick" x="118.33" y="339" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-40</text>
-      <line class="grid" x1="172.67" y1="56" x2="172.67" y2="323" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-value-tick-2" class="tick" x="172.67" y="339" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-30</text>
-      <line class="grid" x1="227" y1="56" x2="227" y2="323" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-value-tick-3" class="tick" x="227" y="339" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-20</text>
-      <line class="grid" x1="281.33" y1="56" x2="281.33" y2="323" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-value-tick-4" class="tick" x="281.33" y="339" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-10</text>
-      <line class="grid" x1="335.67" y1="56" x2="335.67" y2="323" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-value-tick-5" class="tick" x="335.67" y="339" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
-      <line class="grid" x1="390" y1="56" x2="390" y2="323" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-value-tick-6" class="tick" x="390" y="339" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10</text>
+      <line class="grid" x1="134" y1="56" x2="134" y2="249" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-0" class="tick" x="134" y="265" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-40.0%</text>
+      <line class="grid" x1="166" y1="56" x2="166" y2="249" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-1" class="tick" x="166" y="265" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-30.0%</text>
+      <line class="grid" x1="198" y1="56" x2="198" y2="249" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-2" class="tick" x="198" y="265" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-20.0%</text>
+      <line class="grid" x1="230" y1="56" x2="230" y2="249" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-3" class="tick" x="230" y="265" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-10.0%</text>
+      <line class="grid" x1="262" y1="56" x2="262" y2="249" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-4" class="tick" x="262" y="265" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.0%</text>
+      <line class="grid" x1="294" y1="56" x2="294" y2="249" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-5" class="tick" x="294" y="265" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10.0%</text>
+      <line class="grid" x1="326" y1="56" x2="326" y2="249" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-6" class="tick" x="326" y="265" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">20.0%</text>
+      <line class="grid" x1="358" y1="56" x2="358" y2="249" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-7" class="tick" x="358" y="265" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">30.0%</text>
+      <line class="grid" x1="390" y1="56" x2="390" y2="249" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-8" class="tick" x="390" y="265" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">40.0%</text>
     </g>
     <g id="p3-axes">
-      <line class="axis" x1="335.67" y1="56" x2="335.67" y2="323" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="64" y1="323" x2="390" y2="323" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="262" y1="56" x2="262" y2="249" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="134" y1="249" x2="390" y2="249" stroke="#9ca3af" stroke-width="1"/>
     </g>
     <g id="p3-category-axis-labels">
-      <text id="p3-xtick-100" class="tick" x="56" y="79.07" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">&lt;100</text>
-      <text id="p3-xtick-100-150" class="tick" x="56" y="117.21" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">100-150</text>
-      <text id="p3-xtick-150-200" class="tick" x="56" y="155.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">150-200</text>
-      <text id="p3-xtick-200-250" class="tick" x="56" y="193.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">200-250</text>
-      <text id="p3-xtick-250-300" class="tick" x="56" y="231.64" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">250-300</text>
-      <text id="p3-xtick-300-400" class="tick" x="56" y="269.79" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">300-400</text>
-      <text id="p3-xtick-400" class="tick" x="56" y="307.93" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">&gt;400</text>
+      <text id="p3-xtick-income-400-fpl" class="tick" x="126" y="68.77" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Income &gt;400% FPL</text>
+      <text id="p3-xtick-age-18-25" class="tick" x="126" y="86.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Age 18-25</text>
+      <text id="p3-xtick-age-26-34" class="tick" x="126" y="103.86" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Age 26-34</text>
+      <text id="p3-xtick-silver" class="tick" x="126" y="121.41" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Silver</text>
+      <text id="p3-xtick-age-45-54" class="tick" x="126" y="138.95" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Age 45-54</text>
+      <text id="p3-xtick-age-55-64" class="tick" x="126" y="156.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Age 55-64</text>
+      <text id="p3-xtick-total" class="tick" x="126" y="174.05" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Total</text>
+      <text id="p3-xtick-income-100-150-fpl" class="tick" x="126" y="191.59" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Income 100-150% FPL</text>
+      <text id="p3-xtick-age-0-17" class="tick" x="126" y="209.14" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Age 0-17</text>
+      <text id="p3-xtick-gold" class="tick" x="126" y="226.68" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Gold</text>
+      <text id="p3-xtick-bronze" class="tick" x="126" y="244.23" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Bronze</text>
     </g>
     <g id="p3-series-change" class="series">
       <g class="hover">
-        <title>&lt;100 — % change: -44.6</title>
-        <rect id="p3-mark-change-100" class="bar" x="93.34" y="62.87" width="242.33" height="23.41" fill="#2563eb"/>
-        <rect class="hit" x="64" y="62.87" width="326" height="23.41" fill="#000" fill-opacity="0"/>
+        <title>Income &gt;400% FPL — % change: -35.4%</title>
+        <rect id="p3-mark-change-income-400-fpl" class="bar" x="148.72" y="59.16" width="113.28" height="10.23" fill="#2563eb"/>
+        <rect class="hit" x="134" y="56.27" width="256" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>100-150 — % change: -4.6</title>
-        <rect id="p3-mark-change-100-150" class="bar" x="310.67" y="101.01" width="24.99" height="23.41" fill="#2563eb"/>
-        <rect class="hit" x="64" y="101.01" width="326" height="23.41" fill="#000" fill-opacity="0"/>
+        <title>Age 18-25 — % change: -8.9%</title>
+        <rect id="p3-mark-change-age-18-25" class="bar" x="233.52" y="76.70" width="28.48" height="10.23" fill="#2563eb"/>
+        <rect class="hit" x="134" y="73.82" width="256" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>150-200 — % change: -9.8</title>
-        <rect id="p3-mark-change-150-200" class="bar" x="282.42" y="139.15" width="53.25" height="23.41" fill="#2563eb"/>
-        <rect class="hit" x="64" y="139.15" width="326" height="23.41" fill="#000" fill-opacity="0"/>
+        <title>Age 26-34 — % change: -10.0%</title>
+        <rect id="p3-mark-change-age-26-34" class="bar" x="230" y="94.25" width="32" height="10.23" fill="#2563eb"/>
+        <rect class="hit" x="134" y="91.36" width="256" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>200-250 — % change: -8.9</title>
-        <rect id="p3-mark-change-200-250" class="bar" x="287.31" y="177.29" width="48.36" height="23.41" fill="#2563eb"/>
-        <rect class="hit" x="64" y="177.29" width="326" height="23.41" fill="#000" fill-opacity="0"/>
+        <title>Silver — % change: -33.4%</title>
+        <rect id="p3-mark-change-silver" class="bar" x="155.12" y="111.79" width="106.88" height="10.23" fill="#2563eb"/>
+        <rect class="hit" x="134" y="108.91" width="256" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>250-300 — % change: -11.9</title>
-        <rect id="p3-mark-change-250-300" class="bar" x="271.01" y="215.44" width="64.66" height="23.41" fill="#2563eb"/>
-        <rect class="hit" x="64" y="215.44" width="326" height="23.41" fill="#000" fill-opacity="0"/>
+        <title>Age 45-54 — % change: -6.7%</title>
+        <rect id="p3-mark-change-age-45-54" class="bar" x="240.56" y="129.34" width="21.44" height="10.23" fill="#2563eb"/>
+        <rect class="hit" x="134" y="126.45" width="256" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>300-400 — % change: 3</title>
-        <rect id="p3-mark-change-300-400" class="bar" x="335.67" y="253.58" width="16.30" height="23.41" fill="#2563eb"/>
-        <rect class="hit" x="64" y="253.58" width="326" height="23.41" fill="#000" fill-opacity="0"/>
+        <title>Age 55-64 — % change: -6.9%</title>
+        <rect id="p3-mark-change-age-55-64" class="bar" x="239.92" y="146.89" width="22.08" height="10.23" fill="#2563eb"/>
+        <rect class="hit" x="134" y="144.00" width="256" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>&gt;400 — % change: -38.9</title>
-        <rect id="p3-mark-change-400" class="bar" x="124.31" y="291.72" width="211.36" height="23.41" fill="#2563eb"/>
-        <rect class="hit" x="64" y="291.72" width="326" height="23.41" fill="#000" fill-opacity="0"/>
+        <title>Total — % change: -5.4%</title>
+        <rect id="p3-mark-change-total" class="bar" x="244.72" y="164.43" width="17.28" height="10.23" fill="#2563eb"/>
+        <rect class="hit" x="134" y="161.55" width="256" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Income 100-150% FPL — % change: -6.5%</title>
+        <rect id="p3-mark-change-income-100-150-fpl" class="bar" x="241.20" y="181.98" width="20.80" height="10.23" fill="#2563eb"/>
+        <rect class="hit" x="134" y="179.09" width="256" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Age 0-17 — % change: 6.1%</title>
+        <rect id="p3-mark-change-age-0-17" class="bar" x="262" y="199.52" width="19.52" height="10.23" fill="#2563eb"/>
+        <rect class="hit" x="134" y="196.64" width="256" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Gold — % change: 32.8%</title>
+        <rect id="p3-mark-change-gold" class="bar" x="262" y="217.07" width="104.96" height="10.23" fill="#2563eb"/>
+        <rect class="hit" x="134" y="214.18" width="256" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Bronze — % change: 28.5%</title>
+        <rect id="p3-mark-change-bronze" class="bar" x="262" y="234.61" width="91.20" height="10.23" fill="#2563eb"/>
+        <rect class="hit" x="134" y="231.73" width="256" height="16" fill="#000" fill-opacity="0"/>
       </g>
     </g>
     <g id="p3-annotations"><!-- panel annotations --></g>
   </svg>
-  <rect class="panel-edge" x="448" y="457" width="412" height="377" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="448" y="457" width="412" height="377" viewBox="0 0 412 377" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="377" class="chart-bg" fill="#ffffff"/>
-    <text id="p4-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Bronze share of selections (%)</text>
+  <rect class="panel-edge" x="448" y="188" width="412" height="303" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="448" y="188" width="412" height="303" viewBox="0 0 412 303" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="303" class="chart-bg" fill="#ffffff"/>
+    <text id="p4-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Effectuated enrollment by month (millions)</text>
     <g id="p4-gridlines">
-      <line class="grid" x1="42" y1="323" x2="390" y2="323" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-0" class="tick" x="34" y="327" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="42" y1="269.60" x2="390" y2="269.60" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-1" class="tick" x="34" y="273.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
-      <line class="grid" x1="42" y1="216.20" x2="390" y2="216.20" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-2" class="tick" x="34" y="220.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20</text>
-      <line class="grid" x1="42" y1="162.80" x2="390" y2="162.80" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-3" class="tick" x="34" y="166.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">30</text>
-      <line class="grid" x1="42" y1="109.40" x2="390" y2="109.40" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-4" class="tick" x="34" y="113.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">40</text>
+      <line class="grid" x1="42" y1="249" x2="390" y2="249" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-ytick-0" class="tick" x="34" y="253" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="42" y1="210.40" x2="390" y2="210.40" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-ytick-1" class="tick" x="34" y="214.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">5</text>
+      <line class="grid" x1="42" y1="171.80" x2="390" y2="171.80" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-ytick-2" class="tick" x="34" y="175.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
+      <line class="grid" x1="42" y1="133.20" x2="390" y2="133.20" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-ytick-3" class="tick" x="34" y="137.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">15</text>
+      <line class="grid" x1="42" y1="94.60" x2="390" y2="94.60" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-ytick-4" class="tick" x="34" y="98.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20</text>
       <line class="grid" x1="42" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-5" class="tick" x="34" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">50</text>
+      <text id="p4-ytick-5" class="tick" x="34" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">25</text>
     </g>
     <g id="p4-axes">
-      <line class="axis" x1="42" y1="56" x2="42" y2="323" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="42" y1="323" x2="390" y2="323" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="42" y1="56" x2="42" y2="249" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="42" y1="249" x2="390" y2="249" stroke="#9ca3af" stroke-width="1"/>
     </g>
     <g id="p4-x-axis-labels">
-      <text id="p4-xtick-2025" class="tick" x="129" y="341" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2025</text>
-      <text id="p4-xtick-2026" class="tick" x="303" y="341" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2026</text>
+      <text id="p4-xtick-jan-25" class="tick" x="66.86" y="267" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Jan 25</text>
+      <text id="p4-xtick-feb-25" class="tick" x="116.57" y="267" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Feb 25</text>
+      <text id="p4-xtick-mar-25" class="tick" x="166.29" y="267" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Mar 25</text>
+      <text id="p4-xtick-jun-25" class="tick" x="216" y="267" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Jun 25</text>
+      <text id="p4-xtick-dec-25" class="tick" x="265.71" y="267" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Dec 25</text>
+      <text id="p4-xtick-jan-26" class="tick" x="315.43" y="267" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Jan 26</text>
+      <text id="p4-xtick-feb-26" class="tick" x="365.14" y="267" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Feb 26</text>
     </g>
-    <g id="p4-series-bronze" class="series">
+    <g id="p4-series-enrollment" class="series">
+      <path id="p4-line-enrollment" class="line" d="M 66.86 77.46 L 116.57 80.86 L 166.29 79.39 L 216 76.61 L 265.71 84.26 L 315.43 93.13 L 365.14 101.01" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <g class="hover">
-        <title>2025 — Bronze: 31.6</title>
-        <rect id="p4-mark-bronze-2025" class="bar" x="73.32" y="154.26" width="110.36" height="168.74" fill="#2563eb"/>
-        <rect class="hit" x="73.32" y="56" width="110.36" height="267" fill="#000" fill-opacity="0"/>
+        <title>Jan 25 — Enrollment: 22.22</title>
+        <circle id="p4-mark-enrollment-jan-25" class="point" cx="66.86" cy="77.46" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="66.86" cy="77.46" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2026 — Bronze: 42.7</title>
-        <rect id="p4-mark-bronze-2026" class="bar" x="247.32" y="94.98" width="110.36" height="228.02" fill="#2563eb"/>
-        <rect class="hit" x="247.32" y="56" width="110.36" height="267" fill="#000" fill-opacity="0"/>
+        <title>Feb 25 — Enrollment: 21.78</title>
+        <circle id="p4-mark-enrollment-feb-25" class="point" cx="116.57" cy="80.86" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="116.57" cy="80.86" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Mar 25 — Enrollment: 21.97</title>
+        <circle id="p4-mark-enrollment-mar-25" class="point" cx="166.29" cy="79.39" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="166.29" cy="79.39" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Jun 25 — Enrollment: 22.33</title>
+        <circle id="p4-mark-enrollment-jun-25" class="point" cx="216" cy="76.61" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="216" cy="76.61" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Dec 25 — Enrollment: 21.34</title>
+        <circle id="p4-mark-enrollment-dec-25" class="point" cx="265.71" cy="84.26" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="265.71" cy="84.26" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Jan 26 — Enrollment: 20.19</title>
+        <circle id="p4-mark-enrollment-jan-26" class="point" cx="315.43" cy="93.13" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="315.43" cy="93.13" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Feb 26 — Enrollment: 19.17</title>
+        <circle id="p4-mark-enrollment-feb-26" class="point" cx="365.14" cy="101.01" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="365.14" cy="101.01" r="8" fill="#000" fill-opacity="0"/>
       </g>
     </g>
     <g id="p4-annotations"><!-- panel annotations --></g>
   </svg>
+  <text class="footnote" x="20" y="517" fill="#6b7280">Selections are sign-ups, not paid coverage. County files cover HealthCare.gov states only; GA, IL, VA excluded for consistent sample.</text>
   <g id="brand">
-  <svg x="20" y="845" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="529" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -353,43 +351,40 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="860" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="544" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:53110/a/372a5e083478ed74c962fad092bb8c6c.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:54016/a/bbd37a75d929315cb7d54574fc6a8bf4.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
-<h2>Answer</h2>
-<p>Enrollment fell sharply. Paid (effectuated) marketplace enrollment was 19.17M in February 2026 versus 21.78M in February 2025, down 12% (CMS; the warehouse table ends at February 2026). KFF puts individual-market enrollment (on and off exchange) down 18% from June 2025 to June 2026 (25.2M to 20.5M), and CBO had projected about 25%. Plan sign-ups fell about 1.2M to roughly 23.1M nationally, so the larger loss shows up in people who did not pay or dropped after enrolling.</p><p>Whether leavers are healthier or sicker than stayers cannot be measured from public data: no claims, diagnosis or risk-score data for leavers exists. The observable proxies show only a slight tilt older among those remaining, and insurers are pricing for a sicker pool. My judgment is that leavers skew somewhat healthier on average (the usual adverse-selection pattern), but the size is unproven and the group that lost the most is mainly higher-income people priced out of subsidies, not a health-selected group.</p>
+<h2>Summary</h2>
+<p><strong>Size:</strong> CMS effectuated (paid) enrollment fell from 21.8M (Feb 2025) to 19.2M (Feb 2026), about -12%; HHS/ASPE, using a 22.1M baseline, reports a drop of nearly 3M. KFF's broader individual-market estimate (on- and off-exchange) is -18% (25.2M to 20.5M) from June 2025 to June 2026, and the Mark Farrah estimate is -17.2%. Open-enrollment sign-ups fell much less, about 5%, because many people signed up but never paid: the effectuation rate fell from 90% to 83% (KFF). The decline is not finished; CBO projected about -25% and grace-period and mid-year lapses continue.</p><p><strong>Who left:</strong> No dataset records the health of individual leavers, so this cannot be measured directly. The best evidence is insurer risk scores: Wakely reported risk scores up 6.3% while enrollment fell 12% through April 2026 (as relayed in press coverage; I could not open the report itself). KFF says insurers attribute about 4 points of 2026 premium increases, and another 4 points in 2027, to a sicker pool. So the leaving group appears healthier on average than the staying group, though that is an inference from pool-level morbidity, not a comparison of the two groups.</p>
 </section>
 <section>
-<h2>Enrollment shift (computed)</h2>
-<ul><li>Effectuated, National, platform All: Jan 2025 22.22M, Jan 2026 20.19M (-9.1%); Feb 2025 21.78M, Feb 2026 19.17M (-12.0%). Source: health.aca_effectuated_enrollment_monthly.</li><li>Open-enrollment selections in the 30 HealthCare.gov states: 17.13M (2025) to 15.77M (2026), -7.9%. This footprint excludes state-based marketplaces and Illinois moved to its own exchange in 2026, so it overstates the decline slightly. New consumers fell from 2.84M to 2.52M (-11%); returning fell 14.28M to 13.25M (-7%).</li><li>KFF: enrollment fell in nearly every state; states that backfilled subsidies did better.</li></ul>
+<h2>What the warehouse shows (CMS county open-enrollment files)</h2>
+<p>27 HealthCare.gov states present in 2024-2026 (GA, IL, VA excluded because they changed marketplace type; state-based marketplaces are absent, so this is not national). Sign-ups: 16.66M (2025) to 15.77M (2026), -5.4%.</p><ul><li><strong>Income:</strong> selections above 400% FPL (the restored subsidy cliff) fell 35%, from 856k to 553k; those under 100% FPL fell 43%; 100-150% FPL fell 3%; 300-400% rose 9%. Upper-income people losing all aid left most, consistent with KFF's finding that the just-over-cliff group was 3% of sign-ups but 27% of the coverage drop.</li><li><strong>Age:</strong> ages 18-34 fell 9-10%, ages 45-64 fell about 7%, children rose 6%. The 18-34 share slipped from 27.3% to 26.1%, a modest sign that younger, typically lower-cost adults left faster; the effect is small in sign-up data.</li><li><strong>Metal tier among stayers:</strong> Bronze rose from 31% to 42% of selections and Silver fell from 55% to 39%: stayers are downshifting to lower-premium, higher-deductible plans (cost-sensitive behavior, not itself proof of health).</li><li>Auto re-enrollees fell from 6.4M to 5.0M; some auto-renewed people never paid, which is why effectuated enrollment is the better measure.</li></ul>
 </section>
 <section>
-<h2>Who left: proxies for health status (computed, selections not effectuated)</h2>
-<ul><li>Age: 45+ share of selections 41.8% to 41.2%; 18-34 share 27.4% to 26.2%. Young adults fell 11-13%, 55-64 fell 10%, children rose 4%. That is a small tilt older, not a collapse of the young.</li><li>Income: above 400% FPL (no subsidy cliff protection) fell 39%, the largest loss; under 100% FPL fell 45% (small group). The 100-150% FPL group, most of the base, fell only 5%. Leavers are largely people who lost the most subsidy, not a health-sorted group.</li><li>Plan choice: Bronze share rose from 31.6% to 42.7% and Silver fell from 55.7% to 39.1%. Trading down to high-deductible plans is typically done by those expecting less care, while those expecting more care are pushed toward Gold (12.6% to 17.9%). This is a within-pool selection signal and is consistent with some sorting, but it is not a measure of illness.</li><li>Insurers: KFF's review of 276 insurers finds a median 15% proposed 2027 increase, with roughly 4 points added on average for further enrollment declines and a sicker pool. Filings (for example one Pennsylvania filing) state healthier, price-sensitive people leave. These are expectations, not observed claims.</li><li>Counter-evidence: Manatt notes increases are similar whether or not states backfilled subsidies, so medical trend matters too. KFF's survey shows 22% of 2025 enrollees moved to other coverage and 9% became uninsured, with no health data.</li></ul>
-</section>
-<section>
-<h2>Caveats</h2>
-<p>Selections are not paid enrollment; mix data cover only HealthCare.gov states; age and income are weak proxies for morbidity. Warehouse effectuated data stop at February 2026, so later attrition (KFF notes continued falls through June) is cited from KFF, not computed. Not tested for single-state influence. A definitive answer needs 2026 risk-adjustment transfer reports (CMS, expected mid-2027) or insurer claims data.</p>
+<h2>Healthier or sicker?</h2>
+<p>Evidence that the stayers are sicker: Wakely's risk-score rise (+6.3% as enrollment fell 12%); insurer rate filings citing a smaller, sicker pool; 2027 proposed increases with a median of 14-15%. Mechanism: people with low expected claims and no subsidy have the least reason to pay full price; people with ongoing care needs keep coverage. Wakely also expected morbidity to worsen as the year progresses.</p><p><strong>Caveats:</strong> (1) risk scores rise partly for non-selection reasons (e.g., loss of low-cost members mechanically raises averages, benefit/coding changes, metal shifts); (2) leavers are not all healthy: lower-income people who dropped for cost reasons or fell off because of paperwork or non-payment may include sicker people, and about 9% of 2025 enrollees became uninsured and 22% moved to other coverage (KFF survey); (3) state variation is large: enrollment fell about 15% in HealthCare.gov states but 6% in state-based marketplaces, and rose 14% in New Mexico, which replaced the credits with state funds; (4) 2026 claims data are still partial.</p>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>2 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 12 rows — 625 ms</summary><pre><code>select benefit_year, month_num, effectuated_enrollment from health.aca_effectuated_enrollment_monthly where geo_level='National' and platform='All' and benefit_year&gt;=2024 and month_num in (1,2,3,6,12) order by benefit_year, month_num</code></pre></details>
-<details class="sqltoggle"><summary>query — 3 rows — 647 ms</summary><pre><code>select plan_year, sum(plan_selections) sel, sum(new_consumers) new_c, sum(returning_consumers) ret, sum(aptc_consumers) aptc, sum(age_0_17) a0, sum(age_18_25) a18, sum(age_26_34) a26, sum(age_35_44) a35, sum(age_45_54) a45, sum(age_55_64) a55, sum(age_65_plus) a65, sum(metal_bronze) bronze, sum(metal_silver) silver, sum(metal_gold) gold, sum(metal_catastrophic) cat, sum(fpl_100_150) f100, sum(fpl_150_200) f150, sum(fpl_200_250) f200, sum(fpl_250_300) f250, sum(fpl_300_400) f300, sum(fpl_gt400) f400, sum(fpl_lt100) f0, sum(female) fem, sum(male) mal from health.aca_oep_county_plan_selections where plan_year in (2024,2025,2026) group by plan_year order by plan_year</code></pre></details>
+<p>3 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 3 rows — 4047 ms</summary><pre><code>SELECT plan_year, SUM(plan_selections) sel, SUM(new_consumers) new_c, SUM(aptc_consumers) aptc, SUM(age_0_17) a0, SUM(age_18_25) a18, SUM(age_26_34) a26, SUM(age_35_44) a35, SUM(age_45_54) a45, SUM(age_55_64) a55, SUM(metal_bronze) bronze, SUM(metal_silver) silver, SUM(metal_gold) gold, SUM(metal_catastrophic) cat, SUM(fpl_lt100) f0, SUM(fpl_100_150) f100, SUM(fpl_150_200) f150, SUM(fpl_200_250) f200, SUM(fpl_250_300) f250, SUM(fpl_300_400) f300, SUM(fpl_gt400) f400, SUM(auto_reenrolled) auto FROM health.aca_oep_county_plan_selections WHERE plan_year BETWEEN 2024 AND 2026 AND state_abbr NOT IN ('GA','IL','VA') GROUP BY plan_year ORDER BY plan_year</code></pre></details>
+<details class="sqltoggle"><summary>query — 12 rows — 482 ms</summary><pre><code>SELECT benefit_year, month_num, effectuated_enrollment FROM health.aca_effectuated_enrollment_monthly WHERE geo_level='National' AND platform='All' AND benefit_year&gt;=2024 AND month_num IN (1,2,3,6,12) ORDER BY benefit_year, month_num</code></pre></details>
+<details class="sqltoggle"><summary>query — 4 rows — 2027 ms</summary><pre><code>SELECT benefit_year, pct_aptc, avg_premium, avg_aptc, avg_premium_after_aptc FROM health.aca_effectuated_enrollment_annual WHERE geo_level='National' AND platform='All' AND benefit_year&gt;=2022 ORDER BY benefit_year</code></pre></details>
 
 </section>
 <section class="sources">
 <h2>Sources</h2>
 <ol>
-<li><a href="https://www.kff.org/affordable-care-act/individual-market-enrollment-continues-to-fall-through-mid-2026/">KFF: Individual market enrollment continues to fall through mid-2026</a></li>
-<li><a href="https://www.kff.org/affordable-care-act/how-much-and-why-aca-marketplace-premiums-are-going-up-in-2027/">KFF: How much and why ACA premiums are going up in 2027</a></li>
-<li><a href="https://www.kff.org/affordable-care-act/what-we-know-so-far-about-2026-aca-marketplace-enrollment-premiums-and-deductibles/">KFF: What we know so far about 2026 enrollment</a></li>
-<li><a href="https://www.manatt.com/insights/newsletters/health-highlights/preliminary-2027-aca-rates-are-up-regardless-of-marketplace-type-or-state-subsidies">Manatt: Preliminary 2027 ACA rates</a></li>
-<li><a href="https://data.cms.gov">health.aca_effectuated_enrollment_monthly (CMS)</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>select benefit_year, month_num, effectuated_enrollment from health.aca_effectuated_enrollment_monthly where geo_level='National' and platform='All' and benefit_year&gt;=2024</code></pre></details></li>
-<li><a href="https://www.cms.gov/marketplace/resources/data/public-use-files">health.aca_oep_county_plan_selections (CMS OEP PUF)</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>select plan_year, sum(plan_selections), sum(age_18_25) ... from health.aca_oep_county_plan_selections where plan_year in (2024,2025,2026) group by plan_year</code></pre></details></li>
+<li><a href="https://www.kff.org/affordable-care-act/individual-market-enrollment-continues-to-fall-through-mid-2026/">KFF: Individual Market Enrollment Continues to Fall Through Mid-2026</a></li>
+<li><a href="https://www.kff.org/affordable-care-act/how-has-aca-marketplace-enrollment-changed-across-states-in-2026/">KFF: How Has ACA Marketplace Enrollment Changed Across States in 2026?</a></li>
+<li><a href="https://www.beckerspayer.com/?p=27368">Becker's Payer: ACA enrollees are 6.3% sicker as marketplace shrinks (Wakely; search summary only, page returned 403)</a></li>
+<li><a href="https://www.kff.org/affordable-care-act/in-preliminary-rate-filings-aca-marketplace-insurers-largely-propose-double-digit-premium-increase-for-2027-following-a-steep-climb-this-year/">KFF preliminary 2027 rate filings</a></li>
+<li><a href="https://data.cms.gov">AskAmerica health.aca_effectuated_enrollment_monthly</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT benefit_year, month_num, effectuated_enrollment FROM health.aca_effectuated_enrollment_monthly WHERE geo_level='National' AND platform='All' AND benefit_year&gt;=2024</code></pre></details></li>
+<li><a href="https://www.cms.gov">AskAmerica health.aca_oep_county_plan_selections</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT plan_year, SUM(plan_selections) ... FROM health.aca_oep_county_plan_selections WHERE plan_year BETWEEN 2024 AND 2026 AND state_abbr NOT IN ('GA','IL','VA') GROUP BY plan_year</code></pre></details></li>
 </ol>
 </section>
 <footer>
