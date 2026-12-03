@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Litigation moved student-loan flows mainly through the SAVE forbearance: defaults came from the payment restart, and a second wave is not yet priced as settled</title>
+<title>Forgiveness litigation moved repayment flows mainly through forbearance timing; delinquency itself is now reverting to the normal ~8-10% serious-delinquency flow</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -34,6 +34,11 @@ summary:hover{color:var(--link)}
 summary:focus-visible{outline:2px solid var(--link);outline-offset:-2px}
 details[open] summary{border-bottom:1px solid var(--rule)}
 details > *:not(summary){margin:.7rem}
+.claim-detail dl{display:grid;grid-template-columns:11rem 1fr;gap:.45rem 1rem;align-items:baseline}
+.claim-detail dt{color:var(--muted);font-size:.8rem;font-weight:600;letter-spacing:.02em}
+.claim-detail dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.claim-detail dd ul{margin:0;padding-left:1.1rem}
+@media(max-width:600px){.claim-detail dl{grid-template-columns:1fr;gap:.1rem}.claim-detail dd{margin:0 0 .5rem}}
 pre{padding:.7rem;border-radius:6px;font:.82rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:color-mix(in srgb,var(--rule) 45%,transparent)}
 pre code{background:none;padding:0;font-size:inherit}
 tbody.srt:not(.s0){display:none}
@@ -102,8 +107,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Litigation moved student-loan flows mainly through the SAVE forbearance: defaults came from the payment restart, and a second wave is not yet priced as settled</h1>
-<p class="subtitle">NY Fed Liberty Street (May 2026), secondary reports of Q2 2026 HHDC, FSA PSLF report (as of 2026-08-31)</p>
+<h1>Forgiveness litigation moved repayment flows mainly through forbearance timing; delinquency itself is now reverting to the normal ~8-10% serious-delinquency flow</h1>
+<p class="subtitle">NY Fed CCP/Equifax (econ.household_debt_credit, to 2026Q3); FSA NSLDS portfolio tables (edu.fsa_*, to 2026-09-30)</p>
 </header>
 <figure class="board">
 <!--
@@ -123,7 +128,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 570" width="880" height="570" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 446" width="880" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -150,66 +155,138 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="570" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Student-loan defaults and PSLF discharges</text>
-  <rect class="panel-edge" x="20" y="64" width="412" height="454" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="64" width="412" height="454" viewBox="0 0 412 454" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="454" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Newly defaulted borrowers (millions)</text>
+  <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Student loan 90+ day delinquency flow vs 2019 norm</text>
+  <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Flow into 90+ delinquency, % of balance</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="138" y1="56" x2="138" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-0" class="tick" x="138" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
-      <line class="grid" x1="174" y1="56" x2="174" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-1" class="tick" x="174" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1</text>
-      <line class="grid" x1="210" y1="56" x2="210" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-2" class="tick" x="210" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2</text>
-      <line class="grid" x1="246" y1="56" x2="246" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-3" class="tick" x="246" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">3</text>
-      <line class="grid" x1="282" y1="56" x2="282" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-4" class="tick" x="282" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">4</text>
-      <line class="grid" x1="318" y1="56" x2="318" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-5" class="tick" x="318" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">5</text>
-      <line class="grid" x1="354" y1="56" x2="354" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-6" class="tick" x="354" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">6</text>
-      <line class="grid" x1="390" y1="56" x2="390" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-7" class="tick" x="390" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">7</text>
+      <line class="grid" x1="42" y1="228.32" x2="390" y2="228.32" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-0" class="tick" x="34" y="232.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="42" y1="185.24" x2="390" y2="185.24" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-1" class="tick" x="34" y="189.24" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">5</text>
+      <line class="grid" x1="42" y1="142.16" x2="390" y2="142.16" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-2" class="tick" x="34" y="146.16" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
+      <line class="grid" x1="42" y1="99.08" x2="390" y2="99.08" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-3" class="tick" x="34" y="103.08" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">15</text>
+      <line class="grid" x1="42" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-4" class="tick" x="34" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="138" y1="56" x2="138" y2="400" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="138" y1="400" x2="390" y2="400" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="42" y1="56" x2="42" y2="228.32" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="42" y1="228.32" x2="390" y2="228.32" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <g id="p1-category-axis-labels">
-      <text id="p1-xtick-2025q4" class="tick" x="130" y="117.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2025Q4</text>
-      <text id="p1-xtick-2026q1" class="tick" x="130" y="232" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2026Q1</text>
-      <text id="p1-xtick-save-borrowers-at-risk" class="tick" x="130" y="346.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">SAVE borrowers at risk</text>
+    <g id="p1-x-axis-labels">
+      <text id="p1-xtick-2024q4" class="tick" x="63.75" y="242.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 63.75 242.32)">2024Q4</text>
+      <text id="p1-xtick-2025q1" class="tick" x="107.25" y="242.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 107.25 242.32)">2025Q1</text>
+      <text id="p1-xtick-2025q2" class="tick" x="150.75" y="242.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 150.75 242.32)">2025Q2</text>
+      <text id="p1-xtick-2025q3" class="tick" x="194.25" y="242.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 194.25 242.32)">2025Q3</text>
+      <text id="p1-xtick-2025q4" class="tick" x="237.75" y="242.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 237.75 242.32)">2025Q4</text>
+      <text id="p1-xtick-2026q1" class="tick" x="281.25" y="242.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 281.25 242.32)">2026Q1</text>
+      <text id="p1-xtick-2026q2" class="tick" x="324.75" y="242.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 324.75 242.32)">2026Q2</text>
+      <text id="p1-xtick-2026q3" class="tick" x="368.25" y="242.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 368.25 242.32)">2026Q3</text>
     </g>
-    <g id="p1-series-millions" class="series">
+    <g id="p1-series-student-loans" class="series">
+      <path id="p1-line-student-loans" class="line" d="M 63.75 222.29 L 107.25 159.05 L 150.75 117.35 L 194.25 105.46 L 237.75 88.83 L 281.25 134.75 L 324.75 160.86 L 368.25 161.80" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <g class="hover">
-        <title>2025Q4 — Millions: 1</title>
-        <rect id="p1-mark-millions-2025q4" class="bar" x="138" y="76.64" width="36" height="72.39" fill="#2563eb"/>
-        <rect class="hit" x="138" y="76.64" width="252" height="72.39" fill="#000" fill-opacity="0"/>
+        <title>2024Q4 — Student loans: 0.7</title>
+        <circle id="p1-mark-student-loans-2024q4" class="point" cx="63.75" cy="222.29" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="63.75" cy="222.29" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2026Q1 — Millions: 2.6</title>
-        <rect id="p1-mark-millions-2026q1" class="bar" x="138" y="191.31" width="93.60" height="72.39" fill="#2563eb"/>
-        <rect class="hit" x="138" y="191.31" width="252" height="72.39" fill="#000" fill-opacity="0"/>
+        <title>2025Q1 — Student loans: 8.04</title>
+        <circle id="p1-mark-student-loans-2025q1" class="point" cx="107.25" cy="159.05" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="107.25" cy="159.05" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>SAVE borrowers at risk — Millions: 7</title>
-        <rect id="p1-mark-millions-save-borrowers-at-risk" class="bar" x="138" y="305.97" width="252" height="72.39" fill="#2563eb"/>
-        <rect class="hit" x="138" y="305.97" width="252" height="72.39" fill="#000" fill-opacity="0"/>
+        <title>2025Q2 — Student loans: 12.88</title>
+        <circle id="p1-mark-student-loans-2025q2" class="point" cx="150.75" cy="117.35" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="150.75" cy="117.35" r="8" fill="#000" fill-opacity="0"/>
       </g>
+      <g class="hover">
+        <title>2025Q3 — Student loans: 14.26</title>
+        <circle id="p1-mark-student-loans-2025q3" class="point" cx="194.25" cy="105.46" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="194.25" cy="105.46" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2025Q4 — Student loans: 16.19</title>
+        <circle id="p1-mark-student-loans-2025q4" class="point" cx="237.75" cy="88.83" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="237.75" cy="88.83" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2026Q1 — Student loans: 10.86</title>
+        <circle id="p1-mark-student-loans-2026q1" class="point" cx="281.25" cy="134.75" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="281.25" cy="134.75" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2026Q2 — Student loans: 7.83</title>
+        <circle id="p1-mark-student-loans-2026q2" class="point" cx="324.75" cy="160.86" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="324.75" cy="160.86" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2026Q3 — Student loans: 7.72</title>
+        <circle id="p1-mark-student-loans-2026q3" class="point" cx="368.25" cy="161.80" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="368.25" cy="161.80" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p1-series-credit-cards" class="series">
+      <path id="p1-line-credit-cards" class="line" d="M 63.75 166.46 L 107.25 167.66 L 150.75 168.61 L 194.25 167.58 L 237.75 166.89 L 281.25 167.15 L 324.75 168.27 L 368.25 169.13" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <g class="hover">
+        <title>2024Q4 — Credit cards: 7.18</title>
+        <circle id="p1-mark-credit-cards-2024q4" class="point" cx="63.75" cy="166.46" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="63.75" cy="166.46" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2025Q1 — Credit cards: 7.04</title>
+        <circle id="p1-mark-credit-cards-2025q1" class="point" cx="107.25" cy="167.66" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="107.25" cy="167.66" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2025Q2 — Credit cards: 6.93</title>
+        <circle id="p1-mark-credit-cards-2025q2" class="point" cx="150.75" cy="168.61" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="150.75" cy="168.61" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2025Q3 — Credit cards: 7.05</title>
+        <circle id="p1-mark-credit-cards-2025q3" class="point" cx="194.25" cy="167.58" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="194.25" cy="167.58" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2025Q4 — Credit cards: 7.13</title>
+        <circle id="p1-mark-credit-cards-2025q4" class="point" cx="237.75" cy="166.89" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="237.75" cy="166.89" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2026Q1 — Credit cards: 7.1</title>
+        <circle id="p1-mark-credit-cards-2026q1" class="point" cx="281.25" cy="167.15" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="281.25" cy="167.15" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2026Q2 — Credit cards: 6.97</title>
+        <circle id="p1-mark-credit-cards-2026q2" class="point" cx="324.75" cy="168.27" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="324.75" cy="168.27" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2026Q3 — Credit cards: 6.87</title>
+        <circle id="p1-mark-credit-cards-2026q3" class="point" cx="368.25" cy="169.13" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="368.25" cy="169.13" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p1-reference-lines">
+      <line id="p1-ref-student-loans-2019-avg-0" class="reference" x1="42" y1="147.33" x2="390" y2="147.33" stroke="#4b5563" stroke-width="1.50" stroke-dasharray="3 3"/>
+      <text id="p1-ref-student-loans-2019-avg-0-label" class="reference-label" x="386" y="143.33" fill="#4b5563" font-size="11" style="font-size:11px" font-weight="600" text-anchor="end">Student loans 2019 avg</text>
+    </g>
+    <g id="p1-legend">
+      <rect id="p1-legend-swatch-student-loans" x="112.50" y="296" width="11" height="11" fill="#2563eb"/>
+      <text id="p1-legend-label-student-loans" class="legend-label" x="128.50" y="305" fill="#1f2328" font-size="11" style="font-size:11px">Student loans</text>
+      <rect id="p1-legend-swatch-credit-cards" x="217.50" y="296" width="11" height="11" fill="#ea580c"/>
+      <text id="p1-legend-label-credit-cards" class="legend-label" x="233.50" y="305" fill="#1f2328" font-size="11" style="font-size:11px">Credit cards</text>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
   </svg>
-  <g id="p2-stat">
-  <rect class="panel-edge" x="448" y="237" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="464" y="273" fill="#6b7280">PSLF/TEPSLF/Waiver discharged</text>
-  <text class="stat-value" x="464" y="303" fill="#1f2328">$96.4B</text>
-  <text class="stat-delta" x="464" y="323" fill="#6b7280">1.29M borrowers</text>
-  </g>
   <g id="brand">
-  <svg x="20" y="529" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -218,32 +295,46 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="544" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:53949/a/468834d4c01575c5daed8ba52478f137.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:50301/a/9ebdcde6d20c251fafd6fd1d0f0c638a.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Summary</h2>
-<p>Litigation changed flows through one channel: it parked about 7 million SAVE borrowers in forbearance, so they are neither paying nor delinquent. The default surge since late 2025 (about 1.0M in Q4 2025 and 2.6M in Q1 2026, 3.6M total) came from the end of the pandemic payment pause, not from forgiveness uncertainty. The share of balances past due is about 10%, near pre-pandemic levels. Forgiveness that is already processed is settled: PSLF and related discharges total $96.4B for 1.29M borrowers. Broad forgiveness is not priced in at all. The forbearance only postpones SAVE repayment, so a second wave of delinquency and default is possible once those borrowers reach the nine-month mark. This is a descriptive reading, not a causal estimate: no public series separates the litigation effect from the pause-end effect.</p>
+<p>Short answer: the litigation moved <em>who is counted as in repayment</em> far more than it moved <em>how borrowers behave once in repayment</em>. The 2022 forgiveness plan (struck down 2023) is fully priced in: nothing in the 2024-2026 flows reflects it. The still-live back-and-forth is over SAVE (a repayment plan, not forgiveness). It parked roughly 7-10 million borrowers in forbearance for about two years; as that unwinds, repayment-status dollars rose and the serious-delinquency flow spiked to 16.2% (2025Q4) and has since halved to 7.7% (2026Q3), near the pre-pandemic 9% norm. This is a descriptive reading, not a causal estimate.</p>
 </section>
 <section>
-<h2>What the evidence shows</h2>
-<ul><li>NY Fed (May 2026): over 17% of borrowers have been 90+ days past due at least once since delinquencies reappeared in 2025:Q1. Default takes 270 days, so defaults began in 2025:Q4. About 30% of new defaulters were current before the pandemic, and about half had no payment due.</li><li>SAVE: forbearance because of litigation; very few have returned to repayment. The NY Fed flagged about 7M borrowers as a possible second default wave.</li><li>Q2 2026, per secondary reports (I did not open the primary HHDC release): balances fell about $7B to about $1.65T, and flow into serious delinquency fell to 7.83% from 12.88% a year earlier. The NY Fed cautioned that re-reporting of defaults is still distorting the figures.</li><li>Collections on defaulted loans are suspended with no resumption date, so default has had less cost for borrowers than usual. That is policy discretion, not litigation settlement.</li><li>Settled: FSA PSLF combined report (warehouse table edu.fsa_pslf_discharge_summary): $96.4B discharged, 1,291,700 borrowers, average $74,600. These are processed discharges, not the litigated broad forgiveness plans.</li></ul>
+<h2>What the data show</h2>
+<ul><li><b>Stock of 90+ day delinquent student debt (NY Fed):</b> 10.9% in 2026Q3, back at the 2019 level (10.8-11.1%), after 0.5-0.7% during the 2023-24 on-ramp.</li><li><b>Flow into 90+ delinquency:</b> about 0.7-0.8% in 2024 (reporting-suppressed by pauses), 8.0% 2025Q1, 14.3% 2025Q3, 16.2% 2025Q4, 10.9% 2026Q1, 7.8% 2026Q2, 7.7% 2026Q3. Pre-pandemic 2019: 9.2-9.9%. Credit cards for comparison: stable near 7%.</li><li><b>Forbearance (FSA, federally managed):</b> 544.5B and 9.8M borrowers (2025Q4 FY) to 414B and 7.4M (2026-09-30), while Repayment dollars rose 635B to 686.6B. But repayment recipients fell 19.2M to 17.4M, so part of the shift is borrowers leaving repayment into default.</li><li><b>Cumulative default stock:</b> 117.3B (5.2M) at 2025-09 to 250.4B (9.8M) at 2026-09, a doubling in one year, driven by collections restarting (May 2025) rather than forgiveness news.</li><li><b>FSA delinquent share of repayment dollars (31+ days, my calculation):</b> about 29% (2025-09) falling to about 16% (2026-09) as current-repayment dollars rose 447B to 578B. The 2024 figure (about 32%) is not comparable: FSA reports no 181+ buckets that quarter.</li></ul>
 </section>
 <section>
-<h2>Settled versus not</h2>
-<p>Settled: the pause ended and normal delinquency and default mechanics resumed; PSLF discharges proceed. Not settled: SAVE borrowers' return to repayment under the new Repayment Assistance Plan (launching July 2026) or standard plans, and when collections resume. Because SAVE borrowers' status is frozen, current delinquency rates understate eventual exposure. Limits: the credit-bureau series are not in the warehouse (the table itself notes credit-bureau delinquency is not public), so I cannot compute the counterfactual. Cross-check the Q3 2026 HHDC release due in November.</p>
+<h2>Changed vs priced in</h2>
+<ul><li><b>Priced in / settled:</b> Biden mass forgiveness is dead (no flow effect since 2023); the Missouri settlement (Dec 2025), court approval after appellate direction in 2026, and the statutory sunset of SAVE (2028) mean SAVE will not return. Servicers began moving ~7 million SAVE borrowers to legal plans (RAP from July 1, 2026). Delinquency flow has already normalised to near its 2019 level, consistent with this being digested.</li><li><b>Still open:</b> the remaining ~7.4M in forbearance (414B) have not been tested by a first bill; legal challenges to the unwinding were noted in August 2026 reporting. Experts expect more defaults as RAP replaces SAVE. The 2025-26 spike shows the size of the risk: each forbearance exit cohort produced a 14-16% serious-delinquency flow for about three quarters.</li><li><b>Confounds not separated:</b> end of the payment pause, collections and wage garnishment, Treasury offset, credit-score reporting resumption, and a smaller repayment denominator all overlap in time. A single national series cannot isolate the litigation effect; I would not claim a coefficient.</li></ul>
 </section>
 <section>
-<h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Causal quantification</strong>: No public series isolates litigation effect; descriptive only. Q2 2026 figures are from secondary reports, not the primary NY Fed release.</li></ul>
+<h2>Caveats</h2>
+<p>NY Fed flow rates are measured on balances in repayment, so forbearance suppresses both numerator and denominator. FSA tables are snapshots and the report's own footnotes note breaks. Litigation status comes from press and ED releases found by web search (not fetched in full); the exact current court posture of the remaining SAVE challenges was not confirmed.</p>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>1 warehouse call ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 12 rows — 3521 ms</summary><pre><code>SELECT section, program, metric_name, metric_value, report_as_of_date FROM edu.fsa_pslf_discharge_summary WHERE section='discharges' ORDER BY program, metric_name</code></pre></details>
+<p>3 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 186 rows — 3122 ms</summary><pre><code>SELECT period, loan_type, metric, value FROM econ.household_debt_credit WHERE loan_type IN ('student_loan','credit_card') AND metric IN ('pct_balance_90plus_delinquent','flow_into_serious_delinquency_90plus','flow_into_early_delinquency_30plus') AND period &gt;= '2019Q1' ORDER BY loan_type, metric, period</code></pre></details>
+<details class="sqltoggle"><summary>query — 40 rows — 1657 ms</summary><pre><code>SELECT * FROM edu.fsa_loan_portfolio_status WHERE portfolio='federally_managed' ORDER BY 1 DESC FETCH FIRST 40 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 18 rows — 1459 ms</summary><pre><code>SELECT * FROM edu.fsa_loan_delinquency WHERE portfolio='federally_managed' AND period_end_date IN ('2024-09-30','2025-09-30','2026-09-30') ORDER BY period_end_date</code></pre></details>
 
+</section>
+<section class="sources">
+<h2>Sources</h2>
+<ol>
+<li><a href="https://www.newyorkfed.org/newsevents/news/research/2026/20261110">NY Fed Household Debt and Credit 2026Q3</a></li>
+<li><a href="https://libertystreeteconomics.newyorkfed.org/2026/05/federal-student-loan-defaults-return-after-pandemic-pause/">NY Fed Liberty Street: federal student loan defaults return</a></li>
+<li><a href="https://www.ed.gov/about/news/press-release/us-department-of-education-announces-agreement-missouri-end-biden-administrations-illegal-save-plan">ED: agreement with Missouri to end SAVE</a></li>
+<li><a href="https://www.ed.gov/about/news/press-release/us-department-of-education-announces-next-steps-borrowers-enrolled-unlawful-save-plan">ED: next steps for SAVE borrowers</a></li>
+<li><a href="https://www.nasfaa.org/news-item/39577/NY_FED_Federal_Student_Loan_Balances_Slightly_Decrease">NASFAA: NY Fed federal loan balances</a></li>
+<li><a href="https://www.newyorkfed.org/microeconomics/hhdc">econ.household_debt_credit</a></li>
+<li><a href="https://studentaid.gov/data-center/student/portfolio">edu.fsa_loan_portfolio_status / fsa_loan_delinquency</a></li>
+</ol>
 </section>
 <footer>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
