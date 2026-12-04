@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Five firms take about a third of DoD contract dollars, and that top-five share is higher in FY2023-25 than in FY2021</title>
+<title>Defense contracting is concentrated in a handful of primes and states, and concentration rose from 2010 to a 2020 peak, then eased and re-rose unevenly</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -96,6 +96,48 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);font-si
 figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:1px solid var(--rule)}
 .dl{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;text-decoration:none;color:var(--muted);letter-spacing:.03em}
 .dl:hover{color:var(--link)}
+@media screen{
+#s2-t1-s1:checked ~ table tbody.s0{display:none}
+#s2-t1-s1:checked ~ table tbody.s1{display:table-row-group}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"]{color:var(--link)}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"] .srtcue{opacity:1}
+#s2-t1-s1:checked ~ .srtreset{display:inline-block}
+#s2-t1-s2:checked ~ table tbody.s0{display:none}
+#s2-t1-s2:checked ~ table tbody.s2{display:table-row-group}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"]{color:var(--link)}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"] .srtcue{opacity:1}
+#s2-t1-s2:checked ~ .srtreset{display:inline-block}
+#s2-t1-s3:checked ~ table tbody.s0{display:none}
+#s2-t1-s3:checked ~ table tbody.s3{display:table-row-group}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"]{color:var(--link)}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"] .srtcue{opacity:1}
+#s2-t1-s3:checked ~ .srtreset{display:inline-block}
+#s2-t1-s4:checked ~ table tbody.s0{display:none}
+#s2-t1-s4:checked ~ table tbody.s4{display:table-row-group}
+#s2-t1-s4:checked ~ table label[for="s2-t1-s4"]{color:var(--link)}
+#s2-t1-s4:checked ~ table label[for="s2-t1-s4"] .srtcue{opacity:1}
+#s2-t1-s4:checked ~ .srtreset{display:inline-block}
+#s2-t1-s5:checked ~ table tbody.s0{display:none}
+#s2-t1-s5:checked ~ table tbody.s5{display:table-row-group}
+#s2-t1-s5:checked ~ table label[for="s2-t1-s5"]{color:var(--link)}
+#s2-t1-s5:checked ~ table label[for="s2-t1-s5"] .srtcue{opacity:1}
+#s2-t1-s5:checked ~ .srtreset{display:inline-block}
+#s2-t1-s6:checked ~ table tbody.s0{display:none}
+#s2-t1-s6:checked ~ table tbody.s6{display:table-row-group}
+#s2-t1-s6:checked ~ table label[for="s2-t1-s6"]{color:var(--link)}
+#s2-t1-s6:checked ~ table label[for="s2-t1-s6"] .srtcue{opacity:1}
+#s2-t1-s6:checked ~ .srtreset{display:inline-block}
+#s2-t1-s7:checked ~ table tbody.s0{display:none}
+#s2-t1-s7:checked ~ table tbody.s7{display:table-row-group}
+#s2-t1-s7:checked ~ table label[for="s2-t1-s7"]{color:var(--link)}
+#s2-t1-s7:checked ~ table label[for="s2-t1-s7"] .srtcue{opacity:1}
+#s2-t1-s7:checked ~ .srtreset{display:inline-block}
+#s2-t1-s8:checked ~ table tbody.s0{display:none}
+#s2-t1-s8:checked ~ table tbody.s8{display:table-row-group}
+#s2-t1-s8:checked ~ table label[for="s2-t1-s8"]{color:var(--link)}
+#s2-t1-s8:checked ~ table label[for="s2-t1-s8"] .srtcue{opacity:1}
+#s2-t1-s8:checked ~ .srtreset{display:inline-block}
+}
 </style>
 </head>
 <body>
@@ -107,7 +149,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Five firms take about a third of DoD contract dollars, and that top-five share is higher in FY2023-25 than in FY2021</h1>
+<h1>Defense contracting is concentrated in a handful of primes and states, and concentration rose from 2010 to a 2020 peak, then eased and re-rose unevenly</h1>
+<p class="subtitle">USAspending DoD prime contract obligations (fiscal.usaspending_contracts), FY2010-FY2025, nominal dollars, parent-company grain; place = place of performance state</p>
 </header>
 <figure class="board">
 <!--
@@ -127,7 +170,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 446" width="880" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 762" width="880" height="762" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -154,84 +197,368 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Top-5 share of DoD contract obligations</text>
-  <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Share of DoD contract obligations (%)</text>
+  <rect class="dash-bg" x="0" y="0" width="880" height="762" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">DoD contract concentration, FY2010-2025</text>
+  <rect class="panel-edge" x="20" y="64" width="412" height="301.50" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="64" width="412" height="301.50" viewBox="0 0 412 302" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="302" class="chart-bg" fill="#ffffff"/>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="12" style="font-size:12px" font-weight="600" text-anchor="middle">Top-5 and top-10 recipient share of DoD obligations (%)</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="60" y1="252" x2="390" y2="252" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-0" class="tick" x="52" y="256" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="60" y1="224" x2="390" y2="224" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-1" class="tick" x="52" y="228" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">5</text>
-      <line class="grid" x1="60" y1="196" x2="390" y2="196" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-2" class="tick" x="52" y="200" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
-      <line class="grid" x1="60" y1="168" x2="390" y2="168" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-3" class="tick" x="52" y="172" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">15</text>
-      <line class="grid" x1="60" y1="140" x2="390" y2="140" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-4" class="tick" x="52" y="144" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20</text>
-      <line class="grid" x1="60" y1="112" x2="390" y2="112" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-5" class="tick" x="52" y="116" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">25</text>
-      <line class="grid" x1="60" y1="84" x2="390" y2="84" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-6" class="tick" x="52" y="88" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">30</text>
+      <line class="grid" x1="60" y1="211.84" x2="390" y2="211.84" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-0" class="tick" x="52" y="215.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="60" y1="180.67" x2="390" y2="180.67" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-1" class="tick" x="52" y="184.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
+      <line class="grid" x1="60" y1="149.50" x2="390" y2="149.50" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-2" class="tick" x="52" y="153.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20</text>
+      <line class="grid" x1="60" y1="118.34" x2="390" y2="118.34" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-3" class="tick" x="52" y="122.34" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">30</text>
+      <line class="grid" x1="60" y1="87.17" x2="390" y2="87.17" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-4" class="tick" x="52" y="91.17" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">40</text>
       <line class="grid" x1="60" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-7" class="tick" x="52" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">35</text>
+      <text id="p1-ytick-5" class="tick" x="52" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">50</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="60" y1="56" x2="60" y2="252" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="60" y1="252" x2="390" y2="252" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="60" y1="56" x2="60" y2="211.84" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="60" y1="211.84" x2="390" y2="211.84" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <text id="p1-y-axis-title" class="axis-title" x="14" y="154" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 154)">% of obligations</text>
+    <text id="p1-y-axis-title" class="axis-title" x="14" y="133.92" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 133.92)">% of obligations</text>
     <g id="p1-x-axis-labels">
-      <text id="p1-xtick-fy2021" class="tick" x="115" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">FY2021</text>
-      <text id="p1-xtick-fy2023" class="tick" x="225" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">FY2023</text>
-      <text id="p1-xtick-fy2025" class="tick" x="335" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">FY2025</text>
+      <text id="p1-xtick-2010" class="tick" x="70.31" y="225.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 70.31 225.84)">2010</text>
+      <text id="p1-xtick-2011" class="tick" x="90.94" y="225.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 90.94 225.84)">2011</text>
+      <text id="p1-xtick-2012" class="tick" x="111.56" y="225.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 111.56 225.84)">2012</text>
+      <text id="p1-xtick-2013" class="tick" x="132.19" y="225.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 132.19 225.84)">2013</text>
+      <text id="p1-xtick-2014" class="tick" x="152.81" y="225.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 152.81 225.84)">2014</text>
+      <text id="p1-xtick-2015" class="tick" x="173.44" y="225.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 173.44 225.84)">2015</text>
+      <text id="p1-xtick-2016" class="tick" x="194.06" y="225.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 194.06 225.84)">2016</text>
+      <text id="p1-xtick-2017" class="tick" x="214.69" y="225.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 214.69 225.84)">2017</text>
+      <text id="p1-xtick-2018" class="tick" x="235.31" y="225.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 235.31 225.84)">2018</text>
+      <text id="p1-xtick-2019" class="tick" x="255.94" y="225.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 255.94 225.84)">2019</text>
+      <text id="p1-xtick-2020" class="tick" x="276.56" y="225.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 276.56 225.84)">2020</text>
+      <text id="p1-xtick-2021" class="tick" x="297.19" y="225.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 297.19 225.84)">2021</text>
+      <text id="p1-xtick-2022" class="tick" x="317.81" y="225.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 317.81 225.84)">2022</text>
+      <text id="p1-xtick-2023" class="tick" x="338.44" y="225.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 338.44 225.84)">2023</text>
+      <text id="p1-xtick-2024" class="tick" x="359.06" y="225.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 359.06 225.84)">2024</text>
+      <text id="p1-xtick-2025" class="tick" x="379.69" y="225.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 379.69 225.84)">2025</text>
     </g>
-    <g id="p1-series-top-5-firms" class="series">
+    <g id="p1-series-top-5" class="series">
+      <path id="p1-line-top-5" class="line" d="M 70.31 128.00 L 90.94 125.19 L 111.56 118.02 L 132.19 110.86 L 152.81 117.09 L 173.44 110.23 L 194.06 98.39 L 214.69 99.95 L 235.31 106.49 L 255.94 101.82 L 276.56 90.91 L 297.19 112.73 L 317.81 115.22 L 338.44 100.26 L 359.06 128.62 L 379.69 112.10" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <g class="hover">
-        <title>FY2021 — Top 5 firms: 25.6</title>
-        <rect id="p1-mark-top-5-firms-fy2021" class="bar" x="79.80" y="108.64" width="34.20" height="143.36" fill="#2563eb"/>
-        <rect class="hit" x="79.80" y="56" width="34.20" height="196" fill="#000" fill-opacity="0"/>
+        <title>2010 — Top 5: 26.9</title>
+        <circle id="p1-mark-top-5-2010" class="point" cx="70.31" cy="128.00" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="70.31" cy="128.00" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>FY2023 — Top 5 firms: 32.9</title>
-        <rect id="p1-mark-top-5-firms-fy2023" class="bar" x="189.80" y="67.76" width="34.20" height="184.24" fill="#2563eb"/>
-        <rect class="hit" x="189.80" y="56" width="34.20" height="196" fill="#000" fill-opacity="0"/>
+        <title>2011 — Top 5: 27.8</title>
+        <circle id="p1-mark-top-5-2011" class="point" cx="90.94" cy="125.19" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="90.94" cy="125.19" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>FY2025 — Top 5 firms: 32</title>
-        <rect id="p1-mark-top-5-firms-fy2025" class="bar" x="299.80" y="72.80" width="34.20" height="179.20" fill="#2563eb"/>
-        <rect class="hit" x="299.80" y="56" width="34.20" height="196" fill="#000" fill-opacity="0"/>
+        <title>2012 — Top 5: 30.1</title>
+        <circle id="p1-mark-top-5-2012" class="point" cx="111.56" cy="118.02" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="111.56" cy="118.02" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2013 — Top 5: 32.4</title>
+        <circle id="p1-mark-top-5-2013" class="point" cx="132.19" cy="110.86" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="132.19" cy="110.86" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2014 — Top 5: 30.4</title>
+        <circle id="p1-mark-top-5-2014" class="point" cx="152.81" cy="117.09" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="152.81" cy="117.09" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2015 — Top 5: 32.6</title>
+        <circle id="p1-mark-top-5-2015" class="point" cx="173.44" cy="110.23" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="173.44" cy="110.23" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2016 — Top 5: 36.4</title>
+        <circle id="p1-mark-top-5-2016" class="point" cx="194.06" cy="98.39" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="194.06" cy="98.39" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2017 — Top 5: 35.9</title>
+        <circle id="p1-mark-top-5-2017" class="point" cx="214.69" cy="99.95" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="214.69" cy="99.95" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2018 — Top 5: 33.8</title>
+        <circle id="p1-mark-top-5-2018" class="point" cx="235.31" cy="106.49" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="235.31" cy="106.49" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2019 — Top 5: 35.3</title>
+        <circle id="p1-mark-top-5-2019" class="point" cx="255.94" cy="101.82" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="255.94" cy="101.82" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2020 — Top 5: 38.8</title>
+        <circle id="p1-mark-top-5-2020" class="point" cx="276.56" cy="90.91" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="276.56" cy="90.91" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2021 — Top 5: 31.8</title>
+        <circle id="p1-mark-top-5-2021" class="point" cx="297.19" cy="112.73" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="297.19" cy="112.73" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2022 — Top 5: 31</title>
+        <circle id="p1-mark-top-5-2022" class="point" cx="317.81" cy="115.22" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="317.81" cy="115.22" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2023 — Top 5: 35.8</title>
+        <circle id="p1-mark-top-5-2023" class="point" cx="338.44" cy="100.26" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="338.44" cy="100.26" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2024 — Top 5: 26.7</title>
+        <circle id="p1-mark-top-5-2024" class="point" cx="359.06" cy="128.62" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="359.06" cy="128.62" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2025 — Top 5: 32</title>
+        <circle id="p1-mark-top-5-2025" class="point" cx="379.69" cy="112.10" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="379.69" cy="112.10" r="8" fill="#000" fill-opacity="0"/>
       </g>
     </g>
-    <g id="p1-series-lockheed" class="series">
+    <g id="p1-series-top-10" class="series">
+      <path id="p1-line-top-10" class="line" d="M 70.31 103.69 L 90.94 102.44 L 111.56 95.27 L 132.19 87.79 L 152.81 94.34 L 173.44 88.73 L 194.06 76.57 L 214.69 78.44 L 235.31 82.18 L 255.94 78.13 L 276.56 67.22 L 297.19 83.43 L 317.81 87.17 L 338.44 75.95 L 359.06 106.80 L 379.69 86.54" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <g class="hover">
-        <title>FY2021 — Lockheed: 9.1</title>
-        <rect id="p1-mark-lockheed-fy2021" class="bar" x="115" y="201.04" width="34.20" height="50.96" fill="#ea580c"/>
-        <rect class="hit" x="115" y="56" width="34.20" height="196" fill="#000" fill-opacity="0"/>
+        <title>2010 — Top 10: 34.7</title>
+        <circle id="p1-mark-top-10-2010" class="point" cx="70.31" cy="103.69" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="70.31" cy="103.69" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>FY2023 — Lockheed: 14.3</title>
-        <rect id="p1-mark-lockheed-fy2023" class="bar" x="225" y="171.92" width="34.20" height="80.08" fill="#ea580c"/>
-        <rect class="hit" x="225" y="56" width="34.20" height="196" fill="#000" fill-opacity="0"/>
+        <title>2011 — Top 10: 35.1</title>
+        <circle id="p1-mark-top-10-2011" class="point" cx="90.94" cy="102.44" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="90.94" cy="102.44" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>FY2025 — Lockheed: 13.7</title>
-        <rect id="p1-mark-lockheed-fy2025" class="bar" x="335" y="175.28" width="34.20" height="76.72" fill="#ea580c"/>
-        <rect class="hit" x="335" y="56" width="34.20" height="196" fill="#000" fill-opacity="0"/>
+        <title>2012 — Top 10: 37.4</title>
+        <circle id="p1-mark-top-10-2012" class="point" cx="111.56" cy="95.27" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="111.56" cy="95.27" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2013 — Top 10: 39.8</title>
+        <circle id="p1-mark-top-10-2013" class="point" cx="132.19" cy="87.79" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="132.19" cy="87.79" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2014 — Top 10: 37.7</title>
+        <circle id="p1-mark-top-10-2014" class="point" cx="152.81" cy="94.34" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="152.81" cy="94.34" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2015 — Top 10: 39.5</title>
+        <circle id="p1-mark-top-10-2015" class="point" cx="173.44" cy="88.73" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="173.44" cy="88.73" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2016 — Top 10: 43.4</title>
+        <circle id="p1-mark-top-10-2016" class="point" cx="194.06" cy="76.57" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="194.06" cy="76.57" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2017 — Top 10: 42.8</title>
+        <circle id="p1-mark-top-10-2017" class="point" cx="214.69" cy="78.44" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="214.69" cy="78.44" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2018 — Top 10: 41.6</title>
+        <circle id="p1-mark-top-10-2018" class="point" cx="235.31" cy="82.18" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="235.31" cy="82.18" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2019 — Top 10: 42.9</title>
+        <circle id="p1-mark-top-10-2019" class="point" cx="255.94" cy="78.13" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="255.94" cy="78.13" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2020 — Top 10: 46.4</title>
+        <circle id="p1-mark-top-10-2020" class="point" cx="276.56" cy="67.22" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="276.56" cy="67.22" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2021 — Top 10: 41.2</title>
+        <circle id="p1-mark-top-10-2021" class="point" cx="297.19" cy="83.43" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="297.19" cy="83.43" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2022 — Top 10: 40</title>
+        <circle id="p1-mark-top-10-2022" class="point" cx="317.81" cy="87.17" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="317.81" cy="87.17" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2023 — Top 10: 43.6</title>
+        <circle id="p1-mark-top-10-2023" class="point" cx="338.44" cy="75.95" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="338.44" cy="75.95" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2024 — Top 10: 33.7</title>
+        <circle id="p1-mark-top-10-2024" class="point" cx="359.06" cy="106.80" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="359.06" cy="106.80" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2025 — Top 10: 40.2</title>
+        <circle id="p1-mark-top-10-2025" class="point" cx="379.69" cy="86.54" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="379.69" cy="86.54" r="8" fill="#000" fill-opacity="0"/>
       </g>
     </g>
     <g id="p1-legend">
-      <rect id="p1-legend-swatch-top-5-firms" x="125.50" y="296" width="11" height="11" fill="#2563eb"/>
-      <text id="p1-legend-label-top-5-firms" class="legend-label" x="141.50" y="305" fill="#1f2328" font-size="11" style="font-size:11px">Top 5 firms</text>
-      <rect id="p1-legend-swatch-lockheed" x="219.50" y="296" width="11" height="11" fill="#ea580c"/>
-      <text id="p1-legend-label-lockheed" class="legend-label" x="235.50" y="305" fill="#1f2328" font-size="11" style="font-size:11px">Lockheed</text>
+      <rect id="p1-legend-swatch-top-5" x="147.50" y="268" width="11" height="11" fill="#2563eb"/>
+      <text id="p1-legend-label-top-5" class="legend-label" x="163.50" y="277" fill="#1f2328" font-size="11" style="font-size:11px">Top 5</text>
+      <rect id="p1-legend-swatch-top-10" x="210.50" y="268" width="11" height="11" fill="#ea580c"/>
+      <text id="p1-legend-label-top-10" class="legend-label" x="226.50" y="277" fill="#1f2328" font-size="11" style="font-size:11px">Top 10</text>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
   </svg>
+  <rect class="panel-edge" x="448" y="64" width="412" height="301.50" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="448" y="64" width="412" height="301.50" viewBox="0 0 412 302" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="302" class="chart-bg" fill="#ffffff"/>
+    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="12" style="font-size:12px" font-weight="600" text-anchor="middle">Sum of squared recipient shares (concentration index)</text>
+    <g id="p2-gridlines">
+      <line class="grid" x1="44" y1="56" x2="44" y2="234" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-0" class="tick" x="44" y="250" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
+      <line class="grid" x1="113.20" y1="56" x2="113.20" y2="234" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-1" class="tick" x="113.20" y="250" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">100</text>
+      <line class="grid" x1="182.40" y1="56" x2="182.40" y2="234" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-2" class="tick" x="182.40" y="250" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">200</text>
+      <line class="grid" x1="251.60" y1="56" x2="251.60" y2="234" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-3" class="tick" x="251.60" y="250" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">300</text>
+      <line class="grid" x1="320.80" y1="56" x2="320.80" y2="234" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-4" class="tick" x="320.80" y="250" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">400</text>
+      <line class="grid" x1="390" y1="56" x2="390" y2="234" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-5" class="tick" x="390" y="250" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">500</text>
+    </g>
+    <g id="p2-axes">
+      <line class="axis" x1="44" y1="56" x2="44" y2="234" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="44" y1="234" x2="390" y2="234" stroke="#9ca3af" stroke-width="1"/>
+    </g>
+    <text id="p2-value-axis-title" class="axis-title" x="217" y="278" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">index (0-10,000)</text>
+    <g id="p2-category-axis-labels">
+      <text id="p2-xtick-2010" class="tick" x="36" y="68.90" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2010</text>
+      <text id="p2-xtick-2012" class="tick" x="36" y="86.70" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2012</text>
+      <text id="p2-xtick-2014" class="tick" x="36" y="104.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2014</text>
+      <text id="p2-xtick-2016" class="tick" x="36" y="122.30" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2016</text>
+      <text id="p2-xtick-2018" class="tick" x="36" y="140.10" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2018</text>
+      <text id="p2-xtick-2020" class="tick" x="36" y="157.90" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2020</text>
+      <text id="p2-xtick-2022" class="tick" x="36" y="175.70" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2022</text>
+      <text id="p2-xtick-2023" class="tick" x="36" y="193.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2023</text>
+      <text id="p2-xtick-2024" class="tick" x="36" y="211.30" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2024</text>
+      <text id="p2-xtick-2025" class="tick" x="36" y="229.10" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2025</text>
+    </g>
+    <g id="p2-series-index" class="series">
+      <g class="hover">
+        <title>2010 — Index: 180</title>
+        <rect id="p2-mark-index-2010" class="bar" x="44" y="59.20" width="124.56" height="10.39" fill="#2563eb"/>
+        <rect class="hit" x="44" y="56.40" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2012 — Index: 233</title>
+        <rect id="p2-mark-index-2012" class="bar" x="44" y="77.00" width="161.24" height="10.39" fill="#2563eb"/>
+        <rect class="hit" x="44" y="74.20" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2014 — Index: 228</title>
+        <rect id="p2-mark-index-2014" class="bar" x="44" y="94.80" width="157.78" height="10.39" fill="#2563eb"/>
+        <rect class="hit" x="44" y="92.00" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2016 — Index: 342</title>
+        <rect id="p2-mark-index-2016" class="bar" x="44" y="112.60" width="236.66" height="10.39" fill="#2563eb"/>
+        <rect class="hit" x="44" y="109.80" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2018 — Index: 303</title>
+        <rect id="p2-mark-index-2018" class="bar" x="44" y="130.40" width="209.68" height="10.39" fill="#2563eb"/>
+        <rect class="hit" x="44" y="127.60" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2020 — Index: 484</title>
+        <rect id="p2-mark-index-2020" class="bar" x="44" y="148.20" width="334.93" height="10.39" fill="#2563eb"/>
+        <rect class="hit" x="44" y="145.40" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2022 — Index: 260</title>
+        <rect id="p2-mark-index-2022" class="bar" x="44" y="166.00" width="179.92" height="10.39" fill="#2563eb"/>
+        <rect class="hit" x="44" y="163.20" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2023 — Index: 363</title>
+        <rect id="p2-mark-index-2023" class="bar" x="44" y="183.80" width="251.20" height="10.39" fill="#2563eb"/>
+        <rect class="hit" x="44" y="181.00" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2024 — Index: 213</title>
+        <rect id="p2-mark-index-2024" class="bar" x="44" y="201.60" width="147.40" height="10.39" fill="#2563eb"/>
+        <rect class="hit" x="44" y="198.80" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2025 — Index: 339</title>
+        <rect id="p2-mark-index-2025" class="bar" x="44" y="219.40" width="234.59" height="10.39" fill="#2563eb"/>
+        <rect class="hit" x="44" y="216.60" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p2-annotations"><!-- panel annotations --></g>
+  </svg>
+  <rect class="panel-edge" x="20" y="381.50" width="412" height="301.50" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="381.50" width="412" height="301.50" viewBox="0 0 412 302" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="302" class="chart-bg" fill="#ffffff"/>
+    <text id="p3-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="14" style="font-size:14px" font-weight="600" text-anchor="middle">Top-5 state share of DoD contract dollars (%)</text>
+    <g id="p3-gridlines">
+      <line class="grid" x1="60" y1="248" x2="390" y2="248" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-0" class="tick" x="52" y="252" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="60" y1="209.60" x2="390" y2="209.60" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-1" class="tick" x="52" y="213.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
+      <line class="grid" x1="60" y1="171.20" x2="390" y2="171.20" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-2" class="tick" x="52" y="175.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20</text>
+      <line class="grid" x1="60" y1="132.80" x2="390" y2="132.80" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-3" class="tick" x="52" y="136.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">30</text>
+      <line class="grid" x1="60" y1="94.40" x2="390" y2="94.40" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-4" class="tick" x="52" y="98.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">40</text>
+      <line class="grid" x1="60" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-5" class="tick" x="52" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">50</text>
+    </g>
+    <g id="p3-axes">
+      <line class="axis" x1="60" y1="56" x2="60" y2="248" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="60" y1="248" x2="390" y2="248" stroke="#9ca3af" stroke-width="1"/>
+    </g>
+    <text id="p3-y-axis-title" class="axis-title" x="14" y="152" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 152)">%</text>
+    <g id="p3-x-axis-labels">
+      <text id="p3-xtick-2010" class="tick" x="101.25" y="266" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2010</text>
+      <text id="p3-xtick-2015" class="tick" x="183.75" y="266" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2015</text>
+      <text id="p3-xtick-2020" class="tick" x="266.25" y="266" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2020</text>
+      <text id="p3-xtick-2024" class="tick" x="348.75" y="266" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2024</text>
+    </g>
+    <g id="p3-series-top-5-states" class="series">
+      <g class="hover">
+        <title>2010 — Top 5 states: 42.4</title>
+        <rect id="p3-mark-top-5-states-2010" class="bar" x="74.85" y="85.18" width="51.80" height="162.82" fill="#2563eb"/>
+        <rect class="hit" x="74.85" y="56" width="51.80" height="192" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2015 — Top 5 states: 45.5</title>
+        <rect id="p3-mark-top-5-states-2015" class="bar" x="157.35" y="73.28" width="51.80" height="174.72" fill="#2563eb"/>
+        <rect class="hit" x="157.35" y="56" width="51.80" height="192" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2020 — Top 5 states: 47.2</title>
+        <rect id="p3-mark-top-5-states-2020" class="bar" x="239.85" y="66.75" width="51.80" height="181.25" fill="#2563eb"/>
+        <rect class="hit" x="239.85" y="56" width="51.80" height="192" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2024 — Top 5 states: 41.8</title>
+        <rect id="p3-mark-top-5-states-2024" class="bar" x="322.35" y="87.49" width="51.80" height="160.51" fill="#2563eb"/>
+        <rect class="hit" x="322.35" y="56" width="51.80" height="192" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p3-annotations"><!-- panel annotations --></g>
+  </svg>
+  <text class="footnote" x="20" y="709" fill="#6b7280">FY2025 parent-name field is degraded (Electric Boat, Rockwell Collins Australia appear unmerged); see text.</text>
   <g id="brand">
-  <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="721" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -240,51 +567,58 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="736" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:60793/a/9706da86126c89c6d67c2523dc348288.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:50390/a/582c7ef216c9cad97b8bb52f1230e40c.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Summary</h2>
-<p>Five parent companies (Lockheed Martin, RTX, General Dynamics, Boeing, Northrop Grumman) took about 32% of DoD contract dollars in FY2025 and 33% in FY2023, versus about 26% in FY2021. Lockheed alone is 13.7% (FY2025). Quincy/Costs of War put 2020-24 at $771B of $2.4T (one-third). Geographically, five states (VA, CA, TX, FL, PA) received about $176B of DoD contract spending in FY2024. The top-five share is higher than in FY2021, but I sampled only three years, and FY2021 was distorted by pandemic awards, so I cannot call a long-run trend.</p>
+<p>Highly concentrated at the top, with a long tail below. In FY2023 the top 5 DoD contractors (Lockheed Martin, RTX, General Dynamics, Boeing, Northrop Grumman) took about 36% of $507B in positive obligations, the top 10 about 44%, the top 100 about 67%, out of roughly 36,000 recipients. A sum-of-squared-shares index (computed in SQL, not with a dedicated concentration tool) runs only 180-480 because the tail is long. Over FY2010-FY2024 the top-5 share rose from 26.9% to a peak of 38.8% in FY2020, fell to 26.7% in FY2024 and was 32% in FY2025 (affected by an unmerged-names artifact; see caveats). Concentration rose through 2020 then partly reversed; the trend is lumpy, driven by single large awards (F-35 lots, submarines).</p><p>Places are more concentrated than firms: the top 5 states received 42-47% of DoD contract dollars and the top 10 about 60-67%. Leaders shifted (CA first in 2010, TX first in 2015 and 2020, VA first in 2024). The state index went 564 (2010), 592 (2015), 695 (2020), 519 (2024): up then down, same shape as firms.</p>
 </section>
 <section>
-<h2>Companies</h2>
-<table><tr><th>Fiscal year</th><th>Top-5 share</th><th>Lockheed share</th><th>Sum of squared top-10 shares (floor)</th></tr><tr><td>FY2021</td><td>25.6% (Pfizer and Moderna sat in the top 10 that year)</td><td>9.1%</td><td>about 160</td></tr><tr><td>FY2023</td><td>32.9%</td><td>14.3%</td><td>about 308</td></tr><tr><td>FY2025</td><td>32.0%</td><td>13.7%</td><td>about 293</td></tr></table><p>The squared-share sums (computed by me in Python from GovTribe's published shares, top 8-10 firms only) are floors under a full HHI. With about 36,700 contractors the full HHI is far below 1,000, so this is a top-heavy tail rather than a monopolized market. FY2021 shares are depressed by COVID vaccine and health awards in the denominator. Between FY2023 and FY2025 the top-five share was flat to slightly down (32.9% to 32.0%) while General Dynamics rose (4.9% to 6.0%). New top-10 names are health and distribution contractors (Humana, Cencora), not new weapons makers.</p>
+<h2>Method</h2>
+<p>One row per contract action, DoD as awarding agency, summed federal_action_obligation by ultimate parent (recipient_parent_name, falling back to recipient name), normalized for case, punctuation and corporate suffixes. Lockheed Martin Corp/Corporation merged; RTX, Raytheon and United Technologies merged. Shares use positive-total entities as denominator. Firms: every year 2010-2025. States: 2010, 2015, 2020, 2024 only. FY2026 is partial and left out.</p><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s5"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s6"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s7"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s8"><table><tr><th><label class="srth" for="s2-t1-s1">FY<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s2">Pos. $B<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">Recipients<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">Top5 %<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s5">Top10 %<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s6">Top100 %<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s7">Index<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s8">Named big-5 %<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>2010</td><td>372.7</td><td>68,744</td><td>26.9</td><td>34.7</td><td>63.5</td><td>180</td><td>23.1</td></tr><tr><td>2013</td><td>319.1</td><td>52,208</td><td>32.4</td><td>39.8</td><td>67.8</td><td>282</td><td>32.9</td></tr><tr><td>2016</td><td>312.4</td><td>49,095</td><td>36.4</td><td>43.4</td><td>66.8</td><td>342</td><td>36.9</td></tr><tr><td>2017</td><td>337.2</td><td>47,193</td><td>35.9</td><td>42.8</td><td>66.8</td><td>376</td><td>36.5</td></tr><tr><td>2020</td><td>453.2</td><td>39,746</td><td>38.8</td><td>46.4</td><td>68.3</td><td>484</td><td>38.9</td></tr><tr><td>2022</td><td>446.2</td><td>36,314</td><td>31.0</td><td>40.0</td><td>65.9</td><td>260</td><td>30.1</td></tr><tr><td>2023</td><td>507.0</td><td>36,092</td><td>35.8</td><td>43.6</td><td>66.6</td><td>363</td><td>35.8</td></tr><tr><td>2024</td><td>493.6</td><td>38,391</td><td>26.7</td><td>33.7</td><td>61.2</td><td>213</td><td>24.7</td></tr><tr><td>2025</td><td>543.7</td><td>36,426</td><td>32.0</td><td>40.2</td><td>65.7</td><td>339</td><td>24.6*</td></tr></tbody><tbody class="srt s1"><tr><td>2025</td><td>543.7</td><td>36,426</td><td>32.0</td><td>40.2</td><td>65.7</td><td>339</td><td>24.6*</td></tr><tr><td>2024</td><td>493.6</td><td>38,391</td><td>26.7</td><td>33.7</td><td>61.2</td><td>213</td><td>24.7</td></tr><tr><td>2023</td><td>507.0</td><td>36,092</td><td>35.8</td><td>43.6</td><td>66.6</td><td>363</td><td>35.8</td></tr><tr><td>2022</td><td>446.2</td><td>36,314</td><td>31.0</td><td>40.0</td><td>65.9</td><td>260</td><td>30.1</td></tr><tr><td>2020</td><td>453.2</td><td>39,746</td><td>38.8</td><td>46.4</td><td>68.3</td><td>484</td><td>38.9</td></tr><tr><td>2017</td><td>337.2</td><td>47,193</td><td>35.9</td><td>42.8</td><td>66.8</td><td>376</td><td>36.5</td></tr><tr><td>2016</td><td>312.4</td><td>49,095</td><td>36.4</td><td>43.4</td><td>66.8</td><td>342</td><td>36.9</td></tr><tr><td>2013</td><td>319.1</td><td>52,208</td><td>32.4</td><td>39.8</td><td>67.8</td><td>282</td><td>32.9</td></tr><tr><td>2010</td><td>372.7</td><td>68,744</td><td>26.9</td><td>34.7</td><td>63.5</td><td>180</td><td>23.1</td></tr></tbody><tbody class="srt s2"><tr><td>2025</td><td>543.7</td><td>36,426</td><td>32.0</td><td>40.2</td><td>65.7</td><td>339</td><td>24.6*</td></tr><tr><td>2023</td><td>507.0</td><td>36,092</td><td>35.8</td><td>43.6</td><td>66.6</td><td>363</td><td>35.8</td></tr><tr><td>2024</td><td>493.6</td><td>38,391</td><td>26.7</td><td>33.7</td><td>61.2</td><td>213</td><td>24.7</td></tr><tr><td>2020</td><td>453.2</td><td>39,746</td><td>38.8</td><td>46.4</td><td>68.3</td><td>484</td><td>38.9</td></tr><tr><td>2022</td><td>446.2</td><td>36,314</td><td>31.0</td><td>40.0</td><td>65.9</td><td>260</td><td>30.1</td></tr><tr><td>2010</td><td>372.7</td><td>68,744</td><td>26.9</td><td>34.7</td><td>63.5</td><td>180</td><td>23.1</td></tr><tr><td>2017</td><td>337.2</td><td>47,193</td><td>35.9</td><td>42.8</td><td>66.8</td><td>376</td><td>36.5</td></tr><tr><td>2013</td><td>319.1</td><td>52,208</td><td>32.4</td><td>39.8</td><td>67.8</td><td>282</td><td>32.9</td></tr><tr><td>2016</td><td>312.4</td><td>49,095</td><td>36.4</td><td>43.4</td><td>66.8</td><td>342</td><td>36.9</td></tr></tbody><tbody class="srt s3"><tr><td>2010</td><td>372.7</td><td>68,744</td><td>26.9</td><td>34.7</td><td>63.5</td><td>180</td><td>23.1</td></tr><tr><td>2013</td><td>319.1</td><td>52,208</td><td>32.4</td><td>39.8</td><td>67.8</td><td>282</td><td>32.9</td></tr><tr><td>2016</td><td>312.4</td><td>49,095</td><td>36.4</td><td>43.4</td><td>66.8</td><td>342</td><td>36.9</td></tr><tr><td>2017</td><td>337.2</td><td>47,193</td><td>35.9</td><td>42.8</td><td>66.8</td><td>376</td><td>36.5</td></tr><tr><td>2020</td><td>453.2</td><td>39,746</td><td>38.8</td><td>46.4</td><td>68.3</td><td>484</td><td>38.9</td></tr><tr><td>2024</td><td>493.6</td><td>38,391</td><td>26.7</td><td>33.7</td><td>61.2</td><td>213</td><td>24.7</td></tr><tr><td>2025</td><td>543.7</td><td>36,426</td><td>32.0</td><td>40.2</td><td>65.7</td><td>339</td><td>24.6*</td></tr><tr><td>2022</td><td>446.2</td><td>36,314</td><td>31.0</td><td>40.0</td><td>65.9</td><td>260</td><td>30.1</td></tr><tr><td>2023</td><td>507.0</td><td>36,092</td><td>35.8</td><td>43.6</td><td>66.6</td><td>363</td><td>35.8</td></tr></tbody><tbody class="srt s4"><tr><td>2020</td><td>453.2</td><td>39,746</td><td>38.8</td><td>46.4</td><td>68.3</td><td>484</td><td>38.9</td></tr><tr><td>2016</td><td>312.4</td><td>49,095</td><td>36.4</td><td>43.4</td><td>66.8</td><td>342</td><td>36.9</td></tr><tr><td>2017</td><td>337.2</td><td>47,193</td><td>35.9</td><td>42.8</td><td>66.8</td><td>376</td><td>36.5</td></tr><tr><td>2023</td><td>507.0</td><td>36,092</td><td>35.8</td><td>43.6</td><td>66.6</td><td>363</td><td>35.8</td></tr><tr><td>2013</td><td>319.1</td><td>52,208</td><td>32.4</td><td>39.8</td><td>67.8</td><td>282</td><td>32.9</td></tr><tr><td>2025</td><td>543.7</td><td>36,426</td><td>32.0</td><td>40.2</td><td>65.7</td><td>339</td><td>24.6*</td></tr><tr><td>2022</td><td>446.2</td><td>36,314</td><td>31.0</td><td>40.0</td><td>65.9</td><td>260</td><td>30.1</td></tr><tr><td>2010</td><td>372.7</td><td>68,744</td><td>26.9</td><td>34.7</td><td>63.5</td><td>180</td><td>23.1</td></tr><tr><td>2024</td><td>493.6</td><td>38,391</td><td>26.7</td><td>33.7</td><td>61.2</td><td>213</td><td>24.7</td></tr></tbody><tbody class="srt s5"><tr><td>2020</td><td>453.2</td><td>39,746</td><td>38.8</td><td>46.4</td><td>68.3</td><td>484</td><td>38.9</td></tr><tr><td>2023</td><td>507.0</td><td>36,092</td><td>35.8</td><td>43.6</td><td>66.6</td><td>363</td><td>35.8</td></tr><tr><td>2016</td><td>312.4</td><td>49,095</td><td>36.4</td><td>43.4</td><td>66.8</td><td>342</td><td>36.9</td></tr><tr><td>2017</td><td>337.2</td><td>47,193</td><td>35.9</td><td>42.8</td><td>66.8</td><td>376</td><td>36.5</td></tr><tr><td>2025</td><td>543.7</td><td>36,426</td><td>32.0</td><td>40.2</td><td>65.7</td><td>339</td><td>24.6*</td></tr><tr><td>2022</td><td>446.2</td><td>36,314</td><td>31.0</td><td>40.0</td><td>65.9</td><td>260</td><td>30.1</td></tr><tr><td>2013</td><td>319.1</td><td>52,208</td><td>32.4</td><td>39.8</td><td>67.8</td><td>282</td><td>32.9</td></tr><tr><td>2010</td><td>372.7</td><td>68,744</td><td>26.9</td><td>34.7</td><td>63.5</td><td>180</td><td>23.1</td></tr><tr><td>2024</td><td>493.6</td><td>38,391</td><td>26.7</td><td>33.7</td><td>61.2</td><td>213</td><td>24.7</td></tr></tbody><tbody class="srt s6"><tr><td>2020</td><td>453.2</td><td>39,746</td><td>38.8</td><td>46.4</td><td>68.3</td><td>484</td><td>38.9</td></tr><tr><td>2013</td><td>319.1</td><td>52,208</td><td>32.4</td><td>39.8</td><td>67.8</td><td>282</td><td>32.9</td></tr><tr><td>2016</td><td>312.4</td><td>49,095</td><td>36.4</td><td>43.4</td><td>66.8</td><td>342</td><td>36.9</td></tr><tr><td>2017</td><td>337.2</td><td>47,193</td><td>35.9</td><td>42.8</td><td>66.8</td><td>376</td><td>36.5</td></tr><tr><td>2023</td><td>507.0</td><td>36,092</td><td>35.8</td><td>43.6</td><td>66.6</td><td>363</td><td>35.8</td></tr><tr><td>2022</td><td>446.2</td><td>36,314</td><td>31.0</td><td>40.0</td><td>65.9</td><td>260</td><td>30.1</td></tr><tr><td>2025</td><td>543.7</td><td>36,426</td><td>32.0</td><td>40.2</td><td>65.7</td><td>339</td><td>24.6*</td></tr><tr><td>2010</td><td>372.7</td><td>68,744</td><td>26.9</td><td>34.7</td><td>63.5</td><td>180</td><td>23.1</td></tr><tr><td>2024</td><td>493.6</td><td>38,391</td><td>26.7</td><td>33.7</td><td>61.2</td><td>213</td><td>24.7</td></tr></tbody><tbody class="srt s7"><tr><td>2020</td><td>453.2</td><td>39,746</td><td>38.8</td><td>46.4</td><td>68.3</td><td>484</td><td>38.9</td></tr><tr><td>2017</td><td>337.2</td><td>47,193</td><td>35.9</td><td>42.8</td><td>66.8</td><td>376</td><td>36.5</td></tr><tr><td>2023</td><td>507.0</td><td>36,092</td><td>35.8</td><td>43.6</td><td>66.6</td><td>363</td><td>35.8</td></tr><tr><td>2016</td><td>312.4</td><td>49,095</td><td>36.4</td><td>43.4</td><td>66.8</td><td>342</td><td>36.9</td></tr><tr><td>2025</td><td>543.7</td><td>36,426</td><td>32.0</td><td>40.2</td><td>65.7</td><td>339</td><td>24.6*</td></tr><tr><td>2013</td><td>319.1</td><td>52,208</td><td>32.4</td><td>39.8</td><td>67.8</td><td>282</td><td>32.9</td></tr><tr><td>2022</td><td>446.2</td><td>36,314</td><td>31.0</td><td>40.0</td><td>65.9</td><td>260</td><td>30.1</td></tr><tr><td>2024</td><td>493.6</td><td>38,391</td><td>26.7</td><td>33.7</td><td>61.2</td><td>213</td><td>24.7</td></tr><tr><td>2010</td><td>372.7</td><td>68,744</td><td>26.9</td><td>34.7</td><td>63.5</td><td>180</td><td>23.1</td></tr></tbody><tbody class="srt s8"><tr><td>2020</td><td>453.2</td><td>39,746</td><td>38.8</td><td>46.4</td><td>68.3</td><td>484</td><td>38.9</td></tr><tr><td>2016</td><td>312.4</td><td>49,095</td><td>36.4</td><td>43.4</td><td>66.8</td><td>342</td><td>36.9</td></tr><tr><td>2017</td><td>337.2</td><td>47,193</td><td>35.9</td><td>42.8</td><td>66.8</td><td>376</td><td>36.5</td></tr><tr><td>2023</td><td>507.0</td><td>36,092</td><td>35.8</td><td>43.6</td><td>66.6</td><td>363</td><td>35.8</td></tr><tr><td>2013</td><td>319.1</td><td>52,208</td><td>32.4</td><td>39.8</td><td>67.8</td><td>282</td><td>32.9</td></tr><tr><td>2022</td><td>446.2</td><td>36,314</td><td>31.0</td><td>40.0</td><td>65.9</td><td>260</td><td>30.1</td></tr><tr><td>2024</td><td>493.6</td><td>38,391</td><td>26.7</td><td>33.7</td><td>61.2</td><td>213</td><td>24.7</td></tr><tr><td>2025</td><td>543.7</td><td>36,426</td><td>32.0</td><td>40.2</td><td>65.7</td><td>339</td><td>24.6*</td></tr><tr><td>2010</td><td>372.7</td><td>68,744</td><td>26.9</td><td>34.7</td><td>63.5</td><td>180</td><td>23.1</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>Other years (2011-12, 14-15, 18-19, 21) fall between these values; see chart.</p>
 </section>
 <section>
-<h2>Places</h2>
-<p>OLDCC FY2024: Virginia $53.7B, California $42.9B, Texas $34.0B, Florida $25.2B, Pennsylvania $20.6B (sum $176.4B), per a search summary of its Table 3. Place of performance is as designated by the contractor, so it does not show where work is done. I did not obtain a national denominator, a prior-year comparison, or a district-level measure, so I cannot state a share or trend for places.</p>
+<h2>Exclusion disclosure (state analysis)</h2>
+<p>The state query left out rows whose place-of-performance state code is null or blank (pop_state_code IS NULL or ''). For FY2024 those rows total $30.9B (about 6% of DoD obligations, likely foreign or unattributed work). With them left out, the top-5 state share is 41.8%; putting them in the denominator would lower it to roughly 39%. I did not re-run the other three years without the exclusion; the bias is upward only for state shares, so the reported state concentration is slightly overstated.</p>
 </section>
 <section>
-<h2>Caveats and data gaps</h2>
-<p>The warehouse award-level table (fiscal.usaspending_contracts) timed out on every query, and its state and district rollups cover all agencies, not only defense, so I used external sources: GovTribe FPDS-based rankings (net of deobligations, with GovTribe's own parent roll-up), the Quincy/Costs of War report (July 2025), and OLDCC. Classified contracts are not in these data. Earlier-era shares (2000s-2010s) were not found in a verifiable form.</p>
-</section>
-<section>
-<h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Change over time</strong>: Only 3 sampled years (FY2021, 2023, 2025); no long-run series. The warehouse award-level table timed out and its state/district tables are all-agency, not defense-only.</li></ul>
+<h2>Caveats and what I did not fully test</h2>
+<ul><li><strong>Name merging is imperfect.</strong> The parent-name field degrades in some years. In FY2025 the largest rows include 'Electric Boat' ($21.4B, General Dynamics) and 'Rockwell Collins Australia' ($36.1B, likely RTX-linked but ownership and whether it is a data artifact were not verified). Merging them would lift the named big-5 share from 24.6% to roughly 35%. The same issue may depress FY2024 (26.7%), so that dip may partly be labeling. I did not run an ownership-graph (GLEIF) resolution.</li><li><strong>The number of recipients fell</strong> from 68,700 (2010) to about 36,000 (2023), which mechanically raises concentration; no fixed-cohort or balanced-panel recomputation was run. The named big-5 (a fixed set of firms) tracks the top-5 closely, which is consistent but not a full test.</li><li><strong>Includes non-weapons spending</strong> (Humana and Centene under TRICARE, fuel, services); obligations, not outlays; nominal dollars (shares unaffected).</li><li>Place of performance is where work is done, not firm headquarters; I did not examine county or district concentration.</li><li>Single-year values swing with big awards; the multi-year picture (2010-13 about 27-32%, 2016-2020 about 35-39%, 2021-24 about 27-36%) is the safer read.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>5 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 7701 ms</summary><pre><code>SELECT &quot;year&quot;, COUNT(*) n, SUM(federal_action_obligation) tot FROM fiscal.usaspending_contracts WHERE awarding_agency_name LIKE 'DEPARTMENT OF DEFENSE%' AND &quot;year&quot; = 2023 GROUP BY &quot;year&quot;</code></pre></details>
-<details class="sqltoggle"><summary>query — 12 rows — 7283 ms</summary><pre><code>SELECT &quot;year&quot;, state_abbr, obligated_amount_excl_loans_excl_cms_admin x FROM fiscal.usaspending_by_state WHERE &quot;year&quot; IN (2015, 2024) ORDER BY &quot;year&quot;, x DESC FETCH FIRST 12 ROWS ONLY</code></pre></details>
-<details class="sqltoggle"><summary>hhi_concentration — 103 ms</summary><pre><code>SELECT * FROM (VALUES (9.137),(4.949),(4.601),(4.075),(2.803),(1.565),(1.361),(1.339)) t(v)</code></pre></details>
-<details class="sqltoggle"><summary>hhi_concentration — 9 ms</summary><pre><code>SELECT * FROM (VALUES (14.32),(6.338),(4.897),(4.254),(3.054),(1.887),(1.701),(1.5),(1.458),(0.898)) t(v)</code></pre></details>
-<details class="sqltoggle"><summary>hhi_concentration — 11 ms</summary><pre><code>SELECT * FROM (VALUES (13.722),(6.229),(6.01),(3.657),(2.386),(1.783),(1.675),(1.465),(1.262),(1.114)) t(v)</code></pre></details>
+<p>27 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 4656 ms</summary><pre><code>SELECT &quot;year&quot;, recipient_parent_name AS p, SUM(federal_action_obligation) AS d FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2023 AND awarding_agency_name = 'DEPARTMENT OF DEFENSE (DOD)' GROUP BY &quot;year&quot;, recipient_parent_name ORDER BY d DESC FETCH FIRST 15 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 2 rows — 1008 ms</summary><pre><code>SELECT awarding_agency_name, COUNT(*) c FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2023 AND awarding_agency_name ILIKE '%DEFENSE%' GROUP BY awarding_agency_name</code></pre></details>
+<details class="sqltoggle"><summary>query — 15 rows — 1022 ms</summary><pre><code>SELECT COALESCE(NULLIF(recipient_parent_name,''), recipient_name) AS p, SUM(federal_action_obligation)/1e9 AS bn, COUNT(DISTINCT recipient_name) nm FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2023 AND awarding_agency_name = 'Department of Defense' GROUP BY COALESCE(NULLIF(recipient_parent_name,''), recipient_name) ORDER BY bn DESC FETCH FIRST 15 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT &quot;year&quot; AS yr, CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END AS ent, SUM(d) AS d FROM (SELECT &quot;year&quot;, trim(regexp_replace(regexp_replace(regexp_replace(upper(COALESCE(NULLIF(recipient_parent_name,''), recipient_name)),'[^A-Z0-9 ]',''),'^THE ',''),' (CORPORATION|CORP|INC|COMPANY|CO|LLC|PLC|LTD|LP|HOLDINGS|GROUP)$','')) AS k, federal_action_obligation AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; BETWEEN 2010 AND 2026) t GROUP BY &quot;year&quot;, CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 2259 ms</summary><pre><code>WITH s AS (SELECT trim(regexp_replace(regexp_replace(regexp_replace(upper(COALESCE(NULLIF(recipient_parent_name,''), recipient_name)),'[^A-Z0-9 ]',''),'^THE ',''),' (CORPORATION|CORP|INC|COMPANY|CO|LLC|PLC|LTD|LP|HOLDINGS|GROUP)$','')) AS k, federal_action_obligation AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2023), a AS (SELECT k, SUM(d) AS d FROM s GROUP BY k), g AS (SELECT CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END AS ent, SUM(d) AS d FROM a GROUP BY CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END), r AS (SELECT ent, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () pos FROM g WHERE d&gt;0) SELECT 2023 yr, ROUND(MAX(pos)/1e9,1) pos_bn, COUNT(*) n_ent, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(pos)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(pos)*100,1) top10, ROUND(SUM(CASE WHEN rk&lt;=100 THEN d END)/MAX(pos)*100,1) top100, ROUND(SUM(POWER(d/pos*100,2)),0) hhi FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1261 ms</summary><pre><code>WITH s AS (SELECT trim(regexp_replace(regexp_replace(regexp_replace(upper(COALESCE(NULLIF(recipient_parent_name,''), recipient_name)),'[^A-Z0-9 ]',''),'^THE ',''),' (CORPORATION|CORP|INC|COMPANY|CO|LLC|PLC|LTD|LP|HOLDINGS|GROUP)$','')) AS k, federal_action_obligation AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2010), a AS (SELECT k, SUM(d) AS d FROM s GROUP BY k), g AS (SELECT CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END AS ent, SUM(d) AS d FROM a GROUP BY CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END), r AS (SELECT ent, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () pos FROM g WHERE d&gt;0) SELECT 2010 yr, ROUND(MAX(pos)/1e9,1) pos_bn, COUNT(*) n_ent, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(pos)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(pos)*100,1) top10, ROUND(SUM(CASE WHEN rk&lt;=100 THEN d END)/MAX(pos)*100,1) top100, ROUND(SUM(POWER(d/pos*100,2)),0) hhi, ROUND(SUM(CASE WHEN ent LIKE 'LOCKHEED MARTIN%' OR ent='RTX' OR ent LIKE 'BOEING%' OR ent LIKE 'GENERAL DYNAMICS%' OR ent LIKE 'NORTHROP GRUMMAN%' THEN d END)/MAX(pos)*100,1) big5 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1118 ms</summary><pre><code>WITH s AS (SELECT trim(regexp_replace(regexp_replace(regexp_replace(upper(COALESCE(NULLIF(recipient_parent_name,''), recipient_name)),'[^A-Z0-9 ]',''),'^THE ',''),' (CORPORATION|CORP|INC|COMPANY|CO|LLC|PLC|LTD|LP|HOLDINGS|GROUP)$','')) AS k, federal_action_obligation AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2012), a AS (SELECT k, SUM(d) AS d FROM s GROUP BY k), g AS (SELECT CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END AS ent, SUM(d) AS d FROM a GROUP BY CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END), r AS (SELECT ent, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () pos FROM g WHERE d&gt;0) SELECT 2012 yr, ROUND(MAX(pos)/1e9,1) pos_bn, COUNT(*) n_ent, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(pos)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(pos)*100,1) top10, ROUND(SUM(CASE WHEN rk&lt;=100 THEN d END)/MAX(pos)*100,1) top100, ROUND(SUM(POWER(d/pos*100,2)),0) hhi, ROUND(SUM(CASE WHEN ent LIKE 'LOCKHEED MARTIN%' OR ent='RTX' OR ent LIKE 'BOEING%' OR ent LIKE 'GENERAL DYNAMICS%' OR ent LIKE 'NORTHROP GRUMMAN%' THEN d END)/MAX(pos)*100,1) big5 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1141 ms</summary><pre><code>WITH s AS (SELECT trim(regexp_replace(regexp_replace(regexp_replace(upper(COALESCE(NULLIF(recipient_parent_name,''), recipient_name)),'[^A-Z0-9 ]',''),'^THE ',''),' (CORPORATION|CORP|INC|COMPANY|CO|LLC|PLC|LTD|LP|HOLDINGS|GROUP)$','')) AS k, federal_action_obligation AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2014), a AS (SELECT k, SUM(d) AS d FROM s GROUP BY k), g AS (SELECT CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END AS ent, SUM(d) AS d FROM a GROUP BY CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END), r AS (SELECT ent, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () pos FROM g WHERE d&gt;0) SELECT 2014 yr, ROUND(MAX(pos)/1e9,1) pos_bn, COUNT(*) n_ent, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(pos)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(pos)*100,1) top10, ROUND(SUM(CASE WHEN rk&lt;=100 THEN d END)/MAX(pos)*100,1) top100, ROUND(SUM(POWER(d/pos*100,2)),0) hhi, ROUND(SUM(CASE WHEN ent LIKE 'LOCKHEED MARTIN%' OR ent='RTX' OR ent LIKE 'BOEING%' OR ent LIKE 'GENERAL DYNAMICS%' OR ent LIKE 'NORTHROP GRUMMAN%' THEN d END)/MAX(pos)*100,1) big5 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1192 ms</summary><pre><code>WITH s AS (SELECT trim(regexp_replace(regexp_replace(regexp_replace(upper(COALESCE(NULLIF(recipient_parent_name,''), recipient_name)),'[^A-Z0-9 ]',''),'^THE ',''),' (CORPORATION|CORP|INC|COMPANY|CO|LLC|PLC|LTD|LP|HOLDINGS|GROUP)$','')) AS k, federal_action_obligation AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2016), a AS (SELECT k, SUM(d) AS d FROM s GROUP BY k), g AS (SELECT CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END AS ent, SUM(d) AS d FROM a GROUP BY CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END), r AS (SELECT ent, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () pos FROM g WHERE d&gt;0) SELECT 2016 yr, ROUND(MAX(pos)/1e9,1) pos_bn, COUNT(*) n_ent, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(pos)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(pos)*100,1) top10, ROUND(SUM(CASE WHEN rk&lt;=100 THEN d END)/MAX(pos)*100,1) top100, ROUND(SUM(POWER(d/pos*100,2)),0) hhi, ROUND(SUM(CASE WHEN ent LIKE 'LOCKHEED MARTIN%' OR ent='RTX' OR ent LIKE 'BOEING%' OR ent LIKE 'GENERAL DYNAMICS%' OR ent LIKE 'NORTHROP GRUMMAN%' THEN d END)/MAX(pos)*100,1) big5 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1179 ms</summary><pre><code>WITH s AS (SELECT trim(regexp_replace(regexp_replace(regexp_replace(upper(COALESCE(NULLIF(recipient_parent_name,''), recipient_name)),'[^A-Z0-9 ]',''),'^THE ',''),' (CORPORATION|CORP|INC|COMPANY|CO|LLC|PLC|LTD|LP|HOLDINGS|GROUP)$','')) AS k, federal_action_obligation AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2018), a AS (SELECT k, SUM(d) AS d FROM s GROUP BY k), g AS (SELECT CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END AS ent, SUM(d) AS d FROM a GROUP BY CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END), r AS (SELECT ent, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () pos FROM g WHERE d&gt;0) SELECT 2018 yr, ROUND(MAX(pos)/1e9,1) pos_bn, COUNT(*) n_ent, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(pos)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(pos)*100,1) top10, ROUND(SUM(CASE WHEN rk&lt;=100 THEN d END)/MAX(pos)*100,1) top100, ROUND(SUM(POWER(d/pos*100,2)),0) hhi, ROUND(SUM(CASE WHEN ent LIKE 'LOCKHEED MARTIN%' OR ent='RTX' OR ent LIKE 'BOEING%' OR ent LIKE 'GENERAL DYNAMICS%' OR ent LIKE 'NORTHROP GRUMMAN%' THEN d END)/MAX(pos)*100,1) big5 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1146 ms</summary><pre><code>WITH s AS (SELECT trim(regexp_replace(regexp_replace(regexp_replace(upper(COALESCE(NULLIF(recipient_parent_name,''), recipient_name)),'[^A-Z0-9 ]',''),'^THE ',''),' (CORPORATION|CORP|INC|COMPANY|CO|LLC|PLC|LTD|LP|HOLDINGS|GROUP)$','')) AS k, federal_action_obligation AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2020), a AS (SELECT k, SUM(d) AS d FROM s GROUP BY k), g AS (SELECT CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END AS ent, SUM(d) AS d FROM a GROUP BY CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END), r AS (SELECT ent, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () pos FROM g WHERE d&gt;0) SELECT 2020 yr, ROUND(MAX(pos)/1e9,1) pos_bn, COUNT(*) n_ent, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(pos)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(pos)*100,1) top10, ROUND(SUM(CASE WHEN rk&lt;=100 THEN d END)/MAX(pos)*100,1) top100, ROUND(SUM(POWER(d/pos*100,2)),0) hhi, ROUND(SUM(CASE WHEN ent LIKE 'LOCKHEED MARTIN%' OR ent='RTX' OR ent LIKE 'BOEING%' OR ent LIKE 'GENERAL DYNAMICS%' OR ent LIKE 'NORTHROP GRUMMAN%' THEN d END)/MAX(pos)*100,1) big5 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1139 ms</summary><pre><code>WITH s AS (SELECT trim(regexp_replace(regexp_replace(regexp_replace(upper(COALESCE(NULLIF(recipient_parent_name,''), recipient_name)),'[^A-Z0-9 ]',''),'^THE ',''),' (CORPORATION|CORP|INC|COMPANY|CO|LLC|PLC|LTD|LP|HOLDINGS|GROUP)$','')) AS k, federal_action_obligation AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2022), a AS (SELECT k, SUM(d) AS d FROM s GROUP BY k), g AS (SELECT CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END AS ent, SUM(d) AS d FROM a GROUP BY CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END), r AS (SELECT ent, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () pos FROM g WHERE d&gt;0) SELECT 2022 yr, ROUND(MAX(pos)/1e9,1) pos_bn, COUNT(*) n_ent, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(pos)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(pos)*100,1) top10, ROUND(SUM(CASE WHEN rk&lt;=100 THEN d END)/MAX(pos)*100,1) top100, ROUND(SUM(POWER(d/pos*100,2)),0) hhi, ROUND(SUM(CASE WHEN ent LIKE 'LOCKHEED MARTIN%' OR ent='RTX' OR ent LIKE 'BOEING%' OR ent LIKE 'GENERAL DYNAMICS%' OR ent LIKE 'NORTHROP GRUMMAN%' THEN d END)/MAX(pos)*100,1) big5 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1282 ms</summary><pre><code>WITH s AS (SELECT trim(regexp_replace(regexp_replace(regexp_replace(upper(COALESCE(NULLIF(recipient_parent_name,''), recipient_name)),'[^A-Z0-9 ]',''),'^THE ',''),' (CORPORATION|CORP|INC|COMPANY|CO|LLC|PLC|LTD|LP|HOLDINGS|GROUP)$','')) AS k, federal_action_obligation AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2024), a AS (SELECT k, SUM(d) AS d FROM s GROUP BY k), g AS (SELECT CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END AS ent, SUM(d) AS d FROM a GROUP BY CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END), r AS (SELECT ent, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () pos FROM g WHERE d&gt;0) SELECT 2024 yr, ROUND(MAX(pos)/1e9,1) pos_bn, COUNT(*) n_ent, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(pos)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(pos)*100,1) top10, ROUND(SUM(CASE WHEN rk&lt;=100 THEN d END)/MAX(pos)*100,1) top100, ROUND(SUM(POWER(d/pos*100,2)),0) hhi, ROUND(SUM(CASE WHEN ent LIKE 'LOCKHEED MARTIN%' OR ent='RTX' OR ent LIKE 'BOEING%' OR ent LIKE 'GENERAL DYNAMICS%' OR ent LIKE 'NORTHROP GRUMMAN%' THEN d END)/MAX(pos)*100,1) big5 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1090 ms</summary><pre><code>WITH s AS (SELECT trim(regexp_replace(regexp_replace(regexp_replace(upper(COALESCE(NULLIF(recipient_parent_name,''), recipient_name)),'[^A-Z0-9 ]',''),'^THE ',''),' (CORPORATION|CORP|INC|COMPANY|CO|LLC|PLC|LTD|LP|HOLDINGS|GROUP)$','')) AS k, federal_action_obligation AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2011), a AS (SELECT k, SUM(d) AS d FROM s GROUP BY k), g AS (SELECT CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END AS ent, SUM(d) AS d FROM a GROUP BY CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END), r AS (SELECT ent, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () pos FROM g WHERE d&gt;0) SELECT 2011 yr, ROUND(MAX(pos)/1e9,1) pos_bn, COUNT(*) n_ent, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(pos)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(pos)*100,1) top10, ROUND(SUM(CASE WHEN rk&lt;=100 THEN d END)/MAX(pos)*100,1) top100, ROUND(SUM(POWER(d/pos*100,2)),0) hhi, ROUND(SUM(CASE WHEN ent LIKE 'LOCKHEED MARTIN%' OR ent='RTX' OR ent LIKE 'BOEING%' OR ent LIKE 'GENERAL DYNAMICS%' OR ent LIKE 'NORTHROP GRUMMAN%' THEN d END)/MAX(pos)*100,1) big5 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1199 ms</summary><pre><code>WITH s AS (SELECT trim(regexp_replace(regexp_replace(regexp_replace(upper(COALESCE(NULLIF(recipient_parent_name,''), recipient_name)),'[^A-Z0-9 ]',''),'^THE ',''),' (CORPORATION|CORP|INC|COMPANY|CO|LLC|PLC|LTD|LP|HOLDINGS|GROUP)$','')) AS k, federal_action_obligation AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2013), a AS (SELECT k, SUM(d) AS d FROM s GROUP BY k), g AS (SELECT CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END AS ent, SUM(d) AS d FROM a GROUP BY CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END), r AS (SELECT ent, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () pos FROM g WHERE d&gt;0) SELECT 2013 yr, ROUND(MAX(pos)/1e9,1) pos_bn, COUNT(*) n_ent, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(pos)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(pos)*100,1) top10, ROUND(SUM(CASE WHEN rk&lt;=100 THEN d END)/MAX(pos)*100,1) top100, ROUND(SUM(POWER(d/pos*100,2)),0) hhi, ROUND(SUM(CASE WHEN ent LIKE 'LOCKHEED MARTIN%' OR ent='RTX' OR ent LIKE 'BOEING%' OR ent LIKE 'GENERAL DYNAMICS%' OR ent LIKE 'NORTHROP GRUMMAN%' THEN d END)/MAX(pos)*100,1) big5 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1473 ms</summary><pre><code>WITH s AS (SELECT trim(regexp_replace(regexp_replace(regexp_replace(upper(COALESCE(NULLIF(recipient_parent_name,''), recipient_name)),'[^A-Z0-9 ]',''),'^THE ',''),' (CORPORATION|CORP|INC|COMPANY|CO|LLC|PLC|LTD|LP|HOLDINGS|GROUP)$','')) AS k, federal_action_obligation AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2015), a AS (SELECT k, SUM(d) AS d FROM s GROUP BY k), g AS (SELECT CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END AS ent, SUM(d) AS d FROM a GROUP BY CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END), r AS (SELECT ent, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () pos FROM g WHERE d&gt;0) SELECT 2015 yr, ROUND(MAX(pos)/1e9,1) pos_bn, COUNT(*) n_ent, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(pos)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(pos)*100,1) top10, ROUND(SUM(CASE WHEN rk&lt;=100 THEN d END)/MAX(pos)*100,1) top100, ROUND(SUM(POWER(d/pos*100,2)),0) hhi, ROUND(SUM(CASE WHEN ent LIKE 'LOCKHEED MARTIN%' OR ent='RTX' OR ent LIKE 'BOEING%' OR ent LIKE 'GENERAL DYNAMICS%' OR ent LIKE 'NORTHROP GRUMMAN%' THEN d END)/MAX(pos)*100,1) big5 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1235 ms</summary><pre><code>WITH s AS (SELECT trim(regexp_replace(regexp_replace(regexp_replace(upper(COALESCE(NULLIF(recipient_parent_name,''), recipient_name)),'[^A-Z0-9 ]',''),'^THE ',''),' (CORPORATION|CORP|INC|COMPANY|CO|LLC|PLC|LTD|LP|HOLDINGS|GROUP)$','')) AS k, federal_action_obligation AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2017), a AS (SELECT k, SUM(d) AS d FROM s GROUP BY k), g AS (SELECT CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END AS ent, SUM(d) AS d FROM a GROUP BY CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END), r AS (SELECT ent, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () pos FROM g WHERE d&gt;0) SELECT 2017 yr, ROUND(MAX(pos)/1e9,1) pos_bn, COUNT(*) n_ent, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(pos)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(pos)*100,1) top10, ROUND(SUM(CASE WHEN rk&lt;=100 THEN d END)/MAX(pos)*100,1) top100, ROUND(SUM(POWER(d/pos*100,2)),0) hhi, ROUND(SUM(CASE WHEN ent LIKE 'LOCKHEED MARTIN%' OR ent='RTX' OR ent LIKE 'BOEING%' OR ent LIKE 'GENERAL DYNAMICS%' OR ent LIKE 'NORTHROP GRUMMAN%' THEN d END)/MAX(pos)*100,1) big5 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1183 ms</summary><pre><code>WITH s AS (SELECT trim(regexp_replace(regexp_replace(regexp_replace(upper(COALESCE(NULLIF(recipient_parent_name,''), recipient_name)),'[^A-Z0-9 ]',''),'^THE ',''),' (CORPORATION|CORP|INC|COMPANY|CO|LLC|PLC|LTD|LP|HOLDINGS|GROUP)$','')) AS k, federal_action_obligation AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2019), a AS (SELECT k, SUM(d) AS d FROM s GROUP BY k), g AS (SELECT CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END AS ent, SUM(d) AS d FROM a GROUP BY CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END), r AS (SELECT ent, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () pos FROM g WHERE d&gt;0) SELECT 2019 yr, ROUND(MAX(pos)/1e9,1) pos_bn, COUNT(*) n_ent, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(pos)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(pos)*100,1) top10, ROUND(SUM(CASE WHEN rk&lt;=100 THEN d END)/MAX(pos)*100,1) top100, ROUND(SUM(POWER(d/pos*100,2)),0) hhi, ROUND(SUM(CASE WHEN ent LIKE 'LOCKHEED MARTIN%' OR ent='RTX' OR ent LIKE 'BOEING%' OR ent LIKE 'GENERAL DYNAMICS%' OR ent LIKE 'NORTHROP GRUMMAN%' THEN d END)/MAX(pos)*100,1) big5 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1463 ms</summary><pre><code>WITH s AS (SELECT trim(regexp_replace(regexp_replace(regexp_replace(upper(COALESCE(NULLIF(recipient_parent_name,''), recipient_name)),'[^A-Z0-9 ]',''),'^THE ',''),' (CORPORATION|CORP|INC|COMPANY|CO|LLC|PLC|LTD|LP|HOLDINGS|GROUP)$','')) AS k, federal_action_obligation AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2021), a AS (SELECT k, SUM(d) AS d FROM s GROUP BY k), g AS (SELECT CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END AS ent, SUM(d) AS d FROM a GROUP BY CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END), r AS (SELECT ent, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () pos FROM g WHERE d&gt;0) SELECT 2021 yr, ROUND(MAX(pos)/1e9,1) pos_bn, COUNT(*) n_ent, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(pos)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(pos)*100,1) top10, ROUND(SUM(CASE WHEN rk&lt;=100 THEN d END)/MAX(pos)*100,1) top100, ROUND(SUM(POWER(d/pos*100,2)),0) hhi, ROUND(SUM(CASE WHEN ent LIKE 'LOCKHEED MARTIN%' OR ent='RTX' OR ent LIKE 'BOEING%' OR ent LIKE 'GENERAL DYNAMICS%' OR ent LIKE 'NORTHROP GRUMMAN%' THEN d END)/MAX(pos)*100,1) big5 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1223 ms</summary><pre><code>WITH s AS (SELECT trim(regexp_replace(regexp_replace(regexp_replace(upper(COALESCE(NULLIF(recipient_parent_name,''), recipient_name)),'[^A-Z0-9 ]',''),'^THE ',''),' (CORPORATION|CORP|INC|COMPANY|CO|LLC|PLC|LTD|LP|HOLDINGS|GROUP)$','')) AS k, federal_action_obligation AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2023), a AS (SELECT k, SUM(d) AS d FROM s GROUP BY k), g AS (SELECT CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END AS ent, SUM(d) AS d FROM a GROUP BY CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END), r AS (SELECT ent, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () pos FROM g WHERE d&gt;0) SELECT 2023 yr, ROUND(MAX(pos)/1e9,1) pos_bn, COUNT(*) n_ent, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(pos)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(pos)*100,1) top10, ROUND(SUM(CASE WHEN rk&lt;=100 THEN d END)/MAX(pos)*100,1) top100, ROUND(SUM(POWER(d/pos*100,2)),0) hhi, ROUND(SUM(CASE WHEN ent LIKE 'LOCKHEED MARTIN%' OR ent='RTX' OR ent LIKE 'BOEING%' OR ent LIKE 'GENERAL DYNAMICS%' OR ent LIKE 'NORTHROP GRUMMAN%' THEN d END)/MAX(pos)*100,1) big5 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 7632 ms</summary><pre><code>WITH s AS (SELECT trim(regexp_replace(regexp_replace(regexp_replace(upper(COALESCE(NULLIF(recipient_parent_name,''), recipient_name)),'[^A-Z0-9 ]',''),'^THE ',''),' (CORPORATION|CORP|INC|COMPANY|CO|LLC|PLC|LTD|LP|HOLDINGS|GROUP)$','')) AS k, federal_action_obligation AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2025), a AS (SELECT k, SUM(d) AS d FROM s GROUP BY k), g AS (SELECT CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END AS ent, SUM(d) AS d FROM a GROUP BY CASE WHEN k LIKE 'RTX%' OR k LIKE 'RAYTHEON%' OR k LIKE 'UNITED TECHNOLOGIES%' THEN 'RTX' ELSE k END), r AS (SELECT ent, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () pos FROM g WHERE d&gt;0) SELECT 2025 yr, ROUND(MAX(pos)/1e9,1) pos_bn, COUNT(*) n_ent, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(pos)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(pos)*100,1) top10, ROUND(SUM(CASE WHEN rk&lt;=100 THEN d END)/MAX(pos)*100,1) top100, ROUND(SUM(POWER(d/pos*100,2)),0) hhi, ROUND(SUM(CASE WHEN ent LIKE 'LOCKHEED MARTIN%' OR ent='RTX' OR ent LIKE 'BOEING%' OR ent LIKE 'GENERAL DYNAMICS%' OR ent LIKE 'NORTHROP GRUMMAN%' THEN d END)/MAX(pos)*100,1) big5 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 14 rows — 6532 ms</summary><pre><code>WITH s AS (SELECT trim(regexp_replace(regexp_replace(regexp_replace(upper(COALESCE(NULLIF(recipient_parent_name,''), recipient_name)),'[^A-Z0-9 ]',''),'^THE ',''),' (CORPORATION|CORP|INC|COMPANY|CO|LLC|PLC|LTD|LP|HOLDINGS|GROUP)$','')) AS k, federal_action_obligation AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2025) SELECT k, ROUND(SUM(d)/1e9,2) bn FROM s GROUP BY k ORDER BY bn DESC FETCH FIRST 14 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 2160 ms</summary><pre><code>WITH g AS (SELECT pop_state_code AS st, SUM(federal_action_obligation) AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2010 AND pop_state_code IS NOT NULL AND pop_state_code &lt;&gt; '' GROUP BY pop_state_code), r AS (SELECT st, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () tot FROM g WHERE d&gt;0) SELECT 2010 yr, ROUND(MAX(tot)/1e9,1) tot_bn, COUNT(*) n, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(tot)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(tot)*100,1) top10, ROUND(SUM(POWER(d/tot*100,2)),0) hhi, MAX(CASE WHEN rk=1 THEN st END) s1, MAX(CASE WHEN rk=2 THEN st END) s2, MAX(CASE WHEN rk=3 THEN st END) s3, MAX(CASE WHEN rk=4 THEN st END) s4, MAX(CASE WHEN rk=5 THEN st END) s5 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 2973 ms</summary><pre><code>WITH g AS (SELECT pop_state_code AS st, SUM(federal_action_obligation) AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2015 AND pop_state_code IS NOT NULL AND pop_state_code &lt;&gt; '' GROUP BY pop_state_code), r AS (SELECT st, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () tot FROM g WHERE d&gt;0) SELECT 2015 yr, ROUND(MAX(tot)/1e9,1) tot_bn, COUNT(*) n, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(tot)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(tot)*100,1) top10, ROUND(SUM(POWER(d/tot*100,2)),0) hhi, MAX(CASE WHEN rk=1 THEN st END) s1, MAX(CASE WHEN rk=2 THEN st END) s2, MAX(CASE WHEN rk=3 THEN st END) s3, MAX(CASE WHEN rk=4 THEN st END) s4, MAX(CASE WHEN rk=5 THEN st END) s5 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1803 ms</summary><pre><code>WITH g AS (SELECT pop_state_code AS st, SUM(federal_action_obligation) AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2020 AND pop_state_code IS NOT NULL AND pop_state_code &lt;&gt; '' GROUP BY pop_state_code), r AS (SELECT st, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () tot FROM g WHERE d&gt;0) SELECT 2020 yr, ROUND(MAX(tot)/1e9,1) tot_bn, COUNT(*) n, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(tot)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(tot)*100,1) top10, ROUND(SUM(POWER(d/tot*100,2)),0) hhi, MAX(CASE WHEN rk=1 THEN st END) s1, MAX(CASE WHEN rk=2 THEN st END) s2, MAX(CASE WHEN rk=3 THEN st END) s3, MAX(CASE WHEN rk=4 THEN st END) s4, MAX(CASE WHEN rk=5 THEN st END) s5 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1753 ms</summary><pre><code>WITH g AS (SELECT pop_state_code AS st, SUM(federal_action_obligation) AS d FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2024 AND pop_state_code IS NOT NULL AND pop_state_code &lt;&gt; '' GROUP BY pop_state_code), r AS (SELECT st, d, ROW_NUMBER() OVER (ORDER BY d DESC) rk, SUM(d) OVER () tot FROM g WHERE d&gt;0) SELECT 2024 yr, ROUND(MAX(tot)/1e9,1) tot_bn, COUNT(*) n, ROUND(SUM(CASE WHEN rk&lt;=5 THEN d END)/MAX(tot)*100,1) top5, ROUND(SUM(CASE WHEN rk&lt;=10 THEN d END)/MAX(tot)*100,1) top10, ROUND(SUM(POWER(d/tot*100,2)),0) hhi, MAX(CASE WHEN rk=1 THEN st END) s1, MAX(CASE WHEN rk=2 THEN st END) s2, MAX(CASE WHEN rk=3 THEN st END) s3, MAX(CASE WHEN rk=4 THEN st END) s4, MAX(CASE WHEN rk=5 THEN st END) s5 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1118 ms</summary><pre><code>SELECT COALESCE(NULLIF(pop_state_code,''),'(null/blank)') AS st, ROUND(SUM(federal_action_obligation)/1e9,2) bn FROM fiscal.usaspending_contracts WHERE awarding_agency_name = 'Department of Defense' AND &quot;year&quot; = 2024 AND (pop_state_code IS NULL OR pop_state_code = '') GROUP BY COALESCE(NULLIF(pop_state_code,''),'(null/blank)')</code></pre></details>
 
-</section>
-<section class="sources">
-<h2>Sources</h2>
-<ol>
-<li><a href="https://govtribe.com/rankings/defense-contractors">GovTribe Top 100 Defense Contractors FY2025</a></li>
-<li><a href="https://govtribe.com/rankings/defense-contractors/fy2021.csv">GovTribe FY2021 CSV</a></li>
-<li><a href="https://govtribe.com/rankings/defense-contractors/fy2023.csv">GovTribe FY2023 CSV</a></li>
-<li><a href="https://govtribe.com/rankings/defense-contractors/fy2025.csv">GovTribe FY2025 CSV</a></li>
-<li><a href="https://home.watson.brown.edu/sites/default/files/Research/Profits%20of%20War_Hartung%20and%20Semler_Costs%20of%20War_Quincy%20FINAL.pdf">Quincy/Costs of War, Profits of War (2025)</a></li>
-<li><a href="https://oldcc.gov/defense-spending-state-fiscal-year-2024">OLDCC Defense Spending by State FY2024 (search summary only)</a></li>
-</ol>
 </section>
 <footer>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
