@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Worst crop-insurance loss ratios sit in WA, FL, TX, AR, CA and the Mountain West, and losses have spread wider since 2016, largely because the years got worse</title>
+<title>Pacific and Southern Plains have the worst decade crop-insurance loss ratios, and bad losses are spreading to more counties, though much of that is just worse weather years</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -117,11 +117,6 @@ figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:
 #s2-t1-s4:checked ~ table label[for="s2-t1-s4"]{color:var(--link)}
 #s2-t1-s4:checked ~ table label[for="s2-t1-s4"] .srtcue{opacity:1}
 #s2-t1-s4:checked ~ .srtreset{display:inline-block}
-#s2-t1-s5:checked ~ table tbody.s0{display:none}
-#s2-t1-s5:checked ~ table tbody.s5{display:table-row-group}
-#s2-t1-s5:checked ~ table label[for="s2-t1-s5"]{color:var(--link)}
-#s2-t1-s5:checked ~ table label[for="s2-t1-s5"] .srtcue{opacity:1}
-#s2-t1-s5:checked ~ .srtreset{display:inline-block}
 }
 </style>
 </head>
@@ -134,8 +129,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Worst crop-insurance loss ratios sit in WA, FL, TX, AR, CA and the Mountain West, and losses have spread wider since 2016, largely because the years got worse</h1>
-<p class="subtitle">USDA RMA Summary of Business (ag.rma_crop_insurance), crop years 2016-2025; loss ratio = indemnity / total premium</p>
+<h1>Pacific and Southern Plains have the worst decade crop-insurance loss ratios, and bad losses are spreading to more counties, though much of that is just worse weather years</h1>
+<p class="subtitle">USDA RMA Summary of Business (ag.rma_crop_insurance), crop years 2016-2025, loss ratio = indemnity / total premium; regions = USDA farm production regions mapped from states</p>
 </header>
 <figure class="board">
 <!--
@@ -183,259 +178,256 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     }
   </style>
   <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Crop insurance loss ratios, 2016-2025</text>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Crop insurance loss ratios 2016-2025</text>
   <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
   <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
     <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Breadth vs national loss ratio</text>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Loss ratio by region, 2016-25</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="45" y1="239.84" x2="390" y2="239.84" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-0" class="tick" x="37" y="243.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.0</text>
-      <line class="grid" x1="45" y1="209.20" x2="390" y2="209.20" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-1" class="tick" x="37" y="213.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.2</text>
-      <line class="grid" x1="45" y1="178.56" x2="390" y2="178.56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-2" class="tick" x="37" y="182.56" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.4</text>
-      <line class="grid" x1="45" y1="147.92" x2="390" y2="147.92" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-3" class="tick" x="37" y="151.92" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.6</text>
-      <line class="grid" x1="45" y1="117.28" x2="390" y2="117.28" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-4" class="tick" x="37" y="121.28" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.8</text>
-      <line class="grid" x1="45" y1="86.64" x2="390" y2="86.64" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-5" class="tick" x="37" y="90.64" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.0</text>
-      <line class="grid" x1="45" y1="56.00" x2="390" y2="56.00" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-6" class="tick" x="37" y="60.00" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.2</text>
+      <line class="grid" x1="75" y1="56" x2="75" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-0" class="tick" x="75" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.0</text>
+      <line class="grid" x1="115.29" y1="56" x2="115.29" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-1" class="tick" x="115.29" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.2</text>
+      <line class="grid" x1="155.57" y1="56" x2="155.57" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-2" class="tick" x="155.57" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.4</text>
+      <line class="grid" x1="195.86" y1="56" x2="195.86" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-3" class="tick" x="195.86" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.6</text>
+      <line class="grid" x1="236.14" y1="56" x2="236.14" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-4" class="tick" x="236.14" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.8</text>
+      <line class="grid" x1="276.43" y1="56" x2="276.43" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-5" class="tick" x="276.43" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1.0</text>
+      <line class="grid" x1="316.71" y1="56" x2="316.71" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-6" class="tick" x="316.71" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1.2</text>
+      <line class="grid" x1="357.00" y1="56" x2="357.00" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-7" class="tick" x="357.00" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1.4</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="45" y1="56" x2="45" y2="239.84" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="45" y1="239.84" x2="390" y2="239.84" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="75" y1="56" x2="75" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="75" y1="276" x2="357" y2="276" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <g id="p1-x-axis-labels">
-      <text id="p1-xtick-2015" class="tick" x="60.68" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 60.68 253.84)">2015</text>
-      <text id="p1-xtick-2016" class="tick" x="92.05" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 92.05 253.84)">2016</text>
-      <text id="p1-xtick-2017" class="tick" x="123.41" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 123.41 253.84)">2017</text>
-      <text id="p1-xtick-2018" class="tick" x="154.77" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 154.77 253.84)">2018</text>
-      <text id="p1-xtick-2019" class="tick" x="186.14" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 186.14 253.84)">2019</text>
-      <text id="p1-xtick-2020" class="tick" x="217.50" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 217.50 253.84)">2020</text>
-      <text id="p1-xtick-2021" class="tick" x="248.86" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 248.86 253.84)">2021</text>
-      <text id="p1-xtick-2022" class="tick" x="280.23" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 280.23 253.84)">2022</text>
-      <text id="p1-xtick-2023" class="tick" x="311.59" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 311.59 253.84)">2023</text>
-      <text id="p1-xtick-2024" class="tick" x="342.95" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 342.95 253.84)">2024</text>
-      <text id="p1-xtick-2025" class="tick" x="374.32" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 374.32 253.84)">2025</text>
+    <g id="p1-category-axis-labels">
+      <text id="p1-xtick-pacific" class="tick" x="67" y="71" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Pacific</text>
+      <text id="p1-xtick-s-plains" class="tick" x="67" y="93" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">S. Plains</text>
+      <text id="p1-xtick-delta" class="tick" x="67" y="115" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Delta</text>
+      <text id="p1-xtick-southeast" class="tick" x="67" y="137" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Southeast</text>
+      <text id="p1-xtick-mountain" class="tick" x="67" y="159" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Mountain</text>
+      <text id="p1-xtick-appalachia" class="tick" x="67" y="181" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Appalachia</text>
+      <text id="p1-xtick-northeast" class="tick" x="67" y="203" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Northeast</text>
+      <text id="p1-xtick-n-plains" class="tick" x="67" y="225" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">N. Plains</text>
+      <text id="p1-xtick-lake-states" class="tick" x="67" y="247" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Lake States</text>
+      <text id="p1-xtick-corn-belt" class="tick" x="67" y="269" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Corn Belt</text>
     </g>
-    <g id="p1-series-national-loss-ratio" class="series">
-      <path id="p1-line-national-loss-ratio" class="line" d="M 60.68 140.72 L 92.05 175.65 L 123.41 157.11 L 154.77 126.47 L 186.14 79.44 L 217.50 107.32 L 248.86 132.45 L 280.23 78.06 L 311.59 89.24 L 342.95 93.53 L 374.32 133.98" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="p1-series-loss-ratio" class="series">
       <g class="hover">
-        <title>2015 — National loss ratio: 0.647</title>
-        <circle id="p1-mark-national-loss-ratio-2015" class="point" cx="60.68" cy="140.72" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="60.68" cy="140.72" r="8" fill="#000" fill-opacity="0"/>
+        <title>Pacific — Loss ratio: 1.32</title>
+        <rect id="p1-mark-loss-ratio-pacific" class="bar" x="75" y="59.96" width="265.89" height="13.08" fill="#2563eb"/>
+        <rect class="hit" x="75" y="58.50" width="282" height="16" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p1-value-loss-ratio-pacific" class="value-label" x="344.89" y="71" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">1.32</text>
       <g class="hover">
-        <title>2016 — National loss ratio: 0.419</title>
-        <circle id="p1-mark-national-loss-ratio-2016" class="point" cx="92.05" cy="175.65" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="92.05" cy="175.65" r="8" fill="#000" fill-opacity="0"/>
+        <title>S. Plains — Loss ratio: 1.28</title>
+        <rect id="p1-mark-loss-ratio-s-plains" class="bar" x="75" y="81.96" width="257.83" height="13.08" fill="#2563eb"/>
+        <rect class="hit" x="75" y="80.50" width="282" height="16" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p1-value-loss-ratio-s-plains" class="value-label" x="336.83" y="93" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">1.28</text>
       <g class="hover">
-        <title>2017 — National loss ratio: 0.54</title>
-        <circle id="p1-mark-national-loss-ratio-2017" class="point" cx="123.41" cy="157.11" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="123.41" cy="157.11" r="8" fill="#000" fill-opacity="0"/>
+        <title>Delta — Loss ratio: 1.18</title>
+        <rect id="p1-mark-loss-ratio-delta" class="bar" x="75" y="103.96" width="237.69" height="13.08" fill="#2563eb"/>
+        <rect class="hit" x="75" y="102.50" width="282" height="16" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p1-value-loss-ratio-delta" class="value-label" x="316.69" y="115" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">1.18</text>
       <g class="hover">
-        <title>2018 — National loss ratio: 0.74</title>
-        <circle id="p1-mark-national-loss-ratio-2018" class="point" cx="154.77" cy="126.47" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="154.77" cy="126.47" r="8" fill="#000" fill-opacity="0"/>
+        <title>Southeast — Loss ratio: 1.15</title>
+        <rect id="p1-mark-loss-ratio-southeast" class="bar" x="75" y="125.96" width="231.64" height="13.08" fill="#2563eb"/>
+        <rect class="hit" x="75" y="124.50" width="282" height="16" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p1-value-loss-ratio-southeast" class="value-label" x="310.64" y="137" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">1.15</text>
       <g class="hover">
-        <title>2019 — National loss ratio: 1.05</title>
-        <circle id="p1-mark-national-loss-ratio-2019" class="point" cx="186.14" cy="79.44" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="186.14" cy="79.44" r="8" fill="#000" fill-opacity="0"/>
+        <title>Mountain — Loss ratio: 1.1</title>
+        <rect id="p1-mark-loss-ratio-mountain" class="bar" x="75" y="147.96" width="221.57" height="13.08" fill="#2563eb"/>
+        <rect class="hit" x="75" y="146.50" width="282" height="16" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p1-value-loss-ratio-mountain" class="value-label" x="300.57" y="159" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">1.1</text>
       <g class="hover">
-        <title>2020 — National loss ratio: 0.865</title>
-        <circle id="p1-mark-national-loss-ratio-2020" class="point" cx="217.50" cy="107.32" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="217.50" cy="107.32" r="8" fill="#000" fill-opacity="0"/>
+        <title>Appalachia — Loss ratio: 0.87</title>
+        <rect id="p1-mark-loss-ratio-appalachia" class="bar" x="75" y="169.96" width="175.24" height="13.08" fill="#2563eb"/>
+        <rect class="hit" x="75" y="168.50" width="282" height="16" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p1-value-loss-ratio-appalachia" class="value-label" x="254.24" y="181" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">0.87</text>
       <g class="hover">
-        <title>2021 — National loss ratio: 0.701</title>
-        <circle id="p1-mark-national-loss-ratio-2021" class="point" cx="248.86" cy="132.45" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="248.86" cy="132.45" r="8" fill="#000" fill-opacity="0"/>
+        <title>Northeast — Loss ratio: 0.76</title>
+        <rect id="p1-mark-loss-ratio-northeast" class="bar" x="75" y="191.96" width="153.09" height="13.08" fill="#2563eb"/>
+        <rect class="hit" x="75" y="190.50" width="282" height="16" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p1-value-loss-ratio-northeast" class="value-label" x="232.09" y="203" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">0.76</text>
       <g class="hover">
-        <title>2022 — National loss ratio: 1.06</title>
-        <circle id="p1-mark-national-loss-ratio-2022" class="point" cx="280.23" cy="78.06" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="280.23" cy="78.06" r="8" fill="#000" fill-opacity="0"/>
+        <title>N. Plains — Loss ratio: 0.74</title>
+        <rect id="p1-mark-loss-ratio-n-plains" class="bar" x="75" y="213.96" width="149.06" height="13.08" fill="#2563eb"/>
+        <rect class="hit" x="75" y="212.50" width="282" height="16" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p1-value-loss-ratio-n-plains" class="value-label" x="228.06" y="225" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">0.74</text>
       <g class="hover">
-        <title>2023 — National loss ratio: 0.983</title>
-        <circle id="p1-mark-national-loss-ratio-2023" class="point" cx="311.59" cy="89.24" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="311.59" cy="89.24" r="8" fill="#000" fill-opacity="0"/>
+        <title>Lake States — Loss ratio: 0.6</title>
+        <rect id="p1-mark-loss-ratio-lake-states" class="bar" x="75" y="235.96" width="120.86" height="13.08" fill="#2563eb"/>
+        <rect class="hit" x="75" y="234.50" width="282" height="16" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p1-value-loss-ratio-lake-states" class="value-label" x="199.86" y="247" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">0.6</text>
       <g class="hover">
-        <title>2024 — National loss ratio: 0.955</title>
-        <circle id="p1-mark-national-loss-ratio-2024" class="point" cx="342.95" cy="93.53" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="342.95" cy="93.53" r="8" fill="#000" fill-opacity="0"/>
+        <title>Corn Belt — Loss ratio: 0.41</title>
+        <rect id="p1-mark-loss-ratio-corn-belt" class="bar" x="75" y="257.96" width="82.59" height="13.08" fill="#2563eb"/>
+        <rect class="hit" x="75" y="256.50" width="282" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <g class="hover">
-        <title>2025 — National loss ratio: 0.691</title>
-        <circle id="p1-mark-national-loss-ratio-2025" class="point" cx="374.32" cy="133.98" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="374.32" cy="133.98" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-    </g>
-    <g id="p1-series-premium-share-in-counties-lr-1" class="series">
-      <path id="p1-line-premium-share-in-counties-lr-1" class="line" d="M 60.68 210.89 L 92.05 223.14 L 123.41 218.85 L 154.77 198.94 L 186.14 175.19 L 217.50 190.05 L 248.86 204.14 L 280.23 172.59 L 311.59 179.94 L 342.95 179.02 L 374.32 202.77" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-      <g class="hover">
-        <title>2015 — Premium share in counties LR&gt;1: 0.189</title>
-        <circle id="p1-mark-premium-share-in-counties-lr-1-2015" class="point" cx="60.68" cy="210.89" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="60.68" cy="210.89" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2016 — Premium share in counties LR&gt;1: 0.109</title>
-        <circle id="p1-mark-premium-share-in-counties-lr-1-2016" class="point" cx="92.05" cy="223.14" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="92.05" cy="223.14" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2017 — Premium share in counties LR&gt;1: 0.137</title>
-        <circle id="p1-mark-premium-share-in-counties-lr-1-2017" class="point" cx="123.41" cy="218.85" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="123.41" cy="218.85" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2018 — Premium share in counties LR&gt;1: 0.267</title>
-        <circle id="p1-mark-premium-share-in-counties-lr-1-2018" class="point" cx="154.77" cy="198.94" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="154.77" cy="198.94" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2019 — Premium share in counties LR&gt;1: 0.422</title>
-        <circle id="p1-mark-premium-share-in-counties-lr-1-2019" class="point" cx="186.14" cy="175.19" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="186.14" cy="175.19" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2020 — Premium share in counties LR&gt;1: 0.325</title>
-        <circle id="p1-mark-premium-share-in-counties-lr-1-2020" class="point" cx="217.50" cy="190.05" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="217.50" cy="190.05" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2021 — Premium share in counties LR&gt;1: 0.233</title>
-        <circle id="p1-mark-premium-share-in-counties-lr-1-2021" class="point" cx="248.86" cy="204.14" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="248.86" cy="204.14" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2022 — Premium share in counties LR&gt;1: 0.439</title>
-        <circle id="p1-mark-premium-share-in-counties-lr-1-2022" class="point" cx="280.23" cy="172.59" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="280.23" cy="172.59" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2023 — Premium share in counties LR&gt;1: 0.391</title>
-        <circle id="p1-mark-premium-share-in-counties-lr-1-2023" class="point" cx="311.59" cy="179.94" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="311.59" cy="179.94" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2024 — Premium share in counties LR&gt;1: 0.397</title>
-        <circle id="p1-mark-premium-share-in-counties-lr-1-2024" class="point" cx="342.95" cy="179.02" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="342.95" cy="179.02" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2025 — Premium share in counties LR&gt;1: 0.242</title>
-        <circle id="p1-mark-premium-share-in-counties-lr-1-2025" class="point" cx="374.32" cy="202.77" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="374.32" cy="202.77" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-    </g>
-    <g id="p1-legend">
-      <rect id="p1-legend-swatch-national-loss-ratio" x="46.50" y="296" width="11" height="11" fill="#2563eb"/>
-      <text id="p1-legend-label-national-loss-ratio" class="legend-label" x="62.50" y="305" fill="#1f2328" font-size="11" style="font-size:11px">National loss ratio</text>
-      <rect id="p1-legend-swatch-premium-share-in-counties-lr-1" x="175.50" y="296" width="11" height="11" fill="#ea580c"/>
-      <text id="p1-legend-label-premium-share-in-counties-lr-1" class="legend-label" x="191.50" y="305" fill="#1f2328" font-size="11" style="font-size:11px">Premium share in counties LR&gt;1</text>
+      <text id="p1-value-loss-ratio-corn-belt" class="value-label" x="161.59" y="269" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">0.41</text>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
   </svg>
   <rect class="panel-edge" x="448" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
   <svg x="448" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
     <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Loss ratio 2016-2025, worst 10 states</text>
+    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="13" style="font-size:13px" font-weight="600" text-anchor="middle">Share of premium in counties with loss ratio above 1</text>
     <g id="p2-gridlines">
-      <line class="grid" x1="33" y1="56" x2="33" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-0" class="tick" x="33" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.0</text>
-      <line class="grid" x1="77.63" y1="56" x2="77.63" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-1" class="tick" x="77.63" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.2</text>
-      <line class="grid" x1="122.25" y1="56" x2="122.25" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-2" class="tick" x="122.25" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.4</text>
-      <line class="grid" x1="166.88" y1="56" x2="166.88" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-3" class="tick" x="166.88" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.6</text>
-      <line class="grid" x1="211.50" y1="56" x2="211.50" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-4" class="tick" x="211.50" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.8</text>
-      <line class="grid" x1="256.13" y1="56" x2="256.13" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-5" class="tick" x="256.13" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1.0</text>
-      <line class="grid" x1="300.75" y1="56" x2="300.75" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-6" class="tick" x="300.75" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1.2</text>
-      <line class="grid" x1="345.37" y1="56" x2="345.37" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-7" class="tick" x="345.37" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1.4</text>
-      <line class="grid" x1="390.00" y1="56" x2="390.00" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-8" class="tick" x="390.00" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1.6</text>
+      <line class="grid" x1="45" y1="252" x2="390" y2="252" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-0" class="tick" x="37" y="256" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.0</text>
+      <line class="grid" x1="45" y1="219.33" x2="390" y2="219.33" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-1" class="tick" x="37" y="223.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.2</text>
+      <line class="grid" x1="45" y1="186.67" x2="390" y2="186.67" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-2" class="tick" x="37" y="190.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.4</text>
+      <line class="grid" x1="45" y1="154" x2="390" y2="154" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-3" class="tick" x="37" y="158" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.6</text>
+      <line class="grid" x1="45" y1="121.33" x2="390" y2="121.33" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-4" class="tick" x="37" y="125.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.8</text>
+      <line class="grid" x1="45" y1="88.67" x2="390" y2="88.67" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-5" class="tick" x="37" y="92.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.0</text>
+      <line class="grid" x1="45" y1="56.00" x2="390" y2="56.00" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-6" class="tick" x="37" y="60.00" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.2</text>
     </g>
     <g id="p2-axes">
-      <line class="axis" x1="33" y1="56" x2="33" y2="276" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="33" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="45" y1="56" x2="45" y2="252" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="45" y1="252" x2="390" y2="252" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <g id="p2-category-axis-labels">
-      <text id="p2-xtick-wa" class="tick" x="25" y="71" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">WA</text>
-      <text id="p2-xtick-fl" class="tick" x="25" y="93" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">FL</text>
-      <text id="p2-xtick-tx" class="tick" x="25" y="115" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">TX</text>
-      <text id="p2-xtick-ar" class="tick" x="25" y="137" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">AR</text>
-      <text id="p2-xtick-ca" class="tick" x="25" y="159" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">CA</text>
-      <text id="p2-xtick-ut" class="tick" x="25" y="181" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">UT</text>
-      <text id="p2-xtick-nm" class="tick" x="25" y="203" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NM</text>
-      <text id="p2-xtick-az" class="tick" x="25" y="225" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">AZ</text>
-      <text id="p2-xtick-ga" class="tick" x="25" y="247" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">GA</text>
-      <text id="p2-xtick-mt" class="tick" x="25" y="269" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">MT</text>
+    <g id="p2-x-axis-labels">
+      <text id="p2-xtick-2016" class="tick" x="62.25" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2016</text>
+      <text id="p2-xtick-2017" class="tick" x="96.75" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2017</text>
+      <text id="p2-xtick-2018" class="tick" x="131.25" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2018</text>
+      <text id="p2-xtick-2019" class="tick" x="165.75" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2019</text>
+      <text id="p2-xtick-2020" class="tick" x="200.25" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2020</text>
+      <text id="p2-xtick-2021" class="tick" x="234.75" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2021</text>
+      <text id="p2-xtick-2022" class="tick" x="269.25" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2022</text>
+      <text id="p2-xtick-2023" class="tick" x="303.75" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2023</text>
+      <text id="p2-xtick-2024" class="tick" x="338.25" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2024</text>
+      <text id="p2-xtick-2025" class="tick" x="372.75" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2025</text>
     </g>
-    <g id="p2-series-loss-ratio" class="series">
+    <g id="p2-series-premium-share" class="series">
+      <path id="p2-line-premium-share" class="line" d="M 62.25 234.20 L 96.75 229.62 L 131.25 208.39 L 165.75 183.07 L 200.25 198.92 L 234.75 213.94 L 269.25 180.30 L 303.75 188.14 L 338.25 187.16 L 372.75 212.15" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <g class="hover">
-        <title>WA — Loss ratio: 1.48</title>
-        <rect id="p2-mark-loss-ratio-wa" class="bar" x="33" y="59.96" width="329.11" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="33" y="58.50" width="357" height="16" fill="#000" fill-opacity="0"/>
+        <title>2016 — Premium share: 0.109</title>
+        <circle id="p2-mark-premium-share-2016" class="point" cx="62.25" cy="234.20" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="62.25" cy="234.20" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>FL — Loss ratio: 1.36</title>
-        <rect id="p2-mark-loss-ratio-fl" class="bar" x="33" y="81.96" width="302.56" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="33" y="80.50" width="357" height="16" fill="#000" fill-opacity="0"/>
+        <title>2017 — Premium share: 0.137</title>
+        <circle id="p2-mark-premium-share-2017" class="point" cx="96.75" cy="229.62" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="96.75" cy="229.62" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>TX — Loss ratio: 1.32</title>
-        <rect id="p2-mark-loss-ratio-tx" class="bar" x="33" y="103.96" width="294.53" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="33" y="102.50" width="357" height="16" fill="#000" fill-opacity="0"/>
+        <title>2018 — Premium share: 0.267</title>
+        <circle id="p2-mark-premium-share-2018" class="point" cx="131.25" cy="208.39" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="131.25" cy="208.39" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>AR — Loss ratio: 1.32</title>
-        <rect id="p2-mark-loss-ratio-ar" class="bar" x="33" y="125.96" width="293.86" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="33" y="124.50" width="357" height="16" fill="#000" fill-opacity="0"/>
+        <title>2019 — Premium share: 0.422</title>
+        <circle id="p2-mark-premium-share-2019" class="point" cx="165.75" cy="183.07" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="165.75" cy="183.07" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>CA — Loss ratio: 1.29</title>
-        <rect id="p2-mark-loss-ratio-ca" class="bar" x="33" y="147.96" width="287.61" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="33" y="146.50" width="357" height="16" fill="#000" fill-opacity="0"/>
+        <title>2020 — Premium share: 0.325</title>
+        <circle id="p2-mark-premium-share-2020" class="point" cx="200.25" cy="198.92" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="200.25" cy="198.92" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>UT — Loss ratio: 1.29</title>
-        <rect id="p2-mark-loss-ratio-ut" class="bar" x="33" y="169.96" width="287.61" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="33" y="168.50" width="357" height="16" fill="#000" fill-opacity="0"/>
+        <title>2021 — Premium share: 0.233</title>
+        <circle id="p2-mark-premium-share-2021" class="point" cx="234.75" cy="213.94" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="234.75" cy="213.94" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>NM — Loss ratio: 1.24</title>
-        <rect id="p2-mark-loss-ratio-nm" class="bar" x="33" y="191.96" width="275.56" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="33" y="190.50" width="357" height="16" fill="#000" fill-opacity="0"/>
+        <title>2022 — Premium share: 0.439</title>
+        <circle id="p2-mark-premium-share-2022" class="point" cx="269.25" cy="180.30" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="269.25" cy="180.30" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>AZ — Loss ratio: 1.22</title>
-        <rect id="p2-mark-loss-ratio-az" class="bar" x="33" y="213.96" width="272.44" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="33" y="212.50" width="357" height="16" fill="#000" fill-opacity="0"/>
+        <title>2023 — Premium share: 0.391</title>
+        <circle id="p2-mark-premium-share-2023" class="point" cx="303.75" cy="188.14" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="303.75" cy="188.14" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>GA — Loss ratio: 1.15</title>
-        <rect id="p2-mark-loss-ratio-ga" class="bar" x="33" y="235.96" width="256.82" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="33" y="234.50" width="357" height="16" fill="#000" fill-opacity="0"/>
+        <title>2024 — Premium share: 0.397</title>
+        <circle id="p2-mark-premium-share-2024" class="point" cx="338.25" cy="187.16" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="338.25" cy="187.16" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>MT — Loss ratio: 1.14</title>
-        <rect id="p2-mark-loss-ratio-mt" class="bar" x="33" y="257.96" width="255.25" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="33" y="256.50" width="357" height="16" fill="#000" fill-opacity="0"/>
+        <title>2025 — Premium share: 0.244</title>
+        <circle id="p2-mark-premium-share-2025" class="point" cx="372.75" cy="212.15" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="372.75" cy="212.15" r="8" fill="#000" fill-opacity="0"/>
       </g>
+    </g>
+    <g id="p2-series-national-loss-ratio" class="series">
+      <path id="p2-line-national-loss-ratio" class="line" d="M 62.25 183.40 L 96.75 163.80 L 131.25 131.13 L 165.75 80.50 L 200.25 109.90 L 234.75 137.67 L 269.25 78.87 L 303.75 91.93 L 338.25 95.20 L 372.75 139.30" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <g class="hover">
+        <title>2016 — National loss ratio: 0.42</title>
+        <circle id="p2-mark-national-loss-ratio-2016" class="point" cx="62.25" cy="183.40" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="62.25" cy="183.40" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2017 — National loss ratio: 0.54</title>
+        <circle id="p2-mark-national-loss-ratio-2017" class="point" cx="96.75" cy="163.80" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="96.75" cy="163.80" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2018 — National loss ratio: 0.74</title>
+        <circle id="p2-mark-national-loss-ratio-2018" class="point" cx="131.25" cy="131.13" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="131.25" cy="131.13" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2019 — National loss ratio: 1.05</title>
+        <circle id="p2-mark-national-loss-ratio-2019" class="point" cx="165.75" cy="80.50" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="165.75" cy="80.50" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2020 — National loss ratio: 0.87</title>
+        <circle id="p2-mark-national-loss-ratio-2020" class="point" cx="200.25" cy="109.90" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="200.25" cy="109.90" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2021 — National loss ratio: 0.7</title>
+        <circle id="p2-mark-national-loss-ratio-2021" class="point" cx="234.75" cy="137.67" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="234.75" cy="137.67" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2022 — National loss ratio: 1.06</title>
+        <circle id="p2-mark-national-loss-ratio-2022" class="point" cx="269.25" cy="78.87" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="269.25" cy="78.87" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2023 — National loss ratio: 0.98</title>
+        <circle id="p2-mark-national-loss-ratio-2023" class="point" cx="303.75" cy="91.93" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="303.75" cy="91.93" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2024 — National loss ratio: 0.96</title>
+        <circle id="p2-mark-national-loss-ratio-2024" class="point" cx="338.25" cy="95.20" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="338.25" cy="95.20" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2025 — National loss ratio: 0.69</title>
+        <circle id="p2-mark-national-loss-ratio-2025" class="point" cx="372.75" cy="139.30" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="372.75" cy="139.30" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p2-legend">
+      <rect id="p2-legend-swatch-premium-share" x="93.50" y="296" width="11" height="11" fill="#2563eb"/>
+      <text id="p2-legend-label-premium-share" class="legend-label" x="109.50" y="305" fill="#1f2328" font-size="11" style="font-size:11px">Premium share</text>
+      <rect id="p2-legend-swatch-national-loss-ratio" x="205.50" y="296" width="11" height="11" fill="#ea580c"/>
+      <text id="p2-legend-label-national-loss-ratio" class="legend-label" x="221.50" y="305" fill="#1f2328" font-size="11" style="font-size:11px">National loss ratio</text>
     </g>
     <g id="p2-annotations"><!-- panel annotations --></g>
   </svg>
@@ -452,32 +444,41 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:60048/a/24b58803015fe8296d9d6b208df50937.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:53875/a/0969732744fabc794bbc18ec5f9a52e5.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
-<h2>Answer</h2>
-<p>Over 2016-2025 the worst premium-weighted loss ratios were in <strong>Washington (1.48), Florida (1.36), Texas (1.32), Arkansas (1.32), California (1.29), Utah (1.29), New Mexico (1.24), Arizona (1.22), Georgia (1.15), Montana (1.14) and Louisiana (1.14)</strong>: Pacific/specialty-crop states, the Southwest and Mountain West, the Gulf/Delta South and Texas. The Corn Belt was best (IN 0.31, IL 0.31, IA 0.44, WI 0.45, OH 0.50). Texas matters most in dollars: $18.8B indemnity on $14.3B premium.</p><p><strong>Losses have become more spread out, not more concentrated</strong>: states with a ratio above 1 averaged 15.6 per year in 2016-20 and 22.6 in 2021-25 (28 of 43 in 2024); the premium share in counties with a ratio above 1 rose from 25% to 34%; and the HHI of states' excess indemnity (indemnity above premium) fell from about 2,500 to 1,750. Caveat: breadth correlates r=0.99 with the national loss ratio (0.72 in 2016-20 vs 0.88 in 2021-25), so most of the spreading is worse years (2019, 2022-24), not a clean structural shift. 2025 (national 0.69) already retreated.</p>
+<h2>Summary</h2>
+<p>Over 2016-2025 the worst loss ratios were in the <strong>Pacific (1.32)</strong> and <strong>Southern Plains (1.28)</strong>, then the Delta (1.18), Southeast (1.15) and Mountain (1.10). Corn Belt (0.41), Lake States (0.60) and Northern Plains (0.74) ran well under 1. By state: WA 1.48, FL 1.36, TX 1.32, AR 1.32, CA 1.29, UT 1.29. Texas alone had about $4.6B more indemnity than premium.</p><p><strong>Spread, not concentration:</strong> dollar concentration of losses fell, while breadth rose. County loss ratios above 1 covered 22% of premium in 2016-20 (797 counties) and 39% in 2021-25 (1,159 counties). Much of this tracks bad national years (national loss ratio 0.42 in 2016, about 1.05 in 2019 and 2022).</p>
 </section>
 <section>
-<h2>Evidence</h2>
-<input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s5"><table><tr><th><label class="srth" for="s2-t1-s1">Year<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s2">National LR<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">States LR>1<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">Premium share in counties LR>1<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s5">HHI of excess indemnity<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>2016</td><td>0.42</td><td>12</td><td>10.9%</td><td>3627</td></tr><tr><td>2017</td><td>0.54</td><td>8</td><td>13.7%</td><td>3587</td></tr><tr><td>2018</td><td>0.74</td><td>15</td><td>26.7%</td><td>2596</td></tr><tr><td>2019</td><td>1.05</td><td>22</td><td>42.2%</td><td>1067</td></tr><tr><td>2020</td><td>0.87</td><td>21</td><td>32.5%</td><td>1610</td></tr><tr><td>2021</td><td>0.70</td><td>16</td><td>23.3%</td><td>2389</td></tr><tr><td>2022</td><td>1.06</td><td>25</td><td>43.9%</td><td>2077</td></tr><tr><td>2023</td><td>0.98</td><td>21</td><td>39.1%</td><td>1717</td></tr><tr><td>2024</td><td>0.96</td><td>28</td><td>39.7%</td><td>1119</td></tr><tr><td>2025</td><td>0.69</td><td>23</td><td>24.2%</td><td>1454</td></tr></tbody><tbody class="srt s1"><tr><td>2025</td><td>0.69</td><td>23</td><td>24.2%</td><td>1454</td></tr><tr><td>2024</td><td>0.96</td><td>28</td><td>39.7%</td><td>1119</td></tr><tr><td>2023</td><td>0.98</td><td>21</td><td>39.1%</td><td>1717</td></tr><tr><td>2022</td><td>1.06</td><td>25</td><td>43.9%</td><td>2077</td></tr><tr><td>2021</td><td>0.70</td><td>16</td><td>23.3%</td><td>2389</td></tr><tr><td>2020</td><td>0.87</td><td>21</td><td>32.5%</td><td>1610</td></tr><tr><td>2019</td><td>1.05</td><td>22</td><td>42.2%</td><td>1067</td></tr><tr><td>2018</td><td>0.74</td><td>15</td><td>26.7%</td><td>2596</td></tr><tr><td>2017</td><td>0.54</td><td>8</td><td>13.7%</td><td>3587</td></tr><tr><td>2016</td><td>0.42</td><td>12</td><td>10.9%</td><td>3627</td></tr></tbody><tbody class="srt s2"><tr><td>2022</td><td>1.06</td><td>25</td><td>43.9%</td><td>2077</td></tr><tr><td>2019</td><td>1.05</td><td>22</td><td>42.2%</td><td>1067</td></tr><tr><td>2023</td><td>0.98</td><td>21</td><td>39.1%</td><td>1717</td></tr><tr><td>2024</td><td>0.96</td><td>28</td><td>39.7%</td><td>1119</td></tr><tr><td>2020</td><td>0.87</td><td>21</td><td>32.5%</td><td>1610</td></tr><tr><td>2018</td><td>0.74</td><td>15</td><td>26.7%</td><td>2596</td></tr><tr><td>2021</td><td>0.70</td><td>16</td><td>23.3%</td><td>2389</td></tr><tr><td>2025</td><td>0.69</td><td>23</td><td>24.2%</td><td>1454</td></tr><tr><td>2017</td><td>0.54</td><td>8</td><td>13.7%</td><td>3587</td></tr><tr><td>2016</td><td>0.42</td><td>12</td><td>10.9%</td><td>3627</td></tr></tbody><tbody class="srt s3"><tr><td>2024</td><td>0.96</td><td>28</td><td>39.7%</td><td>1119</td></tr><tr><td>2022</td><td>1.06</td><td>25</td><td>43.9%</td><td>2077</td></tr><tr><td>2025</td><td>0.69</td><td>23</td><td>24.2%</td><td>1454</td></tr><tr><td>2019</td><td>1.05</td><td>22</td><td>42.2%</td><td>1067</td></tr><tr><td>2020</td><td>0.87</td><td>21</td><td>32.5%</td><td>1610</td></tr><tr><td>2023</td><td>0.98</td><td>21</td><td>39.1%</td><td>1717</td></tr><tr><td>2021</td><td>0.70</td><td>16</td><td>23.3%</td><td>2389</td></tr><tr><td>2018</td><td>0.74</td><td>15</td><td>26.7%</td><td>2596</td></tr><tr><td>2016</td><td>0.42</td><td>12</td><td>10.9%</td><td>3627</td></tr><tr><td>2017</td><td>0.54</td><td>8</td><td>13.7%</td><td>3587</td></tr></tbody><tbody class="srt s4"><tr><td>2022</td><td>1.06</td><td>25</td><td>43.9%</td><td>2077</td></tr><tr><td>2019</td><td>1.05</td><td>22</td><td>42.2%</td><td>1067</td></tr><tr><td>2024</td><td>0.96</td><td>28</td><td>39.7%</td><td>1119</td></tr><tr><td>2023</td><td>0.98</td><td>21</td><td>39.1%</td><td>1717</td></tr><tr><td>2020</td><td>0.87</td><td>21</td><td>32.5%</td><td>1610</td></tr><tr><td>2018</td><td>0.74</td><td>15</td><td>26.7%</td><td>2596</td></tr><tr><td>2025</td><td>0.69</td><td>23</td><td>24.2%</td><td>1454</td></tr><tr><td>2021</td><td>0.70</td><td>16</td><td>23.3%</td><td>2389</td></tr><tr><td>2017</td><td>0.54</td><td>8</td><td>13.7%</td><td>3587</td></tr><tr><td>2016</td><td>0.42</td><td>12</td><td>10.9%</td><td>3627</td></tr></tbody><tbody class="srt s5"><tr><td>2016</td><td>0.42</td><td>12</td><td>10.9%</td><td>3627</td></tr><tr><td>2017</td><td>0.54</td><td>8</td><td>13.7%</td><td>3587</td></tr><tr><td>2018</td><td>0.74</td><td>15</td><td>26.7%</td><td>2596</td></tr><tr><td>2021</td><td>0.70</td><td>16</td><td>23.3%</td><td>2389</td></tr><tr><td>2022</td><td>1.06</td><td>25</td><td>43.9%</td><td>2077</td></tr><tr><td>2023</td><td>0.98</td><td>21</td><td>39.1%</td><td>1717</td></tr><tr><td>2020</td><td>0.87</td><td>21</td><td>32.5%</td><td>1610</td></tr><tr><td>2025</td><td>0.69</td><td>23</td><td>24.2%</td><td>1454</td></tr><tr><td>2024</td><td>0.96</td><td>28</td><td>39.7%</td><td>1119</td></tr><tr><td>2019</td><td>1.05</td><td>22</td><td>42.2%</td><td>1067</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>Correlation with national LR (2015-2025, n=11): states above 1 r=0.82; county premium share above 1 r=0.99; HHI r=-0.73. The HHI decline is the mirror of the same severity effect: in mild years (2016-17) one or two states account for over half of excess indemnity; in bad years it is spread across many. Shifts by state between halves: WA 0.96 to 1.76, CA 0.93 to 1.52, MT 0.75 to 1.35, OK 0.66 to 1.29, KS 0.40 to 1.09, NE 0.35 to 0.88; NC fell 1.42 to 0.81 and AR 1.42 to 1.26. So persistently bad regions (TX, FL, AR, NM, AZ, UT, LA, GA) are stable, while the Plains and West got worse.</p>
+<h2>Regions, decade and halves</h2>
+<input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><table><tr><th><label class="srth" for="s2-t1-s1">Region<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s2">2016-25<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">2016-20<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">2021-25<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>Pacific</td><td>1.32</td><td>0.94</td><td>1.55</td></tr><tr><td>Southern Plains</td><td>1.28</td><td>1.05</td><td>1.41</td></tr><tr><td>Delta</td><td>1.18</td><td>1.21</td><td>1.17</td></tr><tr><td>Southeast</td><td>1.15</td><td>1.10</td><td>1.17</td></tr><tr><td>Mountain</td><td>1.10</td><td>0.90</td><td>1.19</td></tr><tr><td>Appalachia</td><td>0.87</td><td>0.98</td><td>0.80</td></tr><tr><td>Northeast</td><td>0.76</td><td>0.76</td><td>0.77</td></tr><tr><td>Northern Plains</td><td>0.74</td><td>0.58</td><td>0.85</td></tr><tr><td>Lake States</td><td>0.60</td><td>0.59</td><td>0.61</td></tr><tr><td>Corn Belt</td><td>0.41</td><td>0.48</td><td>0.36</td></tr></tbody><tbody class="srt s1"><tr><td>Appalachia</td><td>0.87</td><td>0.98</td><td>0.80</td></tr><tr><td>Corn Belt</td><td>0.41</td><td>0.48</td><td>0.36</td></tr><tr><td>Delta</td><td>1.18</td><td>1.21</td><td>1.17</td></tr><tr><td>Lake States</td><td>0.60</td><td>0.59</td><td>0.61</td></tr><tr><td>Mountain</td><td>1.10</td><td>0.90</td><td>1.19</td></tr><tr><td>Northeast</td><td>0.76</td><td>0.76</td><td>0.77</td></tr><tr><td>Northern Plains</td><td>0.74</td><td>0.58</td><td>0.85</td></tr><tr><td>Pacific</td><td>1.32</td><td>0.94</td><td>1.55</td></tr><tr><td>Southeast</td><td>1.15</td><td>1.10</td><td>1.17</td></tr><tr><td>Southern Plains</td><td>1.28</td><td>1.05</td><td>1.41</td></tr></tbody><tbody class="srt s2"><tr><td>Pacific</td><td>1.32</td><td>0.94</td><td>1.55</td></tr><tr><td>Southern Plains</td><td>1.28</td><td>1.05</td><td>1.41</td></tr><tr><td>Delta</td><td>1.18</td><td>1.21</td><td>1.17</td></tr><tr><td>Southeast</td><td>1.15</td><td>1.10</td><td>1.17</td></tr><tr><td>Mountain</td><td>1.10</td><td>0.90</td><td>1.19</td></tr><tr><td>Appalachia</td><td>0.87</td><td>0.98</td><td>0.80</td></tr><tr><td>Northeast</td><td>0.76</td><td>0.76</td><td>0.77</td></tr><tr><td>Northern Plains</td><td>0.74</td><td>0.58</td><td>0.85</td></tr><tr><td>Lake States</td><td>0.60</td><td>0.59</td><td>0.61</td></tr><tr><td>Corn Belt</td><td>0.41</td><td>0.48</td><td>0.36</td></tr></tbody><tbody class="srt s3"><tr><td>Delta</td><td>1.18</td><td>1.21</td><td>1.17</td></tr><tr><td>Southeast</td><td>1.15</td><td>1.10</td><td>1.17</td></tr><tr><td>Southern Plains</td><td>1.28</td><td>1.05</td><td>1.41</td></tr><tr><td>Appalachia</td><td>0.87</td><td>0.98</td><td>0.80</td></tr><tr><td>Pacific</td><td>1.32</td><td>0.94</td><td>1.55</td></tr><tr><td>Mountain</td><td>1.10</td><td>0.90</td><td>1.19</td></tr><tr><td>Northeast</td><td>0.76</td><td>0.76</td><td>0.77</td></tr><tr><td>Lake States</td><td>0.60</td><td>0.59</td><td>0.61</td></tr><tr><td>Northern Plains</td><td>0.74</td><td>0.58</td><td>0.85</td></tr><tr><td>Corn Belt</td><td>0.41</td><td>0.48</td><td>0.36</td></tr></tbody><tbody class="srt s4"><tr><td>Pacific</td><td>1.32</td><td>0.94</td><td>1.55</td></tr><tr><td>Southern Plains</td><td>1.28</td><td>1.05</td><td>1.41</td></tr><tr><td>Mountain</td><td>1.10</td><td>0.90</td><td>1.19</td></tr><tr><td>Delta</td><td>1.18</td><td>1.21</td><td>1.17</td></tr><tr><td>Southeast</td><td>1.15</td><td>1.10</td><td>1.17</td></tr><tr><td>Northern Plains</td><td>0.74</td><td>0.58</td><td>0.85</td></tr><tr><td>Appalachia</td><td>0.87</td><td>0.98</td><td>0.80</td></tr><tr><td>Northeast</td><td>0.76</td><td>0.76</td><td>0.77</td></tr><tr><td>Lake States</td><td>0.60</td><td>0.59</td><td>0.61</td></tr><tr><td>Corn Belt</td><td>0.41</td><td>0.48</td><td>0.36</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label>
 </section>
 <section>
-<h2>Limits</h2>
-<p>State grain, not USDA farm-resource regions (the table has county rows, so a county-to-region rollup is possible but not done). Loss ratio is not risk-adjusted: premium subsidies, crop mix (specialty crops, citrus, hurricane/freeze exposure) and premium rate-setting differ by state, and premiums rose with commodity prices in 2021-22, which dampens ratios. Ten-year window chosen as the latest ten complete crop years (2025 is loaded); the 2015-2024 window gives the same pattern. No leave-one-out or causal test run; descriptive only.</p>
+<h2>Concentration vs. breadth, by year</h2>
+<p>The state-level HHI of excess indemnity (indemnity above premium, hhi_concentration tool) fell from 3,627 in 2016 (top state 57% of the excess) to 1,119 in 2024 (top state 23%); 28 states had a ratio above 1 in 2024 against 8-12 in 2016-17. The same HHI computed in SQL for other years ranged 1,067-3,587. The HHI of total indemnity share is not trending (496 in 2016, 968 in 2022, 516 in 2025). Correlation with the national loss ratio over the 10 years: county-premium breadth r=0.99, states above 1 r=0.81, excess HHI r=-0.81, indemnity HHI r=0.47. Losses spread in bad years and concentrate in benign ones; 2025 reverted (0.69, breadth 24%). Descriptive 10-point series, not a structural test.</p>
+</section>
+<section>
+<h2>Caveats</h2>
+<p>Regions are my mapping of states onto USDA's ten farm production regions. Loss ratio is as reported (indemnity/total premium). No balanced-panel county check and no cause-of-loss attribution were run.</p>
+</section>
+<section>
+<h2>What This Report Does Not Answer</h2>
+<ul><li><strong>Balanced-panel county check</strong>: Not run; county count changed only about 5%.</li><li><strong>Cause-of-loss mechanism</strong>: Not tested.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>3 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 12 rows — 6352 ms</summary><pre><code>SELECT year, COUNT(DISTINCT county_fips) AS counties, SUM(total_premium_amount)/1e9 AS prem_b, SUM(indemnity_amount)/1e9 AS indem_b, SUM(indemnity_amount)/SUM(total_premium_amount) AS lr FROM ag.rma_crop_insurance WHERE year BETWEEN 2014 AND 2025 GROUP BY year ORDER BY year</code></pre></details>
-<details class="sqltoggle"><summary>query — 43 rows — 815 ms</summary><pre><code>SELECT state_abbr, SUM(total_premium_amount)/1e6 AS prem_m, SUM(indemnity_amount)/1e6 AS indem_m, SUM(indemnity_amount)/SUM(total_premium_amount) AS lr, SUM(CASE WHEN year&lt;=2020 THEN indemnity_amount END)/SUM(CASE WHEN year&lt;=2020 THEN total_premium_amount END) AS lr_16_20, SUM(CASE WHEN year&gt;=2021 THEN indemnity_amount END)/SUM(CASE WHEN year&gt;=2021 THEN total_premium_amount END) AS lr_21_25 FROM ag.rma_crop_insurance WHERE year BETWEEN 2016 AND 2025 GROUP BY state_abbr HAVING SUM(total_premium_amount)&gt;50e6 ORDER BY lr DESC</code></pre></details>
-<details class="sqltoggle"><summary>query — 11 rows — 2077 ms</summary><pre><code>WITH c AS (SELECT year, state_abbr, county_fips, SUM(total_premium_amount) p, SUM(indemnity_amount) i FROM ag.rma_crop_insurance WHERE year BETWEEN 2015 AND 2025 GROUP BY year, state_abbr, county_fips HAVING SUM(total_premium_amount)&gt;0),
-s AS (SELECT year, state_abbr, SUM(p) p, SUM(i) i FROM c GROUP BY year, state_abbr),
-st AS (SELECT year, SUM(CASE WHEN i&gt;p THEN 1 ELSE 0 END) states_gt1, SUM(CASE WHEN i&gt;p THEN p ELSE 0 END)/SUM(p) prem_share_states_gt1, SUM(i)/SUM(p) nat_lr FROM s GROUP BY year),
-ex AS (SELECT year, state_abbr, GREATEST(i-p,0) x FROM s),
-hh AS (SELECT year, SUM(POWER(100.0*x/NULLIF(t,0),2)) hhi_excess, MAX(100.0*x/NULLIF(t,0)) top_share FROM (SELECT year, state_abbr, x, SUM(x) OVER (PARTITION BY year) t FROM ex) GROUP BY year),
-cn AS (SELECT year, COUNT(*) n, SUM(CASE WHEN i&gt;p THEN 1 ELSE 0 END) cty_gt1, SUM(CASE WHEN i&gt;p THEN p ELSE 0 END)/SUM(p) prem_share_cty_gt1, SUM(CASE WHEN i&gt;2*p THEN p ELSE 0 END)/SUM(p) prem_share_cty_gt2 FROM c GROUP BY year)
-SELECT st.year, ROUND(nat_lr,3) nat_lr, states_gt1, ROUND(prem_share_states_gt1,3) ps_states, n, cty_gt1, ROUND(prem_share_cty_gt1,3) ps_cty, ROUND(prem_share_cty_gt2,3) ps_cty2, ROUND(hhi_excess) hhi_excess, ROUND(top_share,1) top_state_share FROM st JOIN hh USING(year) JOIN cn USING(year) ORDER BY year</code></pre></details>
+<p>10 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 550 rows — 26942 ms</summary><pre><code>SELECT state_abbr, &quot;year&quot;, SUM(total_premium_amount) prem, SUM(indemnity_amount) ind FROM ag.rma_crop_insurance WHERE &quot;year&quot; BETWEEN 2015 AND 2025 GROUP BY state_abbr, &quot;year&quot; ORDER BY state_abbr, &quot;year&quot;</code></pre></details>
+<details class="sqltoggle"><summary>query — 11 rows — 2746 ms</summary><pre><code>SELECT &quot;year&quot;, COUNT(*) n, SUM(CASE WHEN p&gt;0 AND i/p&gt;1 THEN 1 ELSE 0 END) nbad, SUM(CASE WHEN p&gt;0 AND i/p&gt;1 THEN p ELSE 0 END) prem_bad, SUM(p) prem, SUM(i) ind, SUM(CASE WHEN i&gt;p THEN i-p ELSE 0 END) excess FROM (SELECT &quot;year&quot;, county_fips, SUM(total_premium_amount) p, SUM(indemnity_amount) i FROM ag.rma_crop_insurance WHERE &quot;year&quot; BETWEEN 2015 AND 2025 AND county_fips IS NOT NULL GROUP BY &quot;year&quot;, county_fips) t GROUP BY &quot;year&quot; ORDER BY &quot;year&quot;</code></pre></details>
+<details class="sqltoggle"><summary>query — 10 rows — 3045 ms</summary><pre><code>WITH s AS (SELECT state_abbr, &quot;year&quot;, SUM(total_premium_amount) p, SUM(indemnity_amount) i, CASE WHEN state_abbr IN ('CT','DE','ME','MD','MA','NH','NJ','NY','PA','RI','VT') THEN 'Northeast' WHEN state_abbr IN ('MI','MN','WI') THEN 'Lake States' WHEN state_abbr IN ('IL','IN','IA','MO','OH') THEN 'Corn Belt' WHEN state_abbr IN ('KS','NE','ND','SD') THEN 'Northern Plains' WHEN state_abbr IN ('KY','NC','TN','VA','WV') THEN 'Appalachia' WHEN state_abbr IN ('AL','FL','GA','SC') THEN 'Southeast' WHEN state_abbr IN ('AR','LA','MS') THEN 'Delta' WHEN state_abbr IN ('OK','TX') THEN 'Southern Plains' WHEN state_abbr IN ('AZ','CO','ID','MT','NV','NM','UT','WY') THEN 'Mountain' ELSE 'Pacific' END reg FROM ag.rma_crop_insurance WHERE &quot;year&quot; BETWEEN 2016 AND 2025 GROUP BY state_abbr, &quot;year&quot;) SELECT reg, SUM(i)/SUM(p) lr_decade, SUM(CASE WHEN &quot;year&quot;&lt;=2020 THEN i END)/SUM(CASE WHEN &quot;year&quot;&lt;=2020 THEN p END) lr_16_20, SUM(CASE WHEN &quot;year&quot;&gt;=2021 THEN i END)/SUM(CASE WHEN &quot;year&quot;&gt;=2021 THEN p END) lr_21_25, SUM(i) ind, SUM(p) prem, SUM(i-p) net FROM s GROUP BY reg ORDER BY lr_decade DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 10 rows — 4088 ms</summary><pre><code>WITH s AS (SELECT state_abbr, &quot;year&quot;, SUM(total_premium_amount) p, SUM(indemnity_amount) i FROM ag.rma_crop_insurance WHERE &quot;year&quot; BETWEEN 2016 AND 2025 GROUP BY state_abbr, &quot;year&quot;), t AS (SELECT &quot;year&quot;, SUM(p) P, SUM(i) I, SUM(CASE WHEN i&gt;p THEN i-p ELSE 0 END) X FROM s GROUP BY &quot;year&quot;) SELECT s.&quot;year&quot;, SUM(s.i)/MAX(t.I)*0+SUM(POWER(s.i/t.I*100,2)) hhi_ind, SUM(POWER(CASE WHEN s.i&gt;s.p THEN (s.i-s.p)/t.X*100 ELSE 0 END,2)) hhi_excess, SUM(CASE WHEN s.i&gt;s.p THEN 1 ELSE 0 END) nstates_gt1, SUM(CASE WHEN s.i&gt;s.p THEN s.p ELSE 0 END)/MAX(t.P) prem_share_gt1, MAX(t.I)/MAX(t.P) natl_lr FROM s JOIN t ON s.&quot;year&quot;=t.&quot;year&quot; GROUP BY s.&quot;year&quot; ORDER BY s.&quot;year&quot;</code></pre></details>
+<details class="sqltoggle"><summary>query — 12 rows — 2453 ms</summary><pre><code>SELECT state_abbr, SUM(indemnity_amount)/SUM(total_premium_amount) lr, SUM(total_premium_amount) prem, SUM(indemnity_amount-total_premium_amount) net FROM ag.rma_crop_insurance WHERE &quot;year&quot; BETWEEN 2016 AND 2025 GROUP BY state_abbr HAVING SUM(total_premium_amount)&gt;5e7 ORDER BY lr DESC FETCH FIRST 12 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 4788 ms</summary><pre><code>SELECT SUM(CASE WHEN lr&gt;1 THEN 1 ELSE 0 END) n_gt1, COUNT(*) n, SUM(CASE WHEN lr&gt;1 THEN p ELSE 0 END)/SUM(p) prem_share FROM (SELECT county_fips, SUM(indemnity_amount)/SUM(total_premium_amount) lr, SUM(total_premium_amount) p FROM ag.rma_crop_insurance WHERE &quot;year&quot; BETWEEN 2016 AND 2025 AND county_fips IS NOT NULL GROUP BY county_fips HAVING SUM(total_premium_amount)&gt;0) t</code></pre></details>
+<details class="sqltoggle"><summary>query — 2 rows — 4498 ms</summary><pre><code>SELECT SUM(CASE WHEN lr&gt;1 THEN 1 ELSE 0 END) n_gt1, SUM(CASE WHEN lr&gt;1 THEN p ELSE 0 END)/SUM(p) prem_share, 'first5' h FROM (SELECT county_fips, SUM(indemnity_amount)/SUM(total_premium_amount) lr, SUM(total_premium_amount) p FROM ag.rma_crop_insurance WHERE &quot;year&quot; BETWEEN 2016 AND 2020 AND county_fips IS NOT NULL GROUP BY county_fips HAVING SUM(total_premium_amount)&gt;0) t UNION ALL SELECT SUM(CASE WHEN lr&gt;1 THEN 1 ELSE 0 END), SUM(CASE WHEN lr&gt;1 THEN p ELSE 0 END)/SUM(p), 'last5' FROM (SELECT county_fips, SUM(indemnity_amount)/SUM(total_premium_amount) lr, SUM(total_premium_amount) p FROM ag.rma_crop_insurance WHERE &quot;year&quot; BETWEEN 2021 AND 2025 AND county_fips IS NOT NULL GROUP BY county_fips HAVING SUM(total_premium_amount)&gt;0) t</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 84 ms</summary><pre><code>SELECT corr(lr,hx) r_hhi_excess, corr(lr,hi) r_hhi_ind, corr(lr,sg) r_states, corr(lr,cb) r_cty_breadth FROM (VALUES (.419,3627,496,12,.109),(.540,3587,549,8,.137),(.740,2596,765,15,.267),(1.047,1067,567,22,.422),(.865,1610,697,21,.325),(.701,2389,777,16,.233),(1.056,2077,968,25,.439),(.983,1717,717,21,.391),(.956,1119,548,28,.397),(.692,1425,516,23,.244)) v(lr,hx,hi,sg,cb)</code></pre></details>
+<details class="sqltoggle"><summary>hhi_concentration — 1801 ms</summary><pre><code>SELECT state_abbr, GREATEST(SUM(indemnity_amount)-SUM(total_premium_amount),0) x FROM ag.rma_crop_insurance WHERE &quot;year&quot;=2016 GROUP BY state_abbr</code></pre></details>
+<details class="sqltoggle"><summary>hhi_concentration — 2053 ms</summary><pre><code>SELECT state_abbr, GREATEST(SUM(indemnity_amount)-SUM(total_premium_amount),0) x FROM ag.rma_crop_insurance WHERE &quot;year&quot;=2024 GROUP BY state_abbr</code></pre></details>
 
 </section>
 <footer>

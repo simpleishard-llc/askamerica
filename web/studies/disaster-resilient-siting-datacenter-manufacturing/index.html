@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>213 counties pair few major-disaster declarations with above-median power, gas, highway and water infrastructure; Maricopa AZ, Fresno CA, Clark NV, Pinal AZ and Mohave AZ lead</title>
+<title>189 counties pass both screens; 21 with at most one major disaster since 2000 cluster in the Mountain West, Michigan and the Pacific Northwest interior</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -96,38 +96,6 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);font-si
 figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:1px solid var(--rule)}
 .dl{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;text-decoration:none;color:var(--muted);letter-spacing:.03em}
 .dl:hover{color:var(--link)}
-@media screen{
-#s2-t1-s1:checked ~ table tbody.s0{display:none}
-#s2-t1-s1:checked ~ table tbody.s1{display:table-row-group}
-#s2-t1-s1:checked ~ table label[for="s2-t1-s1"]{color:var(--link)}
-#s2-t1-s1:checked ~ table label[for="s2-t1-s1"] .srtcue{opacity:1}
-#s2-t1-s1:checked ~ .srtreset{display:inline-block}
-#s2-t1-s2:checked ~ table tbody.s0{display:none}
-#s2-t1-s2:checked ~ table tbody.s2{display:table-row-group}
-#s2-t1-s2:checked ~ table label[for="s2-t1-s2"]{color:var(--link)}
-#s2-t1-s2:checked ~ table label[for="s2-t1-s2"] .srtcue{opacity:1}
-#s2-t1-s2:checked ~ .srtreset{display:inline-block}
-#s2-t1-s3:checked ~ table tbody.s0{display:none}
-#s2-t1-s3:checked ~ table tbody.s3{display:table-row-group}
-#s2-t1-s3:checked ~ table label[for="s2-t1-s3"]{color:var(--link)}
-#s2-t1-s3:checked ~ table label[for="s2-t1-s3"] .srtcue{opacity:1}
-#s2-t1-s3:checked ~ .srtreset{display:inline-block}
-#s2-t1-s4:checked ~ table tbody.s0{display:none}
-#s2-t1-s4:checked ~ table tbody.s4{display:table-row-group}
-#s2-t1-s4:checked ~ table label[for="s2-t1-s4"]{color:var(--link)}
-#s2-t1-s4:checked ~ table label[for="s2-t1-s4"] .srtcue{opacity:1}
-#s2-t1-s4:checked ~ .srtreset{display:inline-block}
-#s2-t1-s5:checked ~ table tbody.s0{display:none}
-#s2-t1-s5:checked ~ table tbody.s5{display:table-row-group}
-#s2-t1-s5:checked ~ table label[for="s2-t1-s5"]{color:var(--link)}
-#s2-t1-s5:checked ~ table label[for="s2-t1-s5"] .srtcue{opacity:1}
-#s2-t1-s5:checked ~ .srtreset{display:inline-block}
-#s2-t1-s6:checked ~ table tbody.s0{display:none}
-#s2-t1-s6:checked ~ table tbody.s6{display:table-row-group}
-#s2-t1-s6:checked ~ table label[for="s2-t1-s6"]{color:var(--link)}
-#s2-t1-s6:checked ~ table label[for="s2-t1-s6"] .srtcue{opacity:1}
-#s2-t1-s6:checked ~ .srtreset{display:inline-block}
-}
 </style>
 </head>
 <body>
@@ -139,7 +107,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>213 counties pair few major-disaster declarations with above-median power, gas, highway and water infrastructure; Maricopa AZ, Fresno CA, Clark NV, Pinal AZ and Mohave AZ lead</h1>
+<h1>189 counties pass both screens; 21 with at most one major disaster since 2000 cluster in the Mountain West, Michigan and the Pacific Northwest interior</h1>
+<p class="subtitle">FEMA DR declarations 2000-2025 (excl. Biological/COVID); BTS rail and NHS; EIA-860 2023; USGS 2015 water use</p>
 </header>
 <figure class="board">
 <!--
@@ -187,96 +156,99 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     }
   </style>
   <rect class="dash-bg" x="0" y="0" width="880" height="570" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Low-disaster, infrastructure-rich counties</text>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Low disaster exposure plus industrial infrastructure</text>
   <g id="p1-stat">
-  <rect class="panel-edge" x="20" y="237" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="36" y="273" fill="#6b7280">Counties passing screen</text>
-  <text class="stat-value" x="36" y="303" fill="#1f2328">213 of 3,235</text>
+  <rect class="panel-edge" x="20" y="221" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="36" y="257" fill="#6b7280">Counties passing both screens</text>
+  <text class="stat-value" x="36" y="287" fill="#1f2328">189 of 3,144</text>
   </g>
+  <text class="caption" x="24" y="499" fill="#6b7280">low exposure: 1,012 counties; infrastructure: 516</text>
   <rect class="panel-edge" x="448" y="64" width="412" height="454" fill="none" stroke="#e5e7eb" rx="6"/>
   <svg x="448" y="64" width="412" height="454" viewBox="0 0 412 454" preserveAspectRatio="xMidYMid meet">
     <rect x="0" y="0" width="412" height="454" class="chart-bg" fill="#ffffff"/>
-    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="14" style="font-size:14px" font-weight="600" text-anchor="middle">Major-disaster declarations since 2000, top 10</text>
+    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="9" style="font-size:9px" font-weight="600" text-anchor="middle">Top candidates: operating MW (2023), counties with 0-1 major disasters</text>
     <g id="p2-gridlines">
       <line class="grid" x1="94" y1="56" x2="94" y2="386" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
       <text id="p2-value-tick-0" class="tick" x="94" y="402" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
-      <line class="grid" x1="153.20" y1="56" x2="153.20" y2="386" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-1" class="tick" x="153.20" y="402" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1</text>
-      <line class="grid" x1="212.40" y1="56" x2="212.40" y2="386" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-2" class="tick" x="212.40" y="402" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2</text>
-      <line class="grid" x1="271.60" y1="56" x2="271.60" y2="386" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-3" class="tick" x="271.60" y="402" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">3</text>
-      <line class="grid" x1="330.80" y1="56" x2="330.80" y2="386" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-4" class="tick" x="330.80" y="402" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">4</text>
+      <line class="grid" x1="143.33" y1="56" x2="143.33" y2="386" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-1" class="tick" x="143.33" y="402" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2,000</text>
+      <line class="grid" x1="192.67" y1="56" x2="192.67" y2="386" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-2" class="tick" x="192.67" y="402" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">4,000</text>
+      <line class="grid" x1="242" y1="56" x2="242" y2="386" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-3" class="tick" x="242" y="402" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">6,000</text>
+      <line class="grid" x1="291.33" y1="56" x2="291.33" y2="386" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-4" class="tick" x="291.33" y="402" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">8,000</text>
+      <line class="grid" x1="340.67" y1="56" x2="340.67" y2="386" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-5" class="tick" x="340.67" y="402" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10,000</text>
       <line class="grid" x1="390" y1="56" x2="390" y2="386" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-5" class="tick" x="390" y="402" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">5</text>
+      <text id="p2-value-tick-6" class="tick" x="390" y="402" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">12,000</text>
     </g>
     <g id="p2-axes">
       <line class="axis" x1="94" y1="56" x2="94" y2="386" stroke="#9ca3af" stroke-width="1"/>
       <line class="axis" x1="94" y1="386" x2="390" y2="386" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <text id="p2-value-axis-title" class="axis-title" x="242" y="430" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">DR count</text>
+    <text id="p2-value-axis-title" class="axis-title" x="242" y="430" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">MW</text>
     <g id="p2-category-axis-labels">
-      <text id="p2-xtick-maricopa-az" class="tick" x="86" y="76.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Maricopa AZ</text>
-      <text id="p2-xtick-fresno-ca" class="tick" x="86" y="109.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Fresno CA</text>
-      <text id="p2-xtick-clark-nv" class="tick" x="86" y="142.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Clark NV</text>
-      <text id="p2-xtick-pinal-az" class="tick" x="86" y="175.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Pinal AZ</text>
-      <text id="p2-xtick-mohave-az" class="tick" x="86" y="208.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Mohave AZ</text>
-      <text id="p2-xtick-imperial-ca" class="tick" x="86" y="241.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Imperial CA</text>
-      <text id="p2-xtick-pecos-tx" class="tick" x="86" y="274.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Pecos TX</text>
-      <text id="p2-xtick-sweetwater-wy" class="tick" x="86" y="307.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Sweetwater WY</text>
-      <text id="p2-xtick-allegheny-pa" class="tick" x="86" y="340.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Allegheny PA</text>
-      <text id="p2-xtick-san-juan-nm" class="tick" x="86" y="373.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">San Juan NM</text>
+      <text id="p2-xtick-clark-nv" class="tick" x="86" y="76.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Clark NV</text>
+      <text id="p2-xtick-monroe-mi" class="tick" x="86" y="109.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Monroe MI</text>
+      <text id="p2-xtick-st-clair-mi" class="tick" x="86" y="142.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">St Clair MI</text>
+      <text id="p2-xtick-sweetwater-wy" class="tick" x="86" y="175.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Sweetwater WY</text>
+      <text id="p2-xtick-yuma-az" class="tick" x="86" y="208.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Yuma AZ</text>
+      <text id="p2-xtick-berrien-mi" class="tick" x="86" y="241.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Berrien MI</text>
+      <text id="p2-xtick-klamath-or" class="tick" x="86" y="274.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Klamath OR</text>
+      <text id="p2-xtick-morrow-or" class="tick" x="86" y="307.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Morrow OR</text>
+      <text id="p2-xtick-lea-nm" class="tick" x="86" y="340.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Lea NM</text>
+      <text id="p2-xtick-laramie-wy" class="tick" x="86" y="373.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Laramie WY</text>
     </g>
-    <g id="p2-series-dr-declarations" class="series">
+    <g id="p2-series-net-summer-mw" class="series">
       <g class="hover">
-        <title>Maricopa AZ — DR declarations: 4</title>
-        <rect id="p2-mark-dr-declarations-maricopa-az" class="bar" x="94" y="61.94" width="236.80" height="20.12" fill="#2563eb"/>
+        <title>Clark NV — Net summer MW: 10,476</title>
+        <rect id="p2-mark-net-summer-mw-clark-nv" class="bar" x="94" y="61.94" width="258.41" height="20.12" fill="#2563eb"/>
         <rect class="hit" x="94" y="61.94" width="296" height="20.12" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Fresno CA — DR declarations: 4</title>
-        <rect id="p2-mark-dr-declarations-fresno-ca" class="bar" x="94" y="94.94" width="236.80" height="20.12" fill="#2563eb"/>
+        <title>Monroe MI — Net summer MW: 4,292</title>
+        <rect id="p2-mark-net-summer-mw-monroe-mi" class="bar" x="94" y="94.94" width="105.87" height="20.12" fill="#2563eb"/>
         <rect class="hit" x="94" y="94.94" width="296" height="20.12" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Clark NV — DR declarations: 1</title>
-        <rect id="p2-mark-dr-declarations-clark-nv" class="bar" x="94" y="127.94" width="59.20" height="20.12" fill="#2563eb"/>
+        <title>St Clair MI — Net summer MW: 4,004</title>
+        <rect id="p2-mark-net-summer-mw-st-clair-mi" class="bar" x="94" y="127.94" width="98.77" height="20.12" fill="#2563eb"/>
         <rect class="hit" x="94" y="127.94" width="296" height="20.12" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Pinal AZ — DR declarations: 3</title>
-        <rect id="p2-mark-dr-declarations-pinal-az" class="bar" x="94" y="160.94" width="177.60" height="20.12" fill="#2563eb"/>
+        <title>Sweetwater WY — Net summer MW: 2,280</title>
+        <rect id="p2-mark-net-summer-mw-sweetwater-wy" class="bar" x="94" y="160.94" width="56.24" height="20.12" fill="#2563eb"/>
         <rect class="hit" x="94" y="160.94" width="296" height="20.12" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Mohave AZ — DR declarations: 3</title>
-        <rect id="p2-mark-dr-declarations-mohave-az" class="bar" x="94" y="193.94" width="177.60" height="20.12" fill="#2563eb"/>
+        <title>Yuma AZ — Net summer MW: 1,179</title>
+        <rect id="p2-mark-net-summer-mw-yuma-az" class="bar" x="94" y="193.94" width="29.08" height="20.12" fill="#2563eb"/>
         <rect class="hit" x="94" y="193.94" width="296" height="20.12" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Imperial CA — DR declarations: 5</title>
-        <rect id="p2-mark-dr-declarations-imperial-ca" class="bar" x="94" y="226.94" width="296" height="20.12" fill="#2563eb"/>
+        <title>Berrien MI — Net summer MW: 2,198</title>
+        <rect id="p2-mark-net-summer-mw-berrien-mi" class="bar" x="94" y="226.94" width="54.22" height="20.12" fill="#2563eb"/>
         <rect class="hit" x="94" y="226.94" width="296" height="20.12" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Pecos TX — DR declarations: 5</title>
-        <rect id="p2-mark-dr-declarations-pecos-tx" class="bar" x="94" y="259.94" width="296" height="20.12" fill="#2563eb"/>
+        <title>Klamath OR — Net summer MW: 817</title>
+        <rect id="p2-mark-net-summer-mw-klamath-or" class="bar" x="94" y="259.94" width="20.15" height="20.12" fill="#2563eb"/>
         <rect class="hit" x="94" y="259.94" width="296" height="20.12" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Sweetwater WY — DR declarations: 1</title>
-        <rect id="p2-mark-dr-declarations-sweetwater-wy" class="bar" x="94" y="292.94" width="59.20" height="20.12" fill="#2563eb"/>
+        <title>Morrow OR — Net summer MW: 1,495</title>
+        <rect id="p2-mark-net-summer-mw-morrow-or" class="bar" x="94" y="292.94" width="36.88" height="20.12" fill="#2563eb"/>
         <rect class="hit" x="94" y="292.94" width="296" height="20.12" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Allegheny PA — DR declarations: 4</title>
-        <rect id="p2-mark-dr-declarations-allegheny-pa" class="bar" x="94" y="325.94" width="236.80" height="20.12" fill="#2563eb"/>
+        <title>Lea NM — Net summer MW: 1,620</title>
+        <rect id="p2-mark-net-summer-mw-lea-nm" class="bar" x="94" y="325.94" width="39.96" height="20.12" fill="#2563eb"/>
         <rect class="hit" x="94" y="325.94" width="296" height="20.12" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>San Juan NM — DR declarations: 4</title>
-        <rect id="p2-mark-dr-declarations-san-juan-nm" class="bar" x="94" y="358.94" width="236.80" height="20.12" fill="#2563eb"/>
+        <title>Laramie WY — Net summer MW: 587</title>
+        <rect id="p2-mark-net-summer-mw-laramie-wy" class="bar" x="94" y="358.94" width="14.48" height="20.12" fill="#2563eb"/>
         <rect class="hit" x="94" y="358.94" width="296" height="20.12" fill="#000" fill-opacity="0"/>
       </g>
     </g>
@@ -295,48 +267,58 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <text class="brand-mark" x="45" y="544" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:56100/a/bda9c851fa5463c1e736d2bd195090f5.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:53893/a/67065f920f9a623dc8d298a22c7dc44f.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
-<h2>Summary</h2>
-<p>Screening all 3,235 county records, 213 have 5 or fewer major-disaster (DR) declarations since 2000 (the bottom quartile; national median is 8) and sit at or above the national median on all four infrastructure measures: highway miles, gas pipeline miles, installed power capacity and water withdrawals. Top by average infrastructure percentile: Maricopa AZ (4 DRs), Fresno CA (4), Clark NV (1), Pinal AZ (3), Mohave AZ (3), Imperial CA (5), Pecos TX (5), Sweetwater WY (1), Allegheny PA (4), San Juan NM (4). Many with only 0-1 declarations are in the interior West (Sweetwater, Carbon, Lincoln, Converse WY; Moffat CO; Klamath OR; Humboldt NV).</p>
+<h2>Answer</h2>
+<p>Using a four-part screen, <strong>189 of 3,144 counties</strong> combine low disaster exposure with industrial-grade infrastructure. Low exposure means 5 or fewer distinct major-disaster (DR) declarations since 2000 (median county: 8). Infrastructure means Class I rail, at least 40 NHS highway miles, at least 100 MW of operating generation, and at least 5 Mgal/d of public-supply plus industrial water withdrawals. At most 1 declaration leaves 21 counties.</p><p><strong>Zero declarations:</strong> Yuma AZ, Bonneville ID, Calhoun MI, Delta MI, Sherburne MN, Carbon UT, Juab UT, Laramie WY.<br><strong>One declaration:</strong> Montrose CO, Power ID, Kankakee IL, Berrien MI, Monroe MI, St. Clair MI, Clark NV, Curry NM, Lea NM, Klamath OR, Morrow OR, Natrona WY, Sweetwater WY.</p><p>Largest infrastructure among these: Clark NV (10.5 GW, 547 NHS miles, 144 rail miles), Monroe MI (4.3 GW), St. Clair MI (4.0 GW, 152 Mgal/d water), Sweetwater and Laramie WY (over 200 rail miles each). 331 counties have 2 or fewer declarations if you want a wider net.</p>
 </section>
 <section>
-<h2>Method and exclusions</h2>
-<p>Exposure: distinct disaster numbers with declaration_type DR, 2000 onward, per county (disasters.disaster_declarations). Excluded: rows with incident_type Biological (the COVID-19 declarations issued once per state; left in, nearly every county would register a disaster) and rows with a null county_fips (statewide/tribal entries). I did not rerun the screen with those rows included; the Biological rows are DR-type for nearly all counties in 2020, so including them would add roughly one declaration to most counties and shift the cut-off, which is why they were removed. Three counties (Lorain, Madison, Ottawa, by name; state ambiguity unresolved) were dropped by the statistical tooling for a null value in the display join, not by my screen's logic.</p><p>Infrastructure: NHS route-miles (transport.nhs_highway_county_access); gas transmission miles (energy.county_gas_pipeline_presence); operating nameplate MW, EIA-860 2023 (energy.eia_power_plants); total water withdrawals, USGS 2015 (environment.water_use_county). Counties with no row count as 0. Pass = DR count &lt;=5 and every measure at or above its median; ranked by mean percentile of the four.</p><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s5"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s6"><table><tr><th><label class="srth" for="s2-t1-s1">County<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s2">DRs<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">NHS mi<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">Gas mi<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s5">MW<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s6">Water Mgal/d<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>Maricopa AZ</td><td>4</td><td>840</td><td>368</td><td>18,237</td><td>2,058</td></tr><tr><td>Fresno CA</td><td>4</td><td>335</td><td>291</td><td>4,482</td><td>1,824</td></tr><tr><td>Clark NV</td><td>1</td><td>547</td><td>419</td><td>11,503</td><td>478</td></tr><tr><td>Pinal AZ</td><td>3</td><td>163</td><td>589</td><td>2,581</td><td>1,021</td></tr><tr><td>Mohave AZ</td><td>3</td><td>352</td><td>557</td><td>3,256</td><td>165</td></tr><tr><td>Sweetwater WY</td><td>1</td><td>214</td><td>1,854</td><td>2,487</td><td>152</td></tr><tr><td>Carbon WY</td><td>1</td><td>145</td><td>617</td><td>1,207</td><td>904</td></tr><tr><td>Klamath OR</td><td>1</td><td>270</td><td>214</td><td>847</td><td>684</td></tr><tr><td>Moffat CO</td><td>1</td><td>167</td><td>431</td><td>1,432</td><td>139</td></tr><tr><td>Converse WY</td><td>0</td><td>135</td><td>184</td><td>2,010</td><td>190</td></tr></tbody><tbody class="srt s1"><tr><td>Carbon WY</td><td>1</td><td>145</td><td>617</td><td>1,207</td><td>904</td></tr><tr><td>Clark NV</td><td>1</td><td>547</td><td>419</td><td>11,503</td><td>478</td></tr><tr><td>Converse WY</td><td>0</td><td>135</td><td>184</td><td>2,010</td><td>190</td></tr><tr><td>Fresno CA</td><td>4</td><td>335</td><td>291</td><td>4,482</td><td>1,824</td></tr><tr><td>Klamath OR</td><td>1</td><td>270</td><td>214</td><td>847</td><td>684</td></tr><tr><td>Maricopa AZ</td><td>4</td><td>840</td><td>368</td><td>18,237</td><td>2,058</td></tr><tr><td>Moffat CO</td><td>1</td><td>167</td><td>431</td><td>1,432</td><td>139</td></tr><tr><td>Mohave AZ</td><td>3</td><td>352</td><td>557</td><td>3,256</td><td>165</td></tr><tr><td>Pinal AZ</td><td>3</td><td>163</td><td>589</td><td>2,581</td><td>1,021</td></tr><tr><td>Sweetwater WY</td><td>1</td><td>214</td><td>1,854</td><td>2,487</td><td>152</td></tr></tbody><tbody class="srt s2"><tr><td>Maricopa AZ</td><td>4</td><td>840</td><td>368</td><td>18,237</td><td>2,058</td></tr><tr><td>Fresno CA</td><td>4</td><td>335</td><td>291</td><td>4,482</td><td>1,824</td></tr><tr><td>Pinal AZ</td><td>3</td><td>163</td><td>589</td><td>2,581</td><td>1,021</td></tr><tr><td>Mohave AZ</td><td>3</td><td>352</td><td>557</td><td>3,256</td><td>165</td></tr><tr><td>Clark NV</td><td>1</td><td>547</td><td>419</td><td>11,503</td><td>478</td></tr><tr><td>Sweetwater WY</td><td>1</td><td>214</td><td>1,854</td><td>2,487</td><td>152</td></tr><tr><td>Carbon WY</td><td>1</td><td>145</td><td>617</td><td>1,207</td><td>904</td></tr><tr><td>Klamath OR</td><td>1</td><td>270</td><td>214</td><td>847</td><td>684</td></tr><tr><td>Moffat CO</td><td>1</td><td>167</td><td>431</td><td>1,432</td><td>139</td></tr><tr><td>Converse WY</td><td>0</td><td>135</td><td>184</td><td>2,010</td><td>190</td></tr></tbody><tbody class="srt s3"><tr><td>Maricopa AZ</td><td>4</td><td>840</td><td>368</td><td>18,237</td><td>2,058</td></tr><tr><td>Clark NV</td><td>1</td><td>547</td><td>419</td><td>11,503</td><td>478</td></tr><tr><td>Mohave AZ</td><td>3</td><td>352</td><td>557</td><td>3,256</td><td>165</td></tr><tr><td>Fresno CA</td><td>4</td><td>335</td><td>291</td><td>4,482</td><td>1,824</td></tr><tr><td>Klamath OR</td><td>1</td><td>270</td><td>214</td><td>847</td><td>684</td></tr><tr><td>Sweetwater WY</td><td>1</td><td>214</td><td>1,854</td><td>2,487</td><td>152</td></tr><tr><td>Moffat CO</td><td>1</td><td>167</td><td>431</td><td>1,432</td><td>139</td></tr><tr><td>Pinal AZ</td><td>3</td><td>163</td><td>589</td><td>2,581</td><td>1,021</td></tr><tr><td>Carbon WY</td><td>1</td><td>145</td><td>617</td><td>1,207</td><td>904</td></tr><tr><td>Converse WY</td><td>0</td><td>135</td><td>184</td><td>2,010</td><td>190</td></tr></tbody><tbody class="srt s4"><tr><td>Sweetwater WY</td><td>1</td><td>214</td><td>1,854</td><td>2,487</td><td>152</td></tr><tr><td>Carbon WY</td><td>1</td><td>145</td><td>617</td><td>1,207</td><td>904</td></tr><tr><td>Pinal AZ</td><td>3</td><td>163</td><td>589</td><td>2,581</td><td>1,021</td></tr><tr><td>Mohave AZ</td><td>3</td><td>352</td><td>557</td><td>3,256</td><td>165</td></tr><tr><td>Moffat CO</td><td>1</td><td>167</td><td>431</td><td>1,432</td><td>139</td></tr><tr><td>Clark NV</td><td>1</td><td>547</td><td>419</td><td>11,503</td><td>478</td></tr><tr><td>Maricopa AZ</td><td>4</td><td>840</td><td>368</td><td>18,237</td><td>2,058</td></tr><tr><td>Fresno CA</td><td>4</td><td>335</td><td>291</td><td>4,482</td><td>1,824</td></tr><tr><td>Klamath OR</td><td>1</td><td>270</td><td>214</td><td>847</td><td>684</td></tr><tr><td>Converse WY</td><td>0</td><td>135</td><td>184</td><td>2,010</td><td>190</td></tr></tbody><tbody class="srt s5"><tr><td>Maricopa AZ</td><td>4</td><td>840</td><td>368</td><td>18,237</td><td>2,058</td></tr><tr><td>Clark NV</td><td>1</td><td>547</td><td>419</td><td>11,503</td><td>478</td></tr><tr><td>Fresno CA</td><td>4</td><td>335</td><td>291</td><td>4,482</td><td>1,824</td></tr><tr><td>Mohave AZ</td><td>3</td><td>352</td><td>557</td><td>3,256</td><td>165</td></tr><tr><td>Pinal AZ</td><td>3</td><td>163</td><td>589</td><td>2,581</td><td>1,021</td></tr><tr><td>Sweetwater WY</td><td>1</td><td>214</td><td>1,854</td><td>2,487</td><td>152</td></tr><tr><td>Converse WY</td><td>0</td><td>135</td><td>184</td><td>2,010</td><td>190</td></tr><tr><td>Moffat CO</td><td>1</td><td>167</td><td>431</td><td>1,432</td><td>139</td></tr><tr><td>Carbon WY</td><td>1</td><td>145</td><td>617</td><td>1,207</td><td>904</td></tr><tr><td>Klamath OR</td><td>1</td><td>270</td><td>214</td><td>847</td><td>684</td></tr></tbody><tbody class="srt s6"><tr><td>Maricopa AZ</td><td>4</td><td>840</td><td>368</td><td>18,237</td><td>2,058</td></tr><tr><td>Fresno CA</td><td>4</td><td>335</td><td>291</td><td>4,482</td><td>1,824</td></tr><tr><td>Pinal AZ</td><td>3</td><td>163</td><td>589</td><td>2,581</td><td>1,021</td></tr><tr><td>Carbon WY</td><td>1</td><td>145</td><td>617</td><td>1,207</td><td>904</td></tr><tr><td>Klamath OR</td><td>1</td><td>270</td><td>214</td><td>847</td><td>684</td></tr><tr><td>Clark NV</td><td>1</td><td>547</td><td>419</td><td>11,503</td><td>478</td></tr><tr><td>Converse WY</td><td>0</td><td>135</td><td>184</td><td>2,010</td><td>190</td></tr><tr><td>Mohave AZ</td><td>3</td><td>352</td><td>557</td><td>3,256</td><td>165</td></tr><tr><td>Sweetwater WY</td><td>1</td><td>214</td><td>1,854</td><td>2,487</td><td>152</td></tr><tr><td>Moffat CO</td><td>1</td><td>167</td><td>431</td><td>1,432</td><td>139</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label>
+<h2>Exclusions</h2>
+<p>Excluded: the 2020 COVID Biological declarations (otherwise nearly every county counts as hit) and non-DR types (emergency, fire). The filter county_fips IS NOT NULL removed 0 rows (verified: 0 DR rows since 2000 have a null county), so it changed nothing. Counties absent from the water-use file got 0 water and fail the screen; 11 counties have no population record.</p>
 </section>
 <section>
-<h2>Caveats</h2>
-<ul><li>Declarations measure federal response, not physical hazard; arid counties escape flood/storm declarations but face heat, drought, wildfire and water scarcity. Declaration counts also reflect state request behavior.</li><li>Water is 2015 withdrawals (a track-record proxy, not legal rights or headroom). Power MW is existing generation, not spare grid capacity or industrial load service; rail, substations and industrial rates at county grain were not found (utility data is state-level). Gas miles are spatially prorated estimates.</li><li>Median thresholds and the 5-DR cut are my choices; large metros (Maricopa, Clark) pass on scale. Not tested for sensitivity to thresholds, and no site-level suitability (land, labor, permitting) is assessed.</li></ul>
+<h2>Method and caveats</h2>
+<ul><li>Absence of declarations is not absence of hazard: declarations need a request and threshold damage. Thresholds (5 and 1 declarations; 40 mi; 100 MW; 5 Mgal/d) are my choices and the list is sensitive to them.</li><li>Power is in-county generation, not transmission or substation capacity for a new load. Water is USGS 2015 withdrawals (latest county vintage), not legal rights or headroom. Rail is Class I only. Highway is total NHS miles.</li><li>Not checked: broadband, labor, land and industrial parks, gas pipelines, permitting. No sensitivity or leave-one-out analysis; this is a screen, not an estimate. County names were mapped from FIPS by me; spot-check them.</li></ul>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Rail, transmission capacity, industrial power price at county grain</strong>: No county-grain rail, substation or load-headroom table found; utility data is state-level. Interconnection queue not used.</li><li><strong>Non-declaration hazards (heat, drought, seismic)</strong>: Declarations proxy only; NRI/wildfire tables exist but were not combined.</li></ul>
+<ul><li><strong>Broadband, transmission capacity, land</strong>: Not screened.</li><li><strong>Sensitivity to thresholds</strong>: Single threshold set; stated as caveat.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>3 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>define_dataset — 25 ms</summary><pre><code>WITH c AS (SELECT county_fips, state_abbr_dummy FROM (SELECT DISTINCT county_fips, 1 AS state_abbr_dummy FROM geo.counties WHERE &quot;year&quot;=2025) x),
-d AS (SELECT county_fips, COUNT(DISTINCT disaster_number) AS dr_n FROM disasters.disaster_declarations WHERE declaration_type='DR' AND incident_type&lt;&gt;'Biological' AND &quot;year&quot;&gt;=2000 AND county_fips IS NOT NULL GROUP BY county_fips),
+<p>5 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>WITH u AS (SELECT DISTINCT county_fips, state_fips FROM geo.counties WHERE &quot;year&quot;=2025 AND length(county_fips)=5 AND state_fips&lt;'57'),
+d AS (SELECT county_fips, count(DISTINCT disaster_number) AS dr FROM disasters.disaster_declarations WHERE declaration_type='DR' AND incident_type&lt;&gt;'Biological' AND &quot;year&quot;&gt;=2000 AND county_fips IS NOT NULL GROUP BY county_fips),
+r AS (SELECT county_fips, sum(total_miles) AS rail_mi FROM transport.class1_rail_county_adjacency GROUP BY county_fips),
 h AS (SELECT county_fips, total_miles AS nhs_mi FROM transport.nhs_highway_county_access),
-g AS (SELECT county_fips, pipeline_length_miles AS gas_mi FROM energy.county_gas_pipeline_presence),
-p AS (SELECT county_fips, SUM(nameplate_capacity_mw) AS mw FROM energy.eia_power_plants WHERE report_year=2023 AND operating_status='OP' AND county_fips IS NOT NULL GROUP BY county_fips),
-w AS (SELECT county_fips, total_withdrawals_mgd AS water_mgd FROM environment.water_use_county)
-SELECT c.county_fips, COALESCE(d.dr_n,0) AS dr_n, COALESCE(h.nhs_mi,0) AS nhs_mi, COALESCE(g.gas_mi,0) AS gas_mi, COALESCE(p.mw,0) AS mw, COALESCE(w.water_mgd,0) AS water_mgd FROM c LEFT JOIN d USING(county_fips) LEFT JOIN h USING(county_fips) LEFT JOIN g USING(county_fips) LEFT JOIN p USING(county_fips) LEFT JOIN w USING(county_fips)</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 26673 ms</summary><pre><code>WITH cx AS (WITH c AS (SELECT county_fips, state_abbr_dummy FROM (SELECT DISTINCT county_fips, 1 AS state_abbr_dummy FROM geo.counties WHERE &quot;year&quot;=2025) x),
-d AS (SELECT county_fips, COUNT(DISTINCT disaster_number) AS dr_n FROM disasters.disaster_declarations WHERE declaration_type='DR' AND incident_type&lt;&gt;'Biological' AND &quot;year&quot;&gt;=2000 AND county_fips IS NOT NULL GROUP BY county_fips),
+p AS (SELECT county_fips, sum(net_summer_capacity_mw) AS mw FROM energy.eia_power_plants WHERE report_year=2023 AND operating_status='OP' GROUP BY county_fips),
+w AS (SELECT county_fips, coalesce(public_supply_withdrawals_mgd,0)+coalesce(industrial_withdrawals_mgd,0) AS water_mgd, total_population_thousands*1000 AS pop FROM environment.water_use_county)
+SELECT u.county_fips, u.state_fips, coalesce(d.dr,0) AS dr, coalesce(r.rail_mi,0) AS rail_mi, coalesce(h.nhs_mi,0) AS nhs_mi, coalesce(p.mw,0) AS mw, coalesce(w.water_mgd,0) AS water_mgd, w.pop FROM u LEFT JOIN d ON d.county_fips=u.county_fips LEFT JOIN r ON r.county_fips=u.county_fips LEFT JOIN h ON h.county_fips=u.county_fips LEFT JOIN p ON p.county_fips=u.county_fips LEFT JOIN w ON w.county_fips=u.county_fips</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 19107 ms</summary><pre><code>WITH cty AS (WITH u AS (SELECT DISTINCT county_fips, state_fips FROM geo.counties WHERE &quot;year&quot;=2025 AND length(county_fips)=5 AND state_fips&lt;'57'),
+d AS (SELECT county_fips, count(DISTINCT disaster_number) AS dr FROM disasters.disaster_declarations WHERE declaration_type='DR' AND incident_type&lt;&gt;'Biological' AND &quot;year&quot;&gt;=2000 AND county_fips IS NOT NULL GROUP BY county_fips),
+r AS (SELECT county_fips, sum(total_miles) AS rail_mi FROM transport.class1_rail_county_adjacency GROUP BY county_fips),
 h AS (SELECT county_fips, total_miles AS nhs_mi FROM transport.nhs_highway_county_access),
-g AS (SELECT county_fips, pipeline_length_miles AS gas_mi FROM energy.county_gas_pipeline_presence),
-p AS (SELECT county_fips, SUM(nameplate_capacity_mw) AS mw FROM energy.eia_power_plants WHERE report_year=2023 AND operating_status='OP' AND county_fips IS NOT NULL GROUP BY county_fips),
-w AS (SELECT county_fips, total_withdrawals_mgd AS water_mgd FROM environment.water_use_county)
-SELECT c.county_fips, COALESCE(d.dr_n,0) AS dr_n, COALESCE(h.nhs_mi,0) AS nhs_mi, COALESCE(g.gas_mi,0) AS gas_mi, COALESCE(p.mw,0) AS mw, COALESCE(w.water_mgd,0) AS water_mgd FROM c LEFT JOIN d USING(county_fips) LEFT JOIN h USING(county_fips) LEFT JOIN g USING(county_fips) LEFT JOIN p USING(county_fips) LEFT JOIN w USING(county_fips)) SELECT COUNT(*) n, SUM(CASE WHEN dr_n=0 THEN 1 ELSE 0 END) zero_dr, quantile_cont(dr_n,0.25) q25, median(dr_n) med, quantile_cont(dr_n,0.75) q75, median(nhs_mi) nhs_med, median(gas_mi) gas_med, median(mw) mw_med, median(water_mgd) w_med, SUM(CASE WHEN mw&gt;0 THEN 1 ELSE 0 END) with_pp FROM cx</code></pre></details>
-<details class="sqltoggle"><summary>query — 25 rows — 21024 ms</summary><pre><code>WITH cx AS (WITH c AS (SELECT county_fips, state_abbr_dummy FROM (SELECT DISTINCT county_fips, 1 AS state_abbr_dummy FROM geo.counties WHERE &quot;year&quot;=2025) x),
-d AS (SELECT county_fips, COUNT(DISTINCT disaster_number) AS dr_n FROM disasters.disaster_declarations WHERE declaration_type='DR' AND incident_type&lt;&gt;'Biological' AND &quot;year&quot;&gt;=2000 AND county_fips IS NOT NULL GROUP BY county_fips),
+p AS (SELECT county_fips, sum(net_summer_capacity_mw) AS mw FROM energy.eia_power_plants WHERE report_year=2023 AND operating_status='OP' GROUP BY county_fips),
+w AS (SELECT county_fips, coalesce(public_supply_withdrawals_mgd,0)+coalesce(industrial_withdrawals_mgd,0) AS water_mgd, total_population_thousands*1000 AS pop FROM environment.water_use_county)
+SELECT u.county_fips, u.state_fips, coalesce(d.dr,0) AS dr, coalesce(r.rail_mi,0) AS rail_mi, coalesce(h.nhs_mi,0) AS nhs_mi, coalesce(p.mw,0) AS mw, coalesce(w.water_mgd,0) AS water_mgd, w.pop FROM u LEFT JOIN d ON d.county_fips=u.county_fips LEFT JOIN r ON r.county_fips=u.county_fips LEFT JOIN h ON h.county_fips=u.county_fips LEFT JOIN p ON p.county_fips=u.county_fips LEFT JOIN w ON w.county_fips=u.county_fips) SELECT count(*) n, count(pop) npop, median(dr) med_dr, quantile_cont(dr,0.25) q25_dr, quantile_cont(dr,0.1) q10, median(rail_mi) med_rail, sum(CASE WHEN rail_mi&gt;0 THEN 1 ELSE 0 END) rail_n, median(nhs_mi) med_nhs, sum(CASE WHEN mw&gt;=100 THEN 1 ELSE 0 END) pw100, median(water_mgd) mw_water, max(dr) maxdr FROM cty</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 37541 ms</summary><pre><code>WITH cty AS (WITH u AS (SELECT DISTINCT county_fips, state_fips FROM geo.counties WHERE &quot;year&quot;=2025 AND length(county_fips)=5 AND state_fips&lt;'57'),
+d AS (SELECT county_fips, count(DISTINCT disaster_number) AS dr FROM disasters.disaster_declarations WHERE declaration_type='DR' AND incident_type&lt;&gt;'Biological' AND &quot;year&quot;&gt;=2000 AND county_fips IS NOT NULL GROUP BY county_fips),
+r AS (SELECT county_fips, sum(total_miles) AS rail_mi FROM transport.class1_rail_county_adjacency GROUP BY county_fips),
 h AS (SELECT county_fips, total_miles AS nhs_mi FROM transport.nhs_highway_county_access),
-g AS (SELECT county_fips, pipeline_length_miles AS gas_mi FROM energy.county_gas_pipeline_presence),
-p AS (SELECT county_fips, SUM(nameplate_capacity_mw) AS mw FROM energy.eia_power_plants WHERE report_year=2023 AND operating_status='OP' AND county_fips IS NOT NULL GROUP BY county_fips),
-w AS (SELECT county_fips, total_withdrawals_mgd AS water_mgd FROM environment.water_use_county)
-SELECT c.county_fips, COALESCE(d.dr_n,0) AS dr_n, COALESCE(h.nhs_mi,0) AS nhs_mi, COALESCE(g.gas_mi,0) AS gas_mi, COALESCE(p.mw,0) AS mw, COALESCE(w.water_mgd,0) AS water_mgd FROM c LEFT JOIN d USING(county_fips) LEFT JOIN h USING(county_fips) LEFT JOIN g USING(county_fips) LEFT JOIN p USING(county_fips) LEFT JOIN w USING(county_fips)), r AS (SELECT cx.*, percent_rank() OVER (ORDER BY nhs_mi) pn, percent_rank() OVER (ORDER BY gas_mi) pg, percent_rank() OVER (ORDER BY mw) pm, percent_rank() OVER (ORDER BY water_mgd) pw FROM cx), f AS (SELECT * FROM r WHERE dr_n&lt;=5 AND pn&gt;=0.5 AND pg&gt;=0.5 AND pm&gt;=0.5 AND pw&gt;=0.5) SELECT (SELECT COUNT(*) FROM f) n_pass, f.county_fips, gc.county_name, f.dr_n, round(f.nhs_mi) nhs, round(f.gas_mi) gas, round(f.mw) mw, round(f.water_mgd,1) water, round((pn+pg+pm+pw)/4,3) infra_score FROM f JOIN (SELECT DISTINCT county_fips, county_name FROM geo.counties WHERE &quot;year&quot;=2025) gc ON gc.county_fips=f.county_fips ORDER BY infra_score DESC FETCH FIRST 25 ROWS ONLY</code></pre></details>
+p AS (SELECT county_fips, sum(net_summer_capacity_mw) AS mw FROM energy.eia_power_plants WHERE report_year=2023 AND operating_status='OP' GROUP BY county_fips),
+w AS (SELECT county_fips, coalesce(public_supply_withdrawals_mgd,0)+coalesce(industrial_withdrawals_mgd,0) AS water_mgd, total_population_thousands*1000 AS pop FROM environment.water_use_county)
+SELECT u.county_fips, u.state_fips, coalesce(d.dr,0) AS dr, coalesce(r.rail_mi,0) AS rail_mi, coalesce(h.nhs_mi,0) AS nhs_mi, coalesce(p.mw,0) AS mw, coalesce(w.water_mgd,0) AS water_mgd, w.pop FROM u LEFT JOIN d ON d.county_fips=u.county_fips LEFT JOIN r ON r.county_fips=u.county_fips LEFT JOIN h ON h.county_fips=u.county_fips LEFT JOIN p ON p.county_fips=u.county_fips LEFT JOIN w ON w.county_fips=u.county_fips), s AS (SELECT c.*, percent_rank() OVER (ORDER BY rail_mi) pr, percent_rank() OVER (ORDER BY nhs_mi) ph, percent_rank() OVER (ORDER BY mw) pp, percent_rank() OVER (ORDER BY water_mgd) pw FROM cty c),
+f AS (SELECT * FROM s WHERE dr&lt;=5 AND rail_mi&gt;0 AND nhs_mi&gt;=40 AND mw&gt;=100 AND water_mgd&gt;=5)
+SELECT (SELECT count(*) FROM f) n_pass, (SELECT count(*) FROM s WHERE dr&lt;=5) n_low, (SELECT count(*) FROM s WHERE rail_mi&gt;0 AND nhs_mi&gt;=40 AND mw&gt;=100 AND water_mgd&gt;=5) n_infra, (SELECT count(*) FROM s WHERE dr&lt;=2) n_dr2</code></pre></details>
+<details class="sqltoggle"><summary>query — 189 rows — 13822 ms</summary><pre><code>WITH cty AS (WITH u AS (SELECT DISTINCT county_fips, state_fips FROM geo.counties WHERE &quot;year&quot;=2025 AND length(county_fips)=5 AND state_fips&lt;'57'),
+d AS (SELECT county_fips, count(DISTINCT disaster_number) AS dr FROM disasters.disaster_declarations WHERE declaration_type='DR' AND incident_type&lt;&gt;'Biological' AND &quot;year&quot;&gt;=2000 AND county_fips IS NOT NULL GROUP BY county_fips),
+r AS (SELECT county_fips, sum(total_miles) AS rail_mi FROM transport.class1_rail_county_adjacency GROUP BY county_fips),
+h AS (SELECT county_fips, total_miles AS nhs_mi FROM transport.nhs_highway_county_access),
+p AS (SELECT county_fips, sum(net_summer_capacity_mw) AS mw FROM energy.eia_power_plants WHERE report_year=2023 AND operating_status='OP' GROUP BY county_fips),
+w AS (SELECT county_fips, coalesce(public_supply_withdrawals_mgd,0)+coalesce(industrial_withdrawals_mgd,0) AS water_mgd, total_population_thousands*1000 AS pop FROM environment.water_use_county)
+SELECT u.county_fips, u.state_fips, coalesce(d.dr,0) AS dr, coalesce(r.rail_mi,0) AS rail_mi, coalesce(h.nhs_mi,0) AS nhs_mi, coalesce(p.mw,0) AS mw, coalesce(w.water_mgd,0) AS water_mgd, w.pop FROM u LEFT JOIN d ON d.county_fips=u.county_fips LEFT JOIN r ON r.county_fips=u.county_fips LEFT JOIN h ON h.county_fips=u.county_fips LEFT JOIN p ON p.county_fips=u.county_fips LEFT JOIN w ON w.county_fips=u.county_fips) SELECT county_fips, dr, round(rail_mi) rail_mi, round(nhs_mi) nhs_mi, round(mw) mw, round(water_mgd,1) water_mgd, round(pop) pop FROM cty WHERE dr&lt;=5 AND rail_mi&gt;0 AND nhs_mi&gt;=40 AND mw&gt;=100 AND water_mgd&gt;=5</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1734 ms</summary><pre><code>SELECT count(*) rows_null_county, count(DISTINCT disaster_number) disasters FROM disasters.disaster_declarations WHERE declaration_type='DR' AND incident_type&lt;&gt;'Biological' AND &quot;year&quot;&gt;=2000 AND county_fips IS NULL</code></pre></details>
 
 </section>
 <footer>

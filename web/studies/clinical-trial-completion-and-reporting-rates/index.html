@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>About 3 in 10 completed interventional trials post results on ClinicalTrials.gov, ranging from about 50% for industry to under 5% for non-US government and hospital sponsors</title>
+<title>About a quarter of completed trials post results on ClinicalTrials.gov, ranging from about 0% to 97% by sponsor</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -34,6 +34,11 @@ summary:hover{color:var(--link)}
 summary:focus-visible{outline:2px solid var(--link);outline-offset:-2px}
 details[open] summary{border-bottom:1px solid var(--rule)}
 details > *:not(summary){margin:.7rem}
+.claim-detail dl{display:grid;grid-template-columns:11rem 1fr;gap:.45rem 1rem;align-items:baseline}
+.claim-detail dt{color:var(--muted);font-size:.8rem;font-weight:600;letter-spacing:.02em}
+.claim-detail dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.claim-detail dd ul{margin:0;padding-left:1.1rem}
+@media(max-width:600px){.claim-detail dl{grid-template-columns:1fr;gap:.1rem}.claim-detail dd{margin:0 0 .5rem}}
 pre{padding:.7rem;border-radius:6px;font:.82rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:color-mix(in srgb,var(--rule) 45%,transparent)}
 pre code{background:none;padding:0;font-size:inherit}
 tbody.srt:not(.s0){display:none}
@@ -102,23 +107,166 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>About 3 in 10 completed interventional trials post results on ClinicalTrials.gov, ranging from about 50% for industry to under 5% for non-US government and hospital sponsors</h1>
+<h1>About a quarter of completed trials post results on ClinicalTrials.gov, ranging from about 0% to 97% by sponsor</h1>
 </header>
+<figure class="board">
+<!--
+  Dashboard from AskAmerica compose_dashboard. Self-contained: no
+  external assets, no scripts. Drop it into an artifact or an HTML
+  page as-is.
+
+  Each panel is a nested <svg> with its own viewBox, so a panel's
+  internal coordinates are exactly what its own data produced. Panel
+  ids are namespaced p1-, p2-, ... so the per-chart editing contract
+  still works: p2-mark-california, p3-series-nominal, and so on.
+
+  Safe to edit: panel captions (<text class="caption">), the
+  dashboard title/subtitle/footnote, any panel's fills, and the
+  per-panel <g id="pN-annotations"> groups, which paint last.
+  Do NOT move a panel's internal geometry, and do NOT change one
+  panel's axis domain: panels sharing a scale_group were given one
+  domain deliberately so they can be compared.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 446" width="880" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <style>
+    .dash-title { font-size: 20px; font-weight: 650 }
+    .dash-subtitle { font-size: 13px }
+    .caption { font-size: 11px }
+    .footnote { font-size: 11px; font-style: italic }
+    .brand-mark { font-size: 11px; font-weight: 600; letter-spacing: 0.02em }
+    .byline { font-size: 11px }
+    .stat-label { font-size: 12px }
+    .stat-value { font-size: 30px; font-weight: 650 }
+    .stat-delta { font-size: 13px; font-weight: 600 }
+    .title { font-size: 15px; font-weight: 600 }
+    .axis-title { font-size: 12px }
+    .tick { font-size: 11px }
+    .value-label { font-size: 11px; font-weight: 600 }
+    .callout { font-size: 11px; font-style: italic }
+    @media (prefers-color-scheme: dark) {
+      .dash-bg, .chart-bg { fill: #16181d }
+      .panel-edge { stroke: #2c3038 }
+      .dash-title, .dash-subtitle, .caption, .footnote, .stat-label,
+      .stat-value, .title, .axis-title, .tick, .value-label,
+      .callout, .legend-label, .byline { fill: #e6e8eb }
+      .brand-mark { fill: #9aa4b2 }
+      .axis { stroke: #6b7280 }
+      .grid { stroke: #2c3038 }
+    }
+  </style>
+  <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:16px">Results posting by funder type (completed interventional, primary completion 2008-202…</text>
+  <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">% with results posted</text>
+    <g id="p1-gridlines">
+      <line class="grid" x1="83" y1="56" x2="83" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-0" class="tick" x="83" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
+      <line class="grid" x1="122.14" y1="56" x2="122.14" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-1" class="tick" x="122.14" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10</text>
+      <line class="grid" x1="161.29" y1="56" x2="161.29" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-2" class="tick" x="161.29" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">20</text>
+      <line class="grid" x1="200.43" y1="56" x2="200.43" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-3" class="tick" x="200.43" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">30</text>
+      <line class="grid" x1="239.57" y1="56" x2="239.57" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-4" class="tick" x="239.57" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">40</text>
+      <line class="grid" x1="278.71" y1="56" x2="278.71" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-5" class="tick" x="278.71" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">50</text>
+      <line class="grid" x1="317.86" y1="56" x2="317.86" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-6" class="tick" x="317.86" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">60</text>
+      <line class="grid" x1="357" y1="56" x2="357" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-7" class="tick" x="357" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">70</text>
+    </g>
+    <g id="p1-axes">
+      <line class="axis" x1="83" y1="56" x2="83" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="83" y1="276" x2="357" y2="276" stroke="#9ca3af" stroke-width="1"/>
+    </g>
+    <g id="p1-category-axis-labels">
+      <text id="p1-xtick-fed" class="tick" x="75" y="78.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">FED</text>
+      <text id="p1-xtick-nih" class="tick" x="75" y="115" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NIH</text>
+      <text id="p1-xtick-industry" class="tick" x="75" y="151.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">INDUSTRY</text>
+      <text id="p1-xtick-network" class="tick" x="75" y="188.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NETWORK</text>
+      <text id="p1-xtick-other" class="tick" x="75" y="225" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">OTHER</text>
+      <text id="p1-xtick-other-gov" class="tick" x="75" y="261.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">OTHER_GOV</text>
+    </g>
+    <g id="p1-series-pct" class="series">
+      <g class="hover">
+        <title>FED — pct: 64.6</title>
+        <rect id="p1-mark-pct-fed" class="bar" x="83" y="62.60" width="252.86" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="83" y="62.60" width="274" height="22.47" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p1-value-pct-fed" class="value-label" x="339.86" y="78.33" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">64.6</text>
+      <g class="hover">
+        <title>NIH — pct: 62.8</title>
+        <rect id="p1-mark-pct-nih" class="bar" x="83" y="99.27" width="245.82" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="83" y="99.27" width="274" height="22.47" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p1-value-pct-nih" class="value-label" x="332.82" y="115.00" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">62.8</text>
+      <g class="hover">
+        <title>INDUSTRY — pct: 45.5</title>
+        <rect id="p1-mark-pct-industry" class="bar" x="83" y="135.93" width="178.10" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="83" y="135.93" width="274" height="22.47" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p1-value-pct-industry" class="value-label" x="265.10" y="151.67" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">45.5</text>
+      <g class="hover">
+        <title>NETWORK — pct: 42.2</title>
+        <rect id="p1-mark-pct-network" class="bar" x="83" y="172.60" width="165.18" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="83" y="172.60" width="274" height="22.47" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p1-value-pct-network" class="value-label" x="252.18" y="188.33" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">42.2</text>
+      <g class="hover">
+        <title>OTHER — pct: 19.7</title>
+        <rect id="p1-mark-pct-other" class="bar" x="83" y="209.27" width="77.11" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="83" y="209.27" width="274" height="22.47" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p1-value-pct-other" class="value-label" x="164.11" y="225.00" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">19.7</text>
+      <g class="hover">
+        <title>OTHER_GOV — pct: 4.5</title>
+        <rect id="p1-mark-pct-other-gov" class="bar" x="83" y="245.93" width="17.61" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="83" y="245.93" width="274" height="22.47" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p1-value-pct-other-gov" class="value-label" x="104.61" y="261.67" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">4.5</text>
+    </g>
+    <g id="p1-annotations"><!-- panel annotations --></g>
+  </svg>
+  <g id="brand">
+  <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+    <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
+    <g clip-path="url(#brand-tile)">
+      <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
+      <polygon fill="#d5322f" points="100,0 100,100 0,100"/>
+    </g>
+    <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+    <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
+  </svg>
+    <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
+  </g>
+  <g id="annotations"><!-- dashboard-level callouts here --></g>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:58975/a/7ae38a4ab0955cba68fd0c0101fc97ea.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</figure>
 <section>
 <h2>Summary</h2>
-<p>Among 137,671 interventional trials registered on ClinicalTrials.gov with primary completion 2010-2023 (health.clinical_trials, updated since 2020), 70% (96,987) are marked COMPLETED. Only 29.5% of completed trials have posted results. Terminated trials post at 47%. Roughly 25% of all trials in the window have results.</p><p>By funder: NIH 79%, FDA-linked FED (e.g., VA) 69%, industry 50%, other (mostly universities/hospitals) 21%, other government 4.5%. Named sponsors range from 96% (GlaxoSmithKline, VA ORD) to 0% (Riphah International University) among sponsors with 300+ completed trials: Pfizer 84%, Lilly 81%, Novartis 59%, Janssen 34%, Mayo 44%, Cairo University 1.1%, AP-HP 1.3%.</p><p>Caveats: results posting is legally required only for FDAAA-applicable trials (drugs/devices, US nexus), and the table has no applicable flag, so low rates for non-US academic sponsors partly reflect no legal obligation. The table covers studies updated since 2020; statuses are sponsor-reported, and 21,469 trials are stuck in UNKNOWN status with almost no results.</p>
+<p>Of 468,448 interventional studies in the ClinicalTrials.gov snapshot, 263,279 (56%) are COMPLETED and 30,241 TERMINATED. Only 24% of completed and 39% of terminated studies have posted results (13% of all 613,799 registered studies). Among completed interventional trials with primary completion 2008 to Nov 2024, results rates are 45.5% industry, 19.7% other (mostly universities), 62.8% NIH, 64.6% federal, 4.5% other government. Among sponsors with at least 400 such trials the rate runs from 96.5% (VA Office of R&D) and 83% (Eli Lilly) down to 0% (Riphah International University). Sanofi, Bayer and Janssen are near 30 to 34%.</p>
 </section>
 <section>
-<h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Applicable-trial (FDAAA) legal denominator</strong>: Registry has no applicable-clinical-trial flag; used all interventional trials as a proxy, so rates understate compliance among legally covered trials.</li></ul>
+<h2>Caveats</h2>
+<ul><li>Data-quality note: the rollup_contamination warning on the column g (value 'all interventional') came from my own UNION query that put a total row beside its parts; it is a labeling artifact of that query. The 468,448 figure was also computed separately by the status breakdown and is not double counted; the 4-row comparison figures were read individually.</li><li>Only FDAAA 801 applicable trials must post results, so low rates partly reflect legal exemption. FDA-regulated drug phase 2 to 4 completed trials show about 86% (11,511 trials, literal phase match, may undercount).</li><li>Results may be in journals instead; status is sponsor-maintained (67,862 UNKNOWN); sponsor names are not merged.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>3 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 8 rows — 1656 ms</summary><pre><code>SELECT funder_type, count(*) n, sum(CASE WHEN has_results THEN 1 ELSE 0 END) res, round(100.0*sum(CASE WHEN has_results THEN 1 ELSE 0 END)/count(*),1) pct FROM health.clinical_trials WHERE study_type='INTERVENTIONAL' AND overall_status='COMPLETED' AND primary_completion_date &gt;= '2010-01-01' AND primary_completion_date &lt; '2024-01-01' GROUP BY funder_type ORDER BY n DESC</code></pre></details>
-<details class="sqltoggle"><summary>query — 9 rows — 605 ms</summary><pre><code>SELECT overall_status, count(*) n, round(100.0*sum(CASE WHEN has_results THEN 1 ELSE 0 END)/count(*),1) pct FROM health.clinical_trials WHERE study_type='INTERVENTIONAL' AND primary_completion_date &gt;= '2010-01-01' AND primary_completion_date &lt; '2024-01-01' GROUP BY overall_status ORDER BY n DESC</code></pre></details>
-<details class="sqltoggle"><summary>query — 27 rows — 758 ms</summary><pre><code>SELECT lead_sponsor, funder_type, count(*) n, round(100.0*sum(CASE WHEN has_results THEN 1 ELSE 0 END)/count(*),1) pct FROM health.clinical_trials WHERE study_type='INTERVENTIONAL' AND overall_status='COMPLETED' AND primary_completion_date &gt;= '2010-01-01' AND primary_completion_date &lt; '2024-01-01' GROUP BY lead_sponsor, funder_type HAVING count(*)&gt;=300 ORDER BY pct DESC</code></pre></details>
+<p>4 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 9 rows — 14860 ms</summary><pre><code>SELECT funder_type, count(*) n, sum(case when has_results then 1 else 0 end) with_res, round(100.0*sum(case when has_results then 1 else 0 end)/count(*),1) pct FROM health.clinical_trials WHERE study_type='INTERVENTIONAL' AND overall_status='COMPLETED' AND primary_completion_date&gt;='2008-01-01' AND primary_completion_date&lt;='2024-11-30' GROUP BY funder_type ORDER BY n DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 9 rows — 1252 ms</summary><pre><code>SELECT overall_status, count(*) n, round(100.0*sum(case when has_results then 1 else 0 end)/count(*),1) pct_res FROM health.clinical_trials WHERE study_type='INTERVENTIONAL' GROUP BY overall_status ORDER BY n DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 64 rows — 1031 ms</summary><pre><code>SELECT lead_sponsor, funder_type, count(*) n, round(100.0*sum(case when has_results then 1 else 0 end)/count(*),1) pct FROM health.clinical_trials WHERE study_type='INTERVENTIONAL' AND overall_status='COMPLETED' AND primary_completion_date&gt;='2008-01-01' AND primary_completion_date&lt;='2024-11-30' GROUP BY lead_sponsor, funder_type HAVING count(*)&gt;=400 ORDER BY pct DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 4 rows — 3309 ms</summary><pre><code>SELECT 'all_registry' g, count(*) n, sum(case when has_results then 1 else 0 end) r FROM health.clinical_trials UNION ALL SELECT 'interventional_completed_or_terminated_pc2008_2024', count(*), sum(case when has_results then 1 else 0 end) FROM health.clinical_trials WHERE study_type='INTERVENTIONAL' AND overall_status IN ('COMPLETED','TERMINATED') AND primary_completion_date BETWEEN '2008-01-01' AND '2024-11-30' UNION ALL SELECT 'FDA_drug_phase2-4_completed_pc2008_2024', count(*), sum(case when has_results then 1 else 0 end) FROM health.clinical_trials WHERE study_type='INTERVENTIONAL' AND is_fda_regulated_drug AND phase IN ('PHASE2','PHASE3','PHASE4','PHASE2, PHASE3') AND overall_status='COMPLETED' AND primary_completion_date BETWEEN '2008-01-01' AND '2024-11-30' UNION ALL SELECT 'all interventional', count(*), sum(case when has_results then 1 else 0 end) FROM health.clinical_trials WHERE study_type='INTERVENTIONAL'</code></pre></details>
 
+</section>
+<section class="sources">
+<h2>Sources</h2>
+<ol>
+<li><a href="https://clinicaltrials.gov">health.clinical_trials (ClinicalTrials.gov)</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT funder_type, count(*), avg(has_results) FROM health.clinical_trials WHERE study_type='INTERVENTIONAL' AND overall_status='COMPLETED' AND primary_completion_date BETWEEN '2008-01-01' AND '2024-11-30' GROUP BY funder_type</code></pre></details></li>
+</ol>
 </section>
 <footer>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
