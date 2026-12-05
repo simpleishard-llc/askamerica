@@ -41,6 +41,7 @@ jobs:
           path: calcite
           sparse-checkout: |
             govdata/src/main/resources
+            pgwire-govdata/unmaterialized-tables.txt
           sparse-checkout-cone-mode: false
 
       - name: Set up Python
@@ -54,6 +55,7 @@ jobs:
       - name: Generate + build catalog
         env:
           GOVDATA_RESOURCES: ${{ github.workspace }}/calcite/govdata/src/main/resources
+          GOVDATA_UNMATERIALIZED: ${{ github.workspace }}/calcite/pgwire-govdata/unmaterialized-tables.txt
         run: |
           python catalog/gen_docs.py
           mkdocs build -f catalog/mkdocs.yml

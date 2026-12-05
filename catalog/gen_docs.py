@@ -49,11 +49,19 @@ ICONS = {
     "law": "⚖️", "fisheries": "🐟",
 }
 
-# Tables declared in the govdata schema YAMLs whose ETL has not run yet, so they hold no rows.
-# The catalog lists only queryable data; remove an entry here once its table is loaded.
-NOT_YET_LOADED = {
-    "weather.coops_daily_surge",
-}
+# Tables the govdata schema YAMLs declare but the warehouse does not hold yet. The list is
+# maintained in calcite beside the schemas; the catalog publishes only queryable data. A missing
+# file fails the build: without it unloaded tables would be published.
+UNMATERIALIZED = os.environ.get(
+    "GOVDATA_UNMATERIALIZED",
+    "/home/kstott/calcite/pgwire-govdata/unmaterialized-tables.txt",
+)
+
+
+def unmaterialized():
+    with open(UNMATERIALIZED) as f:
+        entries = (line.split("#", 1)[0].strip() for line in f)
+        return {e.lower() for e in entries if e}
 
 
 def schema_name(d, path):
@@ -92,6 +100,7 @@ EXTRA_CSS = """/* snake_case identifiers break only at the <wbr> after each unde
 def load():
     files = sorted(glob.glob(os.path.join(GOVDATA, "*", "*-schema.yaml")))
     files = [f for f in files if "deprecated" not in f]
+    not_loaded = unmaterialized()
     cat = []
     for f in files:
         d = yaml.safe_load(open(f))
@@ -100,7 +109,7 @@ def load():
         for key, ttype in (("tables", "table"), ("partitionedTables", "table"), ("views", "view")):
             for t in (d.get(key) or []):
                 name = t.get("name")
-                if not name or name in seen or f"{sch['schema']}.{name}" in NOT_YET_LOADED:
+                if not name or name in seen or f"{sch['schema']}.{name}".lower() in not_loaded:
                     continue
                 seen.add(name)
                 cols = [{"name": c.get("name"), "type": c.get("type"),
