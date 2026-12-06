@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Neither side wins cleanly: since 2010, state income growth was slower where taxes and school spending started high, but that mostly reflects catch-up, not a verdict on either strategy</title>
+<title>Since 2010, low-tax states grew real household income faster than high-spending states, but the data cannot show that either policy caused it</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -96,6 +96,28 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);font-si
 figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:1px solid var(--rule)}
 .dl{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;text-decoration:none;color:var(--muted);letter-spacing:.03em}
 .dl:hover{color:var(--link)}
+@media screen{
+#s2-t1-s1:checked ~ table tbody.s0{display:none}
+#s2-t1-s1:checked ~ table tbody.s1{display:table-row-group}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"]{color:var(--link)}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"] .srtcue{opacity:1}
+#s2-t1-s1:checked ~ .srtreset{display:inline-block}
+#s2-t1-s2:checked ~ table tbody.s0{display:none}
+#s2-t1-s2:checked ~ table tbody.s2{display:table-row-group}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"]{color:var(--link)}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"] .srtcue{opacity:1}
+#s2-t1-s2:checked ~ .srtreset{display:inline-block}
+#s2-t1-s3:checked ~ table tbody.s0{display:none}
+#s2-t1-s3:checked ~ table tbody.s3{display:table-row-group}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"]{color:var(--link)}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"] .srtcue{opacity:1}
+#s2-t1-s3:checked ~ .srtreset{display:inline-block}
+#s2-t1-s4:checked ~ table tbody.s0{display:none}
+#s2-t1-s4:checked ~ table tbody.s4{display:table-row-group}
+#s2-t1-s4:checked ~ table label[for="s2-t1-s4"]{color:var(--link)}
+#s2-t1-s4:checked ~ table label[for="s2-t1-s4"] .srtcue{opacity:1}
+#s2-t1-s4:checked ~ .srtreset{display:inline-block}
+}
 </style>
 </head>
 <body>
@@ -107,8 +129,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Neither side wins cleanly: since 2010, state income growth was slower where taxes and school spending started high, but that mostly reflects catch-up, not a verdict on either strategy</h1>
-<p class="subtitle">ACS 1-year median household income 2010 to 2024 (log growth), 50 states; Census F-33, Census of Governments 2012, BEA personal income</p>
+<h1>Since 2010, low-tax states grew real household income faster than high-spending states, but the data cannot show that either policy caused it</h1>
+<p class="subtitle">ACS 1-year median household income 2010 to 2024, CPI-U and BEA RPP adjusted; Census state and local finance 2013-2024; 50 states</p>
 </header>
 <figure class="board">
 <!--
@@ -128,7 +150,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 446" width="880" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 570" width="880" height="570" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -155,77 +177,70 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">State household income growth 2010-2024 by tercile</text>
-  <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Mean income growth (log points) by tercile</text>
+  <rect class="dash-bg" x="0" y="0" width="880" height="570" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Real household income growth 2010-2024 by state tax burden</text>
+  <rect class="panel-edge" x="20" y="64" width="412" height="454" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="64" width="412" height="454" viewBox="0 0 412 454" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="454" class="chart-bg" fill="#ffffff"/>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="12" style="font-size:12px" font-weight="600" text-anchor="middle">Mean real COL-adjusted growth, % by tax-burden group</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="157" y1="56" x2="157" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-0" class="tick" x="157" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
-      <line class="grid" x1="195.83" y1="56" x2="195.83" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-1" class="tick" x="195.83" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10</text>
-      <line class="grid" x1="234.67" y1="56" x2="234.67" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-2" class="tick" x="234.67" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">20</text>
-      <line class="grid" x1="273.50" y1="56" x2="273.50" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-3" class="tick" x="273.50" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">30</text>
-      <line class="grid" x1="312.33" y1="56" x2="312.33" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-4" class="tick" x="312.33" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">40</text>
-      <line class="grid" x1="351.17" y1="56" x2="351.17" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-5" class="tick" x="351.17" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">50</text>
-      <line class="grid" x1="390" y1="56" x2="390" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-6" class="tick" x="390" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">60</text>
+      <line class="grid" x1="52" y1="400" x2="390" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-0" class="tick" x="44" y="404" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.0</text>
+      <line class="grid" x1="52" y1="314" x2="390" y2="314" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-1" class="tick" x="44" y="318" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">5.0</text>
+      <line class="grid" x1="52" y1="228" x2="390" y2="228" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-2" class="tick" x="44" y="232" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10.0</text>
+      <line class="grid" x1="52" y1="142" x2="390" y2="142" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-3" class="tick" x="44" y="146" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">15.0</text>
+      <line class="grid" x1="52" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-4" class="tick" x="44" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20.0</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="157" y1="56" x2="157" y2="262" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="157" y1="262" x2="390" y2="262" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="52" y1="56" x2="52" y2="400" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="52" y1="400" x2="390" y2="400" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <text id="p1-value-axis-title" class="axis-title" x="273.50" y="306" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">Log pts</text>
-    <g id="p1-category-axis-labels">
-      <text id="p1-xtick-low-tax" class="tick" x="149" y="77.17" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Low tax</text>
-      <text id="p1-xtick-mid-tax" class="tick" x="149" y="111.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Mid tax</text>
-      <text id="p1-xtick-high-tax" class="tick" x="149" y="145.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">High tax</text>
-      <text id="p1-xtick-low-school-spend-income" class="tick" x="149" y="180.17" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Low school spend/income</text>
-      <text id="p1-xtick-mid-spend" class="tick" x="149" y="214.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Mid spend</text>
-      <text id="p1-xtick-high-spend" class="tick" x="149" y="248.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">High spend</text>
+    <g id="p1-x-axis-labels">
+      <text id="p1-xtick-lowest-tax" class="tick" x="94.25" y="418" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Lowest tax</text>
+      <text id="p1-xtick-second" class="tick" x="178.75" y="418" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Second</text>
+      <text id="p1-xtick-third" class="tick" x="263.25" y="418" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Third</text>
+      <text id="p1-xtick-highest-tax" class="tick" x="347.75" y="418" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Highest tax</text>
     </g>
     <g id="p1-series-growth" class="series">
       <g class="hover">
-        <title>Low tax — Growth: 51.8</title>
-        <rect id="p1-mark-growth-low-tax" class="bar" x="157" y="62.18" width="201.16" height="20.97" fill="#2563eb"/>
-        <rect class="hit" x="157" y="62.18" width="233" height="20.97" fill="#000" fill-opacity="0"/>
+        <title>Lowest tax — Growth %: 17.1</title>
+        <rect id="p1-mark-growth-lowest-tax" class="bar" x="67.21" y="105.88" width="53.08" height="294.12" fill="#2563eb"/>
+        <rect class="hit" x="67.21" y="56" width="53.08" height="344" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p1-value-growth-lowest-tax" class="value-label" x="93.75" y="101.88" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">17.1</text>
       <g class="hover">
-        <title>Mid tax — Growth: 49.2</title>
-        <rect id="p1-mark-growth-mid-tax" class="bar" x="157" y="96.51" width="191.06" height="20.97" fill="#2563eb"/>
-        <rect class="hit" x="157" y="96.51" width="233" height="20.97" fill="#000" fill-opacity="0"/>
+        <title>Second — Growth %: 15.2</title>
+        <rect id="p1-mark-growth-second" class="bar" x="151.71" y="138.56" width="53.08" height="261.44" fill="#2563eb"/>
+        <rect class="hit" x="151.71" y="56" width="53.08" height="344" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p1-value-growth-second" class="value-label" x="178.25" y="134.56" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">15.2</text>
       <g class="hover">
-        <title>High tax — Growth: 45.2</title>
-        <rect id="p1-mark-growth-high-tax" class="bar" x="157" y="130.85" width="175.53" height="20.97" fill="#2563eb"/>
-        <rect class="hit" x="157" y="130.85" width="233" height="20.97" fill="#000" fill-opacity="0"/>
+        <title>Third — Growth %: 12.1</title>
+        <rect id="p1-mark-growth-third" class="bar" x="236.21" y="191.88" width="53.08" height="208.12" fill="#2563eb"/>
+        <rect class="hit" x="236.21" y="56" width="53.08" height="344" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p1-value-growth-third" class="value-label" x="262.75" y="187.88" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">12.1</text>
       <g class="hover">
-        <title>Low school spend/income — Growth: 51.9</title>
-        <rect id="p1-mark-growth-low-school-spend-income" class="bar" x="157" y="165.18" width="201.54" height="20.97" fill="#2563eb"/>
-        <rect class="hit" x="157" y="165.18" width="233" height="20.97" fill="#000" fill-opacity="0"/>
+        <title>Highest tax — Growth %: 11.5</title>
+        <rect id="p1-mark-growth-highest-tax" class="bar" x="320.71" y="202.20" width="53.08" height="197.80" fill="#2563eb"/>
+        <rect class="hit" x="320.71" y="56" width="53.08" height="344" fill="#000" fill-opacity="0"/>
       </g>
-      <g class="hover">
-        <title>Mid spend — Growth: 48.4</title>
-        <rect id="p1-mark-growth-mid-spend" class="bar" x="157" y="199.51" width="187.95" height="20.97" fill="#2563eb"/>
-        <rect class="hit" x="157" y="199.51" width="233" height="20.97" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>High spend — Growth: 45.8</title>
-        <rect id="p1-mark-growth-high-spend" class="bar" x="157" y="233.85" width="177.86" height="20.97" fill="#2563eb"/>
-        <rect class="hit" x="157" y="233.85" width="233" height="20.97" fill="#000" fill-opacity="0"/>
-      </g>
+      <text id="p1-value-growth-highest-tax" class="value-label" x="347.25" y="198.20" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">11.5</text>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
   </svg>
+  <g id="p2-stat">
+  <rect class="panel-edge" x="448" y="237" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="464" y="273" fill="#6b7280">K-12 share of income, coef on growth</text>
+  <text class="stat-value" x="464" y="303" fill="#1f2328">-1.84 pts</text>
+  <text class="stat-delta" x="464" y="323" fill="#dc2626">p=0.004, n=50</text>
+  </g>
   <g id="brand">
-  <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="529" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -234,45 +249,154 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="544" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:50397/a/483ace2d1a7c56daeb95363896a427fa.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:61189/a/2e13ec6a46a292164689a05ce99ccf9c.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Summary</h2>
-<p>The data do not crown either strategy. Across 50 states, median household income grew about 49 log points on average from 2010 to 2024 (sd 5.9). States with <strong>low</strong> state-and-local taxes (share of personal income, 2012) grew faster (low third 51.8, high third 45.2 log points; r = -0.39, p = 0.005). But states that spent <strong>more</strong> per pupil in 2012 also grew slower (r = -0.54). With baseline spending, highways and starting income held fixed, the tax link disappears (coefficient -0.10, p = 0.81), while higher initial school spending relative to income stays negatively associated (-0.57 per point, p = 0.013). Spending <em>growth</em> was positively associated with income growth (+0.26 per log point, p = 0.003), but that is likely reverse causation: richer states spend more. Highways showed nothing. Regulation was not tested. This is a 50-state descriptive comparison with no identification strategy.</p>
+<p>Across the 50 states, real median household income rose 2010 to 2024 by about <strong>17%</strong> in the lowest-tax fifth versus about <strong>11.5%</strong> in the highest-tax fifth (cost-of-living adjusted). States that spent a larger share of income on K-12 education grew <em>more slowly</em>: each extra percentage point of per-capita income spent went with about <strong>1.8 points less</strong> growth (robust p=0.004, n=50, controlling for starting income, tax burden and highway spending). Highway spending showed no relationship. This is a correlation, not proof that spending hurt: poorer and slower-growing places tend to spend a higher share of income, and fast growers (ID, UT, TN, AZ, CO) were also catching up or attracting migrants. I could not test regulation; there is no regulation measure in the warehouse.</p><p>Honest answer: the evidence favors neither camp as a cause. Low-tax Sun Belt and Mountain states did well, but high-tax California, Washington, Oregon and Colorado also did very well, and the biggest laggards (WY, AK, LA, NJ, MD, CT) are a mix of resource states and high-income, high-tax Northeast states.</p>
 </section>
 <section>
-<h2>What was computed</h2>
-<ul><li>Outcome: 100*ln(median household income 2024 / 2010), ACS 1-year (census.acs1_income). Nominal; inflation is common to all states so cross-state comparisons are unaffected.</li><li>Taxes: all T-coded state and local tax revenue in 2012 (fiscal.govt_finance_by_unit) over 2012 personal income (econ.state_personal_income SAINC1). Mean 10.1%, range 7.6 to 22.3% (Alaska, oil taxes, is the high end).</li><li>Highways: E44+F44+G44 spending over personal income, 2012 (mean 1.4%).</li><li>Education: enrollment-weighted per-pupil current spending (edu.f33_district_finance) as % of 2010 median income, 2012; plus 2010 to 2022 log growth.</li><li>Method: least-squares fits with heteroskedasticity-robust errors, computed in Python (numpy/scipy) on pasted query results, not with the engine's regression tools; an attempt to run the engine tool timed out on the object store. Treat the coefficients as exploratory.</li><li>Spending-growth specification: tax -0.82 (p=0.039), highways +0.85 (p=0.52), spending growth +0.26 (p=0.003), baseline income -11.9 (p=0.027), R2 0.31. The tax sign is unstable across specifications.</li></ul>
+<h2>What I computed</h2>
+<ul><li><strong>Outcome:</strong> median household income, ACS 1-year, 2010 to 2024 (2020 not published; 2019 used for a 2010-2019 check), deflated by CPI-U annual average, then divided by each state's BEA regional price parity in each year (both steps).</li><li><strong>Taxes:</strong> state plus local total taxes (sum of all T-items) per capita over per-capita income, averaged over 2013-16, 2018-19, 2021, 2023-24. I left out 2012, 2017 and 2022 because Census-of-Governments years change the number of units sampled.</li><li><strong>Education:</strong> E12/F12 elementary-secondary spending as a share of per-capita income. <strong>Infrastructure:</strong> E44/F44 highway operating plus capital spending per capita. Spending data start in 2012, after the start of the window.</li></ul><p><strong>Exclusion disclosure:</strong> the regressions exclude the District of Columbia (a city, extreme outlier: 30% cost-adjusted growth, 22% tax share), leaving 50 states. With DC included (n=51) the education-share coefficient is -1.64 (p=0.020) versus -1.84 (p=0.004) without it; the tax coefficient is +0.20 (p=0.56) with and -0.10 (p=0.66) without, so the tax sign is not stable but is never significant. No other unit was removed.</p><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><table><tr><th><label class="srth" for="s2-t1-s1">Tax burden group<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s2">n<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">Mean real, COL-adjusted growth<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">K-12 % of income<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>Lowest</td><td>11</td><td>17.1%</td><td>5.4</td></tr><tr><td>Second</td><td>11</td><td>15.2%</td><td>6.1</td></tr><tr><td>Third</td><td>17</td><td>12.1%</td><td>6.7</td></tr><tr><td>Highest</td><td>11</td><td>11.5%</td><td>7.1</td></tr></tbody><tbody class="srt s1"><tr><td>Highest</td><td>11</td><td>11.5%</td><td>7.1</td></tr><tr><td>Lowest</td><td>11</td><td>17.1%</td><td>5.4</td></tr><tr><td>Second</td><td>11</td><td>15.2%</td><td>6.1</td></tr><tr><td>Third</td><td>17</td><td>12.1%</td><td>6.7</td></tr></tbody><tbody class="srt s2"><tr><td>Third</td><td>17</td><td>12.1%</td><td>6.7</td></tr><tr><td>Lowest</td><td>11</td><td>17.1%</td><td>5.4</td></tr><tr><td>Second</td><td>11</td><td>15.2%</td><td>6.1</td></tr><tr><td>Highest</td><td>11</td><td>11.5%</td><td>7.1</td></tr></tbody><tbody class="srt s3"><tr><td>Lowest</td><td>11</td><td>17.1%</td><td>5.4</td></tr><tr><td>Second</td><td>11</td><td>15.2%</td><td>6.1</td></tr><tr><td>Third</td><td>17</td><td>12.1%</td><td>6.7</td></tr><tr><td>Highest</td><td>11</td><td>11.5%</td><td>7.1</td></tr></tbody><tbody class="srt s4"><tr><td>Highest</td><td>11</td><td>11.5%</td><td>7.1</td></tr><tr><td>Third</td><td>17</td><td>12.1%</td><td>6.7</td></tr><tr><td>Second</td><td>11</td><td>15.2%</td><td>6.1</td></tr><tr><td>Lowest</td><td>11</td><td>17.1%</td><td>5.4</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>Pairwise correlation of growth with tax burden is -0.33 (p=0.02), with education share -0.49, with highway spending -0.30, with starting income -0.43. In the joint model the tax coefficient is -0.10 (p=0.66): taxes add nothing once education share and starting income are in. Education share stays at -1.84 (p=0.004); leave-one-out refits range -2.22 to -1.57 and never lose significance at 5%. On 2010-2019 growth only, education share is -1.62 (p=0.005) and taxes +0.33 (p=0.18).</p>
 </section>
 <section>
-<h2>Units excluded and what it changed</h2>
-<p>The filter a.state IS NOT NULL excluded the national United States row from the ACS table (null state), and state_fips IS NOT NULL excluded school-finance rows with a null state code (a few multi-county cooperatives); zero-enrollment rows were also dropped. Puerto Rico (in ACS, absent from the finance tables) and the District of Columbia were left out of the regressions, leaving 50 states. Effect of DC: with DC included, tax -0.03 (p=0.96), spending -0.42 (p=0.095), R2 0.19 versus 0.32 without it, so DC weakens but does not reverse the pattern. Also excluding Alaska: spending -0.61 (p=0.012), tax +0.16 (p=0.84), essentially unchanged.</p>
-</section>
-<section>
-<h2>Interpretation and limits</h2>
-<p>The negative links for high tax and high spending mostly reflect convergence and geography: high-spending, high-tax states (Northeast, Alaska, Wyoming) started rich and grew more slowly, while Sun Belt, Mountain West and Southeast states caught up. The literature is similarly unsettled: <a href="https://www.cbpp.org/research/academic-research-lacks-consensus-on-the-impact-of-state-tax-cuts-on-economic-growth">CBPP</a> and <a href="https://www.brookings.edu/wp-content/uploads/2016/07/relationshiptaxesgrowthstatelevel_gale_revised.pdf">Gale, Krupkin and Rueben</a> find no stable tax-growth link, while the <a href="https://taxfoundation.org/blog/mercatus-center-study-identifies-link-between-low-state-taxes-and-economic-prosperity/">Mercatus study</a> finds higher taxes correlate with weaker performance. Caveats: 2012 tax totals come from a sample survey; per-pupil spending is not school quality; medians are survey estimates; migration and housing costs are not controlled; nothing here is causal. Regulation is the untested half of the question.</p>
+<h2>Why this is not a causal answer</h2>
+<ul><li>Reverse causation: spending as a share of income is mechanically higher where income is low or fell (Wyoming, Alaska, North Dakota, New York).</li><li>Convergence and migration: fast-growing states started poorer in cost-adjusted terms and gained migrants and industry (energy, tech); 50 states and one window cannot separate this from policy.</li><li>Measurement: median household income reflects composition; ACS 1-year state estimates carry margins of error; the Census finance file samples local units; tax burden includes severance taxes (ND 26% of income).</li><li>Education payoff is long-run. Quasi-experimental work on school finance reforms finds spending raised adult earnings of low-income children (<a href="https://www.nber.org/papers/w20847.pdf">Jackson, Johnson and Persico, NBER 20847</a>), with effects arriving over years, which a 14-year state window mostly misses. I read only the search summary of that paper, not the full text.</li><li>Regulation: not tested.</li></ul>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Low regulation</strong>: No regulation index in the corpus (Mercatus, Fraser) and I did not fetch one; regulation is untested</li></ul>
+<ul><li><strong>Low regulation vs income growth</strong>: No state regulation index is in the warehouse and I did not source one; the regulation half is not tested.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>10 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT a.state AS fips, a.median_household_income AS y10, b.median_household_income AS y24 FROM census.acs1_income a JOIN census.acs1_income b ON a.state=b.state WHERE a.year=2010 AND b.year=2024 AND a.state IS NOT NULL</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT state_fips AS fips, year, SUM(current_expenditure_thousand)*1000.0/SUM(enrollment) AS pp FROM edu.f33_district_finance WHERE year IN (2010,2012,2022) AND state_fips IS NOT NULL AND enrollment&gt;0 GROUP BY state_fips, year</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT state_fips AS fips, SUM(CASE WHEN item_code LIKE 'T%' THEN amount_thousands END) AS tax, SUM(CASE WHEN item_code IN ('E44','F44','G44') THEN amount_thousands END) AS hwy FROM fiscal.govt_finance_by_unit WHERE year=2012 GROUP BY state_fips</code></pre></details>
-<details class="sqltoggle"><summary>query — 5 rows — 7463 ms</summary><pre><code>WITH inc AS (SELECT a.state AS fips, a.median_household_income AS y10, b.median_household_income AS y24 FROM census.acs1_income a JOIN census.acs1_income b ON a.state=b.state WHERE a.year=2010 AND b.year=2024 AND a.state IS NOT NULL), edu AS (SELECT state_fips AS fips, year, SUM(current_expenditure_thousand)*1000.0/SUM(enrollment) AS pp FROM edu.f33_district_finance WHERE year IN (2010,2012,2022) AND state_fips IS NOT NULL AND enrollment&gt;0 GROUP BY state_fips, year), gov AS (SELECT state_fips AS fips, SUM(CASE WHEN item_code LIKE 'T%' THEN amount_thousands END) AS tax, SUM(CASE WHEN item_code IN ('E44','F44','G44') THEN amount_thousands END) AS hwy FROM fiscal.govt_finance_by_unit WHERE year=2012 GROUP BY state_fips) SELECT i.fips, i.y10, i.y24, LN(i.y24*1.0/i.y10) AS g, e12.pp AS pp12, e22.pp AS pp22, e10.pp AS pp10, p.data_value AS pi12, gv.tax, gv.hwy FROM inc i LEFT JOIN edu e12 ON e12.fips=i.fips AND e12.year=2012 LEFT JOIN edu e22 ON e22.fips=i.fips AND e22.year=2022 LEFT JOIN edu e10 ON e10.fips=i.fips AND e10.year=2010 LEFT JOIN gov gv ON gv.fips=i.fips LEFT JOIN econ.state_personal_income p ON p.geo_fips=i.fips||'000' AND p.year=2012 AND p.description LIKE 'Personal income%' ORDER BY i.fips</code></pre></details>
-<details class="sqltoggle"><summary>query — 8 rows — 441 ms</summary><pre><code>SELECT * FROM econ.state_personal_income WHERE year=2012 AND geo_fips='01000' AND description LIKE '%ersonal income%' LIMIT 8</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT i.fips, LN(i.y24*1.0/i.y10) AS g, LN(e22.pp/e10.pp) AS ppg, e12.pp/1000.0 AS pp12k, e12.pp/i.y10 AS pp_rel, 100.0*gv.tax/(p.data_value*1000.0) AS taxpct, 100.0*gv.hwy/(p.data_value*1000.0) AS hwypct, LN(i.y10) AS ly10 FROM inc i JOIN edu e12 ON e12.fips=i.fips AND e12.year=2012 JOIN edu e22 ON e22.fips=i.fips AND e22.year=2022 JOIN edu e10 ON e10.fips=i.fips AND e10.year=2010 JOIN gov gv ON gv.fips=i.fips JOIN econ.state_personal_income p ON p.geo_fips=i.fips||'000' AND p.year=2012 AND p.table_name='SAINC1' AND p.line_code='1'</code></pre></details>
-<details class="sqltoggle"><summary>query — 153 rows — 6918 ms</summary><pre><code>WITH edu AS (SELECT state_fips AS fips, year, SUM(current_expenditure_thousand)*1000.0/SUM(enrollment) AS pp FROM edu.f33_district_finance WHERE year IN (2010,2012,2022) AND state_fips IS NOT NULL AND enrollment&gt;0 GROUP BY state_fips, year) SELECT * FROM edu ORDER BY fips, year</code></pre></details>
-<details class="sqltoggle"><summary>query — 51 rows — 1409 ms</summary><pre><code>WITH gov AS (SELECT state_fips AS fips, SUM(CASE WHEN item_code LIKE 'T%' THEN amount_thousands END) AS tax, SUM(CASE WHEN item_code IN ('E44','F44','G44') THEN amount_thousands END) AS hwy FROM fiscal.govt_finance_by_unit WHERE year=2012 GROUP BY state_fips) SELECT * FROM gov ORDER BY fips</code></pre></details>
-<details class="sqltoggle"><summary>query — 52 rows — 1414 ms</summary><pre><code>WITH inc AS (SELECT a.state AS fips, a.median_household_income AS y10, b.median_household_income AS y24 FROM census.acs1_income a JOIN census.acs1_income b ON a.state=b.state WHERE a.year=2010 AND b.year=2024 AND a.state IS NOT NULL) SELECT * FROM inc ORDER BY fips</code></pre></details>
-<details class="sqltoggle"><summary>query — 60 rows — 7499 ms</summary><pre><code>SELECT geo_fips, data_value FROM econ.state_personal_income WHERE year=2012 AND line_code='1' AND table_name='SAINC1' ORDER BY geo_fips</code></pre></details>
+<p>12 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 10 rows — 1904 ms</summary><pre><code>select table_name from information_schema.tables where table_schema='fiscal' and (table_name like '%state%' or table_name like '%tax%' or table_name like '%finance%')</code></pre></details>
+<details class="sqltoggle"><summary>query — 13 rows — 4201 ms</summary><pre><code>select year, sum(case when item_code like 'T%' then amount_thousands end)/1e6 as tax_bn, sum(case when item_code='E12' then amount_thousands end)/1e6 as e12_bn, sum(case when item_code in ('E44','F44') then amount_thousands end)/1e6 as hwy_bn, count(distinct unit_id) as units from fiscal.govt_finance_by_unit where item_code in ('E12','E44','F44') or item_code like 'T%' group by year order by year</code></pre></details>
+<details class="sqltoggle"><summary>query — 20 rows — 709 ms</summary><pre><code>select year, count(*) n from census.acs1_income where state is not null group by year order by year</code></pre></details>
+<details class="sqltoggle"><summary>query — 114 rows — 2065 ms</summary><pre><code>select year, avg(value) v from econ.inflation_metrics where series='CUUR0000SA0' group by year order by year</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>with pop as (select state, year, total_population as pop from census.acs_population where county is null or county=''),
+fin as (select state_fips as state, year, sum(case when item_code like 'T%' then amount_thousands end)*1000.0 as tax, sum(case when item_code in ('E12','F12') then amount_thousands end)*1000.0 as edu, sum(case when item_code in ('E44','F44') then amount_thousands end)*1000.0 as hwy from fiscal.govt_finance_by_unit where (item_code like 'T%' or item_code in ('E12','F12','E44','F44')) and year in (2013,2014,2015,2016,2018,2019,2021,2023,2024) group by state_fips, year),
+inc as (select state, year, median_household_income as mhi, per_capita_income as pci from census.acs1_income where state is not null and year in (2010,2019,2024)),
+rpp as (select substr(geo_fips,1,2) as state, year, rpp_index as rpp from econ.regional_price_parities where tablename='SARPP' and line_code='1' and year in (2010,2019,2024)),
+f as (select fin.state, avg(fin.tax/pop.pop/inc.pci) as tax_share, avg(fin.edu/pop.pop) as edu_pc, avg(fin.hwy/pop.pop) as hwy_pc, avg(fin.edu/pop.pop/inc.pci) as edu_share, count(*) as nyrs from fin join pop on pop.state=fin.state and pop.year=fin.year join (select state, year, pci from inc) inc on inc.state=fin.state and inc.year=case when fin.year&lt;=2016 then 2010 when fin.year&lt;=2019 then 2019 else 2024 end group by fin.state)
+select a.state, g.geo_name as name, a.mhi as mhi10, b.mhi as mhi24, c.mhi as mhi19,
+ 100.0*(b.mhi/313.6888/(rb.rpp/100.0) / (a.mhi/218.0555/(ra.rpp/100.0)) -1) as real_col_growth_pct,
+ 100.0*(b.mhi/313.6888 / (a.mhi/218.0555) -1) as real_growth_pct,
+ 100.0*(c.mhi/255.6574 / (a.mhi/218.0555) -1) as real_growth_1019_pct,
+ a.mhi/218.0555/(ra.rpp/100.0) as mhi10_real_col,
+ f.tax_share*100 as tax_pct_pci, f.edu_pc, f.hwy_pc, f.edu_share*100 as edu_pct_pci, f.nyrs
+from (select * from inc where year=2010) a join (select * from inc where year=2024) b on a.state=b.state join (select * from inc where year=2019) c on a.state=c.state
+join (select * from rpp where year=2010) ra on ra.state=a.state join (select * from rpp where year=2024) rb on rb.state=a.state
+join f on f.state=a.state join (select distinct state, geo_name from census.acs1_income where year=2024 and state is not null) g on g.state=a.state</code></pre></details>
+<details class="sqltoggle"><summary>query — 51 rows — 5287 ms</summary><pre><code>WITH panel AS (with pop as (select state, year, total_population as pop from census.acs_population where county is null or county=''),
+fin as (select state_fips as state, year, sum(case when item_code like 'T%' then amount_thousands end)*1000.0 as tax, sum(case when item_code in ('E12','F12') then amount_thousands end)*1000.0 as edu, sum(case when item_code in ('E44','F44') then amount_thousands end)*1000.0 as hwy from fiscal.govt_finance_by_unit where (item_code like 'T%' or item_code in ('E12','F12','E44','F44')) and year in (2013,2014,2015,2016,2018,2019,2021,2023,2024) group by state_fips, year),
+inc as (select state, year, median_household_income as mhi, per_capita_income as pci from census.acs1_income where state is not null and year in (2010,2019,2024)),
+rpp as (select substr(geo_fips,1,2) as state, year, rpp_index as rpp from econ.regional_price_parities where tablename='SARPP' and line_code='1' and year in (2010,2019,2024)),
+f as (select fin.state, avg(fin.tax/pop.pop/inc.pci) as tax_share, avg(fin.edu/pop.pop) as edu_pc, avg(fin.hwy/pop.pop) as hwy_pc, avg(fin.edu/pop.pop/inc.pci) as edu_share, count(*) as nyrs from fin join pop on pop.state=fin.state and pop.year=fin.year join (select state, year, pci from inc) inc on inc.state=fin.state and inc.year=case when fin.year&lt;=2016 then 2010 when fin.year&lt;=2019 then 2019 else 2024 end group by fin.state)
+select a.state, g.geo_name as name, a.mhi as mhi10, b.mhi as mhi24, c.mhi as mhi19,
+ 100.0*(b.mhi/313.6888/(rb.rpp/100.0) / (a.mhi/218.0555/(ra.rpp/100.0)) -1) as real_col_growth_pct,
+ 100.0*(b.mhi/313.6888 / (a.mhi/218.0555) -1) as real_growth_pct,
+ 100.0*(c.mhi/255.6574 / (a.mhi/218.0555) -1) as real_growth_1019_pct,
+ a.mhi/218.0555/(ra.rpp/100.0) as mhi10_real_col,
+ f.tax_share*100 as tax_pct_pci, f.edu_pc, f.hwy_pc, f.edu_share*100 as edu_pct_pci, f.nyrs
+from (select * from inc where year=2010) a join (select * from inc where year=2024) b on a.state=b.state join (select * from inc where year=2019) c on a.state=c.state
+join (select * from rpp where year=2010) ra on ra.state=a.state join (select * from rpp where year=2024) rb on rb.state=a.state
+join f on f.state=a.state join (select distinct state, geo_name from census.acs1_income where year=2024 and state is not null) g on g.state=a.state) select * from panel order by real_col_growth_pct desc</code></pre></details>
+<details class="sqltoggle"><summary>correlation_matrix — 4322 ms</summary><pre><code>WITH panel AS (with pop as (select state, year, total_population as pop from census.acs_population where county is null or county=''),
+fin as (select state_fips as state, year, sum(case when item_code like 'T%' then amount_thousands end)*1000.0 as tax, sum(case when item_code in ('E12','F12') then amount_thousands end)*1000.0 as edu, sum(case when item_code in ('E44','F44') then amount_thousands end)*1000.0 as hwy from fiscal.govt_finance_by_unit where (item_code like 'T%' or item_code in ('E12','F12','E44','F44')) and year in (2013,2014,2015,2016,2018,2019,2021,2023,2024) group by state_fips, year),
+inc as (select state, year, median_household_income as mhi, per_capita_income as pci from census.acs1_income where state is not null and year in (2010,2019,2024)),
+rpp as (select substr(geo_fips,1,2) as state, year, rpp_index as rpp from econ.regional_price_parities where tablename='SARPP' and line_code='1' and year in (2010,2019,2024)),
+f as (select fin.state, avg(fin.tax/pop.pop/inc.pci) as tax_share, avg(fin.edu/pop.pop) as edu_pc, avg(fin.hwy/pop.pop) as hwy_pc, avg(fin.edu/pop.pop/inc.pci) as edu_share, count(*) as nyrs from fin join pop on pop.state=fin.state and pop.year=fin.year join (select state, year, pci from inc) inc on inc.state=fin.state and inc.year=case when fin.year&lt;=2016 then 2010 when fin.year&lt;=2019 then 2019 else 2024 end group by fin.state)
+select a.state, g.geo_name as name, a.mhi as mhi10, b.mhi as mhi24, c.mhi as mhi19,
+ 100.0*(b.mhi/313.6888/(rb.rpp/100.0) / (a.mhi/218.0555/(ra.rpp/100.0)) -1) as real_col_growth_pct,
+ 100.0*(b.mhi/313.6888 / (a.mhi/218.0555) -1) as real_growth_pct,
+ 100.0*(c.mhi/255.6574 / (a.mhi/218.0555) -1) as real_growth_1019_pct,
+ a.mhi/218.0555/(ra.rpp/100.0) as mhi10_real_col,
+ f.tax_share*100 as tax_pct_pci, f.edu_pc, f.hwy_pc, f.edu_share*100 as edu_pct_pci, f.nyrs
+from (select * from inc where year=2010) a join (select * from inc where year=2024) b on a.state=b.state join (select * from inc where year=2019) c on a.state=c.state
+join (select * from rpp where year=2010) ra on ra.state=a.state join (select * from rpp where year=2024) rb on rb.state=a.state
+join f on f.state=a.state join (select distinct state, geo_name from census.acs1_income where year=2024 and state is not null) g on g.state=a.state) select real_col_growth_pct, tax_pct_pci, edu_pct_pci, hwy_pc, mhi10_real_col from panel where state&lt;&gt;'11'</code></pre></details>
+<details class="sqltoggle"><summary>robust_regression — 4674 ms</summary><pre><code>WITH panel AS (with pop as (select state, year, total_population as pop from census.acs_population where county is null or county=''),
+fin as (select state_fips as state, year, sum(case when item_code like 'T%' then amount_thousands end)*1000.0 as tax, sum(case when item_code in ('E12','F12') then amount_thousands end)*1000.0 as edu, sum(case when item_code in ('E44','F44') then amount_thousands end)*1000.0 as hwy from fiscal.govt_finance_by_unit where (item_code like 'T%' or item_code in ('E12','F12','E44','F44')) and year in (2013,2014,2015,2016,2018,2019,2021,2023,2024) group by state_fips, year),
+inc as (select state, year, median_household_income as mhi, per_capita_income as pci from census.acs1_income where state is not null and year in (2010,2019,2024)),
+rpp as (select substr(geo_fips,1,2) as state, year, rpp_index as rpp from econ.regional_price_parities where tablename='SARPP' and line_code='1' and year in (2010,2019,2024)),
+f as (select fin.state, avg(fin.tax/pop.pop/inc.pci) as tax_share, avg(fin.edu/pop.pop) as edu_pc, avg(fin.hwy/pop.pop) as hwy_pc, avg(fin.edu/pop.pop/inc.pci) as edu_share, count(*) as nyrs from fin join pop on pop.state=fin.state and pop.year=fin.year join (select state, year, pci from inc) inc on inc.state=fin.state and inc.year=case when fin.year&lt;=2016 then 2010 when fin.year&lt;=2019 then 2019 else 2024 end group by fin.state)
+select a.state, g.geo_name as name, a.mhi as mhi10, b.mhi as mhi24, c.mhi as mhi19,
+ 100.0*(b.mhi/313.6888/(rb.rpp/100.0) / (a.mhi/218.0555/(ra.rpp/100.0)) -1) as real_col_growth_pct,
+ 100.0*(b.mhi/313.6888 / (a.mhi/218.0555) -1) as real_growth_pct,
+ 100.0*(c.mhi/255.6574 / (a.mhi/218.0555) -1) as real_growth_1019_pct,
+ a.mhi/218.0555/(ra.rpp/100.0) as mhi10_real_col,
+ f.tax_share*100 as tax_pct_pci, f.edu_pc, f.hwy_pc, f.edu_share*100 as edu_pct_pci, f.nyrs
+from (select * from inc where year=2010) a join (select * from inc where year=2024) b on a.state=b.state join (select * from inc where year=2019) c on a.state=c.state
+join (select * from rpp where year=2010) ra on ra.state=a.state join (select * from rpp where year=2024) rb on rb.state=a.state
+join f on f.state=a.state join (select distinct state, geo_name from census.acs1_income where year=2024 and state is not null) g on g.state=a.state) select real_col_growth_pct, tax_pct_pci, edu_pct_pci, hwy_pc/100.0 as hwy_pc100, mhi10_real_col/10.0 as start_inc10 from panel where state&lt;&gt;'11'</code></pre></details>
+<details class="sqltoggle"><summary>sensitivity_analysis — 4489 ms</summary><pre><code>WITH panel AS (with pop as (select state, year, total_population as pop from census.acs_population where county is null or county=''),
+fin as (select state_fips as state, year, sum(case when item_code like 'T%' then amount_thousands end)*1000.0 as tax, sum(case when item_code in ('E12','F12') then amount_thousands end)*1000.0 as edu, sum(case when item_code in ('E44','F44') then amount_thousands end)*1000.0 as hwy from fiscal.govt_finance_by_unit where (item_code like 'T%' or item_code in ('E12','F12','E44','F44')) and year in (2013,2014,2015,2016,2018,2019,2021,2023,2024) group by state_fips, year),
+inc as (select state, year, median_household_income as mhi, per_capita_income as pci from census.acs1_income where state is not null and year in (2010,2019,2024)),
+rpp as (select substr(geo_fips,1,2) as state, year, rpp_index as rpp from econ.regional_price_parities where tablename='SARPP' and line_code='1' and year in (2010,2019,2024)),
+f as (select fin.state, avg(fin.tax/pop.pop/inc.pci) as tax_share, avg(fin.edu/pop.pop) as edu_pc, avg(fin.hwy/pop.pop) as hwy_pc, avg(fin.edu/pop.pop/inc.pci) as edu_share, count(*) as nyrs from fin join pop on pop.state=fin.state and pop.year=fin.year join (select state, year, pci from inc) inc on inc.state=fin.state and inc.year=case when fin.year&lt;=2016 then 2010 when fin.year&lt;=2019 then 2019 else 2024 end group by fin.state)
+select a.state, g.geo_name as name, a.mhi as mhi10, b.mhi as mhi24, c.mhi as mhi19,
+ 100.0*(b.mhi/313.6888/(rb.rpp/100.0) / (a.mhi/218.0555/(ra.rpp/100.0)) -1) as real_col_growth_pct,
+ 100.0*(b.mhi/313.6888 / (a.mhi/218.0555) -1) as real_growth_pct,
+ 100.0*(c.mhi/255.6574 / (a.mhi/218.0555) -1) as real_growth_1019_pct,
+ a.mhi/218.0555/(ra.rpp/100.0) as mhi10_real_col,
+ f.tax_share*100 as tax_pct_pci, f.edu_pc, f.hwy_pc, f.edu_share*100 as edu_pct_pci, f.nyrs
+from (select * from inc where year=2010) a join (select * from inc where year=2024) b on a.state=b.state join (select * from inc where year=2019) c on a.state=c.state
+join (select * from rpp where year=2010) ra on ra.state=a.state join (select * from rpp where year=2024) rb on rb.state=a.state
+join f on f.state=a.state join (select distinct state, geo_name from census.acs1_income where year=2024 and state is not null) g on g.state=a.state) select state, real_col_growth_pct, tax_pct_pci, edu_pct_pci, hwy_pc/100.0 as hwy_pc100, mhi10_real_col/10.0 as start_inc10 from panel where state&lt;&gt;'11'</code></pre></details>
+<details class="sqltoggle"><summary>robust_regression — 4354 ms</summary><pre><code>WITH panel AS (with pop as (select state, year, total_population as pop from census.acs_population where county is null or county=''),
+fin as (select state_fips as state, year, sum(case when item_code like 'T%' then amount_thousands end)*1000.0 as tax, sum(case when item_code in ('E12','F12') then amount_thousands end)*1000.0 as edu, sum(case when item_code in ('E44','F44') then amount_thousands end)*1000.0 as hwy from fiscal.govt_finance_by_unit where (item_code like 'T%' or item_code in ('E12','F12','E44','F44')) and year in (2013,2014,2015,2016,2018,2019,2021,2023,2024) group by state_fips, year),
+inc as (select state, year, median_household_income as mhi, per_capita_income as pci from census.acs1_income where state is not null and year in (2010,2019,2024)),
+rpp as (select substr(geo_fips,1,2) as state, year, rpp_index as rpp from econ.regional_price_parities where tablename='SARPP' and line_code='1' and year in (2010,2019,2024)),
+f as (select fin.state, avg(fin.tax/pop.pop/inc.pci) as tax_share, avg(fin.edu/pop.pop) as edu_pc, avg(fin.hwy/pop.pop) as hwy_pc, avg(fin.edu/pop.pop/inc.pci) as edu_share, count(*) as nyrs from fin join pop on pop.state=fin.state and pop.year=fin.year join (select state, year, pci from inc) inc on inc.state=fin.state and inc.year=case when fin.year&lt;=2016 then 2010 when fin.year&lt;=2019 then 2019 else 2024 end group by fin.state)
+select a.state, g.geo_name as name, a.mhi as mhi10, b.mhi as mhi24, c.mhi as mhi19,
+ 100.0*(b.mhi/313.6888/(rb.rpp/100.0) / (a.mhi/218.0555/(ra.rpp/100.0)) -1) as real_col_growth_pct,
+ 100.0*(b.mhi/313.6888 / (a.mhi/218.0555) -1) as real_growth_pct,
+ 100.0*(c.mhi/255.6574 / (a.mhi/218.0555) -1) as real_growth_1019_pct,
+ a.mhi/218.0555/(ra.rpp/100.0) as mhi10_real_col,
+ f.tax_share*100 as tax_pct_pci, f.edu_pc, f.hwy_pc, f.edu_share*100 as edu_pct_pci, f.nyrs
+from (select * from inc where year=2010) a join (select * from inc where year=2024) b on a.state=b.state join (select * from inc where year=2019) c on a.state=c.state
+join (select * from rpp where year=2010) ra on ra.state=a.state join (select * from rpp where year=2024) rb on rb.state=a.state
+join f on f.state=a.state join (select distinct state, geo_name from census.acs1_income where year=2024 and state is not null) g on g.state=a.state) select real_growth_1019_pct, tax_pct_pci, edu_pct_pci, hwy_pc/100.0 as hwy_pc100, mhi10_real_col/10.0 as start_inc10 from panel where state&lt;&gt;'11'</code></pre></details>
+<details class="sqltoggle"><summary>query — 4 rows — 4052 ms</summary><pre><code>WITH panel AS (with pop as (select state, year, total_population as pop from census.acs_population where county is null or county=''),
+fin as (select state_fips as state, year, sum(case when item_code like 'T%' then amount_thousands end)*1000.0 as tax, sum(case when item_code in ('E12','F12') then amount_thousands end)*1000.0 as edu, sum(case when item_code in ('E44','F44') then amount_thousands end)*1000.0 as hwy from fiscal.govt_finance_by_unit where (item_code like 'T%' or item_code in ('E12','F12','E44','F44')) and year in (2013,2014,2015,2016,2018,2019,2021,2023,2024) group by state_fips, year),
+inc as (select state, year, median_household_income as mhi, per_capita_income as pci from census.acs1_income where state is not null and year in (2010,2019,2024)),
+rpp as (select substr(geo_fips,1,2) as state, year, rpp_index as rpp from econ.regional_price_parities where tablename='SARPP' and line_code='1' and year in (2010,2019,2024)),
+f as (select fin.state, avg(fin.tax/pop.pop/inc.pci) as tax_share, avg(fin.edu/pop.pop) as edu_pc, avg(fin.hwy/pop.pop) as hwy_pc, avg(fin.edu/pop.pop/inc.pci) as edu_share, count(*) as nyrs from fin join pop on pop.state=fin.state and pop.year=fin.year join (select state, year, pci from inc) inc on inc.state=fin.state and inc.year=case when fin.year&lt;=2016 then 2010 when fin.year&lt;=2019 then 2019 else 2024 end group by fin.state)
+select a.state, g.geo_name as name, a.mhi as mhi10, b.mhi as mhi24, c.mhi as mhi19,
+ 100.0*(b.mhi/313.6888/(rb.rpp/100.0) / (a.mhi/218.0555/(ra.rpp/100.0)) -1) as real_col_growth_pct,
+ 100.0*(b.mhi/313.6888 / (a.mhi/218.0555) -1) as real_growth_pct,
+ 100.0*(c.mhi/255.6574 / (a.mhi/218.0555) -1) as real_growth_1019_pct,
+ a.mhi/218.0555/(ra.rpp/100.0) as mhi10_real_col,
+ f.tax_share*100 as tax_pct_pci, f.edu_pc, f.hwy_pc, f.edu_share*100 as edu_pct_pci, f.nyrs
+from (select * from inc where year=2010) a join (select * from inc where year=2024) b on a.state=b.state join (select * from inc where year=2019) c on a.state=c.state
+join (select * from rpp where year=2010) ra on ra.state=a.state join (select * from rpp where year=2024) rb on rb.state=a.state
+join f on f.state=a.state join (select distinct state, geo_name from census.acs1_income where year=2024 and state is not null) g on g.state=a.state) select case when tax_pct_pci&lt;13.9 then 'Q1 lowest tax' when tax_pct_pci&lt;15.5 then 'Q2' when tax_pct_pci&lt;17.0 then 'Q3' else 'Q4 highest tax' end as tax_group, count(*) n, avg(real_col_growth_pct) g_col, median(real_col_growth_pct) g_med, avg(real_growth_pct) g_nominal_cpi, avg(edu_pct_pci) edu from panel where state&lt;&gt;'11' group by case when tax_pct_pci&lt;13.9 then 'Q1 lowest tax' when tax_pct_pci&lt;15.5 then 'Q2' when tax_pct_pci&lt;17.0 then 'Q3' else 'Q4 highest tax' end order by 1</code></pre></details>
+<details class="sqltoggle"><summary>robust_regression — 4438 ms</summary><pre><code>WITH panel AS (with pop as (select state, year, total_population as pop from census.acs_population where county is null or county=''),
+fin as (select state_fips as state, year, sum(case when item_code like 'T%' then amount_thousands end)*1000.0 as tax, sum(case when item_code in ('E12','F12') then amount_thousands end)*1000.0 as edu, sum(case when item_code in ('E44','F44') then amount_thousands end)*1000.0 as hwy from fiscal.govt_finance_by_unit where (item_code like 'T%' or item_code in ('E12','F12','E44','F44')) and year in (2013,2014,2015,2016,2018,2019,2021,2023,2024) group by state_fips, year),
+inc as (select state, year, median_household_income as mhi, per_capita_income as pci from census.acs1_income where state is not null and year in (2010,2019,2024)),
+rpp as (select substr(geo_fips,1,2) as state, year, rpp_index as rpp from econ.regional_price_parities where tablename='SARPP' and line_code='1' and year in (2010,2019,2024)),
+f as (select fin.state, avg(fin.tax/pop.pop/inc.pci) as tax_share, avg(fin.edu/pop.pop) as edu_pc, avg(fin.hwy/pop.pop) as hwy_pc, avg(fin.edu/pop.pop/inc.pci) as edu_share, count(*) as nyrs from fin join pop on pop.state=fin.state and pop.year=fin.year join (select state, year, pci from inc) inc on inc.state=fin.state and inc.year=case when fin.year&lt;=2016 then 2010 when fin.year&lt;=2019 then 2019 else 2024 end group by fin.state)
+select a.state, g.geo_name as name, a.mhi as mhi10, b.mhi as mhi24, c.mhi as mhi19,
+ 100.0*(b.mhi/313.6888/(rb.rpp/100.0) / (a.mhi/218.0555/(ra.rpp/100.0)) -1) as real_col_growth_pct,
+ 100.0*(b.mhi/313.6888 / (a.mhi/218.0555) -1) as real_growth_pct,
+ 100.0*(c.mhi/255.6574 / (a.mhi/218.0555) -1) as real_growth_1019_pct,
+ a.mhi/218.0555/(ra.rpp/100.0) as mhi10_real_col,
+ f.tax_share*100 as tax_pct_pci, f.edu_pc, f.hwy_pc, f.edu_share*100 as edu_pct_pci, f.nyrs
+from (select * from inc where year=2010) a join (select * from inc where year=2024) b on a.state=b.state join (select * from inc where year=2019) c on a.state=c.state
+join (select * from rpp where year=2010) ra on ra.state=a.state join (select * from rpp where year=2024) rb on rb.state=a.state
+join f on f.state=a.state join (select distinct state, geo_name from census.acs1_income where year=2024 and state is not null) g on g.state=a.state) select real_col_growth_pct, tax_pct_pci, edu_pct_pci, hwy_pc/100.0 as hwy_pc100, mhi10_real_col/10.0 as start_inc10 from panel</code></pre></details>
 
+</section>
+<section class="sources">
+<h2>Sources</h2>
+<ol>
+<li><a href="https://www.nber.org/papers/w20847.pdf">Jackson, Johnson, Persico: Effects of School Spending (NBER w20847), search summary only</a></li>
+<li><a href="https://askamerica.ai">census.acs1_income, econ.regional_price_parities, econ.inflation_metrics, fiscal.govt_finance_by_unit, census.acs_population (AskAmerica)</a> <span class="note">— panel built via define_dataset 'panel'; regressions via robust_regression and sensitivity_analysis</span></li>
+</ol>
 </section>
 <footer>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>

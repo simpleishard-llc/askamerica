@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The warehouse has no county mortgage-delinquency series, so the question cannot be answered directly; the exposure side (VA share vs veteran unemployment) shows almost no relationship</title>
+<title>In high-VA-share counties, delinquency tracks veteran unemployment only weakly (r about 0.20)</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -107,8 +107,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>The warehouse has no county mortgage-delinquency series, so the question cannot be answered directly; the exposure side (VA share vs veteran unemployment) shows almost no relationship</h1>
-<p class="subtitle">HMDA LAR 2022 originations x ACS 2018-2022 B21005, counties with 200+ first-lien owner-occupied purchase loans and 500+ veteran labor force</p>
+<h1>In high-VA-share counties, delinquency tracks veteran unemployment only weakly (r about 0.20)</h1>
+<p class="subtitle">CFPB mortgage performance 2022 (county), HMDA 2022 VA share of owner-occupied originations, ACS 2022 5-yr veteran unemployment; n=126 counties</p>
 </header>
 <figure class="board">
 <!--
@@ -128,7 +128,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 694" width="880" height="694" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 570" width="880" height="570" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -155,73 +155,61 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="694" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">VA-loan share vs veteran unemployment by county (2022)</text>
-  <g id="p1-stat">
-  <rect class="panel-edge" x="20" y="64" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="36" y="100" fill="#6b7280">Counties, all (r)</text>
-  <text class="stat-value" x="36" y="130" fill="#1f2328">1,493 (r=-0.01)</text>
-  </g>
-  <g id="p2-stat">
-  <rect class="panel-edge" x="448" y="64" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="464" y="100" fill="#6b7280">Top-quartile VA share</text>
-  <text class="stat-value" x="464" y="130" fill="#1f2328">373 (r=-0.01)</text>
-  </g>
-  <g id="p3-stat">
-  <rect class="panel-edge" x="20" y="361" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="36" y="397" fill="#6b7280">VA share 20%+</text>
-  <text class="stat-value" x="36" y="427" fill="#1f2328">146 (r=+0.20)</text>
-  </g>
-  <rect class="panel-edge" x="448" y="188" width="412" height="454" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="448" y="188" width="412" height="454" viewBox="0 0 412 454" preserveAspectRatio="xMidYMid meet">
+  <rect class="dash-bg" x="0" y="0" width="880" height="570" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Delinquency vs veteran unemployment by VA-loan share</text>
+  <rect class="panel-edge" x="20" y="64" width="412" height="454" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="64" width="412" height="454" viewBox="0 0 412 454" preserveAspectRatio="xMidYMid meet">
     <rect x="0" y="0" width="412" height="454" class="chart-bg" fill="#ffffff"/>
-    <text id="p4-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="14" style="font-size:14px" font-weight="600" text-anchor="middle">Correlation: VA share vs veteran unemployment</text>
-    <g id="p4-gridlines">
-      <line class="grid" x1="129" y1="56" x2="129" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-value-tick-0" class="tick" x="129" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-0.05</text>
-      <line class="grid" x1="172.50" y1="56" x2="172.50" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-value-tick-1" class="tick" x="172.50" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.00</text>
-      <line class="grid" x1="216" y1="56" x2="216" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-value-tick-2" class="tick" x="216" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.05</text>
-      <line class="grid" x1="259.50" y1="56" x2="259.50" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-value-tick-3" class="tick" x="259.50" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.10</text>
-      <line class="grid" x1="303" y1="56" x2="303" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-value-tick-4" class="tick" x="303" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.15</text>
-      <line class="grid" x1="346.50" y1="56" x2="346.50" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-value-tick-5" class="tick" x="346.50" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.20</text>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="10" style="font-size:10px" font-weight="600" text-anchor="middle">Correlation of mortgage delinquency with veteran unemployment</text>
+    <g id="p1-gridlines">
+      <line class="grid" x1="144" y1="56" x2="144" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-0" class="tick" x="144" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.00</text>
+      <line class="grid" x1="205.50" y1="56" x2="205.50" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-1" class="tick" x="205.50" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.05</text>
+      <line class="grid" x1="267" y1="56" x2="267" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-2" class="tick" x="267" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.10</text>
+      <line class="grid" x1="328.50" y1="56" x2="328.50" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-3" class="tick" x="328.50" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.15</text>
       <line class="grid" x1="390" y1="56" x2="390" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-value-tick-6" class="tick" x="390" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.25</text>
+      <text id="p1-value-tick-4" class="tick" x="390" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.20</text>
     </g>
-    <g id="p4-axes">
-      <line class="axis" x1="172.50" y1="56" x2="172.50" y2="400" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="129" y1="400" x2="390" y2="400" stroke="#9ca3af" stroke-width="1"/>
+    <g id="p1-axes">
+      <line class="axis" x1="144" y1="56" x2="144" y2="400" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="144" y1="400" x2="390" y2="400" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <g id="p4-category-axis-labels">
-      <text id="p4-xtick-all-counties" class="tick" x="121" y="117.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">All counties</text>
-      <text id="p4-xtick-va-share-top-quartile" class="tick" x="121" y="232" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">VA share top quartile</text>
-      <text id="p4-xtick-va-share-20" class="tick" x="121" y="346.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">VA share 20%+</text>
+    <g id="p1-category-axis-labels">
+      <text id="p1-xtick-top-quartile-va-share-n-126" class="tick" x="136" y="110.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Top-quartile VA share</text>
+      <text id="p1-xtick-top-quartile-va-share-n-126-2" class="tick" x="136" y="123.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">(n=126)</text>
+      <text id="p1-xtick-other-counties-n-375" class="tick" x="136" y="232" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Other counties (n=375)</text>
+      <text id="p1-xtick-all-counties-n-501" class="tick" x="136" y="346.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">All counties (n=501)</text>
     </g>
-    <g id="p4-series-r" class="series">
+    <g id="p1-series-r" class="series">
       <g class="hover">
-        <title>All counties — r: -0.01</title>
-        <rect id="p4-mark-r-all-counties" class="bar" x="165.54" y="76.64" width="6.96" height="72.39" fill="#2563eb"/>
-        <rect class="hit" x="129" y="76.64" width="261" height="72.39" fill="#000" fill-opacity="0"/>
+        <title>Top-quartile VA share (n=126) — r: 0.20</title>
+        <rect id="p1-mark-r-top-quartile-va-share-n-126" class="bar" x="144" y="76.64" width="246" height="72.39" fill="#2563eb"/>
+        <rect class="hit" x="144" y="76.64" width="246" height="72.39" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>VA share top quartile — r: -0.01</title>
-        <rect id="p4-mark-r-va-share-top-quartile" class="bar" x="160.32" y="191.31" width="12.18" height="72.39" fill="#2563eb"/>
-        <rect class="hit" x="129" y="191.31" width="261" height="72.39" fill="#000" fill-opacity="0"/>
+        <title>Other counties (n=375) — r: 0.18</title>
+        <rect id="p1-mark-r-other-counties-n-375" class="bar" x="144" y="191.31" width="221.40" height="72.39" fill="#2563eb"/>
+        <rect class="hit" x="144" y="191.31" width="246" height="72.39" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>VA share 20%+ — r: 0.20</title>
-        <rect id="p4-mark-r-va-share-20" class="bar" x="172.50" y="305.97" width="177.48" height="72.39" fill="#2563eb"/>
-        <rect class="hit" x="129" y="305.97" width="261" height="72.39" fill="#000" fill-opacity="0"/>
+        <title>All counties (n=501) — r: 0.17</title>
+        <rect id="p1-mark-r-all-counties-n-501" class="bar" x="144" y="305.97" width="209.10" height="72.39" fill="#2563eb"/>
+        <rect class="hit" x="144" y="305.97" width="246" height="72.39" fill="#000" fill-opacity="0"/>
       </g>
     </g>
-    <g id="p4-annotations"><!-- panel annotations --></g>
+    <g id="p1-annotations"><!-- panel annotations --></g>
   </svg>
+  <g id="p2-stat">
+  <rect class="panel-edge" x="448" y="237" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="464" y="273" fill="#6b7280">Slope, top-quartile counties</text>
+  <text class="stat-value" x="464" y="303" fill="#1f2328">+0.08 pt</text>
+  <text class="stat-delta" x="464" y="323" fill="#059669">delinquency per 1 pt vet unemployment; R2 4%</text>
+  </g>
   <g id="brand">
-  <svg x="20" y="653" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="529" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -230,39 +218,54 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="668" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="544" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:54014/a/0561bd99744e69e49a6667a33588c9ed.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:56788/a/9586c38c33aa608490d35f9be4a9832d.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
-<h2>Answer</h2>
-<p>I cannot say how closely delinquency tracks veteran unemployment: the warehouse holds no county-level mortgage delinquency (or foreclosure) data, and none split by VA loans. The only delinquency series is national (NY Fed). What I could measure is the exposure side. Across 1,493 counties, VA share of 2022 purchase originations has essentially zero correlation with county veteran unemployment (r = -0.01). In the 373 highest-VA-share counties (12.4%+) r = -0.01; in the 146 counties with 20%+ VA share r = +0.20. Veteran unemployment there is dispersed (median 3.2%, 10th-90th percentile 1.0% to 6.9%), partly small-sample noise.</p>
+<h2>Summary</h2>
+<p>Not very closely. Among the 126 counties where VA loans are at least 9.1% of 2022 owner-occupied originations (top quartile of the 501 counties analyzed; mean 18%), the correlation between total mortgage delinquency (30-89 plus 90+ days) and veteran unemployment is r = 0.20. Each extra point of veteran unemployment goes with about 0.08 points more delinquency (robust p = 0.014), but it explains only about 4% of the variation. Counties with a smaller VA share show the same weak link (r = 0.18), so a large VA share does not make delinquency track veteran joblessness more closely.</p>
 </section>
 <section>
-<h2>Exclusions</h2>
-<p>Counties excluded: those with fewer than 200 qualifying 2022 originations or fewer than 500 veterans in the labor force, and any county with a null county FIPS in the ACS table (the county_fips IS NOT NULL predicate left out state-level rows). I did not run the statistic without these filters, so the effect of the exclusions on r is not measured; they mostly drop small rural counties where veteran unemployment is noisiest.</p><ul><li>VA share of originations is a proxy for exposure, not share of loans outstanding.</li><li>Not a delinquency result; cross-section, one vintage, no controls (age mix, base counties, prices).</li><li>To close the gap, county delinquency (e.g. CFPB Mortgage Performance Trends or a VA/MBA servicer file) is needed; not pulled.</li></ul>
+<h2>Method and results</h2>
+<p>Delinquency: CFPB Mortgage Performance Trends, 2022 average of monthly rates (only the roughly 510 largest counties are published). VA share: HMDA 2022 originated, owner-occupied loans with loan_type = 3 over all such originations. Veteran unemployment: ACS B21005, unemployed over labor force for veterans 18-64, 2022 5-year.</p><p><strong>Exclusions.</strong> The predicate v.vur IS NOT NULL excluded zero counties, and so did v.county_fips IS NOT NULL: all 509 CFPB counties with 2022 data have veteran labor-force data, so the statistics with and without these predicates are identical. Separately, 8 counties were dropped (509 to 501) because they failed the inner join to HMDA origination counts; I did not identify them or test their effect.</p><table><tr><th>Group</th><th>n</th><th>r (total delinq.)</th><th>r (90+)</th><th>Slope</th></tr><tr><td>Top quartile VA share</td><td>126</td><td>0.20</td><td>0.18</td><td>0.078</td></tr><tr><td>Other</td><td>375</td><td>0.18</td><td>0.24</td><td>0.062</td></tr><tr><td>All</td><td>501</td><td>0.17</td><td>-</td><td>-</td></tr></table><p>Controlling for VA share in the top quartile (HC1 robust): veteran unemployment coefficient 0.076 (SE 0.031, p = 0.014); VA share 0.77 (p = 0.10). Across all counties delinquency correlates with VA share at r = 0.24, while veteran unemployment and VA share are uncorrelated (r = -0.03).</p><h3>Caveats</h3><ul><li>One-year cross-section; no leave-one-out or lagged test; the top-quartile cut-off is arbitrary.</li><li>The delinquency measure covers all mortgages, not VA loans; VA-specific county delinquency is not in the corpus, so the link is indirect.</li><li>ACS veteran unemployment is noisy, which biases correlations toward zero.</li><li>Not controlled: general unemployment, house prices, income.</li><li>Only large counties; does not generalize to rural counties.</li></ul>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>County mortgage delinquency</strong>: No county-grain mortgage delinquency series exists in the catalog; not substituted.</li></ul>
+<ul><li><strong>Control for confounders / leave-one-out</strong>: Only VA share controlled; general unemployment and leave-one-out not run.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>5 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 3216 rows — 5083 ms</summary><pre><code>SELECT county_code, SUM(CASE WHEN loan_type='3' THEN 1 ELSE 0 END) AS va_n, COUNT(*) AS n FROM housing.hmda_lar WHERE activity_year=2022 AND action_taken='1' AND loan_purpose='1' AND occupancy_type='1' AND lien_status='1' GROUP BY county_code ORDER BY county_code</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>WITH h AS (SELECT county_code AS county_fips, SUM(CASE WHEN loan_type='3' THEN 1 ELSE 0 END) AS va_n, COUNT(*) AS n FROM housing.hmda_lar WHERE activity_year=2022 AND action_taken='1' AND loan_purpose='1' AND occupancy_type='1' AND lien_status='1' GROUP BY county_code HAVING COUNT(*)&gt;=200), v AS (SELECT county_fips, (veterans_18_to_34_unemployed+veterans_35_to_54_unemployed+veterans_55_to_64_unemployed)*100.0/NULLIF(veterans_18_to_34_in_labor_force+veterans_35_to_54_in_labor_force+veterans_55_to_64_in_labor_force,0) AS vet_unemp, (veterans_18_to_34_in_labor_force+veterans_35_to_54_in_labor_force+veterans_55_to_64_in_labor_force) AS vet_lf FROM census.acs_veterans_employment WHERE year=2022 AND county_fips IS NOT NULL) SELECT h.county_fips, h.va_n*100.0/h.n AS va_share, h.n, v.vet_unemp, v.vet_lf FROM h JOIN v ON v.county_fips=h.county_fips WHERE v.vet_lf&gt;=500</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 1536 ms</summary><pre><code>WITH cty AS (WITH h AS (SELECT county_code AS county_fips, SUM(CASE WHEN loan_type='3' THEN 1 ELSE 0 END) AS va_n, COUNT(*) AS n FROM housing.hmda_lar WHERE activity_year=2022 AND action_taken='1' AND loan_purpose='1' AND occupancy_type='1' AND lien_status='1' GROUP BY county_code HAVING COUNT(*)&gt;=200), v AS (SELECT county_fips, (veterans_18_to_34_unemployed+veterans_35_to_54_unemployed+veterans_55_to_64_unemployed)*100.0/NULLIF(veterans_18_to_34_in_labor_force+veterans_35_to_54_in_labor_force+veterans_55_to_64_in_labor_force,0) AS vet_unemp, (veterans_18_to_34_in_labor_force+veterans_35_to_54_in_labor_force+veterans_55_to_64_in_labor_force) AS vet_lf FROM census.acs_veterans_employment WHERE year=2022 AND county_fips IS NOT NULL) SELECT h.county_fips, h.va_n*100.0/h.n AS va_share, h.n, v.vet_unemp, v.vet_lf FROM h JOIN v ON v.county_fips=h.county_fips WHERE v.vet_lf&gt;=500) SELECT COUNT(*) AS counties, corr(vet_unemp, va_share) AS r_all, quantile_cont(va_share,0.75) AS q75, median(va_share) AS med, median(vet_unemp) AS med_vu FROM cty</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 1376 ms</summary><pre><code>WITH cty AS (WITH h AS (SELECT county_code AS county_fips, SUM(CASE WHEN loan_type='3' THEN 1 ELSE 0 END) AS va_n, COUNT(*) AS n FROM housing.hmda_lar WHERE activity_year=2022 AND action_taken='1' AND loan_purpose='1' AND occupancy_type='1' AND lien_status='1' GROUP BY county_code HAVING COUNT(*)&gt;=200), v AS (SELECT county_fips, (veterans_18_to_34_unemployed+veterans_35_to_54_unemployed+veterans_55_to_64_unemployed)*100.0/NULLIF(veterans_18_to_34_in_labor_force+veterans_35_to_54_in_labor_force+veterans_55_to_64_in_labor_force,0) AS vet_unemp, (veterans_18_to_34_in_labor_force+veterans_35_to_54_in_labor_force+veterans_55_to_64_in_labor_force) AS vet_lf FROM census.acs_veterans_employment WHERE year=2022 AND county_fips IS NOT NULL) SELECT h.county_fips, h.va_n*100.0/h.n AS va_share, h.n, v.vet_unemp, v.vet_lf FROM h JOIN v ON v.county_fips=h.county_fips WHERE v.vet_lf&gt;=500) SELECT COUNT(*) AS n, corr(vet_unemp, va_share) AS r, regr_slope(va_share, vet_unemp) AS slope, median(vet_unemp) AS med_vu, stddev_samp(vet_unemp) AS sd_vu, median(va_share) AS med_va FROM cty WHERE va_share&gt;=12.4146</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 2016 ms</summary><pre><code>WITH cty AS (WITH h AS (SELECT county_code AS county_fips, SUM(CASE WHEN loan_type='3' THEN 1 ELSE 0 END) AS va_n, COUNT(*) AS n FROM housing.hmda_lar WHERE activity_year=2022 AND action_taken='1' AND loan_purpose='1' AND occupancy_type='1' AND lien_status='1' GROUP BY county_code HAVING COUNT(*)&gt;=200), v AS (SELECT county_fips, (veterans_18_to_34_unemployed+veterans_35_to_54_unemployed+veterans_55_to_64_unemployed)*100.0/NULLIF(veterans_18_to_34_in_labor_force+veterans_35_to_54_in_labor_force+veterans_55_to_64_in_labor_force,0) AS vet_unemp, (veterans_18_to_34_in_labor_force+veterans_35_to_54_in_labor_force+veterans_55_to_64_in_labor_force) AS vet_lf FROM census.acs_veterans_employment WHERE year=2022 AND county_fips IS NOT NULL) SELECT h.county_fips, h.va_n*100.0/h.n AS va_share, h.n, v.vet_unemp, v.vet_lf FROM h JOIN v ON v.county_fips=h.county_fips WHERE v.vet_lf&gt;=500) SELECT COUNT(*) AS n, corr(vet_unemp, va_share) AS r, median(vet_unemp) AS med_vu, median(va_share) AS med_va, quantile_cont(vet_unemp,0.1) AS p10, quantile_cont(vet_unemp,0.9) AS p90 FROM cty WHERE va_share&gt;=20</code></pre></details>
+<p>9 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 3 rows — 15141 ms</summary><pre><code>SELECT * FROM housing.cfpb_mortgage_performance WHERE geo_level='county' FETCH FIRST 3 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 3676 ms</summary><pre><code>SELECT activity_year, COUNT(*) n, COUNT(DISTINCT county_code) counties, SUM(CASE WHEN loan_type='3' THEN 1 ELSE 0 END) va FROM housing.hmda_lar WHERE year=2022 AND action_taken='1' GROUP BY activity_year</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 2 ms</summary><pre><code>WITH va AS (SELECT county_code AS f, SUM(CASE WHEN loan_type='3' THEN 1 ELSE 0 END)*1.0/COUNT(*) AS va_share, COUNT(*) AS orig FROM housing.hmda_lar WHERE year=2022 AND action_taken='1' AND occupancy_type='1' GROUP BY county_code),
+d AS (SELECT geo_fips AS f, MAX(geo_name) nm, MAX(state_abbr) st, AVG(pct_90_plus_delinquent) d90, AVG(pct_30_89_delinquent) d30 FROM housing.cfpb_mortgage_performance WHERE geo_level='county' AND data_year=2022 GROUP BY geo_fips),
+v AS (SELECT county_fips AS f, (veterans_18_to_34_unemployed+veterans_35_to_54_unemployed+veterans_55_to_64_unemployed)*100.0/NULLIF(veterans_18_to_34_in_labor_force+veterans_35_to_54_in_labor_force+veterans_55_to_64_in_labor_force,0) AS vur, (veterans_18_to_34_in_labor_force+veterans_35_to_54_in_labor_force+veterans_55_to_64_in_labor_force) AS vlf FROM census.acs_veterans_employment WHERE year=2022 AND county_fips IS NOT NULL)
+SELECT d.f, d.nm, d.st, d.d90, d.d30, d.d90+d.d30 AS dtot, va.va_share, va.orig, v.vur, v.vlf FROM d JOIN va ON va.f=d.f JOIN v ON v.f=d.f WHERE v.vur IS NOT NULL</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 4308 ms</summary><pre><code>WITH cty AS (WITH va AS (SELECT county_code AS f, SUM(CASE WHEN loan_type='3' THEN 1 ELSE 0 END)*1.0/COUNT(*) AS va_share, COUNT(*) AS orig FROM housing.hmda_lar WHERE year=2022 AND action_taken='1' AND occupancy_type='1' GROUP BY county_code),
+d AS (SELECT geo_fips AS f, MAX(geo_name) nm, MAX(state_abbr) st, AVG(pct_90_plus_delinquent) d90, AVG(pct_30_89_delinquent) d30 FROM housing.cfpb_mortgage_performance WHERE geo_level='county' AND data_year=2022 GROUP BY geo_fips),
+v AS (SELECT county_fips AS f, (veterans_18_to_34_unemployed+veterans_35_to_54_unemployed+veterans_55_to_64_unemployed)*100.0/NULLIF(veterans_18_to_34_in_labor_force+veterans_35_to_54_in_labor_force+veterans_55_to_64_in_labor_force,0) AS vur, (veterans_18_to_34_in_labor_force+veterans_35_to_54_in_labor_force+veterans_55_to_64_in_labor_force) AS vlf FROM census.acs_veterans_employment WHERE year=2022 AND county_fips IS NOT NULL)
+SELECT d.f, d.nm, d.st, d.d90, d.d30, d.d90+d.d30 AS dtot, va.va_share, va.orig, v.vur, v.vlf FROM d JOIN va ON va.f=d.f JOIN v ON v.f=d.f WHERE v.vur IS NOT NULL) SELECT COUNT(*) n, corr(dtot,vur) r_all, corr(dtot,va_share) r_vashare, corr(vur,va_share) r_vur_va, median(va_share) med_va, quantile_cont(va_share,0.75) q75, avg(vlf) avg_vlf FROM cty</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 2449 ms</summary><pre><code>WITH cty AS (WITH va AS (SELECT county_code AS f, SUM(CASE WHEN loan_type='3' THEN 1 ELSE 0 END)*1.0/COUNT(*) AS va_share, COUNT(*) AS orig FROM housing.hmda_lar WHERE year=2022 AND action_taken='1' AND occupancy_type='1' GROUP BY county_code),
+d AS (SELECT geo_fips AS f, MAX(geo_name) nm, MAX(state_abbr) st, AVG(pct_90_plus_delinquent) d90, AVG(pct_30_89_delinquent) d30 FROM housing.cfpb_mortgage_performance WHERE geo_level='county' AND data_year=2022 GROUP BY geo_fips),
+v AS (SELECT county_fips AS f, (veterans_18_to_34_unemployed+veterans_35_to_54_unemployed+veterans_55_to_64_unemployed)*100.0/NULLIF(veterans_18_to_34_in_labor_force+veterans_35_to_54_in_labor_force+veterans_55_to_64_in_labor_force,0) AS vur, (veterans_18_to_34_in_labor_force+veterans_35_to_54_in_labor_force+veterans_55_to_64_in_labor_force) AS vlf FROM census.acs_veterans_employment WHERE year=2022 AND county_fips IS NOT NULL)
+SELECT d.f, d.nm, d.st, d.d90, d.d30, d.d90+d.d30 AS dtot, va.va_share, va.orig, v.vur, v.vlf FROM d JOIN va ON va.f=d.f JOIN v ON v.f=d.f WHERE v.vur IS NOT NULL) SELECT COUNT(*) n, corr(dtot,vur) r_dtot, corr(d90,vur) r_d90, corr(d30,vur) r_d30, regr_slope(dtot,vur) slope, regr_r2(dtot,vur) r2, avg(va_share) avg_va, avg(vur) avg_vur, avg(dtot) avg_d, min(vlf) min_vlf FROM cty WHERE va_share&gt;=0.0912481352560915</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 2154 ms</summary><pre><code>WITH cty AS (WITH va AS (SELECT county_code AS f, SUM(CASE WHEN loan_type='3' THEN 1 ELSE 0 END)*1.0/COUNT(*) AS va_share, COUNT(*) AS orig FROM housing.hmda_lar WHERE year=2022 AND action_taken='1' AND occupancy_type='1' GROUP BY county_code),
+d AS (SELECT geo_fips AS f, MAX(geo_name) nm, MAX(state_abbr) st, AVG(pct_90_plus_delinquent) d90, AVG(pct_30_89_delinquent) d30 FROM housing.cfpb_mortgage_performance WHERE geo_level='county' AND data_year=2022 GROUP BY geo_fips),
+v AS (SELECT county_fips AS f, (veterans_18_to_34_unemployed+veterans_35_to_54_unemployed+veterans_55_to_64_unemployed)*100.0/NULLIF(veterans_18_to_34_in_labor_force+veterans_35_to_54_in_labor_force+veterans_55_to_64_in_labor_force,0) AS vur, (veterans_18_to_34_in_labor_force+veterans_35_to_54_in_labor_force+veterans_55_to_64_in_labor_force) AS vlf FROM census.acs_veterans_employment WHERE year=2022 AND county_fips IS NOT NULL)
+SELECT d.f, d.nm, d.st, d.d90, d.d30, d.d90+d.d30 AS dtot, va.va_share, va.orig, v.vur, v.vlf FROM d JOIN va ON va.f=d.f JOIN v ON v.f=d.f WHERE v.vur IS NOT NULL) SELECT COUNT(*) n, corr(dtot,vur) r_dtot, corr(d90,vur) r_d90, regr_slope(dtot,vur) slope, avg(va_share) avg_va FROM cty WHERE va_share&lt;0.0912481352560915</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 2039 ms</summary><pre><code>WITH cty AS (WITH va AS (SELECT county_code AS f, SUM(CASE WHEN loan_type='3' THEN 1 ELSE 0 END)*1.0/COUNT(*) AS va_share, COUNT(*) AS orig FROM housing.hmda_lar WHERE year=2022 AND action_taken='1' AND occupancy_type='1' GROUP BY county_code),
+d AS (SELECT geo_fips AS f, MAX(geo_name) nm, MAX(state_abbr) st, AVG(pct_90_plus_delinquent) d90, AVG(pct_30_89_delinquent) d30 FROM housing.cfpb_mortgage_performance WHERE geo_level='county' AND data_year=2022 GROUP BY geo_fips),
+v AS (SELECT county_fips AS f, (veterans_18_to_34_unemployed+veterans_35_to_54_unemployed+veterans_55_to_64_unemployed)*100.0/NULLIF(veterans_18_to_34_in_labor_force+veterans_35_to_54_in_labor_force+veterans_55_to_64_in_labor_force,0) AS vur, (veterans_18_to_34_in_labor_force+veterans_35_to_54_in_labor_force+veterans_55_to_64_in_labor_force) AS vlf FROM census.acs_veterans_employment WHERE year=2022 AND county_fips IS NOT NULL)
+SELECT d.f, d.nm, d.st, d.d90, d.d30, d.d90+d.d30 AS dtot, va.va_share, va.orig, v.vur, v.vlf FROM d JOIN va ON va.f=d.f JOIN v ON v.f=d.f WHERE v.vur IS NOT NULL) SELECT COUNT(*) n, corr(dtot,vur) r_dtot, regr_slope(dtot,vur) slope FROM cty WHERE va_share&gt;=0.0912481352560915 AND vlf&gt;=2000</code></pre></details>
+<details class="sqltoggle"><summary>robust_regression — 2026 ms</summary><pre><code>WITH cty AS (WITH va AS (SELECT county_code AS f, SUM(CASE WHEN loan_type='3' THEN 1 ELSE 0 END)*1.0/COUNT(*) AS va_share, COUNT(*) AS orig FROM housing.hmda_lar WHERE year=2022 AND action_taken='1' AND occupancy_type='1' GROUP BY county_code),
+d AS (SELECT geo_fips AS f, MAX(geo_name) nm, MAX(state_abbr) st, AVG(pct_90_plus_delinquent) d90, AVG(pct_30_89_delinquent) d30 FROM housing.cfpb_mortgage_performance WHERE geo_level='county' AND data_year=2022 GROUP BY geo_fips),
+v AS (SELECT county_fips AS f, (veterans_18_to_34_unemployed+veterans_35_to_54_unemployed+veterans_55_to_64_unemployed)*100.0/NULLIF(veterans_18_to_34_in_labor_force+veterans_35_to_54_in_labor_force+veterans_55_to_64_in_labor_force,0) AS vur, (veterans_18_to_34_in_labor_force+veterans_35_to_54_in_labor_force+veterans_55_to_64_in_labor_force) AS vlf FROM census.acs_veterans_employment WHERE year=2022 AND county_fips IS NOT NULL)
+SELECT d.f, d.nm, d.st, d.d90, d.d30, d.d90+d.d30 AS dtot, va.va_share, va.orig, v.vur, v.vlf FROM d JOIN va ON va.f=d.f JOIN v ON v.f=d.f WHERE v.vur IS NOT NULL) SELECT dtot, vur, va_share FROM cty WHERE va_share&gt;=0.0912481352560915</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 2883 ms</summary><pre><code>WITH d AS (SELECT DISTINCT geo_fips f FROM housing.cfpb_mortgage_performance WHERE geo_level='county' AND data_year=2022) SELECT COUNT(*) n_cfpb, SUM(CASE WHEN v.county_fips IS NULL THEN 1 ELSE 0 END) no_vet_row, SUM(CASE WHEN v.county_fips IS NOT NULL AND (v.veterans_18_to_34_in_labor_force+v.veterans_35_to_54_in_labor_force+v.veterans_55_to_64_in_labor_force) IS NULL THEN 1 ELSE 0 END) null_lf FROM d LEFT JOIN (SELECT * FROM census.acs_veterans_employment WHERE year=2022) v ON v.county_fips=d.f</code></pre></details>
 
-</section>
-<section class="sources">
-<h2>Sources</h2>
-<ol>
-<li><a href="https://ffiec.cfpb.gov/v2/data-browser-api/view/csv">housing.hmda_lar (2022, loan_type 3)</a></li>
-<li><a href="https://data.census.gov/table/ACSDT5Y2022.B21005">census.acs_veterans_employment (B21005, 2022)</a></li>
-</ol>
 </section>
 <footer>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>

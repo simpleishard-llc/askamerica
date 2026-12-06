@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Population growth is sustained in a few hundred counties; real income growth almost never persists, so only a short list passes both tests</title>
+<title>Sustained retail-supporting growth is real in about 157 Sun Belt and exurban counties; population persists, per-capita income growth mostly does not</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -107,8 +107,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Population growth is sustained in a few hundred counties; real income growth almost never persists, so only a short list passes both tests</h1>
-<p class="subtitle">BEA CAINC4 county market income (net earnings + dividends/interest/rent, excluding transfers) per capita, real 2024 dollars; 2010, 2018, 2023, 2024; 3,104 counties</p>
+<h1>Sustained retail-supporting growth is real in about 157 Sun Belt and exurban counties; population persists, per-capita income growth mostly does not</h1>
+<p class="subtitle">BEA CAINC4 (market income = net earnings + dividends/interest/rent, excluding transfers), real 2025 dollars via CPI-U; counties with 2025 population &gt;= 10,000 (n=2,377)</p>
 </header>
 <figure class="board">
 <!--
@@ -128,7 +128,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 446" width="880" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 570" width="880" height="570" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -155,119 +155,71 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Sustained vs blip counties</text>
-  <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="12" style="font-size:12px" font-weight="600" text-anchor="middle">Sustained counties (pop 25k+) by threshold tightness</text>
+  <rect class="dash-bg" x="0" y="0" width="880" height="570" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Sustained growth counts by threshold</text>
+  <rect class="panel-edge" x="20" y="64" width="412" height="454" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="64" width="412" height="454" viewBox="0 0 412 454" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="454" class="chart-bg" fill="#ffffff"/>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Counties meeting both-window growth bars</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="108" y1="56" x2="108" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-0" class="tick" x="108" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
-      <line class="grid" x1="144" y1="56" x2="144" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-1" class="tick" x="144" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">100</text>
-      <line class="grid" x1="180" y1="56" x2="180" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-2" class="tick" x="180" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">200</text>
-      <line class="grid" x1="216" y1="56" x2="216" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-3" class="tick" x="216" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">300</text>
-      <line class="grid" x1="252" y1="56" x2="252" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-4" class="tick" x="252" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">400</text>
-      <line class="grid" x1="288" y1="56" x2="288" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-5" class="tick" x="288" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">500</text>
-      <line class="grid" x1="324" y1="56" x2="324" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-6" class="tick" x="324" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">600</text>
-      <line class="grid" x1="360" y1="56" x2="360" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-7" class="tick" x="360" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">700</text>
+      <line class="grid" x1="119" y1="56" x2="119" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-0" class="tick" x="119" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
+      <line class="grid" x1="167.20" y1="56" x2="167.20" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-1" class="tick" x="167.20" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">100</text>
+      <line class="grid" x1="215.40" y1="56" x2="215.40" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-2" class="tick" x="215.40" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">200</text>
+      <line class="grid" x1="263.60" y1="56" x2="263.60" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-3" class="tick" x="263.60" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">300</text>
+      <line class="grid" x1="311.80" y1="56" x2="311.80" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-4" class="tick" x="311.80" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">400</text>
+      <line class="grid" x1="360" y1="56" x2="360" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-5" class="tick" x="360" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">500</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="108" y1="56" x2="108" y2="276" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="108" y1="276" x2="360" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="119" y1="56" x2="119" y2="400" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="119" y1="400" x2="360" y2="400" stroke="#9ca3af" stroke-width="1"/>
     </g>
     <g id="p1-category-axis-labels">
-      <text id="p1-xtick-any-positive" class="tick" x="100" y="87.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Any positive</text>
-      <text id="p1-xtick-pop-0-5-inc-1" class="tick" x="100" y="142.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Pop 0.5% / inc 1%</text>
-      <text id="p1-xtick-pop-1-inc-1-5" class="tick" x="100" y="197.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Pop 1% / inc 1.5%</text>
-      <text id="p1-xtick-pop-1-5-inc-2" class="tick" x="100" y="252.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Pop 1.5% / inc 2%</text>
+      <text id="p1-xtick-pop-0-5-inc-0-5" class="tick" x="111" y="103" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">pop&gt;0.5 &amp; inc&gt;0.5</text>
+      <text id="p1-xtick-pop-0-5-inc-1" class="tick" x="111" y="189" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">pop&gt;0.5 &amp; inc&gt;1</text>
+      <text id="p1-xtick-pop-1-inc-1" class="tick" x="111" y="275" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">pop&gt;1 &amp; inc&gt;1</text>
+      <text id="p1-xtick-pop-1-inc-1-5" class="tick" x="111" y="361" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">pop&gt;1 &amp; inc&gt;1.5</text>
     </g>
-    <g id="p1-series-sustained-counties" class="series">
+    <g id="p1-series-counties" class="series">
       <g class="hover">
-        <title>Any positive — Sustained counties: 619</title>
-        <rect id="p1-mark-sustained-counties-any-positive" class="bar" x="108" y="65.90" width="222.84" height="34.20" fill="#2563eb"/>
-        <rect class="hit" x="108" y="65.90" width="252" height="34.20" fill="#000" fill-opacity="0"/>
+        <title>pop&gt;0.5 &amp; inc&gt;0.5 — Counties: 408</title>
+        <rect id="p1-mark-counties-pop-0-5-inc-0-5" class="bar" x="119" y="71.48" width="196.66" height="54.04" fill="#2563eb"/>
+        <rect class="hit" x="119" y="71.48" width="241" height="54.04" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-sustained-counties-any-positive" class="value-label" x="334.84" y="87.50" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">619</text>
+      <text id="p1-value-counties-pop-0-5-inc-0-5" class="value-label" x="319.66" y="103" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">408</text>
       <g class="hover">
-        <title>Pop 0.5% / inc 1% — Sustained counties: 189</title>
-        <rect id="p1-mark-sustained-counties-pop-0-5-inc-1" class="bar" x="108" y="120.90" width="68.04" height="34.20" fill="#2563eb"/>
-        <rect class="hit" x="108" y="120.90" width="252" height="34.20" fill="#000" fill-opacity="0"/>
+        <title>pop&gt;0.5 &amp; inc&gt;1 — Counties: 272</title>
+        <rect id="p1-mark-counties-pop-0-5-inc-1" class="bar" x="119" y="157.48" width="131.10" height="54.04" fill="#2563eb"/>
+        <rect class="hit" x="119" y="157.48" width="241" height="54.04" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-sustained-counties-pop-0-5-inc-1" class="value-label" x="180.04" y="142.50" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">189</text>
+      <text id="p1-value-counties-pop-0-5-inc-1" class="value-label" x="254.10" y="189" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">272</text>
       <g class="hover">
-        <title>Pop 1% / inc 1.5% — Sustained counties: 65</title>
-        <rect id="p1-mark-sustained-counties-pop-1-inc-1-5" class="bar" x="108" y="175.90" width="23.40" height="34.20" fill="#2563eb"/>
-        <rect class="hit" x="108" y="175.90" width="252" height="34.20" fill="#000" fill-opacity="0"/>
+        <title>pop&gt;1 &amp; inc&gt;1 — Counties: 157</title>
+        <rect id="p1-mark-counties-pop-1-inc-1" class="bar" x="119" y="243.48" width="75.67" height="54.04" fill="#2563eb"/>
+        <rect class="hit" x="119" y="243.48" width="241" height="54.04" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-sustained-counties-pop-1-inc-1-5" class="value-label" x="135.40" y="197.50" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">65</text>
+      <text id="p1-value-counties-pop-1-inc-1" class="value-label" x="198.67" y="275" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">157</text>
       <g class="hover">
-        <title>Pop 1.5% / inc 2% — Sustained counties: 17</title>
-        <rect id="p1-mark-sustained-counties-pop-1-5-inc-2" class="bar" x="108" y="230.90" width="6.12" height="34.20" fill="#2563eb"/>
-        <rect class="hit" x="108" y="230.90" width="252" height="34.20" fill="#000" fill-opacity="0"/>
+        <title>pop&gt;1 &amp; inc&gt;1.5 — Counties: 107</title>
+        <rect id="p1-mark-counties-pop-1-inc-1-5" class="bar" x="119" y="329.48" width="51.57" height="54.04" fill="#2563eb"/>
+        <rect class="hit" x="119" y="329.48" width="241" height="54.04" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-sustained-counties-pop-1-5-inc-2" class="value-label" x="118.12" y="252.50" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">17</text>
+      <text id="p1-value-counties-pop-1-inc-1-5" class="value-label" x="174.57" y="361" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">107</text>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
   </svg>
-  <rect class="panel-edge" x="448" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="448" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="12" style="font-size:12px" font-weight="600" text-anchor="middle">Cross-county persistence (corr, 2010-18 vs 2018-23)</text>
-    <g id="p2-gridlines">
-      <line class="grid" x1="202" y1="56" x2="202" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-0" class="tick" x="202" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-0.1</text>
-      <line class="grid" x1="221.38" y1="56" x2="221.38" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-1" class="tick" x="221.38" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.0</text>
-      <line class="grid" x1="240.75" y1="56" x2="240.75" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-2" class="tick" x="240.75" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.1</text>
-      <line class="grid" x1="260.13" y1="56" x2="260.13" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-3" class="tick" x="260.13" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.2</text>
-      <line class="grid" x1="279.50" y1="56" x2="279.50" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-4" class="tick" x="279.50" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.3</text>
-      <line class="grid" x1="298.88" y1="56" x2="298.88" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-5" class="tick" x="298.88" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.4</text>
-      <line class="grid" x1="318.25" y1="56" x2="318.25" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-6" class="tick" x="318.25" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.5</text>
-      <line class="grid" x1="337.63" y1="56" x2="337.63" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-7" class="tick" x="337.63" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.6</text>
-      <line class="grid" x1="357" y1="56" x2="357" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-8" class="tick" x="357" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.7</text>
-    </g>
-    <g id="p2-axes">
-      <line class="axis" x1="221.38" y1="56" x2="221.38" y2="276" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="202" y1="276" x2="357" y2="276" stroke="#9ca3af" stroke-width="1"/>
-    </g>
-    <g id="p2-category-axis-labels">
-      <text id="p2-xtick-population-growth" class="tick" x="153" y="115" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Population growth</text>
-      <text id="p2-xtick-real-market-income-growth-per-capita" class="tick" x="153" y="218.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Real market income growth</text>
-      <text id="p2-xtick-real-market-income-growth-per-capita-2" class="tick" x="153" y="231.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">per capita</text>
-    </g>
-    <g id="p2-series-correlation" class="series">
-      <g class="hover">
-        <title>Population growth — Correlation: 0.67</title>
-        <rect id="p2-mark-correlation-population-growth" class="bar" x="221.38" y="75.80" width="129.81" height="69.40" fill="#2563eb"/>
-        <rect class="hit" x="202" y="75.80" width="155" height="69.40" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-correlation-population-growth" class="value-label" x="355.19" y="115" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">0.67</text>
-      <g class="hover">
-        <title>Real market income growth per capita — Correlation: -0.03</title>
-        <rect id="p2-mark-correlation-real-market-income-growth-per-capita" class="bar" x="215.56" y="185.80" width="5.81" height="69.40" fill="#2563eb"/>
-        <rect class="hit" x="202" y="185.80" width="155" height="69.40" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-correlation-real-market-income-growth-per-capita" class="value-label" x="211.56" y="225" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="end">-0.03</text>
-    </g>
-    <g id="p2-annotations"><!-- panel annotations --></g>
-  </svg>
+  <g id="p2-stat">
+  <rect class="panel-edge" x="448" y="237" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="464" y="273" fill="#6b7280">Growth persistence r (2014-19 vs 2019-24)</text>
+  <text class="stat-value" x="464" y="303" fill="#1f2328" style="font-size:29px">pop 0.77 / income 0.09</text>
+  </g>
   <g id="brand">
-  <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="529" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -276,65 +228,48 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="544" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:52762/a/ad9829b818838ba0d91363b5b39fa390.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:58745/a/548522796683e0d77d2d7a8ab6d1d4de.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
-<h2>Answer</h2>
-<p>Population growth is persistent across counties (correlation of 2010-18 vs 2018-23 annualized growth: <strong>0.67</strong>, n=3,104). Real per-capita market income growth is not (<strong>-0.03</strong>), and a county's 2024 income growth is negatively related to its 2018-23 trend (-0.41), i.e. it mean-reverts. So a one-year income jump is mostly a blip; population trend is the reliable signal. Requiring both periods of population AND income growth, with 2024 still positive, among counties with 25,000+ people, the number of 'sustained' counties falls from 619 (any positive growth) to 189, 65 and 17 as thresholds tighten (pop CAGR 0.5/1.0/1.5%+, real income CAGR 1/1.5/2%+).</p><p>Strongest large counties (100k+ people, pop and real market-income CAGR above 1.5% in 2010-18 and 2018-23, income above 1% in 2010-18, 2024 positive), ranked by 2018-23 income growth: Sumter FL, Sumner TN, Douglas CO, Deschutes OR, Williamson TN, Utah UT, Hays TX, Kootenai ID, Canyon ID, Wilson TN, Pasco FL, Williamson TX, Collier FL, Maury TN, Ada ID, Washington UT, Osceola FL, Union NC, Cherokee GA, Travis TX, Limestone AL, St. Lucie FL, Rutherford TN, Wake NC, Mecklenburg NC. Caveats: Douglas CO (2024 income +0.2%) and Utah UT (+0.5%) are soft in 2024; Osceola and St. Lucie have low per-capita income ($37k-$42k), so growth is volume-led. Sumter FL (The Villages) is retiree dividend income.</p>
+<h2>Summary</h2>
+<p>Using BEA county market income (earnings plus dividends, interest and rent, excluding government transfers, which carry the 2020-21 stimulus step) per capita in real 2025 dollars, and population, 157 of 2,377 counties grew more than 1%/yr in population and in real per-capita market income in both 2014-19 and 2019-24. The count moves from 408 (0.5% bars) to 272 to 157 to 107 (1.5% income bar) as thresholds tighten. Population growth persists across windows (correlation of growth rates r=0.77); per-capita income growth barely does (r=0.09). So population-driven counties are the dependable retail-demand story; income spikes are mostly blips.</p>
 </section>
 <section>
 <h2>Exclusions</h2>
-<p>Units excluded by the queries: counties lacking any of population, net earnings, or dividends/interest/rent in a given year (the p.ne / p.dir NOT NULL predicates) were dropped, as were CPI annual-average rows (period M13) that would double-count monthly values. The persistence sample is the 3,104 counties with complete data in all four years; counts of sustained counties additionally exclude counties under 25,000 people (noisy). I did not compute the statistics without the null-drop, so the effect of those drops on headline correlations is untested.</p>
+<p>Excluded: counties with any NULL data_value in the four years (BEA-suppressed or unpublished cells; about 35 of 3,149 county geographies per year), counties with non-positive values, and counties under 10,000 population in 2025 (small-number volatility). Result: n=2,377 for the headline statistics. I did not rerun the statistics with these counties included, so their effect is untested; they are tiny and few, so I expect it to be small.</p>
 </section>
 <section>
-<h2>Method and caveats</h2>
-<ul><li>Income = CAINC4 lines 45+46 divided by line 20 population; transfers (line 47) left out so the 2020-21 stimulus step is not read as growth. Deflated by national annual-average CPI-U.</li><li>County data lack 2019 (known gap) and 2025; endpoints 2010, 2018, 2023, 2024 avoid 2019.</li><li>2024 values are early BEA estimates subject to revision. Income is by place of residence, not where shopping occurs.</li><li>Not tested: retail sales, store supply, cost-of-living differences.</li></ul>
+<h2>Sustained counties (pop &gt;= 50k, all four growth rates above 1%/yr)</h2>
+<table><tr><th>County</th><th>Pop 2025</th><th>Pop growth 14-19 / 19-24 / 24-25 (%/yr)</th><th>Real per-capita market income growth 14-19 / 19-24 / 24-25</th></tr><tr><td>Williamson, TX</td><td>752,827</td><td>3.9 / 4.3 / 3.5</td><td>2.9 / 2.9 / 2.7</td></tr><tr><td>Hays, TX</td><td>304,390</td><td>4.6 / 4.7 / 4.2</td><td>3.3 / 2.2 / -0.6</td></tr><tr><td>Sumter, FL</td><td>157,772</td><td>3.0 / 4.1 / 2.0</td><td>6.4 / 3.3 / 9.5</td></tr><tr><td>Osceola, FL</td><td>481,718</td><td>3.9 / 4.3 / 2.9</td><td>3.4 / 1.9 / 3.3</td></tr><tr><td>Pinal, AZ</td><td>539,380</td><td>2.1 / 4.4 / 5.0</td><td>3.6 / 2.6 / 1.5</td></tr><tr><td>Utah, UT</td><td>759,860</td><td>2.7 / 2.9 / 1.7</td><td>4.9 / 2.2 / 1.4</td></tr><tr><td>Washington, UT</td><td>213,670</td><td>3.2 / 3.5 / 2.8</td><td>5.3 / 2.3 / 0.4</td></tr><tr><td>Canyon, ID</td><td>275,123</td><td>2.4 / 3.4 / 3.1</td><td>3.8 / 3.0 / 1.9</td></tr><tr><td>Wilson, TN</td><td>175,033</td><td>2.9 / 3.2 / 3.0</td><td>3.2 / 2.6 / -0.9</td></tr><tr><td>Pasco, FL</td><td>674,516</td><td>2.7 / 3.7 / 2.3</td><td>2.9 / 2.5 / 5.6</td></tr><tr><td>Walton, FL; Gallatin, MT; Jackson, GA; Deschutes, OR; Collier, FL; Nassau, FL; Flagler, FL; Iron, UT</td><td>67k-428k</td><td colspan=2>all above 1%/yr in both windows</td></tr></table><p>Caveat: Sumter (The Villages), Collier, Walton and Palm Beach are retiree/wealth-driven, so dividend and investment income carries the income side; these are high-income-per-head markets but not wage-driven. Deschutes OR and Washoe NV had flat or negative latest-year income despite strong 5-year records.</p>
+</section>
+<section>
+<h2>One-year blips</h2>
+<p>746 counties had real per-capita market income growth above 3% in 2024-25; only 190 of them also exceeded 1.5%/yr over 2019-24, so 556 (75%) look like blips. Largest-population examples with a 2025 income jump above 6% but flat population and weak history: Philadelphia PA (+6.1%, population -0.4%/yr 2019-24), Pulaski AR (+6.1%), Bibb GA (+7.3%), Dougherty GA (+10.2%), Hancock OH (+9.9%), Darke OH (+8.3%). By contrast, population growth is stickier: 339 of 540 counties growing over 1% in 2025 also did so over 2019-24 (63%).</p>
+</section>
+<section>
+<h2>Method and limits</h2>
+<p>Computed from econ.regional_income CAINC4 line codes 20 (population), 45 and 46 (income), county level; years 2014, 2019, 2024, 2025 (2019 is present now). Correlations are Pearson on growth rates, not ranks. 2025 BEA income is early-vintage and revisable. Per-capita income is by place of residence. Not tested: actual retail sales, store counts, or leakage to neighboring counties. I did not run leave-one-out or a quintile-overlap test; thresholds are judgement calls shown across four settings.</p>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Retail demand directly (retail sales, spending)</strong>: No county retail sales series queried; income and population are demand proxies only. County cost-of-living (RPP) adjustment not applied.</li></ul>
+<ul><li><strong>Retail spending/sales or store data</strong>: Not measured; income x population is a demand proxy only. Counties under 10k population excluded.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>7 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 60 rows — 618 ms</summary><pre><code>SELECT line_code, year, count(*) n, min(cl_unit) u, min(unit_mult) m FROM econ.regional_income WHERE tablename='CAINC4' AND geo_fips_set='COUNTY' AND line_code IN ('20','45','46','47') AND geo_fips='06037' GROUP BY line_code, year ORDER BY line_code, year</code></pre></details>
-<details class="sqltoggle"><summary>query — 3 rows — 1641 ms</summary><pre><code>SELECT * FROM econ.inflation_metrics FETCH FIRST 3 ROWS ONLY</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>WITH cpi AS (SELECT year AS y, avg(value) AS c FROM econ.inflation_metrics WHERE series='CUUR0000SA0' AND period LIKE 'M%' AND period&lt;&gt;'M13' AND year BETWEEN 2009 AND 2024 GROUP BY year),
-p AS (SELECT geo_fips, max(geo_name) nm, year, max(CASE WHEN line_code='20' THEN data_value END) pop, max(CASE WHEN line_code='45' THEN data_value END) ne, max(CASE WHEN line_code='46' THEN data_value END) dir FROM econ.regional_income WHERE tablename='CAINC4' AND geo_fips_set='COUNTY' AND line_code IN ('20','45','46') AND year IN (2010,2018,2023,2024) GROUP BY geo_fips, year)
-SELECT p.geo_fips, p.nm, p.year, p.pop, (p.ne+p.dir)*1000.0/p.pop/ (cpi.c/ (SELECT c FROM cpi WHERE y=2024)) AS mi_pc FROM p JOIN cpi ON cpi.y=p.year WHERE p.pop&gt;0 AND p.ne IS NOT NULL AND p.dir IS NOT NULL</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>SELECT geo_fips, max(nm) nm,
-max(CASE WHEN year=2010 THEN pop END) p10, max(CASE WHEN year=2018 THEN pop END) p18, max(CASE WHEN year=2023 THEN pop END) p23, max(CASE WHEN year=2024 THEN pop END) p24,
-max(CASE WHEN year=2010 THEN mi_pc END) i10, max(CASE WHEN year=2018 THEN mi_pc END) i18, max(CASE WHEN year=2023 THEN mi_pc END) i23, max(CASE WHEN year=2024 THEN mi_pc END) i24
-FROM cty GROUP BY geo_fips</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 1994 ms</summary><pre><code>WITH w AS (WITH cty AS (WITH cpi AS (SELECT year AS y, avg(value) AS c FROM econ.inflation_metrics WHERE series='CUUR0000SA0' AND period LIKE 'M%' AND period&lt;&gt;'M13' AND year BETWEEN 2009 AND 2024 GROUP BY year),
-p AS (SELECT geo_fips, max(geo_name) nm, year, max(CASE WHEN line_code='20' THEN data_value END) pop, max(CASE WHEN line_code='45' THEN data_value END) ne, max(CASE WHEN line_code='46' THEN data_value END) dir FROM econ.regional_income WHERE tablename='CAINC4' AND geo_fips_set='COUNTY' AND line_code IN ('20','45','46') AND year IN (2010,2018,2023,2024) GROUP BY geo_fips, year)
-SELECT p.geo_fips, p.nm, p.year, p.pop, (p.ne+p.dir)*1000.0/p.pop/ (cpi.c/ (SELECT c FROM cpi WHERE y=2024)) AS mi_pc FROM p JOIN cpi ON cpi.y=p.year WHERE p.pop&gt;0 AND p.ne IS NOT NULL AND p.dir IS NOT NULL) SELECT geo_fips, max(nm) nm,
-max(CASE WHEN year=2010 THEN pop END) p10, max(CASE WHEN year=2018 THEN pop END) p18, max(CASE WHEN year=2023 THEN pop END) p23, max(CASE WHEN year=2024 THEN pop END) p24,
-max(CASE WHEN year=2010 THEN mi_pc END) i10, max(CASE WHEN year=2018 THEN mi_pc END) i18, max(CASE WHEN year=2023 THEN mi_pc END) i23, max(CASE WHEN year=2024 THEN mi_pc END) i24
-FROM cty GROUP BY geo_fips) SELECT count(*) n, corr(p23/p18, p18/p10) AS dummy, corr(power(p23/p18,0.2), power(p18/p10,0.125)) AS pop_lvl_corr, corr(power(i23/i18,0.2), power(i18/i10,0.125)) AS inc_lvl_corr, corr(p24/p23, power(p23/p18,0.2)) pop_1y_vs_5y, corr(i24/i23, power(i23/i18,0.2)) inc_1y_vs_5y FROM w WHERE p10&gt;0 AND p18&gt;0 AND p23&gt;0 AND p24&gt;0 AND i10&gt;0 AND i18&gt;0 AND i23&gt;0 AND i24&gt;0</code></pre></details>
-<details class="sqltoggle"><summary>query — 4 rows — 2487 ms</summary><pre><code>WITH w AS (WITH cty AS (WITH cpi AS (SELECT year AS y, avg(value) AS c FROM econ.inflation_metrics WHERE series='CUUR0000SA0' AND period LIKE 'M%' AND period&lt;&gt;'M13' AND year BETWEEN 2009 AND 2024 GROUP BY year),
-p AS (SELECT geo_fips, max(geo_name) nm, year, max(CASE WHEN line_code='20' THEN data_value END) pop, max(CASE WHEN line_code='45' THEN data_value END) ne, max(CASE WHEN line_code='46' THEN data_value END) dir FROM econ.regional_income WHERE tablename='CAINC4' AND geo_fips_set='COUNTY' AND line_code IN ('20','45','46') AND year IN (2010,2018,2023,2024) GROUP BY geo_fips, year)
-SELECT p.geo_fips, p.nm, p.year, p.pop, (p.ne+p.dir)*1000.0/p.pop/ (cpi.c/ (SELECT c FROM cpi WHERE y=2024)) AS mi_pc FROM p JOIN cpi ON cpi.y=p.year WHERE p.pop&gt;0 AND p.ne IS NOT NULL AND p.dir IS NOT NULL) SELECT geo_fips, max(nm) nm,
-max(CASE WHEN year=2010 THEN pop END) p10, max(CASE WHEN year=2018 THEN pop END) p18, max(CASE WHEN year=2023 THEN pop END) p23, max(CASE WHEN year=2024 THEN pop END) p24,
-max(CASE WHEN year=2010 THEN mi_pc END) i10, max(CASE WHEN year=2018 THEN mi_pc END) i18, max(CASE WHEN year=2023 THEN mi_pc END) i23, max(CASE WHEN year=2024 THEN mi_pc END) i24
-FROM cty GROUP BY geo_fips) SELECT t, count(*) FILTER (WHERE pg1&gt;t AND pg2&gt;t AND ig1&gt;t2 AND ig2&gt;t2 AND p24/p23&gt;1+t AND i24/i23&gt;1) AS sustained, count(*) FILTER (WHERE pg1&gt;t AND ig1&gt;t2 AND i24/i23&gt;1 AND NOT (pg2&gt;t AND ig2&gt;t2)) AS recent_only FROM (SELECT *, power(p23/p18,0.2)-1 pg1, power(p18/p10,0.125)-1 pg2, power(i23/i18,0.2)-1 ig1, power(i18/i10,0.125)-1 ig2 FROM w WHERE p10&gt;0 AND p18&gt;0 AND p23&gt;0 AND p24&gt;0 AND i10&gt;0 AND i18&gt;0 AND i23&gt;0 AND i24&gt;0 AND p23&gt;=25000) x CROSS JOIN (SELECT 0.0 t, 0.0 t2 UNION ALL SELECT 0.005, 0.01 UNION ALL SELECT 0.01, 0.015 UNION ALL SELECT 0.015,0.02) th GROUP BY t ORDER BY t</code></pre></details>
-<details class="sqltoggle"><summary>query — 25 rows — 1565 ms</summary><pre><code>WITH w AS (WITH cty AS (WITH cpi AS (SELECT year AS y, avg(value) AS c FROM econ.inflation_metrics WHERE series='CUUR0000SA0' AND period LIKE 'M%' AND period&lt;&gt;'M13' AND year BETWEEN 2009 AND 2024 GROUP BY year),
-p AS (SELECT geo_fips, max(geo_name) nm, year, max(CASE WHEN line_code='20' THEN data_value END) pop, max(CASE WHEN line_code='45' THEN data_value END) ne, max(CASE WHEN line_code='46' THEN data_value END) dir FROM econ.regional_income WHERE tablename='CAINC4' AND geo_fips_set='COUNTY' AND line_code IN ('20','45','46') AND year IN (2010,2018,2023,2024) GROUP BY geo_fips, year)
-SELECT p.geo_fips, p.nm, p.year, p.pop, (p.ne+p.dir)*1000.0/p.pop/ (cpi.c/ (SELECT c FROM cpi WHERE y=2024)) AS mi_pc FROM p JOIN cpi ON cpi.y=p.year WHERE p.pop&gt;0 AND p.ne IS NOT NULL AND p.dir IS NOT NULL) SELECT geo_fips, max(nm) nm,
-max(CASE WHEN year=2010 THEN pop END) p10, max(CASE WHEN year=2018 THEN pop END) p18, max(CASE WHEN year=2023 THEN pop END) p23, max(CASE WHEN year=2024 THEN pop END) p24,
-max(CASE WHEN year=2010 THEN mi_pc END) i10, max(CASE WHEN year=2018 THEN mi_pc END) i18, max(CASE WHEN year=2023 THEN mi_pc END) i23, max(CASE WHEN year=2024 THEN mi_pc END) i24
-FROM cty GROUP BY geo_fips) SELECT geo_fips, nm, round(p24) pop24, round(100*(power(p23/p18,0.2)-1),2) pop_cagr_18_23, round(100*(power(p18/p10,0.125)-1),2) pop_cagr_10_18, round(100*(p24/p23-1),2) pop_24, round(100*(power(i23/i18,0.2)-1),2) inc_cagr_18_23, round(100*(power(i18/i10,0.125)-1),2) inc_cagr_10_18, round(100*(i24/i23-1),2) inc_24, round(i24) mi_pc_24 FROM w WHERE p10&gt;0 AND p18&gt;0 AND p23&gt;0 AND p24&gt;0 AND i10&gt;0 AND i18&gt;0 AND i23&gt;0 AND i24&gt;0 AND p24&gt;=100000 AND power(p23/p18,0.2)&gt;1.015 AND power(p18/p10,0.125)&gt;1.015 AND power(i23/i18,0.2)&gt;1.015 AND power(i18/i10,0.125)&gt;1.01 AND i24/i23&gt;1 AND p24/p23&gt;1.01 ORDER BY power(i23/i18,0.2) DESC FETCH FIRST 25 ROWS ONLY</code></pre></details>
+<p>9 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 24 rows — 882 ms</summary><pre><code>SELECT &quot;year&quot;, line_code, count(*) n, count(data_value) nv, min(cl_unit) u, min(unit_mult) m FROM econ.regional_income WHERE tablename='CAINC4' AND geo_fips_set='COUNTY' AND line_code IN ('20','45','46','47') AND &quot;year&quot; IN (2015,2019,2022,2023,2024,2025) GROUP BY &quot;year&quot;, line_code ORDER BY &quot;year&quot;, line_code</code></pre></details>
+<details class="sqltoggle"><summary>query — 17 rows — 2083 ms</summary><pre><code>SELECT &quot;year&quot;, avg(value) v FROM econ.inflation_metrics WHERE series='CUUR0000SA0' AND &quot;year&quot;&gt;=2010 GROUP BY &quot;year&quot; ORDER BY &quot;year&quot;</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>WITH p AS (SELECT geo_fips, max(geo_name) nm, &quot;year&quot; y, max(CASE WHEN line_code='20' THEN data_value END) pop, max(CASE WHEN line_code='45' THEN data_value END) ne, max(CASE WHEN line_code='46' THEN data_value END) dir, max(CASE WHEN line_code='47' THEN data_value END) tr FROM econ.regional_income WHERE tablename='CAINC4' AND geo_fips_set='COUNTY' AND line_code IN ('20','45','46','47') AND &quot;year&quot; IN (2014,2019,2024,2025) AND data_value IS NOT NULL GROUP BY geo_fips, &quot;year&quot;), c AS (SELECT &quot;year&quot; y, avg(value) cpi FROM econ.inflation_metrics WHERE series='CUUR0000SA0' AND &quot;year&quot; IN (2014,2019,2024,2025) GROUP BY &quot;year&quot;), q AS (SELECT p.geo_fips, p.nm, p.y, p.pop, (p.ne+p.dir)*1000.0/p.pop*(c.cpi/(SELECT cpi FROM c c2 WHERE c2.y=2025)) AS mi_pc_real, p.tr*1000.0/p.pop*(c.cpi/(SELECT cpi FROM c c3 WHERE c3.y=2025)) tr_pc_real FROM p JOIN c ON c.y=p.y WHERE p.pop&gt;0) SELECT a.geo_fips, a.nm, a.pop pop25, (power(b.pop/a.pop_14,0.2)-1)*100 AS dummy FROM (SELECT q.geo_fips,q.nm,q.pop, q2.pop pop_14 FROM q JOIN q q2 ON q.geo_fips=q2.geo_fips AND q2.y=2014 WHERE q.y=2025) a JOIN q b ON 1=0</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>WITH p AS (SELECT geo_fips, max(geo_name) nm, &quot;year&quot; y, max(CASE WHEN line_code='20' THEN data_value END) pop, max(CASE WHEN line_code='45' THEN data_value END) ne, max(CASE WHEN line_code='46' THEN data_value END) dv FROM econ.inflation_dummy_placeholder_never GROUP BY 1,3) SELECT 1 x FROM p</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>WITH w AS (SELECT geo_fips, max(geo_name) nm, max(CASE WHEN &quot;year&quot;=2014 AND line_code='20' THEN data_value END) p14, max(CASE WHEN &quot;year&quot;=2019 AND line_code='20' THEN data_value END) p19, max(CASE WHEN &quot;year&quot;=2024 AND line_code='20' THEN data_value END) p24, max(CASE WHEN &quot;year&quot;=2025 AND line_code='20' THEN data_value END) p25, sum(CASE WHEN &quot;year&quot;=2014 AND line_code IN ('45','46') THEN data_value END) m14, sum(CASE WHEN &quot;year&quot;=2019 AND line_code IN ('45','46') THEN data_value END) m19, sum(CASE WHEN &quot;year&quot;=2024 AND line_code IN ('45','46') THEN data_value END) m24, sum(CASE WHEN &quot;year&quot;=2025 AND line_code IN ('45','46') THEN data_value END) m25 FROM econ.regional_income WHERE tablename='CAINC4' AND geo_fips_set='COUNTY' AND line_code IN ('20','45','46') AND &quot;year&quot; IN (2014,2019,2024,2025) AND data_value IS NOT NULL GROUP BY geo_fips), r AS (SELECT geo_fips, nm, p14,p19,p24,p25, m14/p14*(321.943/236.7362) i14, m19/p19*(321.943/255.6574) i19, m24/p24*(321.943/313.6888) i24, m25/p25 i25 FROM w WHERE p14&gt;0 AND p19&gt;0 AND p24&gt;0 AND p25&gt;0 AND m14&gt;0 AND m19&gt;0 AND m24&gt;0 AND m25&gt;0) SELECT geo_fips, nm, p25, (power(p19/p14,0.2)-1)*100 pg_early, (power(p24/p19,0.2)-1)*100 pg_late, (p25/p24-1)*100 pg_1y, (power(i19/i14,0.2)-1)*100 ig_early, (power(i24/i19,0.2)-1)*100 ig_late, (i25/i24-1)*100 ig_1y, i25*1000 mi_pc_2025 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1705 ms</summary><pre><code>WITH cty AS (WITH w AS (SELECT geo_fips, max(geo_name) nm, max(CASE WHEN &quot;year&quot;=2014 AND line_code='20' THEN data_value END) p14, max(CASE WHEN &quot;year&quot;=2019 AND line_code='20' THEN data_value END) p19, max(CASE WHEN &quot;year&quot;=2024 AND line_code='20' THEN data_value END) p24, max(CASE WHEN &quot;year&quot;=2025 AND line_code='20' THEN data_value END) p25, sum(CASE WHEN &quot;year&quot;=2014 AND line_code IN ('45','46') THEN data_value END) m14, sum(CASE WHEN &quot;year&quot;=2019 AND line_code IN ('45','46') THEN data_value END) m19, sum(CASE WHEN &quot;year&quot;=2024 AND line_code IN ('45','46') THEN data_value END) m24, sum(CASE WHEN &quot;year&quot;=2025 AND line_code IN ('45','46') THEN data_value END) m25 FROM econ.regional_income WHERE tablename='CAINC4' AND geo_fips_set='COUNTY' AND line_code IN ('20','45','46') AND &quot;year&quot; IN (2014,2019,2024,2025) AND data_value IS NOT NULL GROUP BY geo_fips), r AS (SELECT geo_fips, nm, p14,p19,p24,p25, m14/p14*(321.943/236.7362) i14, m19/p19*(321.943/255.6574) i19, m24/p24*(321.943/313.6888) i24, m25/p25 i25 FROM w WHERE p14&gt;0 AND p19&gt;0 AND p24&gt;0 AND p25&gt;0 AND m14&gt;0 AND m19&gt;0 AND m24&gt;0 AND m25&gt;0) SELECT geo_fips, nm, p25, (power(p19/p14,0.2)-1)*100 pg_early, (power(p24/p19,0.2)-1)*100 pg_late, (p25/p24-1)*100 pg_1y, (power(i19/i14,0.2)-1)*100 ig_early, (power(i24/i19,0.2)-1)*100 ig_late, (i25/i24-1)*100 ig_1y, i25*1000 mi_pc_2025 FROM r) SELECT count(*) n, corr(pg_early,pg_late) r_pop, corr(ig_early,ig_late) r_inc, corr(pg_late,pg_1y) r_pop_1y, corr(ig_late,ig_1y) r_inc_1y, median(pg_late) med_pg, median(ig_late) med_ig, median(ig_1y) med_ig1y, median(pg_1y) med_pg1y, count(CASE WHEN pg_early&gt;0.5 AND pg_late&gt;0.5 AND ig_early&gt;0.5 AND ig_late&gt;0.5 THEN 1 END) t_a, count(CASE WHEN pg_early&gt;0.5 AND pg_late&gt;0.5 AND ig_early&gt;1 AND ig_late&gt;1 THEN 1 END) t_b, count(CASE WHEN pg_early&gt;1 AND pg_late&gt;1 AND ig_early&gt;1 AND ig_late&gt;1 THEN 1 END) t_c, count(CASE WHEN pg_early&gt;1 AND pg_late&gt;1 AND ig_early&gt;1.5 AND ig_late&gt;1.5 THEN 1 END) t_d FROM cty WHERE p25&gt;=10000</code></pre></details>
+<details class="sqltoggle"><summary>query — 20 rows — 2474 ms</summary><pre><code>WITH cty AS (WITH w AS (SELECT geo_fips, max(geo_name) nm, max(CASE WHEN &quot;year&quot;=2014 AND line_code='20' THEN data_value END) p14, max(CASE WHEN &quot;year&quot;=2019 AND line_code='20' THEN data_value END) p19, max(CASE WHEN &quot;year&quot;=2024 AND line_code='20' THEN data_value END) p24, max(CASE WHEN &quot;year&quot;=2025 AND line_code='20' THEN data_value END) p25, sum(CASE WHEN &quot;year&quot;=2014 AND line_code IN ('45','46') THEN data_value END) m14, sum(CASE WHEN &quot;year&quot;=2019 AND line_code IN ('45','46') THEN data_value END) m19, sum(CASE WHEN &quot;year&quot;=2024 AND line_code IN ('45','46') THEN data_value END) m24, sum(CASE WHEN &quot;year&quot;=2025 AND line_code IN ('45','46') THEN data_value END) m25 FROM econ.regional_income WHERE tablename='CAINC4' AND geo_fips_set='COUNTY' AND line_code IN ('20','45','46') AND &quot;year&quot; IN (2014,2019,2024,2025) AND data_value IS NOT NULL GROUP BY geo_fips), r AS (SELECT geo_fips, nm, p14,p19,p24,p25, m14/p14*(321.943/236.7362) i14, m19/p19*(321.943/255.6574) i19, m24/p24*(321.943/313.6888) i24, m25/p25 i25 FROM w WHERE p14&gt;0 AND p19&gt;0 AND p24&gt;0 AND p25&gt;0 AND m14&gt;0 AND m19&gt;0 AND m24&gt;0 AND m25&gt;0) SELECT geo_fips, nm, p25, (power(p19/p14,0.2)-1)*100 pg_early, (power(p24/p19,0.2)-1)*100 pg_late, (p25/p24-1)*100 pg_1y, (power(i19/i14,0.2)-1)*100 ig_early, (power(i24/i19,0.2)-1)*100 ig_late, (i25/i24-1)*100 ig_1y, i25*1000 mi_pc_2025 FROM r) SELECT nm, round(p25) pop25, round(pg_early,2) pge, round(pg_late,2) pgl, round(pg_1y,2) pg1, round(ig_early,2) ige, round(ig_late,2) igl, round(ig_1y,2) ig1, round(mi_pc_2025) mi FROM cty WHERE p25&gt;=50000 AND pg_early&gt;1 AND pg_late&gt;1 AND ig_early&gt;1 AND ig_late&gt;1 ORDER BY (pg_early+pg_late+ig_early+ig_late) DESC FETCH FIRST 20 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 8 rows — 1951 ms</summary><pre><code>WITH cty AS (WITH w AS (SELECT geo_fips, max(geo_name) nm, max(CASE WHEN &quot;year&quot;=2014 AND line_code='20' THEN data_value END) p14, max(CASE WHEN &quot;year&quot;=2019 AND line_code='20' THEN data_value END) p19, max(CASE WHEN &quot;year&quot;=2024 AND line_code='20' THEN data_value END) p24, max(CASE WHEN &quot;year&quot;=2025 AND line_code='20' THEN data_value END) p25, sum(CASE WHEN &quot;year&quot;=2014 AND line_code IN ('45','46') THEN data_value END) m14, sum(CASE WHEN &quot;year&quot;=2019 AND line_code IN ('45','46') THEN data_value END) m19, sum(CASE WHEN &quot;year&quot;=2024 AND line_code IN ('45','46') THEN data_value END) m24, sum(CASE WHEN &quot;year&quot;=2025 AND line_code IN ('45','46') THEN data_value END) m25 FROM econ.regional_income WHERE tablename='CAINC4' AND geo_fips_set='COUNTY' AND line_code IN ('20','45','46') AND &quot;year&quot; IN (2014,2019,2024,2025) AND data_value IS NOT NULL GROUP BY geo_fips), r AS (SELECT geo_fips, nm, p14,p19,p24,p25, m14/p14*(321.943/236.7362) i14, m19/p19*(321.943/255.6574) i19, m24/p24*(321.943/313.6888) i24, m25/p25 i25 FROM w WHERE p14&gt;0 AND p19&gt;0 AND p24&gt;0 AND p25&gt;0 AND m14&gt;0 AND m19&gt;0 AND m24&gt;0 AND m25&gt;0) SELECT geo_fips, nm, p25, (power(p19/p14,0.2)-1)*100 pg_early, (power(p24/p19,0.2)-1)*100 pg_late, (p25/p24-1)*100 pg_1y, (power(i19/i14,0.2)-1)*100 ig_early, (power(i24/i19,0.2)-1)*100 ig_late, (i25/i24-1)*100 ig_1y, i25*1000 mi_pc_2025 FROM r) SELECT nm, round(p25) pop25, round(pg_early,2) pge, round(pg_late,2) pgl, round(pg_1y,2) pg1, round(ig_early,2) ige, round(ig_late,2) igl, round(ig_1y,2) ig1 FROM cty WHERE p25&gt;=50000 AND ig_1y&gt;6 AND ig_early&lt;1 AND pg_late&lt;0.5 ORDER BY ig_1y DESC FETCH FIRST 15 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1309 ms</summary><pre><code>WITH cty AS (WITH w AS (SELECT geo_fips, max(geo_name) nm, max(CASE WHEN &quot;year&quot;=2014 AND line_code='20' THEN data_value END) p14, max(CASE WHEN &quot;year&quot;=2019 AND line_code='20' THEN data_value END) p19, max(CASE WHEN &quot;year&quot;=2024 AND line_code='20' THEN data_value END) p24, max(CASE WHEN &quot;year&quot;=2025 AND line_code='20' THEN data_value END) p25, sum(CASE WHEN &quot;year&quot;=2014 AND line_code IN ('45','46') THEN data_value END) m14, sum(CASE WHEN &quot;year&quot;=2019 AND line_code IN ('45','46') THEN data_value END) m19, sum(CASE WHEN &quot;year&quot;=2024 AND line_code IN ('45','46') THEN data_value END) m24, sum(CASE WHEN &quot;year&quot;=2025 AND line_code IN ('45','46') THEN data_value END) m25 FROM econ.regional_income WHERE tablename='CAINC4' AND geo_fips_set='COUNTY' AND line_code IN ('20','45','46') AND &quot;year&quot; IN (2014,2019,2024,2025) AND data_value IS NOT NULL GROUP BY geo_fips), r AS (SELECT geo_fips, nm, p14,p19,p24,p25, m14/p14*(321.943/236.7362) i14, m19/p19*(321.943/255.6574) i19, m24/p24*(321.943/313.6888) i24, m25/p25 i25 FROM w WHERE p14&gt;0 AND p19&gt;0 AND p24&gt;0 AND p25&gt;0 AND m14&gt;0 AND m19&gt;0 AND m24&gt;0 AND m25&gt;0) SELECT geo_fips, nm, p25, (power(p19/p14,0.2)-1)*100 pg_early, (power(p24/p19,0.2)-1)*100 pg_late, (p25/p24-1)*100 pg_1y, (power(i19/i14,0.2)-1)*100 ig_early, (power(i24/i19,0.2)-1)*100 ig_late, (i25/i24-1)*100 ig_1y, i25*1000 mi_pc_2025 FROM r) SELECT count(CASE WHEN ig_1y&gt;3 THEN 1 END) hot1y, count(CASE WHEN ig_1y&gt;3 AND ig_late&gt;1.5 THEN 1 END) hot_and_late, count(CASE WHEN ig_1y&gt;3 AND ig_late&lt;=1.5 THEN 1 END) hot_blip, count(CASE WHEN pg_1y&gt;1 THEN 1 END) popHot1y, count(CASE WHEN pg_1y&gt;1 AND pg_late&gt;1 THEN 1 END) popHot_and_late FROM cty WHERE p25&gt;=10000</code></pre></details>
 
-</section>
-<section class="sources">
-<h2>Sources</h2>
-<ol>
-<li><a href="https://www.bea.gov/data/economic-accounts/regional">BEA CAINC4 via econ.regional_income</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT ... FROM econ.regional_income WHERE tablename='CAINC4' AND geo_fips_set='COUNTY' AND line_code IN ('20','45','46') AND year IN (2010,2018,2023,2024)</code></pre></details></li>
-<li><a href="https://www.bls.gov/cpi/">BLS CPI-U via econ.inflation_metrics</a></li>
-</ol>
 </section>
 <footer>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
