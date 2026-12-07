@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Defense appropriations timing leaves no detectable footprint in ITA relative to SPY over the following 5 or 20 trading days</title>
+<title>Defense-funding timing leaves no reliable mark on defense stocks in the next 20 trading days; late enactments lean positive but mostly echo a run-up</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -107,8 +107,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Defense appropriations timing leaves no detectable footprint in ITA relative to SPY over the following 5 or 20 trading days</h1>
-<p class="subtitle">sec.stock_prices (ITA.US vs SPY.US adjusted close, through 2026-05-29); law.bills, fiscal.continuing_resolutions</p>
+<h1>Defense-funding timing leaves no reliable mark on defense stocks in the next 20 trading days; late enactments lean positive but mostly echo a run-up</h1>
+<p class="subtitle">sec.stock_prices (ITA, five primes, SPY) through 2026-12-02; law.bills + fiscal CRS tables for event dates; 16 events FY2011-FY2026</p>
 </header>
 <figure class="board">
 <!--
@@ -128,7 +128,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 446" width="880" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 886" width="880" height="886" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -155,59 +155,356 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">ITA minus SPY, 20 trading days after event</text>
-  <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Mean 20-day excess return (%)</text>
-    <g id="p1-gridlines">
-      <line class="grid" x1="45" y1="276" x2="390" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-0" class="tick" x="37" y="280" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.0</text>
-      <line class="grid" x1="45" y1="232" x2="390" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-1" class="tick" x="37" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.1</text>
-      <line class="grid" x1="45" y1="188" x2="390" y2="188" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-2" class="tick" x="37" y="192" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.2</text>
-      <line class="grid" x1="45" y1="144.00" x2="390" y2="144.00" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-3" class="tick" x="37" y="148.00" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.3</text>
-      <line class="grid" x1="45" y1="100" x2="390" y2="100" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-4" class="tick" x="37" y="104" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.4</text>
-      <line class="grid" x1="45" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-5" class="tick" x="37" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.5</text>
+  <rect class="dash-bg" x="0" y="0" width="880" height="886" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Defense funding enactment vs. defense-stock excess returns (vs SPY)</text>
+  <text class="dash-subtitle" x="20" y="66" fill="#6b7280" style="font-size:13px">20 trading days after final defense-funding enactment; n=16 FYs</text>
+  <g id="p1-stat">
+  <rect class="panel-edge" x="20" y="82" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="36" y="118" fill="#6b7280">Mean ITA excess, +20d</text>
+  <text class="stat-value" x="36" y="148" fill="#1f2328">+0.5%</text>
+  <text class="stat-delta" x="36" y="168" fill="#6b7280">t=0.67</text>
+  </g>
+  <g id="p2-stat">
+  <rect class="panel-edge" x="448" y="82" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="464" y="118" fill="#6b7280">Corr(lateness, ITA +20d)</text>
+  <text class="stat-value" x="464" y="148" fill="#1f2328">r=0.48</text>
+  <text class="stat-delta" x="464" y="168" fill="#059669">p~0.06</text>
+  </g>
+  <rect class="panel-edge" x="20" y="206" width="840" height="306" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="206" width="840" height="306" viewBox="0 0 840 306" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="840" height="306" class="chart-bg" fill="#ffffff"/>
+    <text id="p3-chart-title" class="title" x="420" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Post-enactment 20d excess return (%)</text>
+    <g id="p3-gridlines">
+      <line class="grid" x1="30" y1="56" x2="30" y2="228" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-0" class="tick" x="30" y="244" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-15</text>
+      <line class="grid" x1="187.60" y1="56" x2="187.60" y2="228" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-1" class="tick" x="187.60" y="244" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-10</text>
+      <line class="grid" x1="345.20" y1="56" x2="345.20" y2="228" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-2" class="tick" x="345.20" y="244" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-5</text>
+      <line class="grid" x1="502.80" y1="56" x2="502.80" y2="228" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-3" class="tick" x="502.80" y="244" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
+      <line class="grid" x1="660.40" y1="56" x2="660.40" y2="228" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-4" class="tick" x="660.40" y="244" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">5</text>
+      <line class="grid" x1="818" y1="56" x2="818" y2="228" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-5" class="tick" x="818" y="244" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10</text>
     </g>
-    <g id="p1-axes">
-      <line class="axis" x1="45" y1="56" x2="45" y2="276" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="45" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
+    <g id="p3-axes">
+      <line class="axis" x1="502.80" y1="56" x2="502.80" y2="228" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="30" y1="228" x2="818" y2="228" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <g id="p1-x-axis-labels">
-      <text id="p1-xtick-enactment-n-16" class="tick" x="102.50" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Enactment (n=16)</text>
-      <text id="p1-xtick-first-cr-n-15" class="tick" x="217.50" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">First CR (n=15)</text>
-      <text id="p1-xtick-random-windows" class="tick" x="332.50" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Random windows</text>
+    <g id="p3-category-axis-labels">
+      <text id="p3-xtick-11" class="tick" x="22" y="65.38" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">11</text>
+      <text id="p3-xtick-12" class="tick" x="22" y="76.13" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">12</text>
+      <text id="p3-xtick-13" class="tick" x="22" y="86.88" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">13</text>
+      <text id="p3-xtick-14" class="tick" x="22" y="97.63" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">14</text>
+      <text id="p3-xtick-15" class="tick" x="22" y="108.38" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">15</text>
+      <text id="p3-xtick-16" class="tick" x="22" y="119.13" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">16</text>
+      <text id="p3-xtick-17" class="tick" x="22" y="129.88" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">17</text>
+      <text id="p3-xtick-18" class="tick" x="22" y="140.63" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">18</text>
+      <text id="p3-xtick-19" class="tick" x="22" y="151.38" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">19</text>
+      <text id="p3-xtick-20" class="tick" x="22" y="162.13" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20</text>
+      <text id="p3-xtick-21" class="tick" x="22" y="172.88" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">21</text>
+      <text id="p3-xtick-22" class="tick" x="22" y="183.63" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">22</text>
+      <text id="p3-xtick-23" class="tick" x="22" y="194.38" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">23</text>
+      <text id="p3-xtick-24" class="tick" x="22" y="205.13" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">24</text>
+      <text id="p3-xtick-25" class="tick" x="22" y="215.88" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">25</text>
+      <text id="p3-xtick-26" class="tick" x="22" y="226.63" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">26</text>
     </g>
-    <g id="p1-series-ita-spy" class="series">
+    <g id="p3-series-ita" class="series">
       <g class="hover">
-        <title>Enactment (n=16) — ITA-SPY %: 0.47</title>
-        <rect id="p1-mark-ita-spy-enactment-n-16" class="bar" x="65.70" y="69.20" width="72.60" height="206.80" fill="#2563eb"/>
-        <rect class="hit" x="65.70" y="56" width="72.60" height="220" fill="#000" fill-opacity="0"/>
+        <title>11 — ITA: 3.3</title>
+        <rect id="p3-mark-ita-11" class="bar" x="502.80" y="57.94" width="104.02" height="2.44" fill="#2563eb"/>
+        <rect class="hit" x="30" y="51.16" width="788" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-ita-spy-enactment-n-16" class="value-label" x="102" y="65.20" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">0.47</text>
       <g class="hover">
-        <title>First CR (n=15) — ITA-SPY %: 0.36</title>
-        <rect id="p1-mark-ita-spy-first-cr-n-15" class="bar" x="180.70" y="117.60" width="72.60" height="158.40" fill="#2563eb"/>
-        <rect class="hit" x="180.70" y="56" width="72.60" height="220" fill="#000" fill-opacity="0"/>
+        <title>12 — ITA: 0.2</title>
+        <rect id="p3-mark-ita-12" class="bar" x="502.80" y="68.69" width="6.30" height="2.44" fill="#2563eb"/>
+        <rect class="hit" x="30" y="61.91" width="788" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-ita-spy-first-cr-n-15" class="value-label" x="217" y="113.60" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">0.36</text>
       <g class="hover">
-        <title>Random windows — ITA-SPY %: 0.15</title>
-        <rect id="p1-mark-ita-spy-random-windows" class="bar" x="295.70" y="210" width="72.60" height="66" fill="#2563eb"/>
-        <rect class="hit" x="295.70" y="56" width="72.60" height="220" fill="#000" fill-opacity="0"/>
+        <title>13 — ITA: -0.7</title>
+        <rect id="p3-mark-ita-13" class="bar" x="480.74" y="79.44" width="22.06" height="2.44" fill="#2563eb"/>
+        <rect class="hit" x="30" y="72.66" width="788" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-ita-spy-random-windows" class="value-label" x="332" y="206" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">0.15</text>
+      <g class="hover">
+        <title>14 — ITA: -0.3</title>
+        <rect id="p3-mark-ita-14" class="bar" x="493.34" y="90.19" width="9.46" height="2.44" fill="#2563eb"/>
+        <rect class="hit" x="30" y="83.41" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>15 — ITA: 1.7</title>
+        <rect id="p3-mark-ita-15" class="bar" x="502.80" y="100.94" width="53.58" height="2.44" fill="#2563eb"/>
+        <rect class="hit" x="30" y="94.16" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>16 — ITA: 0.7</title>
+        <rect id="p3-mark-ita-16" class="bar" x="502.80" y="111.69" width="22.06" height="2.44" fill="#2563eb"/>
+        <rect class="hit" x="30" y="104.91" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>17 — ITA: 0.5</title>
+        <rect id="p3-mark-ita-17" class="bar" x="502.80" y="122.44" width="15.76" height="2.44" fill="#2563eb"/>
+        <rect class="hit" x="30" y="115.66" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>18 — ITA: 1.9</title>
+        <rect id="p3-mark-ita-18" class="bar" x="502.80" y="133.19" width="59.89" height="2.44" fill="#2563eb"/>
+        <rect class="hit" x="30" y="126.41" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>19 — ITA: -2.5</title>
+        <rect id="p3-mark-ita-19" class="bar" x="424" y="143.94" width="78.80" height="2.44" fill="#2563eb"/>
+        <rect class="hit" x="30" y="137.16" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>20 — ITA: -0.8</title>
+        <rect id="p3-mark-ita-20" class="bar" x="477.58" y="154.69" width="25.22" height="2.44" fill="#2563eb"/>
+        <rect class="hit" x="30" y="147.91" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>21 — ITA: -6.1</title>
+        <rect id="p3-mark-ita-21" class="bar" x="310.53" y="165.44" width="192.27" height="2.44" fill="#2563eb"/>
+        <rect class="hit" x="30" y="158.66" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>22 — ITA: 0.3</title>
+        <rect id="p3-mark-ita-22" class="bar" x="502.80" y="176.19" width="9.46" height="2.44" fill="#2563eb"/>
+        <rect class="hit" x="30" y="169.41" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>23 — ITA: -3</title>
+        <rect id="p3-mark-ita-23" class="bar" x="408.24" y="186.94" width="94.56" height="2.44" fill="#2563eb"/>
+        <rect class="hit" x="30" y="180.16" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>24 — ITA: 2.9</title>
+        <rect id="p3-mark-ita-24" class="bar" x="502.80" y="197.69" width="91.41" height="2.44" fill="#2563eb"/>
+        <rect class="hit" x="30" y="190.91" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>25 — ITA: 3.6</title>
+        <rect id="p3-mark-ita-25" class="bar" x="502.80" y="208.44" width="113.47" height="2.44" fill="#2563eb"/>
+        <rect class="hit" x="30" y="201.66" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>26 — ITA: 6</title>
+        <rect id="p3-mark-ita-26" class="bar" x="502.80" y="219.19" width="189.12" height="2.44" fill="#2563eb"/>
+        <rect class="hit" x="30" y="212.41" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
     </g>
-    <g id="p1-annotations"><!-- panel annotations --></g>
+    <g id="p3-series-primes-basket" class="series">
+      <g class="hover">
+        <title>11 — Primes basket: 2</title>
+        <rect id="p3-mark-primes-basket-11" class="bar" x="502.80" y="61.38" width="63.04" height="2.44" fill="#ea580c"/>
+        <rect class="hit" x="30" y="54.60" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>12 — Primes basket: -0.8</title>
+        <rect id="p3-mark-primes-basket-12" class="bar" x="477.58" y="72.13" width="25.22" height="2.44" fill="#ea580c"/>
+        <rect class="hit" x="30" y="65.35" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>13 — Primes basket: 0.9</title>
+        <rect id="p3-mark-primes-basket-13" class="bar" x="502.80" y="82.88" width="28.37" height="2.44" fill="#ea580c"/>
+        <rect class="hit" x="30" y="76.10" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>14 — Primes basket: 4.5</title>
+        <rect id="p3-mark-primes-basket-14" class="bar" x="502.80" y="93.63" width="141.84" height="2.44" fill="#ea580c"/>
+        <rect class="hit" x="30" y="86.85" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>15 — Primes basket: 0.8</title>
+        <rect id="p3-mark-primes-basket-15" class="bar" x="502.80" y="104.38" width="25.22" height="2.44" fill="#ea580c"/>
+        <rect class="hit" x="30" y="97.60" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>16 — Primes basket: 3.6</title>
+        <rect id="p3-mark-primes-basket-16" class="bar" x="502.80" y="115.13" width="113.47" height="2.44" fill="#ea580c"/>
+        <rect class="hit" x="30" y="108.35" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>17 — Primes basket: 0.6</title>
+        <rect id="p3-mark-primes-basket-17" class="bar" x="502.80" y="125.88" width="18.91" height="2.44" fill="#ea580c"/>
+        <rect class="hit" x="30" y="119.10" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>18 — Primes basket: 1.1</title>
+        <rect id="p3-mark-primes-basket-18" class="bar" x="502.80" y="136.63" width="34.67" height="2.44" fill="#ea580c"/>
+        <rect class="hit" x="30" y="129.85" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>19 — Primes basket: -3.3</title>
+        <rect id="p3-mark-primes-basket-19" class="bar" x="398.78" y="147.38" width="104.02" height="2.44" fill="#ea580c"/>
+        <rect class="hit" x="30" y="140.60" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>20 — Primes basket: 3.6</title>
+        <rect id="p3-mark-primes-basket-20" class="bar" x="502.80" y="158.13" width="113.47" height="2.44" fill="#ea580c"/>
+        <rect class="hit" x="30" y="151.35" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>21 — Primes basket: -6.8</title>
+        <rect id="p3-mark-primes-basket-21" class="bar" x="288.46" y="168.88" width="214.34" height="2.44" fill="#ea580c"/>
+        <rect class="hit" x="30" y="162.10" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>22 — Primes basket: -0.1</title>
+        <rect id="p3-mark-primes-basket-22" class="bar" x="499.65" y="179.63" width="3.15" height="2.44" fill="#ea580c"/>
+        <rect class="hit" x="30" y="172.85" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>23 — Primes basket: -10.8</title>
+        <rect id="p3-mark-primes-basket-23" class="bar" x="162.38" y="190.38" width="340.42" height="2.44" fill="#ea580c"/>
+        <rect class="hit" x="30" y="183.60" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>24 — Primes basket: 6.6</title>
+        <rect id="p3-mark-primes-basket-24" class="bar" x="502.80" y="201.13" width="208.03" height="2.44" fill="#ea580c"/>
+        <rect class="hit" x="30" y="194.35" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>25 — Primes basket: 9.2</title>
+        <rect id="p3-mark-primes-basket-25" class="bar" x="502.80" y="211.88" width="289.98" height="2.44" fill="#ea580c"/>
+        <rect class="hit" x="30" y="205.10" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>26 — Primes basket: 5.5</title>
+        <rect id="p3-mark-primes-basket-26" class="bar" x="502.80" y="222.63" width="173.36" height="2.44" fill="#ea580c"/>
+        <rect class="hit" x="30" y="215.85" width="788" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p3-legend">
+      <rect id="p3-legend-swatch-ita" x="350" y="272" width="11" height="11" fill="#2563eb"/>
+      <text id="p3-legend-label-ita" class="legend-label" x="366" y="281" fill="#1f2328" font-size="11" style="font-size:11px">ITA</text>
+      <rect id="p3-legend-swatch-primes-basket" x="400" y="272" width="11" height="11" fill="#ea580c"/>
+      <text id="p3-legend-label-primes-basket" class="legend-label" x="416" y="281" fill="#1f2328" font-size="11" style="font-size:11px">Primes basket</text>
+    </g>
+    <g id="p3-annotations"><!-- panel annotations --></g>
+  </svg>
+  <rect class="panel-edge" x="20" y="528" width="840" height="306" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="528" width="840" height="306" viewBox="0 0 840 306" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="840" height="306" class="chart-bg" fill="#ffffff"/>
+    <text id="p4-chart-title" class="title" x="420" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Days late vs ITA +20d excess (%)</text>
+    <g id="p4-gridlines">
+      <line class="grid" x1="41" y1="248" x2="814" y2="248" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-ytick-0" class="tick" x="33" y="252" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-8</text>
+      <line class="grid" x1="41" y1="220.57" x2="814" y2="220.57" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-ytick-1" class="tick" x="33" y="224.57" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-6</text>
+      <line class="grid" x1="41" y1="193.14" x2="814" y2="193.14" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-ytick-2" class="tick" x="33" y="197.14" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-4</text>
+      <line class="grid" x1="41" y1="165.71" x2="814" y2="165.71" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-ytick-3" class="tick" x="33" y="169.71" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-2</text>
+      <line class="grid" x1="41" y1="138.29" x2="814" y2="138.29" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-ytick-4" class="tick" x="33" y="142.29" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="41" y1="110.86" x2="814" y2="110.86" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-ytick-5" class="tick" x="33" y="114.86" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2</text>
+      <line class="grid" x1="41" y1="83.43" x2="814" y2="83.43" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-ytick-6" class="tick" x="33" y="87.43" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">4</text>
+      <line class="grid" x1="41" y1="56" x2="814" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-ytick-7" class="tick" x="33" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">6</text>
+    </g>
+    <g id="p4-axes">
+      <line class="axis" x1="41" y1="56" x2="41" y2="248" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="41" y1="248" x2="814" y2="248" stroke="#9ca3af" stroke-width="1"/>
+    </g>
+    <g id="p4-x-axis-labels">
+      <text id="p4-xtick-0" class="tick" x="41" y="266" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-50</text>
+      <text id="p4-xtick-1" class="tick" x="169.83" y="266" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
+      <text id="p4-xtick-2" class="tick" x="298.67" y="266" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">50</text>
+      <text id="p4-xtick-3" class="tick" x="427.50" y="266" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">100</text>
+      <text id="p4-xtick-4" class="tick" x="556.33" y="266" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">150</text>
+      <text id="p4-xtick-5" class="tick" x="685.17" y="266" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">200</text>
+      <text id="p4-xtick-6" class="tick" x="814" y="266" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">250</text>
+    </g>
+    <g id="p4-series-fy" class="series">
+      <g class="hover">
+        <title>FY: (196, 3.3)</title>
+        <circle id="p4-mark-fy-0" class="point" cx="674.86" cy="93.03" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="674.86" cy="93.03" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>FY: (84, 0.2)</title>
+        <circle id="p4-mark-fy-1" class="point" cx="386.27" cy="135.54" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="386.27" cy="135.54" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>FY: (176, -0.7)</title>
+        <circle id="p4-mark-fy-2" class="point" cx="623.33" cy="147.89" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="623.33" cy="147.89" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>FY: (108, -0.3)</title>
+        <circle id="p4-mark-fy-3" class="point" cx="448.11" cy="142.40" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="448.11" cy="142.40" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>FY: (77, 1.7)</title>
+        <circle id="p4-mark-fy-4" class="point" cx="368.24" cy="114.97" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="368.24" cy="114.97" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>FY: (78, 0.7)</title>
+        <circle id="p4-mark-fy-5" class="point" cx="370.81" cy="128.69" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="370.81" cy="128.69" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>FY: (216, 0.5)</title>
+        <circle id="p4-mark-fy-6" class="point" cx="726.39" cy="131.43" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="726.39" cy="131.43" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>FY: (174, 1.9)</title>
+        <circle id="p4-mark-fy-7" class="point" cx="618.17" cy="112.23" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="618.17" cy="112.23" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>FY: (-3, -2.5)</title>
+        <circle id="p4-mark-fy-8" class="point" cx="162.10" cy="172.57" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="162.10" cy="172.57" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>FY: (80, -0.8)</title>
+        <circle id="p4-mark-fy-9" class="point" cx="375.97" cy="149.26" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="375.97" cy="149.26" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>FY: (85, -6.1)</title>
+        <circle id="p4-mark-fy-10" class="point" cx="388.85" cy="221.94" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="388.85" cy="221.94" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>FY: (165, 0.3)</title>
+        <circle id="p4-mark-fy-11" class="point" cx="594.98" cy="134.17" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="594.98" cy="134.17" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>FY: (89, -3)</title>
+        <circle id="p4-mark-fy-12" class="point" cx="399.16" cy="179.43" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="399.16" cy="179.43" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>FY: (173, 2.9)</title>
+        <circle id="p4-mark-fy-13" class="point" cx="615.60" cy="98.51" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="615.60" cy="98.51" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>FY: (165, 3.6)</title>
+        <circle id="p4-mark-fy-14" class="point" cx="594.98" cy="88.91" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="594.98" cy="88.91" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>FY: (125, 6)</title>
+        <circle id="p4-mark-fy-15" class="point" cx="491.92" cy="56" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="491.92" cy="56" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p4-point-labels" class="labels">
+    </g>
+    <g id="p4-annotations"><!-- panel annotations --></g>
   </svg>
   <g id="brand">
-  <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="845" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -216,40 +513,171 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="860" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:49509/a/c7125c3c575f9cb7e9822495c4ff6ce4.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:53335/a/3a67abb85aeb4a8f8349f50765c32d18.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Answer</h2>
-<p>No. Across 16 enactments of defense-bearing appropriations acts (FY2011-FY2026) and 15 fiscal-year-start CR stalls, the iShares US Aerospace and Defense ETF (ITA) minus SPY averaged +0.47% (enactment) and +0.36% (CR) over 20 trading days, against a random-window mean of +0.15% and a standard deviation of 3.6%. Neither differs from zero (p=0.66 and 0.85), and enactment versus CR do not differ from each other (p=0.93). With n of about 16, only effects near 2.5 points over 20 days (1.3 points over 5 days) could be detected, so modest effects cannot be excluded.</p>
+<p>Weakly, and not reliably. Across 16 final defense-funding enactments (FY2011-FY2026), ITA beat SPY by an average 0.5% over the next 20 trading days (t=0.67), and an equal-weight basket of LMT, NOC, GD, RTX and LHX by 1.1% (t=0.85, 11 of 16 positive). Neither is distinguishable from a random 20-day window (ITA mean 0.13%, sd 3.7%). Later enactments were followed by better returns (ITA r=0.48 with days-late, p about 0.06; late >100 days: +1.9% vs early -1.4%), but a pre-event run-up in late years (ITA +2.5% vs +0.4% for early) suggests momentum or the underlying budget/geopolitical cycle rather than a bill effect. With n=16 only effects of about 2% (ITA) or 3.5% (basket) are detectable.</p>
 </section>
 <section>
-<h2>Method</h2>
-<p>Event dates: enactment = latest_action_date of the act carrying defense funding in law.bills (112-10, 112-74, 113-6, 113-76, 113-235, 114-113, 115-31, 115-141, 115-245, 116-93, 116-260, 117-103, 117-328, 118-47, 119-4, 119-75); most years defense was inside an omnibus or full-year CR. Stall = enactment date of the first CR each fiscal year in fiscal.continuing_resolutions. Return = ITA minus SPY adjusted-close return from the last close on or before the event to trading day +5 / +20. Baseline = all 4,105 overlapping windows 2010-2026.</p><table><tr><th>Group</th><th>n</th><th>Mean excess 5d</th><th>Mean excess 20d</th><th>p vs baseline (20d)</th></tr><tr><td>Enactment</td><td>16</td><td>-0.27%</td><td>+0.47%</td><td>0.66</td></tr><tr><td>First CR of FY</td><td>15</td><td>+0.29%</td><td>+0.36%</td><td>0.85</td></tr><tr><td>All windows</td><td>4,105</td><td>+0.04%</td><td>+0.15%</td><td>sd 3.6%</td></tr></table>
-</section>
-<section>
-<h2>Exclusions</h2>
-<p>The law.bills query used law_type IS NOT NULL, which excluded bills never enacted; it returned 22 enacted acts. I then excluded (dropped) acts without defense funding or not the final vehicle: FY2010 (P.L. 111-118, signed 2009-12-19, dropped because price data starts 2010-01-04), 2009 omnibus 111-8, 112-55, 116-94, 117-... duplicates, 115-31 kept, 118-42 (superseded by 118-47 for defense), 111-117, 116-6. FY2019 on-time defense act is counted in both groups. The headline (20-day enactment mean +0.47%) was not recomputed with the dropped acts; the conclusion is a null either way.</p>
+<h2>Method and exclusions</h2>
+<p>Event = signing date of the act carrying full-year defense funding, from law.bills (the filter law_type IS NOT NULL keeps only enacted laws, removing the many non-enacted bills with similar titles; 22 acts matched the title filter). Acts used: P.L. 112-10, 112-74, 113-6, 113-76, 113-235, 114-113, 115-31, 115-141, 115-245, 116-93, 116-260, 117-103, 117-328, 118-47, 119-75, plus the FY2025 full-year CR P.L. 119-4 (2025-03-15, fiscal.continuing_resolutions). Excluded: FY2010 (Dec 2009; prices start 2010-01-04 so no pre-window), and omnibus acts that did not carry defense (111-8, 111-117, 112-55, 115-... duplicates such as 116-6, 116-94, 118-42 superseded by the defense-carrying act in the same year). Excluding NULL-return windows (x IS NOT NULL) only removed the last 20 trading days from the random baseline (4,233 windows). Weekend signings use the prior trading day. Excess return = cumulative adjusted-close return minus SPY, 20 trading days after (5-day also computed: ITA mean -0.3%) and 20 days before. Basket = equal-weight average of the five primes' window returns. FY2019 (signed 2018-09-28) is the only on-time defense bill, so a CR-vs-on-time test was not run; its post-20d ITA return was -2.5%, coinciding with the Oct 2018 selloff. FY2026 also had an Oct 1-Nov 12 2025 funding gap (fiscal.federal_funding_gaps).</p>
 </section>
 <section>
 <h2>Caveats</h2>
-<p>Events overlap with larger macro moves (Dec 2020 enactment: ITA -2.1% vs SPY +4.0% over 20 days; Sep 2022 CR: +9% excess during the Ukraine-war defense rally), and passage is often anticipated, so a null at these dates does not rule out earlier pricing. Shutdown effects (FY2014, FY2019, FY2026) were not isolated. Single primes and XAR were not tested. Price data ends 2026-05-29. The CR table lacks the FY2026 CRs.</p>
+<p>Signing date is not the market-moving date: passage was usually anticipated. Overlapping regimes (2022 Ukraine, 2025-26 defense rally) dominate some points. 16 events; no leave-one-out run. Adjusted closes from Stooq.</p>
+</section>
+<section>
+<h2>What This Report Does Not Answer</h2>
+<ul><li><strong>Stall side: CR/lapse dates and CR-vs-on-time Oct 1 returns test</strong>: Only FY2019 had defense enacted by Oct 1 in the window, so an on-time group of n=1 makes a CR-vs-on-time Oct-1 test meaningless; not run. Lateness correlation used instead.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>9 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 22 rows — 2519 ms</summary><pre><code>SELECT congress, law_number, title, latest_action_date FROM law.bills WHERE law_type IS NOT NULL AND lower(title) LIKE '%appropriations act%' AND (lower(title) LIKE '%defense%' OR lower(title) LIKE '%consolidated%' OR lower(title) LIKE '%omnibus%' OR lower(title) LIKE '%full-year continuing%') ORDER BY latest_action_date</code></pre></details>
-<details class="sqltoggle"><summary>query — 8 rows — 882 ms</summary><pre><code>SELECT ticker, min(&quot;date&quot;) mn, max(&quot;date&quot;) mx, count(*) n FROM sec.stock_prices WHERE ticker IN ('ITA.US','XAR.US','SPY.US','LMT.US','NOC.US','GD.US','RTX.US','LHX.US','ITA','SPY','LMT','NOC','GD','RTX','LHX','XAR') GROUP BY ticker</code></pre></details>
-<details class="sqltoggle"><summary>query — 61 rows — 855 ms</summary><pre><code>SELECT fiscal_year, public_law, enactment_date, expiration_date FROM fiscal.continuing_resolutions WHERE fiscal_year&gt;=2010 ORDER BY enactment_date</code></pre></details>
-<details class="sqltoggle"><summary>query — 6 rows — 1375 ms</summary><pre><code>SELECT * FROM fiscal.federal_funding_gaps WHERE gap_start_date&gt;='2010-01-01' ORDER BY gap_start_date</code></pre></details>
-<details class="sqltoggle"><summary>query — 16 rows — 2150 ms</summary><pre><code>SELECT fiscal_year, regular_bills_enacted_by_oct1, continuing_resolutions_enacted FROM fiscal.appropriations_timeliness_by_fy WHERE fiscal_year&gt;=2010 ORDER BY fiscal_year</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 4 ms</summary><pre><code>SELECT a.&quot;date&quot; d, a.adjusted_close ita, b.adjusted_close spy, row_number() OVER (ORDER BY a.&quot;date&quot;) rn FROM sec.stock_prices a JOIN sec.stock_prices b ON a.&quot;date&quot;=b.&quot;date&quot; AND b.ticker='SPY.US' WHERE a.ticker='ITA.US'</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>SELECT * FROM (VALUES ('enact',2011,DATE '2011-04-15'),('enact',2012,DATE '2011-12-23'),('enact',2013,DATE '2013-03-26'),('enact',2014,DATE '2014-01-17'),('enact',2015,DATE '2014-12-16'),('enact',2016,DATE '2015-12-18'),('enact',2017,DATE '2017-05-05'),('enact',2018,DATE '2018-03-23'),('enact',2019,DATE '2018-09-28'),('enact',2020,DATE '2019-12-20'),('enact',2021,DATE '2020-12-27'),('enact',2022,DATE '2022-03-15'),('enact',2023,DATE '2022-12-29'),('enact',2024,DATE '2024-03-23'),('enact',2025,DATE '2025-03-15'),('enact',2026,DATE '2026-02-03'),('cr',2011,DATE '2010-09-30'),('cr',2012,DATE '2011-09-30'),('cr',2013,DATE '2012-09-28'),('cr',2014,DATE '2013-09-30'),('cr',2015,DATE '2014-09-19'),('cr',2016,DATE '2015-09-30'),('cr',2017,DATE '2016-09-29'),('cr',2018,DATE '2017-09-08'),('cr',2019,DATE '2018-09-28'),('cr',2020,DATE '2019-09-27'),('cr',2021,DATE '2020-10-01'),('cr',2022,DATE '2021-09-30'),('cr',2023,DATE '2022-09-30'),('cr',2024,DATE '2023-09-30'),('cr',2025,DATE '2024-09-26')) t(kind,fy,ed)</code></pre></details>
-<details class="sqltoggle"><summary>query — 31 rows — 11883 ms</summary><pre><code>WITH px AS (SELECT a.&quot;date&quot; d, a.adjusted_close ita, b.adjusted_close spy, row_number() OVER (ORDER BY a.&quot;date&quot;) rn FROM sec.stock_prices a JOIN sec.stock_prices b ON a.&quot;date&quot;=b.&quot;date&quot; AND b.ticker='SPY.US' WHERE a.ticker='ITA.US'), ev AS (SELECT * FROM (VALUES ('enact',2011,DATE '2011-04-15'),('enact',2012,DATE '2011-12-23'),('enact',2013,DATE '2013-03-26'),('enact',2014,DATE '2014-01-17'),('enact',2015,DATE '2014-12-16'),('enact',2016,DATE '2015-12-18'),('enact',2017,DATE '2017-05-05'),('enact',2018,DATE '2018-03-23'),('enact',2019,DATE '2018-09-28'),('enact',2020,DATE '2019-12-20'),('enact',2021,DATE '2020-12-27'),('enact',2022,DATE '2022-03-15'),('enact',2023,DATE '2022-12-29'),('enact',2024,DATE '2024-03-23'),('enact',2025,DATE '2025-03-15'),('enact',2026,DATE '2026-02-03'),('cr',2011,DATE '2010-09-30'),('cr',2012,DATE '2011-09-30'),('cr',2013,DATE '2012-09-28'),('cr',2014,DATE '2013-09-30'),('cr',2015,DATE '2014-09-19'),('cr',2016,DATE '2015-09-30'),('cr',2017,DATE '2016-09-29'),('cr',2018,DATE '2017-09-08'),('cr',2019,DATE '2018-09-28'),('cr',2020,DATE '2019-09-27'),('cr',2021,DATE '2020-10-01'),('cr',2022,DATE '2021-09-30'),('cr',2023,DATE '2022-09-30'),('cr',2024,DATE '2023-09-30'),('cr',2025,DATE '2024-09-26')) t(kind,fy,ed)), e AS (SELECT ev.kind, ev.fy, ev.ed, (SELECT max(rn) FROM px WHERE px.d&lt;=ev.ed) r0 FROM ev) SELECT e.kind, e.fy, e.ed, p0.d d0, (p5.ita/p0.ita-1)-(p5.spy/p0.spy-1) ex5, (p20.ita/p0.ita-1)-(p20.spy/p0.spy-1) ex20, (p20.ita/p0.ita-1) ita20, (p20.spy/p0.spy-1) spy20 FROM e JOIN px p0 ON p0.rn=e.r0 JOIN px p5 ON p5.rn=e.r0+5 JOIN px p20 ON p20.rn=e.r0+20 ORDER BY e.kind, e.ed</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 12245 ms</summary><pre><code>WITH px AS (SELECT a.&quot;date&quot; d, a.adjusted_close ita, b.adjusted_close spy, row_number() OVER (ORDER BY a.&quot;date&quot;) rn FROM sec.stock_prices a JOIN sec.stock_prices b ON a.&quot;date&quot;=b.&quot;date&quot; AND b.ticker='SPY.US' WHERE a.ticker='ITA.US'), x AS (SELECT a.rn, (b.ita/a.ita-1)-(b.spy/a.spy-1) ex20, (c.ita/a.ita-1)-(c.spy/a.spy-1) ex5 FROM px a JOIN px b ON b.rn=a.rn+20 JOIN px c ON c.rn=a.rn+5) SELECT count(*) n, avg(ex20) m20, stddev_samp(ex20) s20, avg(ex5) m5, stddev_samp(ex5) s5, quantile_cont(ex20,0.05) p05, quantile_cont(ex20,0.95) p95 FROM x</code></pre></details>
+<p>19 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 22 rows — 6503 ms</summary><pre><code>SELECT congress, law_type, law_number, title, latest_action_date FROM law.bills WHERE law_type IS NOT NULL AND lower(title) LIKE '%appropriations act%' AND (lower(title) LIKE '%defense%' OR lower(title) LIKE '%consolidated%' OR lower(title) LIKE '%omnibus%' OR lower(title) LIKE '%full-year continuing%') ORDER BY latest_action_date</code></pre></details>
+<details class="sqltoggle"><summary>query — 17 rows — 2304 ms</summary><pre><code>SELECT * FROM fiscal.appropriations_timeliness_by_fy WHERE fiscal_year &gt;= 2009 ORDER BY fiscal_year</code></pre></details>
+<details class="sqltoggle"><summary>query — 8 rows — 1101 ms</summary><pre><code>SELECT ticker, min(&quot;date&quot;) mn, max(&quot;date&quot;) mx, count(*) n FROM sec.stock_prices WHERE ticker IN ('ITA.US','XAR.US','SPY.US','LMT.US','NOC.US','GD.US','RTX.US','LHX.US') GROUP BY ticker</code></pre></details>
+<details class="sqltoggle"><summary>query — 6 rows — 1844 ms</summary><pre><code>SELECT * FROM fiscal.federal_funding_gaps WHERE gap_end_date &gt;= '2010-01-01' ORDER BY 1</code></pre></details>
+<details class="sqltoggle"><summary>query — 4 rows — 2159 ms</summary><pre><code>SELECT public_law, enactment_date, expiration_date FROM fiscal.continuing_resolutions WHERE enactment_date &gt;= '2025-01-01' ORDER BY enactment_date</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>SELECT s.&quot;date&quot; d, row_number() OVER (ORDER BY s.&quot;date&quot;) rn, s.adjusted_close spy, i.adjusted_close ita,
+ (l.adjusted_close/l0.b + n.adjusted_close/n0.b + g.adjusted_close/g0.b + r.adjusted_close/r0.b + h.adjusted_close/h0.b)/5 bk
+FROM sec.stock_prices s
+JOIN sec.stock_prices i ON i.ticker='ITA.US' AND i.&quot;date&quot;=s.&quot;date&quot;
+JOIN sec.stock_prices l ON l.ticker='LMT.US' AND l.&quot;date&quot;=s.&quot;date&quot;
+JOIN sec.stock_prices n ON n.ticker='NOC.US' AND n.&quot;date&quot;=s.&quot;date&quot;
+JOIN sec.stock_prices g ON g.ticker='GD.US' AND g.&quot;date&quot;=s.&quot;date&quot;
+JOIN sec.stock_prices r ON r.ticker='RTX.US' AND r.&quot;date&quot;=s.&quot;date&quot;
+JOIN sec.stock_prices h ON h.ticker='LHX.US' AND h.&quot;date&quot;=s.&quot;date&quot;
+JOIN (SELECT adjusted_close b FROM sec.stock_prices WHERE ticker='LMT.US' AND &quot;date&quot;='2010-01-04') l0 ON 1=1
+JOIN (SELECT adjusted_close b FROM sec.stock_prices WHERE ticker='NOC.US' AND &quot;date&quot;='2010-01-04') n0 ON 1=1
+JOIN (SELECT adjusted_close b FROM sec.stock_prices WHERE ticker='GD.US' AND &quot;date&quot;='2010-01-04') g0 ON 1=1
+JOIN (SELECT adjusted_close b FROM sec.stock_prices WHERE ticker='RTX.US' AND &quot;date&quot;='2010-01-04') r0 ON 1=1
+JOIN (SELECT adjusted_close b FROM sec.stock_prices WHERE ticker='LHX.US' AND &quot;date&quot;='2010-01-04') h0 ON 1=1
+WHERE s.ticker='SPY.US'</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>SELECT s.&quot;date&quot; d, row_number() OVER (ORDER BY s.&quot;date&quot;) rn, s.adjusted_close spy, i.adjusted_close ita, l.adjusted_close lmt, n.adjusted_close noc, g.adjusted_close gd, r.adjusted_close rtx, h.adjusted_close lhx
+FROM sec.stock_prices s
+JOIN sec.stock_prices i ON i.ticker='ITA.US' AND i.&quot;date&quot;=s.&quot;date&quot;
+JOIN sec.stock_prices l ON l.ticker='LMT.US' AND l.&quot;date&quot;=s.&quot;date&quot;
+JOIN sec.stock_prices n ON n.ticker='NOC.US' AND n.&quot;date&quot;=s.&quot;date&quot;
+JOIN sec.stock_prices g ON g.ticker='GD.US' AND g.&quot;date&quot;=s.&quot;date&quot;
+JOIN sec.stock_prices r ON r.ticker='RTX.US' AND r.&quot;date&quot;=s.&quot;date&quot;
+JOIN sec.stock_prices h ON h.ticker='LHX.US' AND h.&quot;date&quot;=s.&quot;date&quot;
+WHERE s.ticker='SPY.US'</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 8 ms</summary><pre><code>SELECT * FROM (VALUES (2011,DATE '2011-04-15'),(2012,DATE '2011-12-23'),(2013,DATE '2013-03-26'),(2014,DATE '2014-01-17'),(2015,DATE '2014-12-16'),(2016,DATE '2015-12-18'),(2017,DATE '2017-05-05'),(2018,DATE '2018-03-23'),(2019,DATE '2018-09-28'),(2020,DATE '2019-12-20'),(2021,DATE '2020-12-27'),(2022,DATE '2022-03-15'),(2023,DATE '2022-12-29'),(2024,DATE '2024-03-23'),(2025,DATE '2025-03-15'),(2026,DATE '2026-02-03')) t(fy, ed)</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 3 ms</summary><pre><code>SELECT e.fy, e.ed, b.rn0, (e.ed - DATE '1970-01-01') - 0 AS dummy,
+ CAST(date_diff('day', make_date(e.fy-1,10,1), e.ed) AS DOUBLE) late_days,
+ (p20.ita/b.ita-1)-(p20.spy/b.spy-1) ita_post20,
+ ((p20.lmt/b.lmt+p20.noc/b.noc+p20.gd/b.gd+p20.rtx/b.rtx+p20.lhx/b.lhx)/5-1)-(p20.spy/b.spy-1) bk_post20,
+ (p5.ita/b.ita-1)-(p5.spy/b.spy-1) ita_post5,
+ (b.ita/m20.ita-1)-(b.spy/m20.spy-1) ita_pre20,
+ (b.lmt/m20.lmt+b.noc/m20.noc+b.gd/m20.gd+b.rtx/m20.rtx+b.lhx/m20.lhx)/5-1-(b.spy/m20.spy-1) bk_pre20
+FROM ev e
+JOIN (SELECT e2.fy, max(p.rn) rn0 FROM ev e2 JOIN px p ON p.d&lt;=e2.ed GROUP BY e2.fy) k ON k.fy=e.fy
+JOIN px b ON b.rn=k.rn0
+JOIN px p20 ON p20.rn=k.rn0+20
+JOIN px p5 ON p5.rn=k.rn0+5
+JOIN px m20 ON m20.rn=k.rn0-20</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT e.fy, e.ed, k.rn0,
+ CAST(date_diff('day', make_date(e.fy-1,10,1), e.ed) AS DOUBLE) late_days,
+ (p20.ita/b.ita-1)-(p20.spy/b.spy-1) ita_post20,
+ ((p20.lmt/b.lmt+p20.noc/b.noc+p20.gd/b.gd+p20.rtx/b.rtx+p20.lhx/b.lhx)/5-1)-(p20.spy/b.spy-1) bk_post20,
+ (p5.ita/b.ita-1)-(p5.spy/b.spy-1) ita_post5,
+ (b.ita/m20.ita-1)-(b.spy/m20.spy-1) ita_pre20,
+ ((b.lmt/m20.lmt+b.noc/m20.noc+b.gd/m20.gd+b.rtx/m20.rtx+b.lhx/m20.lhx)/5-1)-(b.spy/m20.spy-1) bk_pre20
+FROM ev e
+JOIN (SELECT e2.fy, max(p.rn) rn0 FROM ev e2 JOIN px p ON p.d&lt;=e2.ed GROUP BY e2.fy) k ON k.fy=e.fy
+JOIN px b ON b.rn=k.rn0
+JOIN px p20 ON p20.rn=k.rn0+20
+JOIN px p5 ON p5.rn=k.rn0+5
+JOIN px m20 ON m20.rn=k.rn0-20</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT e.fy, e.ed, k.rn0,
+ (p20.ita/b.ita-1)-(p20.spy/b.spy-1) ita_post20,
+ ((p20.lmt/b.lmt+p20.noc/b.noc+p20.gd/b.gd+p20.rtx/b.rtx+p20.lhx/b.lhx)/5-1)-(p20.spy/b.spy-1) bk_post20,
+ (p5.ita/b.ita-1)-(p5.spy/b.spy-1) ita_post5,
+ (b.ita/m20.ita-1)-(b.spy/m20.spy-1) ita_pre20,
+ ((b.lmt/m20.lmt+b.noc/m20.noc+b.gd/m20.gd+b.rtx/m20.rtx+b.lhx/m20.lhx)/5-1)-(b.spy/m20.spy-1) bk_pre20
+FROM ev e
+JOIN (SELECT e2.fy, max(p.rn) rn0 FROM ev e2 JOIN px p ON p.d&lt;=e2.ed GROUP BY e2.fy) k ON k.fy=e.fy
+JOIN px b ON b.rn=k.rn0
+JOIN px p20 ON p20.rn=k.rn0+20
+JOIN px p5 ON p5.rn=k.rn0+5
+JOIN px m20 ON m20.rn=k.rn0-20</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>SELECT &quot;date&quot; d, row_number() OVER (ORDER BY &quot;date&quot;) rn,
+ max(CASE WHEN ticker='SPY.US' THEN adjusted_close END) spy, max(CASE WHEN ticker='ITA.US' THEN adjusted_close END) ita,
+ max(CASE WHEN ticker='LMT.US' THEN adjusted_close END) lmt, max(CASE WHEN ticker='NOC.US' THEN adjusted_close END) noc,
+ max(CASE WHEN ticker='GD.US' THEN adjusted_close END) gd, max(CASE WHEN ticker='RTX.US' THEN adjusted_close END) rtx,
+ max(CASE WHEN ticker='LHX.US' THEN adjusted_close END) lhx
+FROM sec.stock_prices WHERE ticker IN ('SPY.US','ITA.US','LMT.US','NOC.US','GD.US','RTX.US','LHX.US') AND &quot;date&quot;&gt;='2010-01-01' GROUP BY &quot;date&quot;</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 7544 ms</summary><pre><code>WITH px AS (SELECT &quot;date&quot; d, row_number() OVER (ORDER BY &quot;date&quot;) rn,
+ max(CASE WHEN ticker='SPY.US' THEN adjusted_close END) spy, max(CASE WHEN ticker='ITA.US' THEN adjusted_close END) ita,
+ max(CASE WHEN ticker='LMT.US' THEN adjusted_close END) lmt, max(CASE WHEN ticker='NOC.US' THEN adjusted_close END) noc,
+ max(CASE WHEN ticker='GD.US' THEN adjusted_close END) gd, max(CASE WHEN ticker='RTX.US' THEN adjusted_close END) rtx,
+ max(CASE WHEN ticker='LHX.US' THEN adjusted_close END) lhx
+FROM sec.stock_prices WHERE ticker IN ('SPY.US','ITA.US','LMT.US','NOC.US','GD.US','RTX.US','LHX.US') AND &quot;date&quot;&gt;='2010-01-01' GROUP BY &quot;date&quot;) SELECT count(*) n, min(d), max(d) FROM px</code></pre></details>
+<details class="sqltoggle"><summary>query — 16 rows — 7464 ms</summary><pre><code>WITH ev AS (SELECT * FROM (VALUES (2011,DATE '2011-04-15'),(2012,DATE '2011-12-23'),(2013,DATE '2013-03-26'),(2014,DATE '2014-01-17'),(2015,DATE '2014-12-16'),(2016,DATE '2015-12-18'),(2017,DATE '2017-05-05'),(2018,DATE '2018-03-23'),(2019,DATE '2018-09-28'),(2020,DATE '2019-12-20'),(2021,DATE '2020-12-27'),(2022,DATE '2022-03-15'),(2023,DATE '2022-12-29'),(2024,DATE '2024-03-23'),(2025,DATE '2025-03-15'),(2026,DATE '2026-02-03')) t(fy, ed)), px AS (SELECT &quot;date&quot; d, row_number() OVER (ORDER BY &quot;date&quot;) rn,
+ max(CASE WHEN ticker='SPY.US' THEN adjusted_close END) spy, max(CASE WHEN ticker='ITA.US' THEN adjusted_close END) ita,
+ max(CASE WHEN ticker='LMT.US' THEN adjusted_close END) lmt, max(CASE WHEN ticker='NOC.US' THEN adjusted_close END) noc,
+ max(CASE WHEN ticker='GD.US' THEN adjusted_close END) gd, max(CASE WHEN ticker='RTX.US' THEN adjusted_close END) rtx,
+ max(CASE WHEN ticker='LHX.US' THEN adjusted_close END) lhx
+FROM sec.stock_prices WHERE ticker IN ('SPY.US','ITA.US','LMT.US','NOC.US','GD.US','RTX.US','LHX.US') AND &quot;date&quot;&gt;='2010-01-01' GROUP BY &quot;date&quot;) SELECT e.fy, max(p.rn) rn0 FROM ev e JOIN px p ON p.d&lt;=e.ed GROUP BY e.fy ORDER BY e.fy</code></pre></details>
+<details class="sqltoggle"><summary>query — 64 rows — 846 ms</summary><pre><code>WITH px AS (SELECT &quot;date&quot; d, row_number() OVER (ORDER BY &quot;date&quot;) rn,
+ max(CASE WHEN ticker='SPY.US' THEN adjusted_close END) spy, max(CASE WHEN ticker='ITA.US' THEN adjusted_close END) ita,
+ max(CASE WHEN ticker='LMT.US' THEN adjusted_close END) lmt, max(CASE WHEN ticker='NOC.US' THEN adjusted_close END) noc,
+ max(CASE WHEN ticker='GD.US' THEN adjusted_close END) gd, max(CASE WHEN ticker='RTX.US' THEN adjusted_close END) rtx,
+ max(CASE WHEN ticker='LHX.US' THEN adjusted_close END) lhx
+FROM sec.stock_prices WHERE ticker IN ('SPY.US','ITA.US','LMT.US','NOC.US','GD.US','RTX.US','LHX.US') AND &quot;date&quot;&gt;='2010-01-01' GROUP BY &quot;date&quot;) SELECT k.fy, p.rn - k.rn0 off, p.d, p.spy, p.ita, p.lmt, p.noc, p.gd, p.rtx, p.lhx FROM (VALUES (2011,325),(2012,500),(2013,812),(2014,1018),(2015,1248),(2016,1502),(2017,1848),(2018,2070),(2019,2201),(2020,2510),(2021,2765),(2022,3071),(2023,3271),(2024,3579),(2025,3823),(2026,4046)) k(fy,rn0) JOIN px p ON p.rn IN (k.rn0-20, k.rn0, k.rn0+5, k.rn0+20) ORDER BY k.fy, p.rn</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1637 ms</summary><pre><code>WITH px AS (SELECT &quot;date&quot; d, row_number() OVER (ORDER BY &quot;date&quot;) rn,
+ max(CASE WHEN ticker='SPY.US' THEN adjusted_close END) spy, max(CASE WHEN ticker='ITA.US' THEN adjusted_close END) ita,
+ max(CASE WHEN ticker='LMT.US' THEN adjusted_close END) lmt, max(CASE WHEN ticker='NOC.US' THEN adjusted_close END) noc,
+ max(CASE WHEN ticker='GD.US' THEN adjusted_close END) gd, max(CASE WHEN ticker='RTX.US' THEN adjusted_close END) rtx,
+ max(CASE WHEN ticker='LHX.US' THEN adjusted_close END) lhx
+FROM sec.stock_prices WHERE ticker IN ('SPY.US','ITA.US','LMT.US','NOC.US','GD.US','RTX.US','LHX.US') AND &quot;date&quot;&gt;='2010-01-01' GROUP BY &quot;date&quot;) SELECT count(*) n, avg(x) m, stddev_samp(x) sd, quantile_cont(x,0.05) q05, quantile_cont(x,0.95) q95, avg(y) my, stddev_samp(y) sdy FROM (SELECT (lead(ita,20) OVER (ORDER BY rn)/ita-1)-(lead(spy,20) OVER (ORDER BY rn)/spy-1) x, ((lead(lmt,20) OVER (ORDER BY rn)/lmt+lead(noc,20) OVER (ORDER BY rn)/noc+lead(gd,20) OVER (ORDER BY rn)/gd+lead(rtx,20) OVER (ORDER BY rn)/rtx+lead(lhx,20) OVER (ORDER BY rn)/lhx)/5-1)-(lead(spy,20) OVER (ORDER BY rn)/spy-1) y FROM px) t WHERE x IS NOT NULL</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT k.fy, k.late,
+ (p20.ita/b.ita-1)-(p20.spy/b.spy-1) ita20,
+ ((p20.lmt/b.lmt+p20.noc/b.noc+p20.gd/b.gd+p20.rtx/b.rtx+p20.lhx/b.lhx)/5-1)-(p20.spy/b.spy-1) bk20,
+ (p5.ita/b.ita-1)-(p5.spy/b.spy-1) ita5,
+ (b.ita/m.ita-1)-(b.spy/m.spy-1) itapre,
+ ((b.lmt/m.lmt+b.noc/m.noc+b.gd/m.gd+b.rtx/m.rtx+b.lhx/m.lhx)/5-1)-(b.spy/m.spy-1) bkpre
+FROM (VALUES (2011,325,196),(2012,500,84),(2013,812,176),(2014,1018,108),(2015,1248,77),(2016,1502,78),(2017,1848,216),(2018,2070,174),(2019,2201,-3),(2020,2510,80),(2021,2765,85),(2022,3071,165),(2023,3271,89),(2024,3579,173),(2025,3823,165),(2026,4046,125)) k(fy,rn0,late)
+JOIN px b ON b.rn=k.rn0 JOIN px p20 ON p20.rn=k.rn0+20 JOIN px p5 ON p5.rn=k.rn0+5 JOIN px m ON m.rn=k.rn0-20</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 3896 ms</summary><pre><code>WITH evr2 AS (WITH px AS (SELECT &quot;date&quot; d, row_number() OVER (ORDER BY &quot;date&quot;) rn,
+ max(CASE WHEN ticker='SPY.US' THEN adjusted_close END) spy, max(CASE WHEN ticker='ITA.US' THEN adjusted_close END) ita,
+ max(CASE WHEN ticker='LMT.US' THEN adjusted_close END) lmt, max(CASE WHEN ticker='NOC.US' THEN adjusted_close END) noc,
+ max(CASE WHEN ticker='GD.US' THEN adjusted_close END) gd, max(CASE WHEN ticker='RTX.US' THEN adjusted_close END) rtx,
+ max(CASE WHEN ticker='LHX.US' THEN adjusted_close END) lhx
+FROM sec.stock_prices WHERE ticker IN ('SPY.US','ITA.US','LMT.US','NOC.US','GD.US','RTX.US','LHX.US') AND &quot;date&quot;&gt;='2010-01-01' GROUP BY &quot;date&quot;) SELECT k.fy, k.late,
+ (p20.ita/b.ita-1)-(p20.spy/b.spy-1) ita20,
+ ((p20.lmt/b.lmt+p20.noc/b.noc+p20.gd/b.gd+p20.rtx/b.rtx+p20.lhx/b.lhx)/5-1)-(p20.spy/b.spy-1) bk20,
+ (p5.ita/b.ita-1)-(p5.spy/b.spy-1) ita5,
+ (b.ita/m.ita-1)-(b.spy/m.spy-1) itapre,
+ ((b.lmt/m.lmt+b.noc/m.noc+b.gd/m.gd+b.rtx/m.rtx+b.lhx/m.lhx)/5-1)-(b.spy/m.spy-1) bkpre
+FROM (VALUES (2011,325,196),(2012,500,84),(2013,812,176),(2014,1018,108),(2015,1248,77),(2016,1502,78),(2017,1848,216),(2018,2070,174),(2019,2201,-3),(2020,2510,80),(2021,2765,85),(2022,3071,165),(2023,3271,89),(2024,3579,173),(2025,3823,165),(2026,4046,125)) k(fy,rn0,late)
+JOIN px b ON b.rn=k.rn0 JOIN px p20 ON p20.rn=k.rn0+20 JOIN px p5 ON p5.rn=k.rn0+5 JOIN px m ON m.rn=k.rn0-20) SELECT count(*) n, avg(ita20) ita20, stddev_samp(ita20) sd_i, avg(bk20) bk20, stddev_samp(bk20) sd_b, avg(ita5) ita5, avg(itapre) itapre, avg(bkpre) bkpre, corr(late,ita20) r_i, corr(late,bk20) r_b, corr(late,itapre) r_ipre, corr(late,bkpre) r_bpre, sum(CASE WHEN ita20&gt;0 THEN 1 ELSE 0 END) pos_i, sum(CASE WHEN bk20&gt;0 THEN 1 ELSE 0 END) pos_b, avg(CASE WHEN late&gt;100 THEN ita20 END) i_late, avg(CASE WHEN late&lt;=100 THEN ita20 END) i_early, avg(CASE WHEN late&gt;100 THEN bk20 END) b_late, avg(CASE WHEN late&lt;=100 THEN bk20 END) b_early, avg(CASE WHEN late&gt;100 THEN itapre END) ipre_late, avg(CASE WHEN late&lt;=100 THEN itapre END) ipre_early FROM evr2</code></pre></details>
+<details class="sqltoggle"><summary>query — 16 rows — 2932 ms</summary><pre><code>WITH evr2 AS (WITH px AS (SELECT &quot;date&quot; d, row_number() OVER (ORDER BY &quot;date&quot;) rn,
+ max(CASE WHEN ticker='SPY.US' THEN adjusted_close END) spy, max(CASE WHEN ticker='ITA.US' THEN adjusted_close END) ita,
+ max(CASE WHEN ticker='LMT.US' THEN adjusted_close END) lmt, max(CASE WHEN ticker='NOC.US' THEN adjusted_close END) noc,
+ max(CASE WHEN ticker='GD.US' THEN adjusted_close END) gd, max(CASE WHEN ticker='RTX.US' THEN adjusted_close END) rtx,
+ max(CASE WHEN ticker='LHX.US' THEN adjusted_close END) lhx
+FROM sec.stock_prices WHERE ticker IN ('SPY.US','ITA.US','LMT.US','NOC.US','GD.US','RTX.US','LHX.US') AND &quot;date&quot;&gt;='2010-01-01' GROUP BY &quot;date&quot;) SELECT k.fy, k.late,
+ (p20.ita/b.ita-1)-(p20.spy/b.spy-1) ita20,
+ ((p20.lmt/b.lmt+p20.noc/b.noc+p20.gd/b.gd+p20.rtx/b.rtx+p20.lhx/b.lhx)/5-1)-(p20.spy/b.spy-1) bk20,
+ (p5.ita/b.ita-1)-(p5.spy/b.spy-1) ita5,
+ (b.ita/m.ita-1)-(b.spy/m.spy-1) itapre,
+ ((b.lmt/m.lmt+b.noc/m.noc+b.gd/m.gd+b.rtx/m.rtx+b.lhx/m.lhx)/5-1)-(b.spy/m.spy-1) bkpre
+FROM (VALUES (2011,325,196),(2012,500,84),(2013,812,176),(2014,1018,108),(2015,1248,77),(2016,1502,78),(2017,1848,216),(2018,2070,174),(2019,2201,-3),(2020,2510,80),(2021,2765,85),(2022,3071,165),(2023,3271,89),(2024,3579,173),(2025,3823,165),(2026,4046,125)) k(fy,rn0,late)
+JOIN px b ON b.rn=k.rn0 JOIN px p20 ON p20.rn=k.rn0+20 JOIN px p5 ON p5.rn=k.rn0+5 JOIN px m ON m.rn=k.rn0-20) SELECT fy, late, round(ita20*100,1) ita20, round(bk20*100,1) bk20, round(ita5*100,1) ita5, round(itapre*100,1) itapre, round(bkpre*100,1) bkpre FROM evr2 ORDER BY fy</code></pre></details>
 
+</section>
+<section class="sources">
+<h2>Sources</h2>
+<ol>
+<li><a href="https://stooq.com">sec.stock_prices</a> <span class="note">— ITA, SPY, LMT, NOC, GD, RTX, LHX; to 2026-12-02</span></li>
+<li><a href="https://www.congress.gov">law.bills</a> <span class="note">— appropriations act enactment dates</span></li>
+<li><a href="https://www.everycrsreport.com/reports/R46595.html">CRS R46595 / RS20348 via fiscal.* tables</a></li>
+</ol>
 </section>
 <footer>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
