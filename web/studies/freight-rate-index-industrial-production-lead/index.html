@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Truck and rail freight volumes do not lead industrial production in BTS data: they move with it, and rail carloads trail it by about a month</title>
+<title>Truck and rail freight move with industrial production, not ahead of it: the measured lead is about zero months</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -107,8 +107,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Truck and rail freight volumes do not lead industrial production in BTS data: they move with it, and rail carloads trail it by about a month</h1>
-<p class="subtitle">BTS Transportation Services Index (ATA truck tonnage, AAR carloads, seasonally adjusted) vs Fed industrial production, monthly Jan 2000 to Sep 2026</p>
+<h1>Truck and rail freight move with industrial production, not ahead of it: the measured lead is about zero months</h1>
 </header>
 <figure class="board">
 <!--
@@ -156,196 +155,329 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     }
   </style>
   <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Correlation with industrial production YoY growth, by lead (months)</text>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:16px">Correlation of 3-month IP growth with freight growth at lag k (k&gt;0 = freight leads IP)</text>
   <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
   <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
     <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Freight leading IP by k months</text>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Lag profile, 2000-2026 (BTS TSI table)</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="63" y1="238" x2="390" y2="238" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-0" class="tick" x="55" y="242" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.0</text>
-      <line class="grid" x1="63" y1="201.60" x2="390" y2="201.60" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-1" class="tick" x="55" y="205.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.2</text>
-      <line class="grid" x1="63" y1="165.20" x2="390" y2="165.20" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-2" class="tick" x="55" y="169.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.4</text>
-      <line class="grid" x1="63" y1="128.80" x2="390" y2="128.80" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-3" class="tick" x="55" y="132.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.6</text>
-      <line class="grid" x1="63" y1="92.40" x2="390" y2="92.40" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-4" class="tick" x="55" y="96.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.8</text>
-      <line class="grid" x1="63" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-5" class="tick" x="55" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.0</text>
+      <line class="grid" x1="69" y1="218" x2="390" y2="218" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-0" class="tick" x="61" y="222" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.2</text>
+      <line class="grid" x1="69" y1="185.60" x2="390" y2="185.60" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-1" class="tick" x="61" y="189.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.0</text>
+      <line class="grid" x1="69" y1="153.20" x2="390" y2="153.20" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-2" class="tick" x="61" y="157.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.2</text>
+      <line class="grid" x1="69" y1="120.80" x2="390" y2="120.80" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-3" class="tick" x="61" y="124.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.4</text>
+      <line class="grid" x1="69" y1="88.40" x2="390" y2="88.40" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-4" class="tick" x="61" y="92.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.6</text>
+      <line class="grid" x1="69" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-5" class="tick" x="61" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.8</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="63" y1="56" x2="63" y2="238" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="63" y1="238" x2="390" y2="238" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="69" y1="56" x2="69" y2="218" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="69" y1="218" x2="390" y2="218" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <text id="p1-x-axis-title" class="axis-title" x="226.50" y="282" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">Months freight leads</text>
-    <text id="p1-y-axis-title" class="axis-title" x="14" y="147" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 147)">Correlation</text>
+    <text id="p1-x-axis-title" class="axis-title" x="229.50" y="262" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">k months (freight leads IP if &gt;0)</text>
+    <text id="p1-y-axis-title" class="axis-title" x="14" y="137" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 137)">correlation</text>
     <g id="p1-x-axis-labels">
-      <text id="p1-xtick-0" class="tick" x="90.25" y="256" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
-      <text id="p1-xtick-1" class="tick" x="144.75" y="256" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1</text>
-      <text id="p1-xtick-2" class="tick" x="199.25" y="256" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2</text>
-      <text id="p1-xtick-3" class="tick" x="253.75" y="256" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">3</text>
-      <text id="p1-xtick-4" class="tick" x="308.25" y="256" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">4</text>
-      <text id="p1-xtick-6" class="tick" x="362.75" y="256" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">6</text>
-    </g>
-    <g id="p1-series-truck-tonnage" class="series">
-      <path id="p1-line-truck-tonnage" class="line" d="M 90.25 114.24 L 144.75 123.34 L 199.25 136.08 L 253.75 148.82 L 308.25 159.74 L 362.75 188.86" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-      <g class="hover">
-        <title>0 — Truck tonnage: 0.68</title>
-        <circle id="p1-mark-truck-tonnage-0" class="point" cx="90.25" cy="114.24" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="90.25" cy="114.24" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>1 — Truck tonnage: 0.63</title>
-        <circle id="p1-mark-truck-tonnage-1" class="point" cx="144.75" cy="123.34" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="144.75" cy="123.34" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2 — Truck tonnage: 0.56</title>
-        <circle id="p1-mark-truck-tonnage-2" class="point" cx="199.25" cy="136.08" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="199.25" cy="136.08" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>3 — Truck tonnage: 0.49</title>
-        <circle id="p1-mark-truck-tonnage-3" class="point" cx="253.75" cy="148.82" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="253.75" cy="148.82" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>4 — Truck tonnage: 0.43</title>
-        <circle id="p1-mark-truck-tonnage-4" class="point" cx="308.25" cy="159.74" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="308.25" cy="159.74" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>6 — Truck tonnage: 0.27</title>
-        <circle id="p1-mark-truck-tonnage-6" class="point" cx="362.75" cy="188.86" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="362.75" cy="188.86" r="8" fill="#000" fill-opacity="0"/>
-      </g>
+      <text id="p1-xtick-6" class="tick" x="81.35" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-6</text>
+      <text id="p1-xtick-5" class="tick" x="106.04" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-5</text>
+      <text id="p1-xtick-4" class="tick" x="130.73" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-4</text>
+      <text id="p1-xtick-3" class="tick" x="155.42" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-3</text>
+      <text id="p1-xtick-2" class="tick" x="180.12" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-2</text>
+      <text id="p1-xtick-1" class="tick" x="204.81" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-1</text>
+      <text id="p1-xtick-0" class="tick" x="229.50" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
+      <text id="p1-xtick-1" class="tick" x="254.19" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1</text>
+      <text id="p1-xtick-2" class="tick" x="278.88" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2</text>
+      <text id="p1-xtick-3" class="tick" x="303.58" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">3</text>
+      <text id="p1-xtick-4" class="tick" x="328.27" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">4</text>
+      <text id="p1-xtick-5" class="tick" x="352.96" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">5</text>
+      <text id="p1-xtick-6" class="tick" x="377.65" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">6</text>
     </g>
     <g id="p1-series-rail-carloads" class="series">
-      <path id="p1-line-rail-carloads" class="line" d="M 90.25 85.12 L 144.75 99.68 L 199.25 117.88 L 253.75 130.62 L 308.25 141.54 L 362.75 167.02" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="p1-line-rail-carloads" class="line" d="M 81.35 187.22 L 106.04 188.84 L 130.73 188.84 L 155.42 180.74 L 180.12 138.62 L 204.81 91.64 L 229.50 68.96 L 254.19 111.08 L 278.88 159.68 L 303.58 196.94 L 328.27 190.46 L 352.96 179.12 L 377.65 169.40" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <g class="hover">
-        <title>0 — Rail carloads: 0.84</title>
-        <circle id="p1-mark-rail-carloads-0" class="point" cx="90.25" cy="85.12" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="90.25" cy="85.12" r="8" fill="#000" fill-opacity="0"/>
+        <title>-6 — Rail carloads: -0.01</title>
+        <circle id="p1-mark-rail-carloads-6" class="point" cx="81.35" cy="187.22" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="81.35" cy="187.22" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>1 — Rail carloads: 0.76</title>
-        <circle id="p1-mark-rail-carloads-1" class="point" cx="144.75" cy="99.68" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="144.75" cy="99.68" r="8" fill="#000" fill-opacity="0"/>
+        <title>-5 — Rail carloads: -0.02</title>
+        <circle id="p1-mark-rail-carloads-5" class="point" cx="106.04" cy="188.84" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="106.04" cy="188.84" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2 — Rail carloads: 0.66</title>
-        <circle id="p1-mark-rail-carloads-2" class="point" cx="199.25" cy="117.88" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="199.25" cy="117.88" r="8" fill="#000" fill-opacity="0"/>
+        <title>-4 — Rail carloads: -0.02</title>
+        <circle id="p1-mark-rail-carloads-4" class="point" cx="130.73" cy="188.84" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="130.73" cy="188.84" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>3 — Rail carloads: 0.59</title>
-        <circle id="p1-mark-rail-carloads-3" class="point" cx="253.75" cy="130.62" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="253.75" cy="130.62" r="8" fill="#000" fill-opacity="0"/>
+        <title>-3 — Rail carloads: 0.03</title>
+        <circle id="p1-mark-rail-carloads-3" class="point" cx="155.42" cy="180.74" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="155.42" cy="180.74" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>4 — Rail carloads: 0.53</title>
-        <circle id="p1-mark-rail-carloads-4" class="point" cx="308.25" cy="141.54" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="308.25" cy="141.54" r="8" fill="#000" fill-opacity="0"/>
+        <title>-2 — Rail carloads: 0.29</title>
+        <circle id="p1-mark-rail-carloads-2" class="point" cx="180.12" cy="138.62" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="180.12" cy="138.62" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>6 — Rail carloads: 0.39</title>
-        <circle id="p1-mark-rail-carloads-6" class="point" cx="362.75" cy="167.02" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="362.75" cy="167.02" r="8" fill="#000" fill-opacity="0"/>
+        <title>-1 — Rail carloads: 0.58</title>
+        <circle id="p1-mark-rail-carloads-1" class="point" cx="204.81" cy="91.64" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="204.81" cy="91.64" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>0 — Rail carloads: 0.72</title>
+        <circle id="p1-mark-rail-carloads-0" class="point" cx="229.50" cy="68.96" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="229.50" cy="68.96" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>1 — Rail carloads: 0.46</title>
+        <circle id="p1-mark-rail-carloads-1" class="point" cx="254.19" cy="111.08" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="254.19" cy="111.08" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2 — Rail carloads: 0.16</title>
+        <circle id="p1-mark-rail-carloads-2" class="point" cx="278.88" cy="159.68" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="278.88" cy="159.68" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>3 — Rail carloads: -0.07</title>
+        <circle id="p1-mark-rail-carloads-3" class="point" cx="303.58" cy="196.94" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="303.58" cy="196.94" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>4 — Rail carloads: -0.03</title>
+        <circle id="p1-mark-rail-carloads-4" class="point" cx="328.27" cy="190.46" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="328.27" cy="190.46" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>5 — Rail carloads: 0.04</title>
+        <circle id="p1-mark-rail-carloads-5" class="point" cx="352.96" cy="179.12" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="352.96" cy="179.12" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>6 — Rail carloads: 0.1</title>
+        <circle id="p1-mark-rail-carloads-6" class="point" cx="377.65" cy="169.40" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="377.65" cy="169.40" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p1-series-truck-tonnage" class="series">
+      <path id="p1-line-truck-tonnage" class="line" d="M 81.35 159.68 L 106.04 153.20 L 130.73 159.68 L 155.42 175.88 L 180.12 161.30 L 204.81 130.52 L 229.50 104.60 L 254.19 124.04 L 278.88 154.82 L 303.58 177.50 L 328.27 172.64 L 352.96 166.16 L 377.65 174.26" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <g class="hover">
+        <title>-6 — Truck tonnage: 0.16</title>
+        <circle id="p1-mark-truck-tonnage-6" class="point" cx="81.35" cy="159.68" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="81.35" cy="159.68" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>-5 — Truck tonnage: 0.2</title>
+        <circle id="p1-mark-truck-tonnage-5" class="point" cx="106.04" cy="153.20" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="106.04" cy="153.20" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>-4 — Truck tonnage: 0.16</title>
+        <circle id="p1-mark-truck-tonnage-4" class="point" cx="130.73" cy="159.68" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="130.73" cy="159.68" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>-3 — Truck tonnage: 0.06</title>
+        <circle id="p1-mark-truck-tonnage-3" class="point" cx="155.42" cy="175.88" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="155.42" cy="175.88" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>-2 — Truck tonnage: 0.15</title>
+        <circle id="p1-mark-truck-tonnage-2" class="point" cx="180.12" cy="161.30" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="180.12" cy="161.30" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>-1 — Truck tonnage: 0.34</title>
+        <circle id="p1-mark-truck-tonnage-1" class="point" cx="204.81" cy="130.52" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="204.81" cy="130.52" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>0 — Truck tonnage: 0.5</title>
+        <circle id="p1-mark-truck-tonnage-0" class="point" cx="229.50" cy="104.60" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="229.50" cy="104.60" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>1 — Truck tonnage: 0.38</title>
+        <circle id="p1-mark-truck-tonnage-1" class="point" cx="254.19" cy="124.04" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="254.19" cy="124.04" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2 — Truck tonnage: 0.19</title>
+        <circle id="p1-mark-truck-tonnage-2" class="point" cx="278.88" cy="154.82" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="278.88" cy="154.82" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>3 — Truck tonnage: 0.05</title>
+        <circle id="p1-mark-truck-tonnage-3" class="point" cx="303.58" cy="177.50" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="303.58" cy="177.50" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>4 — Truck tonnage: 0.08</title>
+        <circle id="p1-mark-truck-tonnage-4" class="point" cx="328.27" cy="172.64" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="328.27" cy="172.64" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>5 — Truck tonnage: 0.12</title>
+        <circle id="p1-mark-truck-tonnage-5" class="point" cx="352.96" cy="166.16" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="352.96" cy="166.16" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>6 — Truck tonnage: 0.07</title>
+        <circle id="p1-mark-truck-tonnage-6" class="point" cx="377.65" cy="174.26" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="377.65" cy="174.26" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p1-series-rail-ex-shock-years" class="series">
+      <path id="p1-line-rail-ex-shock-years" class="line" d="M 81.35 166.16 L 106.04 169.40 L 130.73 175.88 L 155.42 175.88 L 180.12 154.82 L 204.81 138.62 L 229.50 128.90 L 254.19 151.58 L 278.88 161.30 L 303.58 174.26 L 328.27 164.54 L 352.96 171.02 L 377.65 166.16" fill="none" stroke="#059669" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <g class="hover">
+        <title>-6 — Rail, ex-shock years: 0.12</title>
+        <circle id="p1-mark-rail-ex-shock-years-6" class="point" cx="81.35" cy="166.16" r="3" fill="#059669"/>
+        <circle class="hit" cx="81.35" cy="166.16" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>-5 — Rail, ex-shock years: 0.1</title>
+        <circle id="p1-mark-rail-ex-shock-years-5" class="point" cx="106.04" cy="169.40" r="3" fill="#059669"/>
+        <circle class="hit" cx="106.04" cy="169.40" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>-4 — Rail, ex-shock years: 0.06</title>
+        <circle id="p1-mark-rail-ex-shock-years-4" class="point" cx="130.73" cy="175.88" r="3" fill="#059669"/>
+        <circle class="hit" cx="130.73" cy="175.88" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>-3 — Rail, ex-shock years: 0.06</title>
+        <circle id="p1-mark-rail-ex-shock-years-3" class="point" cx="155.42" cy="175.88" r="3" fill="#059669"/>
+        <circle class="hit" cx="155.42" cy="175.88" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>-2 — Rail, ex-shock years: 0.19</title>
+        <circle id="p1-mark-rail-ex-shock-years-2" class="point" cx="180.12" cy="154.82" r="3" fill="#059669"/>
+        <circle class="hit" cx="180.12" cy="154.82" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>-1 — Rail, ex-shock years: 0.29</title>
+        <circle id="p1-mark-rail-ex-shock-years-1" class="point" cx="204.81" cy="138.62" r="3" fill="#059669"/>
+        <circle class="hit" cx="204.81" cy="138.62" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>0 — Rail, ex-shock years: 0.35</title>
+        <circle id="p1-mark-rail-ex-shock-years-0" class="point" cx="229.50" cy="128.90" r="3" fill="#059669"/>
+        <circle class="hit" cx="229.50" cy="128.90" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>1 — Rail, ex-shock years: 0.21</title>
+        <circle id="p1-mark-rail-ex-shock-years-1" class="point" cx="254.19" cy="151.58" r="3" fill="#059669"/>
+        <circle class="hit" cx="254.19" cy="151.58" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2 — Rail, ex-shock years: 0.15</title>
+        <circle id="p1-mark-rail-ex-shock-years-2" class="point" cx="278.88" cy="161.30" r="3" fill="#059669"/>
+        <circle class="hit" cx="278.88" cy="161.30" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>3 — Rail, ex-shock years: 0.07</title>
+        <circle id="p1-mark-rail-ex-shock-years-3" class="point" cx="303.58" cy="174.26" r="3" fill="#059669"/>
+        <circle class="hit" cx="303.58" cy="174.26" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>4 — Rail, ex-shock years: 0.13</title>
+        <circle id="p1-mark-rail-ex-shock-years-4" class="point" cx="328.27" cy="164.54" r="3" fill="#059669"/>
+        <circle class="hit" cx="328.27" cy="164.54" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>5 — Rail, ex-shock years: 0.09</title>
+        <circle id="p1-mark-rail-ex-shock-years-5" class="point" cx="352.96" cy="171.02" r="3" fill="#059669"/>
+        <circle class="hit" cx="352.96" cy="171.02" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>6 — Rail, ex-shock years: 0.12</title>
+        <circle id="p1-mark-rail-ex-shock-years-6" class="point" cx="377.65" cy="166.16" r="3" fill="#059669"/>
+        <circle class="hit" cx="377.65" cy="166.16" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p1-series-truck-ex-shock-years" class="series">
+      <path id="p1-line-truck-ex-shock-years" class="line" d="M 81.35 153.20 L 106.04 158.06 L 130.73 167.78 L 155.42 175.88 L 180.12 172.64 L 204.81 166.16 L 229.50 162.92 L 254.19 162.92 L 278.88 167.78 L 303.58 177.50 L 328.27 180.74 L 352.96 180.74 L 377.65 182.36" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <g class="hover">
+        <title>-6 — Truck, ex-shock years: 0.2</title>
+        <circle id="p1-mark-truck-ex-shock-years-6" class="point" cx="81.35" cy="153.20" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="81.35" cy="153.20" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>-5 — Truck, ex-shock years: 0.17</title>
+        <circle id="p1-mark-truck-ex-shock-years-5" class="point" cx="106.04" cy="158.06" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="106.04" cy="158.06" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>-4 — Truck, ex-shock years: 0.11</title>
+        <circle id="p1-mark-truck-ex-shock-years-4" class="point" cx="130.73" cy="167.78" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="130.73" cy="167.78" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>-3 — Truck, ex-shock years: 0.06</title>
+        <circle id="p1-mark-truck-ex-shock-years-3" class="point" cx="155.42" cy="175.88" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="155.42" cy="175.88" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>-2 — Truck, ex-shock years: 0.08</title>
+        <circle id="p1-mark-truck-ex-shock-years-2" class="point" cx="180.12" cy="172.64" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="180.12" cy="172.64" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>-1 — Truck, ex-shock years: 0.12</title>
+        <circle id="p1-mark-truck-ex-shock-years-1" class="point" cx="204.81" cy="166.16" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="204.81" cy="166.16" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>0 — Truck, ex-shock years: 0.14</title>
+        <circle id="p1-mark-truck-ex-shock-years-0" class="point" cx="229.50" cy="162.92" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="229.50" cy="162.92" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>1 — Truck, ex-shock years: 0.14</title>
+        <circle id="p1-mark-truck-ex-shock-years-1" class="point" cx="254.19" cy="162.92" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="254.19" cy="162.92" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2 — Truck, ex-shock years: 0.11</title>
+        <circle id="p1-mark-truck-ex-shock-years-2" class="point" cx="278.88" cy="167.78" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="278.88" cy="167.78" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>3 — Truck, ex-shock years: 0.05</title>
+        <circle id="p1-mark-truck-ex-shock-years-3" class="point" cx="303.58" cy="177.50" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="303.58" cy="177.50" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>4 — Truck, ex-shock years: 0.03</title>
+        <circle id="p1-mark-truck-ex-shock-years-4" class="point" cx="328.27" cy="180.74" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="328.27" cy="180.74" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>5 — Truck, ex-shock years: 0.03</title>
+        <circle id="p1-mark-truck-ex-shock-years-5" class="point" cx="352.96" cy="180.74" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="352.96" cy="180.74" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>6 — Truck, ex-shock years: 0.02</title>
+        <circle id="p1-mark-truck-ex-shock-years-6" class="point" cx="377.65" cy="182.36" r="3" fill="#7c3aed"/>
+        <circle class="hit" cx="377.65" cy="182.36" r="8" fill="#000" fill-opacity="0"/>
       </g>
     </g>
     <g id="p1-legend">
-      <rect id="p1-legend-swatch-truck-tonnage" x="109" y="296" width="11" height="11" fill="#2563eb"/>
-      <text id="p1-legend-label-truck-tonnage" class="legend-label" x="125" y="305" fill="#1f2328" font-size="11" style="font-size:11px">Truck tonnage</text>
-      <rect id="p1-legend-swatch-rail-carloads" x="219" y="296" width="11" height="11" fill="#ea580c"/>
-      <text id="p1-legend-label-rail-carloads" class="legend-label" x="235" y="305" fill="#1f2328" font-size="11" style="font-size:11px">Rail carloads</text>
+      <rect id="p1-legend-swatch-rail-carloads" x="39" y="276" width="11" height="11" fill="#2563eb"/>
+      <text id="p1-legend-label-rail-carloads" class="legend-label" x="55" y="285" fill="#1f2328" font-size="11" style="font-size:11px">Rail carloads</text>
+      <rect id="p1-legend-swatch-truck-tonnage" x="139" y="276" width="11" height="11" fill="#ea580c"/>
+      <text id="p1-legend-label-truck-tonnage" class="legend-label" x="155" y="285" fill="#1f2328" font-size="11" style="font-size:11px">Truck tonnage</text>
+      <rect id="p1-legend-swatch-rail-ex-shock-years" x="249" y="276" width="11" height="11" fill="#059669"/>
+      <text id="p1-legend-label-rail-ex-shock-years" class="legend-label" x="265" y="285" fill="#1f2328" font-size="11" style="font-size:11px">Rail, ex-shock years</text>
+      <rect id="p1-legend-swatch-truck-ex-shock-years" x="138" y="296" width="11" height="11" fill="#7c3aed"/>
+      <text id="p1-legend-label-truck-ex-shock-years" class="legend-label" x="154" y="305" fill="#1f2328" font-size="11" style="font-size:11px">Truck, ex-shock years</text>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
-  </svg>
-  <rect class="panel-edge" x="448" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="448" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">IP leading freight by k months</text>
-    <g id="p2-gridlines">
-      <line class="grid" x1="63" y1="238" x2="390" y2="238" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-0" class="tick" x="55" y="242" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.0</text>
-      <line class="grid" x1="63" y1="201.60" x2="390" y2="201.60" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-1" class="tick" x="55" y="205.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.2</text>
-      <line class="grid" x1="63" y1="165.20" x2="390" y2="165.20" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-2" class="tick" x="55" y="169.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.4</text>
-      <line class="grid" x1="63" y1="128.80" x2="390" y2="128.80" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-3" class="tick" x="55" y="132.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.6</text>
-      <line class="grid" x1="63" y1="92.40" x2="390" y2="92.40" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-4" class="tick" x="55" y="96.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.8</text>
-      <line class="grid" x1="63" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-5" class="tick" x="55" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.0</text>
-    </g>
-    <g id="p2-axes">
-      <line class="axis" x1="63" y1="56" x2="63" y2="238" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="63" y1="238" x2="390" y2="238" stroke="#9ca3af" stroke-width="1"/>
-    </g>
-    <text id="p2-x-axis-title" class="axis-title" x="226.50" y="282" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">Months IP leads</text>
-    <text id="p2-y-axis-title" class="axis-title" x="14" y="147" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 147)">Correlation</text>
-    <g id="p2-x-axis-labels">
-      <text id="p2-xtick-0" class="tick" x="103.88" y="256" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
-      <text id="p2-xtick-1" class="tick" x="185.63" y="256" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1</text>
-      <text id="p2-xtick-3" class="tick" x="267.38" y="256" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">3</text>
-      <text id="p2-xtick-6" class="tick" x="349.13" y="256" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">6</text>
-    </g>
-    <g id="p2-series-truck-tonnage" class="series">
-      <path id="p2-line-truck-tonnage" class="line" d="M 103.88 114.24 L 185.63 119.70 L 267.38 132.44 L 349.13 159.74" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-      <g class="hover">
-        <title>0 — Truck tonnage: 0.68</title>
-        <circle id="p2-mark-truck-tonnage-0" class="point" cx="103.88" cy="114.24" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="103.88" cy="114.24" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>1 — Truck tonnage: 0.65</title>
-        <circle id="p2-mark-truck-tonnage-1" class="point" cx="185.63" cy="119.70" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="185.63" cy="119.70" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>3 — Truck tonnage: 0.58</title>
-        <circle id="p2-mark-truck-tonnage-3" class="point" cx="267.38" cy="132.44" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="267.38" cy="132.44" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>6 — Truck tonnage: 0.43</title>
-        <circle id="p2-mark-truck-tonnage-6" class="point" cx="349.13" cy="159.74" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="349.13" cy="159.74" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-    </g>
-    <g id="p2-series-rail-carloads" class="series">
-      <path id="p2-line-rail-carloads" class="line" d="M 103.88 85.12 L 185.63 94.22 L 267.38 128.80 L 349.13 174.30" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-      <g class="hover">
-        <title>0 — Rail carloads: 0.84</title>
-        <circle id="p2-mark-rail-carloads-0" class="point" cx="103.88" cy="85.12" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="103.88" cy="85.12" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>1 — Rail carloads: 0.79</title>
-        <circle id="p2-mark-rail-carloads-1" class="point" cx="185.63" cy="94.22" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="185.63" cy="94.22" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>3 — Rail carloads: 0.6</title>
-        <circle id="p2-mark-rail-carloads-3" class="point" cx="267.38" cy="128.80" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="267.38" cy="128.80" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>6 — Rail carloads: 0.35</title>
-        <circle id="p2-mark-rail-carloads-6" class="point" cx="349.13" cy="174.30" r="3" fill="#ea580c"/>
-        <circle class="hit" cx="349.13" cy="174.30" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-    </g>
-    <g id="p2-legend">
-      <rect id="p2-legend-swatch-truck-tonnage" x="109" y="296" width="11" height="11" fill="#2563eb"/>
-      <text id="p2-legend-label-truck-tonnage" class="legend-label" x="125" y="305" fill="#1f2328" font-size="11" style="font-size:11px">Truck tonnage</text>
-      <rect id="p2-legend-swatch-rail-carloads" x="219" y="296" width="11" height="11" fill="#ea580c"/>
-      <text id="p2-legend-label-rail-carloads" class="legend-label" x="235" y="305" fill="#1f2328" font-size="11" style="font-size:11px">Rail carloads</text>
-    </g>
-    <g id="p2-annotations"><!-- panel annotations --></g>
   </svg>
   <g id="brand">
   <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
@@ -360,48 +492,58 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:60657/a/abf063377ceea4c4e84f927058c6a152.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:59832/a/6f2b17f1dfd212372f4705c327844170.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
-<h2>Answer</h2>
-<p>No measurable lead. In the warehouse series, truck tonnage and rail carloads are coincident with industrial production (IP). Lag 0 is the peak: YoY correlation 0.68 for trucks and 0.84 for carloads. Moving freight earlier by 1 to 6 months lowers the correlation steadily (trucks 0.63, 0.56, 0.49, 0.43, 0.27 at 1, 2, 3, 4, 6 months; carloads 0.76, 0.66, 0.59, 0.53, 0.39). At every offset the IP-leads-freight direction is as high or higher (trucks at 3 months: 0.58 vs 0.49), so if anything IP moves first. Lead time: zero to one month at best, not statistically distinguishable from zero.</p>
+<h2>Summary</h2>
+<p>No, not on monthly data. Using BTS Transportation Services Index data (2000 to Sep 2026; Fed industrial production, ATA truck tonnage, AAR rail carloads), the correlation between 3-month growth in freight and in IP peaks at <strong>lag 0</strong>: rail carloads r=0.72, truck tonnage r=0.50. One month of freight lead (k=1) is weaker (rail 0.46, truck 0.38), and IP leading freight by one month is as strong or stronger for rail (0.58 vs 0.46). So freight is a coincident indicator with at most a 0 to 1 month edge. Beyond 3 months there is no signal.</p>
 </section>
 <section>
-<h2>Direction tests (monthly log changes, 3 lags each)</h2>
-<ul><li>IP growth regressed on 3 lags of IP, truck and carload growth: truck lags p = 0.70, 0.70, 0.95; carload lags p = 0.81, 0.19, 0.24. None significant, so freight does not predict next-month IP. R-squared 0.09, n = 317.</li><li>Carload growth regressed on lags of IP and carloads: IP lag 1 coefficient 0.95 (p &lt; 0.001), lag 3 p = 0.056. IP predicts later carloads, not the reverse. R-squared 0.14.</li></ul><p>Same-month correlation of monthly changes: trucks 0.39, carloads 0.53 overall. With the shock episodes excluded (2008-06 to 2010-12 and 2020-2021), it falls to 0.08 and 0.23, so the link is largely driven by the big shock episodes; with them excluded no lead appears at any lag (all |r| below 0.13). Sub-periods differ: in 2000-2012 monthly freight changes lag IP modestly (r about 0.2 at 1 to 3 months), while 2013-2026 shows only the same-month link (trucks 0.54, carloads 0.58) and nothing at lags.</p></p>
-</section>
-<section>
-<h2>What the filters removed</h2>
-<p>The predicates ind_pro IS NOT NULL and truck_d11 IS NOT NULL removed no months (321 contiguous rows, Jan 2000 to Sep 2026). The predicates t6, f3, c6, g3, g6, f6, ip3, tr3 and ca3 IS NOT NULL removed only the edge months that lack a full set of lags or leads: the first 3 to 12 months and, for lead columns, the last 3 to 6 months. These are mechanical edge losses, not selective exclusions; headline results use 311 to 317 of 321 months. Excluding the shock episodes is the only substantive exclusion and is reported above with and without.</p>
+<h2>Robustness and exclusions</h2>
+<p>Exclusions: the SQL filters ind_pro IS NOT NULL and truck_d11 IS NOT NULL removed zero rows (all 321 months had both). The shock-episode exclusion removed 2008-07 to 2010-12 and 2020-01 to 2021-12 months; with them excluded the lag-0 peak survives but shrinks sharply: rail 0.35 (from 0.72), truck 0.14 (from 0.50). Truck's link is largely a recession and COVID phenomenon. 2010-2019 only: rail 0.57 at lag 0, 0.43 at lead 1; truck 0.30 at lag 0. 2000-2007 only: truck r is near zero at every lag (max 0.14).</p><p>Any practical lead is a publication-timing one: AAR rail carloads are reported weekly and ATA tonnage within weeks of month end, while IP comes out mid-month for the prior month. That is an earlier read, not an earlier movement. I did not verify release dates in this session.</p>
 </section>
 <section>
 <h2>Caveats</h2>
-<ul><li>One source only, the BTS table, which carries IP alongside freight. I did not review outside literature or test the TSI freight composite, intermodal, or weekly AAR/ATA data.</li><li>Seasonally adjusted, revised vintages, so real-time lead could differ. The TSI is published about 2 months after the month, later than IP, so freight offers no earlier read on IP.</li><li>YoY correlations use overlapping 12-month changes, so effective sample size is well below the row count. National aggregate only.</li></ul>
+<p>Overlapping 3-month growth rates inflate autocorrelation, so effective sample size is small. No formal Granger direction test or partial correlation was run. Series are seasonally adjusted and revised, so real-time leads may differ. Rail intermodal also peaked at lag 0 (r=0.56).</p>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Outside literature review</strong>: not done; computed from warehouse only</li></ul>
+<ul><li><strong>Formal joint Granger-type direction test</strong>: Not run; direction inferred from lag-profile asymmetry only.</li><li><strong>Release-timing lead (published-earlier)</strong>: Stated from general knowledge of release calendars, not verified in this session.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>8 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>SELECT obs_date, ln(ind_pro)-ln(lag(ind_pro) over (order by obs_date)) AS dip, ln(truck_d11)-ln(lag(truck_d11) over (order by obs_date)) AS dtr, ln(rail_frt_carloads_d11)-ln(lag(rail_frt_carloads_d11) over (order by obs_date)) AS dca, ln(rail_frt_intermodal_d11)-ln(lag(rail_frt_intermodal_d11) over (order by obs_date)) AS dim FROM transport.bts_tsi_monthly WHERE ind_pro IS NOT NULL AND truck_d11 IS NOT NULL</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 1114 ms</summary><pre><code>SELECT min(obs_date) a, max(obs_date) b, count(*) n, count(rail_frt_carloads_d11) c FROM transport.bts_tsi_monthly WHERE ind_pro IS NOT NULL AND truck_d11 IS NOT NULL</code></pre></details>
-<details class="sqltoggle"><summary>query — 4 rows — 1906 ms</summary><pre><code>WITH g AS (SELECT obs_date, ln(ind_pro)-ln(lag(ind_pro) over (order by obs_date)) AS dip, ln(truck_d11)-ln(lag(truck_d11) over (order by obs_date)) AS dtr, ln(rail_frt_carloads_d11)-ln(lag(rail_frt_carloads_d11) over (order by obs_date)) AS dca, ln(rail_frt_intermodal_d11)-ln(lag(rail_frt_intermodal_d11) over (order by obs_date)) AS dim FROM transport.bts_tsi_monthly WHERE ind_pro IS NOT NULL AND truck_d11 IS NOT NULL), h AS (SELECT obs_date, dip, dtr, dca, dim, lag(dtr,1) over(order by obs_date) t1, lag(dtr,2) over(order by obs_date) t2, lag(dtr,3) over(order by obs_date) t3, lag(dtr,4) over(order by obs_date) t4, lag(dtr,6) over(order by obs_date) t6, lead(dtr,1) over(order by obs_date) f1, lead(dtr,2) over(order by obs_date) f2, lead(dtr,3) over(order by obs_date) f3, lag(dca,1) over(order by obs_date) c1, lag(dca,2) over(order by obs_date) c2, lag(dca,3) over(order by obs_date) c3, lag(dca,4) over(order by obs_date) c4, lag(dca,6) over(order by obs_date) c6, lead(dca,1) over(order by obs_date) g1, lead(dca,2) over(order by obs_date) g2, lead(dca,3) over(order by obs_date) g3 FROM g)
-SELECT 'full' p, count(*) n, corr(dip,f3) tr_lead_m3,corr(dip,f2) trm2,corr(dip,f1) trm1, corr(dip,dtr) tr0, corr(dip,t1) tr_l1, corr(dip,t2) tr_l2, corr(dip,t3) tr_l3, corr(dip,t4) tr_l4, corr(dip,t6) tr_l6, corr(dip,g3) ca_m3, corr(dip,g2) cam2,corr(dip,g1) cam1, corr(dip,dca) ca0, corr(dip,c1) ca_l1, corr(dip,c2) ca_l2, corr(dip,c3) ca_l3, corr(dip,c4) ca_l4, corr(dip,c6) ca_l6 FROM h WHERE t6 IS NOT NULL AND f3 IS NOT NULL AND c6 IS NOT NULL AND g3 IS NOT NULL
-UNION ALL
-SELECT 'ex_shocks', count(*), corr(dip,f3),corr(dip,f2),corr(dip,f1),corr(dip,dtr),corr(dip,t1),corr(dip,t2),corr(dip,t3),corr(dip,t4),corr(dip,t6),corr(dip,g3),corr(dip,g2),corr(dip,g1),corr(dip,dca),corr(dip,c1),corr(dip,c2),corr(dip,c3),corr(dip,c4),corr(dip,c6) FROM h WHERE t6 IS NOT NULL AND f3 IS NOT NULL AND c6 IS NOT NULL AND g3 IS NOT NULL AND NOT (obs_date BETWEEN '2008-06-01' AND '2010-12-31') AND NOT (obs_date BETWEEN '2020-01-01' AND '2021-12-31')
-UNION ALL
-SELECT '2000-2012', count(*), corr(dip,f3),corr(dip,f2),corr(dip,f1),corr(dip,dtr),corr(dip,t1),corr(dip,t2),corr(dip,t3),corr(dip,t4),corr(dip,t6),corr(dip,g3),corr(dip,g2),corr(dip,g1),corr(dip,dca),corr(dip,c1),corr(dip,c2),corr(dip,c3),corr(dip,c4),corr(dip,c6) FROM h WHERE t6 IS NOT NULL AND f3 IS NOT NULL AND c6 IS NOT NULL AND g3 IS NOT NULL AND obs_date &lt; '2013-01-01'
-UNION ALL
-SELECT '2013-2026', count(*), corr(dip,f3),corr(dip,f2),corr(dip,f1),corr(dip,dtr),corr(dip,t1),corr(dip,t2),corr(dip,t3),corr(dip,t4),corr(dip,t6),corr(dip,g3),corr(dip,g2),corr(dip,g1),corr(dip,dca),corr(dip,c1),corr(dip,c2),corr(dip,c3),corr(dip,c4),corr(dip,c6) FROM h WHERE t6 IS NOT NULL AND f3 IS NOT NULL AND c6 IS NOT NULL AND g3 IS NOT NULL AND obs_date &gt;= '2013-01-01'</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 124 ms</summary><pre><code>WITH y AS (SELECT obs_date, ln(ind_pro)-ln(lag(ind_pro,12) over(order by obs_date)) ip, ln(truck_d11)-ln(lag(truck_d11,12) over(order by obs_date)) tr, ln(rail_frt_carloads_d11)-ln(lag(rail_frt_carloads_d11,12) over(order by obs_date)) ca, ln(rail_frt_intermodal_d11)-ln(lag(rail_frt_intermodal_d11,12) over(order by obs_date)) im FROM transport.bts_tsi_monthly), l AS (SELECT obs_date, ip, tr, ca, im, lag(tr,k.k) over(order by obs_date) trk FROM y, (SELECT 1 k) k WHERE 1=0) SELECT 1 x</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 627 ms</summary><pre><code>WITH y AS (SELECT obs_date, ln(ind_pro)-ln(lag(ind_pro,12) over(order by obs_date)) ip, ln(truck_d11)-ln(lag(truck_d11,12) over(order by obs_date)) tr, ln(rail_frt_carloads_d11)-ln(lag(rail_frt_carloads_d11,12) over(order by obs_date)) ca FROM transport.bts_tsi_monthly), h AS (SELECT obs_date, ip, tr, ca, lag(tr,1) over(order by obs_date) t1, lag(tr,2) over(order by obs_date) t2, lag(tr,3) over(order by obs_date) t3, lag(tr,4) over(order by obs_date) t4, lag(tr,6) over(order by obs_date) t6, lead(tr,1) over(order by obs_date) f1, lead(tr,2) over(order by obs_date) f2, lead(tr,3) over(order by obs_date) f3, lead(tr,6) over(order by obs_date) f6, lag(ca,1) over(order by obs_date) c1, lag(ca,2) over(order by obs_date) c2, lag(ca,3) over(order by obs_date) c3, lag(ca,4) over(order by obs_date) c4, lag(ca,6) over(order by obs_date) c6, lead(ca,1) over(order by obs_date) g1, lead(ca,2) over(order by obs_date) g2, lead(ca,3) over(order by obs_date) g3, lead(ca,6) over(order by obs_date) g6 FROM y WHERE ip IS NOT NULL)
-SELECT p, n, round(corr(ip,f6),2) tr_IPleads6, round(corr(ip,f3),2) tr_IPleads3, round(corr(ip,f1),2) tr_IPleads1, round(corr(ip,tr),2) tr0, round(corr(ip,t1),2) tr_leads1, round(corr(ip,t2),2) tr_leads2, round(corr(ip,t3),2) tr_leads3, round(corr(ip,t4),2) tr_leads4, round(corr(ip,t6),2) tr_leads6, round(corr(ip,g6),2) ca_IPleads6, round(corr(ip,g3),2) ca_IPleads3, round(corr(ip,g1),2) ca_IPleads1, round(corr(ip,ca),2) ca0, round(corr(ip,c1),2) ca_leads1, round(corr(ip,c2),2) ca_leads2, round(corr(ip,c3),2) ca_leads3, round(corr(ip,c4),2) ca_leads4, round(corr(ip,c6),2) ca_leads6 FROM (SELECT 'full' p, count(*) n, ip,tr,t1,t2,t3,t4,t6,f1,f3,f6,ca,c1,c2,c3,c4,c6,g1,g3,g6 FROM h WHERE c6 IS NOT NULL AND g6 IS NOT NULL AND t6 IS NOT NULL AND f6 IS NOT NULL GROUP BY ip,tr,t1,t2,t3,t4,t6,f1,f3,f6,ca,c1,c2,c3,c4,c6,g1,g3,g6) a GROUP BY p, n</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT dip, lag(dip,1) over(order by obs_date) ip1, lag(dip,2) over(order by obs_date) ip2, lag(dip,3) over(order by obs_date) ip3, lag(dtr,1) over(order by obs_date) tr1, lag(dtr,2) over(order by obs_date) tr2, lag(dtr,3) over(order by obs_date) tr3, lag(dca,1) over(order by obs_date) ca1, lag(dca,2) over(order by obs_date) ca2, lag(dca,3) over(order by obs_date) ca3, dtr, dca FROM g</code></pre></details>
-<details class="sqltoggle"><summary>ols_regression — 1231 ms</summary><pre><code>WITH gl AS (WITH g AS (SELECT obs_date, ln(ind_pro)-ln(lag(ind_pro) over (order by obs_date)) AS dip, ln(truck_d11)-ln(lag(truck_d11) over (order by obs_date)) AS dtr, ln(rail_frt_carloads_d11)-ln(lag(rail_frt_carloads_d11) over (order by obs_date)) AS dca, ln(rail_frt_intermodal_d11)-ln(lag(rail_frt_intermodal_d11) over (order by obs_date)) AS dim FROM transport.bts_tsi_monthly WHERE ind_pro IS NOT NULL AND truck_d11 IS NOT NULL) SELECT dip, lag(dip,1) over(order by obs_date) ip1, lag(dip,2) over(order by obs_date) ip2, lag(dip,3) over(order by obs_date) ip3, lag(dtr,1) over(order by obs_date) tr1, lag(dtr,2) over(order by obs_date) tr2, lag(dtr,3) over(order by obs_date) tr3, lag(dca,1) over(order by obs_date) ca1, lag(dca,2) over(order by obs_date) ca2, lag(dca,3) over(order by obs_date) ca3, dtr, dca FROM g) SELECT dip, ip1, ip2, ip3, tr1, tr2, tr3, ca1, ca2, ca3 FROM gl WHERE ip3 IS NOT NULL AND tr3 IS NOT NULL AND ca3 IS NOT NULL</code></pre></details>
-<details class="sqltoggle"><summary>ols_regression — 1107 ms</summary><pre><code>WITH gl AS (WITH g AS (SELECT obs_date, ln(ind_pro)-ln(lag(ind_pro) over (order by obs_date)) AS dip, ln(truck_d11)-ln(lag(truck_d11) over (order by obs_date)) AS dtr, ln(rail_frt_carloads_d11)-ln(lag(rail_frt_carloads_d11) over (order by obs_date)) AS dca, ln(rail_frt_intermodal_d11)-ln(lag(rail_frt_intermodal_d11) over (order by obs_date)) AS dim FROM transport.bts_tsi_monthly WHERE ind_pro IS NOT NULL AND truck_d11 IS NOT NULL) SELECT dip, lag(dip,1) over(order by obs_date) ip1, lag(dip,2) over(order by obs_date) ip2, lag(dip,3) over(order by obs_date) ip3, lag(dtr,1) over(order by obs_date) tr1, lag(dtr,2) over(order by obs_date) tr2, lag(dtr,3) over(order by obs_date) tr3, lag(dca,1) over(order by obs_date) ca1, lag(dca,2) over(order by obs_date) ca2, lag(dca,3) over(order by obs_date) ca3, dtr, dca FROM g) SELECT dca, ip1, ip2, ip3, tr1, tr2, tr3, ca1, ca2, ca3, dip FROM gl WHERE ip3 IS NOT NULL AND tr3 IS NOT NULL AND ca3 IS NOT NULL</code></pre></details>
+<p>3 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT obs_date, (EXTRACT(YEAR FROM obs_date)*12+EXTRACT(MONTH FROM obs_date))::int AS m,
+ 100*(ln(ind_pro)-ln(LAG(ind_pro,3) OVER (ORDER BY obs_date))) AS ip, 
+ 100*(ln(truck_d11)-ln(LAG(truck_d11,3) OVER (ORDER BY obs_date))) AS tr,
+ 100*(ln(rail_frt_carloads_d11)-ln(LAG(rail_frt_carloads_d11,3) OVER (ORDER BY obs_date))) AS rc,
+ 100*(ln(rail_frt_intermodal_d11)-ln(LAG(rail_frt_intermodal_d11,3) OVER (ORDER BY obs_date))) AS ri
+FROM transport.bts_tsi_monthly WHERE ind_pro IS NOT NULL AND truck_d11 IS NOT NULL</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 478 ms</summary><pre><code>SELECT min(obs_date) a, max(obs_date) b, count(*) n, count(ind_pro) ip, count(truck_d11) t, count(rail_frt_carloads_d11) rc FROM transport.bts_tsi_monthly</code></pre></details>
+<details class="sqltoggle"><summary>query — 16 rows — 621 ms</summary><pre><code>WITH g AS (SELECT obs_date, (EXTRACT(YEAR FROM obs_date)*12+EXTRACT(MONTH FROM obs_date))::int AS m,
+ 100*(ln(ind_pro)-ln(LAG(ind_pro,3) OVER (ORDER BY obs_date))) AS ip, 
+ 100*(ln(truck_d11)-ln(LAG(truck_d11,3) OVER (ORDER BY obs_date))) AS tr,
+ 100*(ln(rail_frt_carloads_d11)-ln(LAG(rail_frt_carloads_d11,3) OVER (ORDER BY obs_date))) AS rc,
+ 100*(ln(rail_frt_intermodal_d11)-ln(LAG(rail_frt_intermodal_d11,3) OVER (ORDER BY obs_date))) AS ri
+FROM transport.bts_tsi_monthly WHERE ind_pro IS NOT NULL AND truck_d11 IS NOT NULL), k AS (SELECT cast(m as int) AS k FROM (VALUES (-6),(-5),(-4),(-3),(-2),(-1),(0),(1),(2),(3),(4),(5),(6),(7),(8),(9)) AS t(m)),
+x AS (SELECT a.obs_date, a.ip, b.tr, b.rc, b.ri, k.k,
+ CASE WHEN a.obs_date NOT BETWEEN DATE '2008-07-01' AND DATE '2010-12-31' AND a.obs_date NOT BETWEEN DATE '2020-01-01' AND DATE '2021-12-31' THEN 1 ELSE 0 END AS ok
+ FROM k JOIN g a ON 1=1 JOIN g b ON b.m = a.m - k.k)
+SELECT k, count(*) n,
+ corr(ip,tr) tr_full, corr(ip,rc) rc_full, corr(ip,ri) ri_full,
+ corr(CASE WHEN ok=1 THEN ip END, CASE WHEN ok=1 THEN tr END) tr_ex,
+ corr(CASE WHEN ok=1 THEN ip END, CASE WHEN ok=1 THEN rc END) rc_ex,
+ corr(CASE WHEN obs_date BETWEEN DATE '2010-01-01' AND DATE '2019-12-31' THEN ip END, CASE WHEN obs_date BETWEEN DATE '2010-01-01' AND DATE '2019-12-31' THEN tr END) tr_1019,
+ corr(CASE WHEN obs_date BETWEEN DATE '2010-01-01' AND DATE '2019-12-31' THEN ip END, CASE WHEN obs_date BETWEEN DATE '2010-01-01' AND DATE '2019-12-31' THEN rc END) rc_1019,
+ corr(CASE WHEN obs_date &lt; DATE '2008-01-01' THEN ip END, CASE WHEN obs_date &lt; DATE '2008-01-01' THEN tr END) tr_0007
+FROM x GROUP BY k ORDER BY k</code></pre></details>
 
+</section>
+<section class="sources">
+<h2>Sources</h2>
+<ol>
+<li><a href="https://data.bts.gov/resource/bw6n-ddqk.json">transport.bts_tsi_monthly (BTS TSI, data.bts.gov bw6n-ddqk)</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>lagged corr of 3-month log growth of ind_pro vs truck_d11, rail_frt_carloads_d11, 2000-01 to 2026-09</code></pre></details></li>
+</ol>
 </section>
 <footer>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Across US counties, bigger police forces per resident go with MORE reported crime (r about 0.3-0.4), not less - and that is reverse causation and city-versus-rural mix, not evidence police cause crime</title>
+<title>Across US counties, more police per resident goes with MORE recorded crime (elasticity about 0.8 cross-county, 0.4 within county), a sign of reverse causality rather than police causing crime</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -96,28 +96,6 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);font-si
 figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:1px solid var(--rule)}
 .dl{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;text-decoration:none;color:var(--muted);letter-spacing:.03em}
 .dl:hover{color:var(--link)}
-@media screen{
-#s2-t1-s1:checked ~ table tbody.s0{display:none}
-#s2-t1-s1:checked ~ table tbody.s1{display:table-row-group}
-#s2-t1-s1:checked ~ table label[for="s2-t1-s1"]{color:var(--link)}
-#s2-t1-s1:checked ~ table label[for="s2-t1-s1"] .srtcue{opacity:1}
-#s2-t1-s1:checked ~ .srtreset{display:inline-block}
-#s2-t1-s2:checked ~ table tbody.s0{display:none}
-#s2-t1-s2:checked ~ table tbody.s2{display:table-row-group}
-#s2-t1-s2:checked ~ table label[for="s2-t1-s2"]{color:var(--link)}
-#s2-t1-s2:checked ~ table label[for="s2-t1-s2"] .srtcue{opacity:1}
-#s2-t1-s2:checked ~ .srtreset{display:inline-block}
-#s2-t1-s3:checked ~ table tbody.s0{display:none}
-#s2-t1-s3:checked ~ table tbody.s3{display:table-row-group}
-#s2-t1-s3:checked ~ table label[for="s2-t1-s3"]{color:var(--link)}
-#s2-t1-s3:checked ~ table label[for="s2-t1-s3"] .srtcue{opacity:1}
-#s2-t1-s3:checked ~ .srtreset{display:inline-block}
-#s2-t1-s4:checked ~ table tbody.s0{display:none}
-#s2-t1-s4:checked ~ table tbody.s4{display:table-row-group}
-#s2-t1-s4:checked ~ table label[for="s2-t1-s4"]{color:var(--link)}
-#s2-t1-s4:checked ~ table label[for="s2-t1-s4"] .srtcue{opacity:1}
-#s2-t1-s4:checked ~ .srtreset{display:inline-block}
-}
 </style>
 </head>
 <body>
@@ -129,7 +107,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Across US counties, bigger police forces per resident go with MORE reported crime (r about 0.3-0.4), not less - and that is reverse causation and city-versus-rural mix, not evidence police cause crime</h1>
+<h1>Across US counties, more police per resident goes with MORE recorded crime (elasticity about 0.8 cross-county, 0.4 within county), a sign of reverse causality rather than police causing crime</h1>
 </header>
 <figure class="board">
 <!--
@@ -177,141 +155,218 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     }
   </style>
   <rect class="dash-bg" x="0" y="0" width="880" height="570" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Officers per 1,000 vs crime across US counties</text>
-  <text class="dash-subtitle" x="20" y="66" fill="#6b7280" style="font-size:13px">FBI CDE, county-year, 2010-2024</text>
-  <g id="p1-stat">
-  <rect class="panel-edge" x="20" y="82" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="36" y="118" fill="#6b7280">Within-county elasticity, violent crime</text>
-  <text class="stat-value" x="36" y="148" fill="#1f2328">0.46</text>
-  <text class="stat-delta" x="36" y="168" fill="#059669">p&lt;0.001, 1,317 counties</text>
-  </g>
-  <g id="p2-stat">
-  <rect class="panel-edge" x="448" y="82" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="464" y="118" fill="#6b7280">Within-county elasticity, property crime</text>
-  <text class="stat-value" x="464" y="148" fill="#1f2328">0.35</text>
-  <text class="stat-delta" x="464" y="168" fill="#059669">p&lt;0.001</text>
-  </g>
-  <rect class="panel-edge" x="20" y="206" width="840" height="312" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="206" width="840" height="312" viewBox="0 0 840 312" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="840" height="312" class="chart-bg" fill="#ffffff"/>
-    <text id="p3-chart-title" class="title" x="420" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Cross-county correlation: officers/1k vs violent crime rate</text>
-    <g id="p3-gridlines">
-      <line class="grid" x1="63" y1="244" x2="818" y2="244" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-0" class="tick" x="55" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.0</text>
-      <line class="grid" x1="63" y1="206.40" x2="818" y2="206.40" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-1" class="tick" x="55" y="210.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.1</text>
-      <line class="grid" x1="63" y1="168.80" x2="818" y2="168.80" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-2" class="tick" x="55" y="172.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.2</text>
-      <line class="grid" x1="63" y1="131.20" x2="818" y2="131.20" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-3" class="tick" x="55" y="135.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.3</text>
-      <line class="grid" x1="63" y1="93.60" x2="818" y2="93.60" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-4" class="tick" x="55" y="97.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.4</text>
-      <line class="grid" x1="63" y1="56" x2="818" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-5" class="tick" x="55" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.5</text>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Police per capita vs crime across US counties, 2010-2024</text>
+  <rect class="panel-edge" x="20" y="64" width="412" height="454" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="64" width="412" height="454" viewBox="0 0 412 454" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="454" class="chart-bg" fill="#ffffff"/>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="13" style="font-size:13px" font-weight="600" text-anchor="middle">Cross-county elasticity of crime to officers per capita</text>
+    <g id="p1-gridlines">
+      <line class="grid" x1="45" y1="363.84" x2="390" y2="363.84" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-0" class="tick" x="37" y="367.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.0</text>
+      <line class="grid" x1="45" y1="312.53" x2="390" y2="312.53" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-1" class="tick" x="37" y="316.53" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.2</text>
+      <line class="grid" x1="45" y1="261.23" x2="390" y2="261.23" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-2" class="tick" x="37" y="265.23" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.4</text>
+      <line class="grid" x1="45" y1="209.92" x2="390" y2="209.92" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-3" class="tick" x="37" y="213.92" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.6</text>
+      <line class="grid" x1="45" y1="158.61" x2="390" y2="158.61" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-4" class="tick" x="37" y="162.61" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.8</text>
+      <line class="grid" x1="45" y1="107.31" x2="390" y2="107.31" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-5" class="tick" x="37" y="111.31" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.0</text>
+      <line class="grid" x1="45" y1="56.00" x2="390" y2="56.00" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-6" class="tick" x="37" y="60.00" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.2</text>
     </g>
-    <g id="p3-axes">
-      <line class="axis" x1="63" y1="56" x2="63" y2="244" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="63" y1="244" x2="818" y2="244" stroke="#9ca3af" stroke-width="1"/>
+    <g id="p1-axes">
+      <line class="axis" x1="45" y1="56" x2="45" y2="363.84" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="45" y1="363.84" x2="390" y2="363.84" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <text id="p3-x-axis-title" class="axis-title" x="440.50" y="288" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">Year</text>
-    <text id="p3-y-axis-title" class="axis-title" x="14" y="150" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 150)">Pearson r</text>
-    <g id="p3-x-axis-labels">
-      <text id="p3-xtick-2010" class="tick" x="88.17" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2010</text>
-      <text id="p3-xtick-2011" class="tick" x="138.50" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2011</text>
-      <text id="p3-xtick-2012" class="tick" x="188.83" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2012</text>
-      <text id="p3-xtick-2013" class="tick" x="239.17" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2013</text>
-      <text id="p3-xtick-2014" class="tick" x="289.50" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2014</text>
-      <text id="p3-xtick-2015" class="tick" x="339.83" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2015</text>
-      <text id="p3-xtick-2016" class="tick" x="390.17" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2016</text>
-      <text id="p3-xtick-2017" class="tick" x="440.50" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2017</text>
-      <text id="p3-xtick-2018" class="tick" x="490.83" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2018</text>
-      <text id="p3-xtick-2019" class="tick" x="541.17" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2019</text>
-      <text id="p3-xtick-2020" class="tick" x="591.50" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2020</text>
-      <text id="p3-xtick-2021" class="tick" x="641.83" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2021</text>
-      <text id="p3-xtick-2022" class="tick" x="692.17" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2022</text>
-      <text id="p3-xtick-2023" class="tick" x="742.50" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2023</text>
-      <text id="p3-xtick-2024" class="tick" x="792.83" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2024</text>
+    <g id="p1-x-axis-labels">
+      <text id="p1-xtick-2010" class="tick" x="56.50" y="377.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 56.50 377.84)">2010</text>
+      <text id="p1-xtick-2011" class="tick" x="79.50" y="377.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 79.50 377.84)">2011</text>
+      <text id="p1-xtick-2012" class="tick" x="102.50" y="377.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 102.50 377.84)">2012</text>
+      <text id="p1-xtick-2013" class="tick" x="125.50" y="377.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 125.50 377.84)">2013</text>
+      <text id="p1-xtick-2014" class="tick" x="148.50" y="377.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 148.50 377.84)">2014</text>
+      <text id="p1-xtick-2015" class="tick" x="171.50" y="377.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 171.50 377.84)">2015</text>
+      <text id="p1-xtick-2016" class="tick" x="194.50" y="377.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 194.50 377.84)">2016</text>
+      <text id="p1-xtick-2017" class="tick" x="217.50" y="377.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 217.50 377.84)">2017</text>
+      <text id="p1-xtick-2018" class="tick" x="240.50" y="377.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 240.50 377.84)">2018</text>
+      <text id="p1-xtick-2019" class="tick" x="263.50" y="377.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 263.50 377.84)">2019</text>
+      <text id="p1-xtick-2020" class="tick" x="286.50" y="377.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 286.50 377.84)">2020</text>
+      <text id="p1-xtick-2021" class="tick" x="309.50" y="377.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 309.50 377.84)">2021</text>
+      <text id="p1-xtick-2022" class="tick" x="332.50" y="377.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 332.50 377.84)">2022</text>
+      <text id="p1-xtick-2023" class="tick" x="355.50" y="377.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 355.50 377.84)">2023</text>
+      <text id="p1-xtick-2024" class="tick" x="378.50" y="377.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 378.50 377.84)">2024</text>
     </g>
-    <g id="p3-series-r" class="series">
-      <path id="p3-line-r" class="line" d="M 88.17 93.60 L 138.50 86.08 L 188.83 97.36 L 239.17 97.36 L 289.50 101.12 L 339.83 112.40 L 390.17 104.88 L 440.50 104.88 L 490.83 104.88 L 541.17 112.40 L 591.50 112.40 L 641.83 134.96 L 692.17 123.68 L 742.50 134.96 L 792.83 131.20" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="p1-series-violent" class="series">
+      <path id="p1-line-violent" class="line" d="M 56.50 84.22 L 79.50 166.31 L 102.50 104.74 L 125.50 120.13 L 148.50 132.96 L 171.50 197.09 L 194.50 132.96 L 217.50 140.66 L 240.50 140.66 L 263.50 148.35 L 286.50 184.27 L 309.50 153.48 L 332.50 145.79 L 355.50 174.01 L 378.50 161.18" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <g class="hover">
-        <title>2010 — r: 0.4</title>
-        <circle id="p3-mark-r-2010" class="point" cx="88.17" cy="93.60" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="88.17" cy="93.60" r="8" fill="#000" fill-opacity="0"/>
+        <title>2010 — Violent: 1.09</title>
+        <circle id="p1-mark-violent-2010" class="point" cx="56.50" cy="84.22" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="56.50" cy="84.22" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2011 — r: 0.42</title>
-        <circle id="p3-mark-r-2011" class="point" cx="138.50" cy="86.08" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="138.50" cy="86.08" r="8" fill="#000" fill-opacity="0"/>
+        <title>2011 — Violent: 0.77</title>
+        <circle id="p1-mark-violent-2011" class="point" cx="79.50" cy="166.31" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="79.50" cy="166.31" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2012 — r: 0.39</title>
-        <circle id="p3-mark-r-2012" class="point" cx="188.83" cy="97.36" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="188.83" cy="97.36" r="8" fill="#000" fill-opacity="0"/>
+        <title>2012 — Violent: 1.01</title>
+        <circle id="p1-mark-violent-2012" class="point" cx="102.50" cy="104.74" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="102.50" cy="104.74" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2013 — r: 0.39</title>
-        <circle id="p3-mark-r-2013" class="point" cx="239.17" cy="97.36" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="239.17" cy="97.36" r="8" fill="#000" fill-opacity="0"/>
+        <title>2013 — Violent: 0.95</title>
+        <circle id="p1-mark-violent-2013" class="point" cx="125.50" cy="120.13" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="125.50" cy="120.13" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2014 — r: 0.38</title>
-        <circle id="p3-mark-r-2014" class="point" cx="289.50" cy="101.12" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="289.50" cy="101.12" r="8" fill="#000" fill-opacity="0"/>
+        <title>2014 — Violent: 0.9</title>
+        <circle id="p1-mark-violent-2014" class="point" cx="148.50" cy="132.96" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="148.50" cy="132.96" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2015 — r: 0.35</title>
-        <circle id="p3-mark-r-2015" class="point" cx="339.83" cy="112.40" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="339.83" cy="112.40" r="8" fill="#000" fill-opacity="0"/>
+        <title>2015 — Violent: 0.65</title>
+        <circle id="p1-mark-violent-2015" class="point" cx="171.50" cy="197.09" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="171.50" cy="197.09" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2016 — r: 0.37</title>
-        <circle id="p3-mark-r-2016" class="point" cx="390.17" cy="104.88" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="390.17" cy="104.88" r="8" fill="#000" fill-opacity="0"/>
+        <title>2016 — Violent: 0.9</title>
+        <circle id="p1-mark-violent-2016" class="point" cx="194.50" cy="132.96" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="194.50" cy="132.96" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2017 — r: 0.37</title>
-        <circle id="p3-mark-r-2017" class="point" cx="440.50" cy="104.88" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="440.50" cy="104.88" r="8" fill="#000" fill-opacity="0"/>
+        <title>2017 — Violent: 0.87</title>
+        <circle id="p1-mark-violent-2017" class="point" cx="217.50" cy="140.66" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="217.50" cy="140.66" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2018 — r: 0.37</title>
-        <circle id="p3-mark-r-2018" class="point" cx="490.83" cy="104.88" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="490.83" cy="104.88" r="8" fill="#000" fill-opacity="0"/>
+        <title>2018 — Violent: 0.87</title>
+        <circle id="p1-mark-violent-2018" class="point" cx="240.50" cy="140.66" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="240.50" cy="140.66" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2019 — r: 0.35</title>
-        <circle id="p3-mark-r-2019" class="point" cx="541.17" cy="112.40" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="541.17" cy="112.40" r="8" fill="#000" fill-opacity="0"/>
+        <title>2019 — Violent: 0.84</title>
+        <circle id="p1-mark-violent-2019" class="point" cx="263.50" cy="148.35" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="263.50" cy="148.35" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2020 — r: 0.35</title>
-        <circle id="p3-mark-r-2020" class="point" cx="591.50" cy="112.40" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="591.50" cy="112.40" r="8" fill="#000" fill-opacity="0"/>
+        <title>2020 — Violent: 0.7</title>
+        <circle id="p1-mark-violent-2020" class="point" cx="286.50" cy="184.27" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="286.50" cy="184.27" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2021 — r: 0.29</title>
-        <circle id="p3-mark-r-2021" class="point" cx="641.83" cy="134.96" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="641.83" cy="134.96" r="8" fill="#000" fill-opacity="0"/>
+        <title>2021 — Violent: 0.82</title>
+        <circle id="p1-mark-violent-2021" class="point" cx="309.50" cy="153.48" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="309.50" cy="153.48" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2022 — r: 0.32</title>
-        <circle id="p3-mark-r-2022" class="point" cx="692.17" cy="123.68" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="692.17" cy="123.68" r="8" fill="#000" fill-opacity="0"/>
+        <title>2022 — Violent: 0.85</title>
+        <circle id="p1-mark-violent-2022" class="point" cx="332.50" cy="145.79" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="332.50" cy="145.79" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2023 — r: 0.29</title>
-        <circle id="p3-mark-r-2023" class="point" cx="742.50" cy="134.96" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="742.50" cy="134.96" r="8" fill="#000" fill-opacity="0"/>
+        <title>2023 — Violent: 0.74</title>
+        <circle id="p1-mark-violent-2023" class="point" cx="355.50" cy="174.01" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="355.50" cy="174.01" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2024 — r: 0.3</title>
-        <circle id="p3-mark-r-2024" class="point" cx="792.83" cy="131.20" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="792.83" cy="131.20" r="8" fill="#000" fill-opacity="0"/>
+        <title>2024 — Violent: 0.79</title>
+        <circle id="p1-mark-violent-2024" class="point" cx="378.50" cy="161.18" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="378.50" cy="161.18" r="8" fill="#000" fill-opacity="0"/>
       </g>
     </g>
-    <g id="p3-annotations"><!-- panel annotations --></g>
+    <g id="p1-series-property" class="series">
+      <path id="p1-line-property" class="line" d="M 56.50 191.96 L 79.50 233.01 L 102.50 199.66 L 125.50 199.66 L 148.50 197.09 L 171.50 230.44 L 194.50 186.83 L 217.50 171.44 L 240.50 174.01 L 263.50 166.31 L 286.50 217.62 L 309.50 194.53 L 332.50 184.27 L 355.50 197.09 L 378.50 184.27" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <g class="hover">
+        <title>2010 — Property: 0.67</title>
+        <circle id="p1-mark-property-2010" class="point" cx="56.50" cy="191.96" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="56.50" cy="191.96" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2011 — Property: 0.51</title>
+        <circle id="p1-mark-property-2011" class="point" cx="79.50" cy="233.01" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="79.50" cy="233.01" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2012 — Property: 0.64</title>
+        <circle id="p1-mark-property-2012" class="point" cx="102.50" cy="199.66" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="102.50" cy="199.66" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2013 — Property: 0.64</title>
+        <circle id="p1-mark-property-2013" class="point" cx="125.50" cy="199.66" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="125.50" cy="199.66" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2014 — Property: 0.65</title>
+        <circle id="p1-mark-property-2014" class="point" cx="148.50" cy="197.09" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="148.50" cy="197.09" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2015 — Property: 0.52</title>
+        <circle id="p1-mark-property-2015" class="point" cx="171.50" cy="230.44" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="171.50" cy="230.44" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2016 — Property: 0.69</title>
+        <circle id="p1-mark-property-2016" class="point" cx="194.50" cy="186.83" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="194.50" cy="186.83" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2017 — Property: 0.75</title>
+        <circle id="p1-mark-property-2017" class="point" cx="217.50" cy="171.44" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="217.50" cy="171.44" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2018 — Property: 0.74</title>
+        <circle id="p1-mark-property-2018" class="point" cx="240.50" cy="174.01" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="240.50" cy="174.01" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2019 — Property: 0.77</title>
+        <circle id="p1-mark-property-2019" class="point" cx="263.50" cy="166.31" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="263.50" cy="166.31" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2020 — Property: 0.57</title>
+        <circle id="p1-mark-property-2020" class="point" cx="286.50" cy="217.62" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="286.50" cy="217.62" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2021 — Property: 0.66</title>
+        <circle id="p1-mark-property-2021" class="point" cx="309.50" cy="194.53" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="309.50" cy="194.53" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2022 — Property: 0.7</title>
+        <circle id="p1-mark-property-2022" class="point" cx="332.50" cy="184.27" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="332.50" cy="184.27" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2023 — Property: 0.65</title>
+        <circle id="p1-mark-property-2023" class="point" cx="355.50" cy="197.09" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="355.50" cy="197.09" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2024 — Property: 0.7</title>
+        <circle id="p1-mark-property-2024" class="point" cx="378.50" cy="184.27" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="378.50" cy="184.27" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p1-legend">
+      <rect id="p1-legend-swatch-violent" x="140.50" y="420" width="11" height="11" fill="#2563eb"/>
+      <text id="p1-legend-label-violent" class="legend-label" x="156.50" y="429" fill="#1f2328" font-size="11" style="font-size:11px">Violent</text>
+      <rect id="p1-legend-swatch-property" x="209.50" y="420" width="11" height="11" fill="#ea580c"/>
+      <text id="p1-legend-label-property" class="legend-label" x="225.50" y="429" fill="#1f2328" font-size="11" style="font-size:11px">Property</text>
+    </g>
+    <g id="p1-annotations"><!-- panel annotations --></g>
   </svg>
+  <g id="p2-stat">
+  <rect class="panel-edge" x="448" y="237" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="464" y="273" fill="#6b7280">Within-county violent elasticity</text>
+  <text class="stat-value" x="464" y="303" fill="#1f2328">0.43</text>
+  <text class="stat-delta" x="464" y="323" fill="#6b7280">SE 0.055</text>
+  </g>
   <g id="brand">
   <svg x="20" y="529" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
@@ -325,49 +380,36 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <text class="brand-mark" x="45" y="544" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:52560/a/4f33a60f1e1458e0281af0e382db0077.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:51903/a/86e82aaaa2d4447d4af726d5ae822ebe.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
-<h2>Summary</h2>
-<p>Yes, they track each other, but the sign is positive: counties with more sworn officers per 1,000 residents report more violent and property crime per capita. Year by year, 2010-2024, the cross-county correlation of officers per 1,000 with violent crime per 100k ranged 0.29 to 0.42 (about 1,200-1,450 counties each year), drifting down from 0.40 in 2010 to about 0.30 in 2024. Within the same county over time (county and year fixed effects, 1,317 counties, 18,615 county-years), a 10% rise in officers per capita goes with about 4.6% higher violent crime and 3.5% higher property crime (p&lt;0.001). This is an association, not evidence that police cause crime: departments grow where crime is high, and urban counties have both more police per resident and more crime.</p>
+<h2>Answer</h2>
+<p>Yes, it tracks it, but positively: counties with more sworn officers per resident have higher recorded crime. In each year 2010-2024 the cross-county log-log correlation is +0.31 to +0.46 for violent crime (elasticity 0.65 to 1.09) and +0.32 to +0.49 for property crime (0.51 to 0.77), across roughly 1,170-1,460 counties per year. Within the same county over time (county and year fixed effects, clustered by county) a 10% larger force per capita goes with 4.3% higher violent crime (SE 0.055) and 3.1% higher property crime (SE 0.046). This is association, not evidence that police cause crime: departments grow where crime is high, and denser urban places differ in both.</p>
 </section>
 <section>
 <h2>Method</h2>
-<p>FBI CDE police employment by agency (sworn officers, covered population) joined by ORI to FBI Return A actual offenses (violent = murder, rape, robbery, aggravated assault; property = burglary, larceny, motor vehicle theft). Agencies kept only if Return A header shows 12 months reported and population covered is positive. Rolled to county using FBI's own county label; excluded 'NOT SPECIFIED' and multi-county labels; kept counties with at least 25,000 covered residents. For the correlation table, county-years with more than 10 officers per 1,000 or violent crime above 5,000 per 100k were dropped as likely data errors. Fixed-effects regressions are log-log with SEs clustered by county.</p><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><table><tr><th><label class="srth" for="s2-t1-s1">Year<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s2">Counties<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">r (violent vs officers/1k)<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">r (property)<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>2010</td><td>1401</td><td>0.40</td><td>0.43</td></tr><tr><td>2015</td><td>1382</td><td>0.35</td><td>0.36</td></tr><tr><td>2019</td><td>1277</td><td>0.35</td><td>0.36</td></tr><tr><td>2021</td><td>1176</td><td>0.29</td><td>0.27</td></tr><tr><td>2024</td><td>1410</td><td>0.30</td><td>0.31</td></tr></tbody><tbody class="srt s1"><tr><td>2024</td><td>1410</td><td>0.30</td><td>0.31</td></tr><tr><td>2021</td><td>1176</td><td>0.29</td><td>0.27</td></tr><tr><td>2019</td><td>1277</td><td>0.35</td><td>0.36</td></tr><tr><td>2015</td><td>1382</td><td>0.35</td><td>0.36</td></tr><tr><td>2010</td><td>1401</td><td>0.40</td><td>0.43</td></tr></tbody><tbody class="srt s2"><tr><td>2024</td><td>1410</td><td>0.30</td><td>0.31</td></tr><tr><td>2010</td><td>1401</td><td>0.40</td><td>0.43</td></tr><tr><td>2015</td><td>1382</td><td>0.35</td><td>0.36</td></tr><tr><td>2019</td><td>1277</td><td>0.35</td><td>0.36</td></tr><tr><td>2021</td><td>1176</td><td>0.29</td><td>0.27</td></tr></tbody><tbody class="srt s3"><tr><td>2010</td><td>1401</td><td>0.40</td><td>0.43</td></tr><tr><td>2015</td><td>1382</td><td>0.35</td><td>0.36</td></tr><tr><td>2019</td><td>1277</td><td>0.35</td><td>0.36</td></tr><tr><td>2024</td><td>1410</td><td>0.30</td><td>0.31</td></tr><tr><td>2021</td><td>1176</td><td>0.29</td><td>0.27</td></tr></tbody><tbody class="srt s4"><tr><td>2010</td><td>1401</td><td>0.40</td><td>0.43</td></tr><tr><td>2015</td><td>1382</td><td>0.35</td><td>0.36</td></tr><tr><td>2019</td><td>1277</td><td>0.35</td><td>0.36</td></tr><tr><td>2024</td><td>1410</td><td>0.30</td><td>0.31</td></tr><tr><td>2021</td><td>1176</td><td>0.29</td><td>0.27</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>Median county: about 1.7 sworn officers per 1,000 and about 230 violent crimes per 100k, stable across the period.</p>
+<p>Officers: crime.cde_police_employment_by_agency (sworn male+female, covered population). Crime: crime.cde_reta, actual violent (murder, rape, robbery, aggravated assault) and property (burglary, theft, vehicle theft) summed over months. Joined by 7-character ORI, kept agencies reporting 12 months, dropped 'NOT SPECIFIED' and multi-county agencies, rolled up to county-year, kept counties with covered population of at least 25,000. National pooled rates over the same sample: officers per 1,000 fell from 1.98 (2010) to 1.86 (2024); violent crime 366 to 336 per 100k; property crime 2,787 to 1,628 per 100k, so over time crime fell with staffing roughly flat.</p>
 </section>
 <section>
 <h2>Caveats</h2>
-<ul><li>Warehouse starts in 2010, so this is 15 years, not 20; 2005-2009 were not examined.</li><li>No controls beyond county and year fixed effects (no poverty, density, demographics). The positive sign mainly reflects reverse causality and urban/rural composition; the fixed-effects estimate removes stable county differences but not crime-driven hiring.</li><li>FBI reporting is voluntary; the 12-months-reported flag is a header count and can overstate completeness. Return A counts for some agencies are lumped into one month; annual totals are used. I did not run leave-one-state-out sensitivity or a with/without-exclusion comparison.</li><li>Officer counts are agency sworn staff divided by the agency's covered population; sheriff and city agencies overlap geographically, and commuters/visitors inflate crime in some counties' denominators. Some FBI 'counties' are Connecticut planning regions and Virginia independent cities.</li><li>I report correlations from the SQL and the panel regressions as run; I did not cross-check against an outside published figure.</li></ul>
+<p>Warehouse starts 2010, so 2005-2009 is not covered. County labels are the FBI's (Connecticut planning regions, Virginia independent cities appear as units). Agency reporting varies, reta zeros can mean non-reporting, and no leave-one-out or instrument was run; the positive sign most plausibly reflects reverse causation (and urbanicity), so the data cannot say how much extra police reduce crime.</p>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Last twenty years (2005-2024)</strong>: Warehouse holds FBI police employment and Return A only from 2010; analysis covers 2010-2024 (15 years). 2005-2009 not sourced.</li></ul>
+<ul><li><strong>Last twenty years (2005-2024)</strong>: Warehouse holds 2010-2024 (police employment from 2010). 2005-2009 not analyzed; 15 of 20 years covered.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
 <p>6 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 1 rows — 1350 ms</summary><pre><code>WITH r AS (SELECT substr(ori,1,7) o7, year, max(number_of_months_reported) mo, sum(coalesce(actual_murder,0)+coalesce(actual_rape_total,0)+coalesce(actual_robbery_total,0)+coalesce(actual_assault_with_a_gun,0)+coalesce(actual_assault_with_a_knife,0)+coalesce(actual_assault_other_weapon,0)+coalesce(actual_assault_unarmed,0)) viol, sum(coalesce(actual_burglary_total,0)+coalesce(actual_theft_total,0)+coalesce(actual_motor_vehicle_theft_total,0)) prop FROM crime.cde_reta WHERE year=2019 GROUP BY substr(ori,1,7), year),
-p AS (SELECT substr(ori,1,7) o7, year, state_abbr, county_name, agency_type_name, male_officers+female_officers AS sworn, participated_population pop FROM crime.cde_police_employment_by_agency WHERE year=2019)
-SELECT count(*) n, count(DISTINCT p.state_abbr||p.county_name) counties, sum(CASE WHEN r.mo=12 THEN 1 ELSE 0 END) full12, sum(CASE WHEN pop&gt;0 THEN 1 ELSE 0 END) haspop FROM p JOIN r ON p.o7=r.o7 AND p.year=r.year</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>WITH r AS (SELECT substr(ori,1,7) o7, year, max(number_of_months_reported) mo, sum(coalesce(actual_murder,0)+coalesce(actual_rape_total,0)+coalesce(actual_robbery_total,0)+coalesce(actual_assault_with_a_gun,0)+coalesce(actual_assault_with_a_knife,0)+coalesce(actual_assault_other_weapon,0)+coalesce(actual_assault_unarmed,0)) viol, sum(coalesce(actual_burglary_total,0)+coalesce(actual_theft_total,0)+coalesce(actual_motor_vehicle_theft_total,0)) prop FROM crime.cde_reta GROUP BY substr(ori,1,7), year),
-p AS (SELECT substr(ori,1,7) o7, year, state_abbr, county_name, coalesce(male_officers,0)+coalesce(female_officers,0) AS sworn, participated_population pop FROM crime.cde_police_employment_by_agency WHERE county_name&lt;&gt;'NOT SPECIFIED' AND county_name NOT LIKE '%,%' AND county_name NOT LIKE '%/%')
-SELECT p.state_abbr||'-'||p.county_name AS county, p.year AS yr, count(*) agencies, sum(pop) pop, 1000.0*sum(sworn)/sum(pop) AS officers_per_1000, 100000.0*sum(viol)/sum(pop) AS viol_rate, 100000.0*sum(prop)/sum(pop) AS prop_rate FROM p JOIN r ON p.o7=r.o7 AND p.year=r.year WHERE r.mo=12 AND p.pop&gt;0 AND p.year BETWEEN 2010 AND 2024 GROUP BY p.state_abbr||'-'||p.county_name, p.year HAVING sum(pop)&gt;=25000 AND sum(sworn)&gt;0</code></pre></details>
-<details class="sqltoggle"><summary>query — 15 rows — 5606 ms</summary><pre><code>WITH cy AS (WITH r AS (SELECT substr(ori,1,7) o7, year, max(number_of_months_reported) mo, sum(coalesce(actual_murder,0)+coalesce(actual_rape_total,0)+coalesce(actual_robbery_total,0)+coalesce(actual_assault_with_a_gun,0)+coalesce(actual_assault_with_a_knife,0)+coalesce(actual_assault_other_weapon,0)+coalesce(actual_assault_unarmed,0)) viol, sum(coalesce(actual_burglary_total,0)+coalesce(actual_theft_total,0)+coalesce(actual_motor_vehicle_theft_total,0)) prop FROM crime.cde_reta GROUP BY substr(ori,1,7), year),
-p AS (SELECT substr(ori,1,7) o7, year, state_abbr, county_name, coalesce(male_officers,0)+coalesce(female_officers,0) AS sworn, participated_population pop FROM crime.cde_police_employment_by_agency WHERE county_name&lt;&gt;'NOT SPECIFIED' AND county_name NOT LIKE '%,%' AND county_name NOT LIKE '%/%')
-SELECT p.state_abbr||'-'||p.county_name AS county, p.year AS yr, count(*) agencies, sum(pop) pop, 1000.0*sum(sworn)/sum(pop) AS officers_per_1000, 100000.0*sum(viol)/sum(pop) AS viol_rate, 100000.0*sum(prop)/sum(pop) AS prop_rate FROM p JOIN r ON p.o7=r.o7 AND p.year=r.year WHERE r.mo=12 AND p.pop&gt;0 AND p.year BETWEEN 2010 AND 2024 GROUP BY p.state_abbr||'-'||p.county_name, p.year HAVING sum(pop)&gt;=25000 AND sum(sworn)&gt;0) SELECT yr, count(*) n, corr(viol_rate,officers_per_1000) r_viol, corr(prop_rate,officers_per_1000) r_prop, corr(ln(viol_rate+1),ln(officers_per_1000)) r_logviol, median(officers_per_1000) med_off, median(viol_rate) med_viol FROM cy WHERE officers_per_1000&lt;10 AND viol_rate&lt;5000 GROUP BY yr ORDER BY yr</code></pre></details>
-<details class="sqltoggle"><summary>panel_fixed_effects — 11360 ms</summary><pre><code>WITH cy AS (WITH r AS (SELECT substr(ori,1,7) o7, year, max(number_of_months_reported) mo, sum(coalesce(actual_murder,0)+coalesce(actual_rape_total,0)+coalesce(actual_robbery_total,0)+coalesce(actual_assault_with_a_gun,0)+coalesce(actual_assault_with_a_knife,0)+coalesce(actual_assault_other_weapon,0)+coalesce(actual_assault_unarmed,0)) viol, sum(coalesce(actual_burglary_total,0)+coalesce(actual_theft_total,0)+coalesce(actual_motor_vehicle_theft_total,0)) prop FROM crime.cde_reta GROUP BY substr(ori,1,7), year),
-p AS (SELECT substr(ori,1,7) o7, year, state_abbr, county_name, coalesce(male_officers,0)+coalesce(female_officers,0) AS sworn, participated_population pop FROM crime.cde_police_employment_by_agency WHERE county_name&lt;&gt;'NOT SPECIFIED' AND county_name NOT LIKE '%,%' AND county_name NOT LIKE '%/%')
-SELECT p.state_abbr||'-'||p.county_name AS county, p.year AS yr, count(*) agencies, sum(pop) pop, 1000.0*sum(sworn)/sum(pop) AS officers_per_1000, 100000.0*sum(viol)/sum(pop) AS viol_rate, 100000.0*sum(prop)/sum(pop) AS prop_rate FROM p JOIN r ON p.o7=r.o7 AND p.year=r.year WHERE r.mo=12 AND p.pop&gt;0 AND p.year BETWEEN 2010 AND 2024 GROUP BY p.state_abbr||'-'||p.county_name, p.year HAVING sum(pop)&gt;=25000 AND sum(sworn)&gt;0) SELECT county, yr, ln(viol_rate+1) lv, ln(prop_rate+1) lp, ln(officers_per_1000) lo FROM cy WHERE officers_per_1000&lt;10 AND viol_rate&lt;5000 AND county IN (SELECT county FROM cy GROUP BY county HAVING count(*)&gt;=10)</code></pre></details>
-<details class="sqltoggle"><summary>panel_fixed_effects — 11196 ms</summary><pre><code>WITH cy AS (WITH r AS (SELECT substr(ori,1,7) o7, year, max(number_of_months_reported) mo, sum(coalesce(actual_murder,0)+coalesce(actual_rape_total,0)+coalesce(actual_robbery_total,0)+coalesce(actual_assault_with_a_gun,0)+coalesce(actual_assault_with_a_knife,0)+coalesce(actual_assault_other_weapon,0)+coalesce(actual_assault_unarmed,0)) viol, sum(coalesce(actual_burglary_total,0)+coalesce(actual_theft_total,0)+coalesce(actual_motor_vehicle_theft_total,0)) prop FROM crime.cde_reta GROUP BY substr(ori,1,7), year),
-p AS (SELECT substr(ori,1,7) o7, year, state_abbr, county_name, coalesce(male_officers,0)+coalesce(female_officers,0) AS sworn, participated_population pop FROM crime.cde_police_employment_by_agency WHERE county_name&lt;&gt;'NOT SPECIFIED' AND county_name NOT LIKE '%,%' AND county_name NOT LIKE '%/%')
-SELECT p.state_abbr||'-'||p.county_name AS county, p.year AS yr, count(*) agencies, sum(pop) pop, 1000.0*sum(sworn)/sum(pop) AS officers_per_1000, 100000.0*sum(viol)/sum(pop) AS viol_rate, 100000.0*sum(prop)/sum(pop) AS prop_rate FROM p JOIN r ON p.o7=r.o7 AND p.year=r.year WHERE r.mo=12 AND p.pop&gt;0 AND p.year BETWEEN 2010 AND 2024 GROUP BY p.state_abbr||'-'||p.county_name, p.year HAVING sum(pop)&gt;=25000 AND sum(sworn)&gt;0) SELECT county, yr, ln(viol_rate+1) lv, ln(prop_rate+1) lp, ln(officers_per_1000) lo FROM cy WHERE officers_per_1000&lt;10 AND viol_rate&lt;5000 AND county IN (SELECT county FROM cy GROUP BY county HAVING count(*)&gt;=10)</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 12122 ms</summary><pre><code>WITH cy AS (WITH r AS (SELECT substr(ori,1,7) o7, year, max(number_of_months_reported) mo, sum(coalesce(actual_murder,0)+coalesce(actual_rape_total,0)+coalesce(actual_robbery_total,0)+coalesce(actual_assault_with_a_gun,0)+coalesce(actual_assault_with_a_knife,0)+coalesce(actual_assault_other_weapon,0)+coalesce(actual_assault_unarmed,0)) viol, sum(coalesce(actual_burglary_total,0)+coalesce(actual_theft_total,0)+coalesce(actual_motor_vehicle_theft_total,0)) prop FROM crime.cde_reta GROUP BY substr(ori,1,7), year),
-p AS (SELECT substr(ori,1,7) o7, year, state_abbr, county_name, coalesce(male_officers,0)+coalesce(female_officers,0) AS sworn, participated_population pop FROM crime.cde_police_employment_by_agency WHERE county_name&lt;&gt;'NOT SPECIFIED' AND county_name NOT LIKE '%,%' AND county_name NOT LIKE '%/%')
-SELECT p.state_abbr||'-'||p.county_name AS county, p.year AS yr, count(*) agencies, sum(pop) pop, 1000.0*sum(sworn)/sum(pop) AS officers_per_1000, 100000.0*sum(viol)/sum(pop) AS viol_rate, 100000.0*sum(prop)/sum(pop) AS prop_rate FROM p JOIN r ON p.o7=r.o7 AND p.year=r.year WHERE r.mo=12 AND p.pop&gt;0 AND p.year BETWEEN 2010 AND 2024 GROUP BY p.state_abbr||'-'||p.county_name, p.year HAVING sum(pop)&gt;=25000 AND sum(sworn)&gt;0) SELECT count(DISTINCT county) counties, count(*) cy_obs FROM cy WHERE officers_per_1000&lt;10 AND viol_rate&lt;5000 AND county IN (SELECT county FROM cy GROUP BY county HAVING count(*)&gt;=10)</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>WITH e AS (SELECT LEFT(ori,7) o7, year, MAX(state_abbr) st, MAX(county_name) cty, SUM(COALESCE(male_officers,0)+COALESCE(female_officers,0)) officers, MAX(participated_population) pop FROM crime.cde_police_employment_by_agency WHERE county_name&lt;&gt;'NOT SPECIFIED' AND county_name NOT LIKE '%-%' AND county_name NOT LIKE '%,%' GROUP BY LEFT(ori,7), year), r AS (SELECT ori o7, year, SUM(COALESCE(actual_murder,0)+COALESCE(actual_rape_total,0)+COALESCE(actual_robbery_total,0)+COALESCE(actual_assault_with_a_gun,0)+COALESCE(actual_assault_with_a_knife,0)+COALESCE(actual_assault_other_weapon,0)+COALESCE(actual_assault_unarmed,0)) violent, SUM(COALESCE(actual_burglary_total,0)+COALESCE(actual_theft_total,0)+COALESCE(actual_motor_vehicle_theft_total,0)) prop, MIN(number_of_months_reported) mo FROM crime.cde_reta WHERE year BETWEEN 2010 AND 2024 GROUP BY ori, year) SELECT e.st, e.cty, e.year, e.officers, e.pop, r.violent, r.prop FROM e JOIN r ON e.o7=r.o7 AND e.year=r.year WHERE r.mo=12 AND e.pop&gt;0 AND e.officers&gt;0</code></pre></details>
+<details class="sqltoggle"><summary>query — 15 rows — 3275 ms</summary><pre><code>WITH ag AS (WITH e AS (SELECT LEFT(ori,7) o7, year, MAX(state_abbr) st, MAX(county_name) cty, SUM(COALESCE(male_officers,0)+COALESCE(female_officers,0)) officers, MAX(participated_population) pop FROM crime.cde_police_employment_by_agency WHERE county_name&lt;&gt;'NOT SPECIFIED' AND county_name NOT LIKE '%-%' AND county_name NOT LIKE '%,%' GROUP BY LEFT(ori,7), year), r AS (SELECT ori o7, year, SUM(COALESCE(actual_murder,0)+COALESCE(actual_rape_total,0)+COALESCE(actual_robbery_total,0)+COALESCE(actual_assault_with_a_gun,0)+COALESCE(actual_assault_with_a_knife,0)+COALESCE(actual_assault_other_weapon,0)+COALESCE(actual_assault_unarmed,0)) violent, SUM(COALESCE(actual_burglary_total,0)+COALESCE(actual_theft_total,0)+COALESCE(actual_motor_vehicle_theft_total,0)) prop, MIN(number_of_months_reported) mo FROM crime.cde_reta WHERE year BETWEEN 2010 AND 2024 GROUP BY ori, year) SELECT e.st, e.cty, e.year, e.officers, e.pop, r.violent, r.prop FROM e JOIN r ON e.o7=r.o7 AND e.year=r.year WHERE r.mo=12 AND e.pop&gt;0 AND e.officers&gt;0) SELECT year, COUNT(*) agencies, COUNT(DISTINCT st||cty) counties, SUM(officers)*1000.0/SUM(pop) off_per_1000, SUM(violent)*100000.0/SUM(pop) viol100k, SUM(prop)*100000.0/SUM(pop) prop100k FROM ag GROUP BY year ORDER BY year</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT st||'|'||cty AS county, year, LN(SUM(officers)*1000.0/SUM(pop)) AS ln_off, LN(SUM(violent)*100000.0/SUM(pop)+1) AS ln_viol, LN(SUM(prop)*100000.0/SUM(pop)+1) AS ln_prop, SUM(pop) AS pop FROM ag GROUP BY st, cty, year HAVING SUM(pop)&gt;=25000 AND SUM(officers)&gt;0 AND SUM(violent)&gt;0</code></pre></details>
+<details class="sqltoggle"><summary>query — 15 rows — 1374 ms</summary><pre><code>WITH cy AS (WITH ag AS (WITH e AS (SELECT LEFT(ori,7) o7, year, MAX(state_abbr) st, MAX(county_name) cty, SUM(COALESCE(male_officers,0)+COALESCE(female_officers,0)) officers, MAX(participated_population) pop FROM crime.cde_police_employment_by_agency WHERE county_name&lt;&gt;'NOT SPECIFIED' AND county_name NOT LIKE '%-%' AND county_name NOT LIKE '%,%' GROUP BY LEFT(ori,7), year), r AS (SELECT ori o7, year, SUM(COALESCE(actual_murder,0)+COALESCE(actual_rape_total,0)+COALESCE(actual_robbery_total,0)+COALESCE(actual_assault_with_a_gun,0)+COALESCE(actual_assault_with_a_knife,0)+COALESCE(actual_assault_other_weapon,0)+COALESCE(actual_assault_unarmed,0)) violent, SUM(COALESCE(actual_burglary_total,0)+COALESCE(actual_theft_total,0)+COALESCE(actual_motor_vehicle_theft_total,0)) prop, MIN(number_of_months_reported) mo FROM crime.cde_reta WHERE year BETWEEN 2010 AND 2024 GROUP BY ori, year) SELECT e.st, e.cty, e.year, e.officers, e.pop, r.violent, r.prop FROM e JOIN r ON e.o7=r.o7 AND e.year=r.year WHERE r.mo=12 AND e.pop&gt;0 AND e.officers&gt;0) SELECT st||'|'||cty AS county, year, LN(SUM(officers)*1000.0/SUM(pop)) AS ln_off, LN(SUM(violent)*100000.0/SUM(pop)+1) AS ln_viol, LN(SUM(prop)*100000.0/SUM(pop)+1) AS ln_prop, SUM(pop) AS pop FROM ag GROUP BY st, cty, year HAVING SUM(pop)&gt;=25000 AND SUM(officers)&gt;0 AND SUM(violent)&gt;0) SELECT year, COUNT(*) n, corr(ln_viol, ln_off) r_viol, regr_slope(ln_viol, ln_off) b_viol, corr(ln_prop, ln_off) r_prop, regr_slope(ln_prop, ln_off) b_prop FROM cy GROUP BY year ORDER BY year</code></pre></details>
+<details class="sqltoggle"><summary>panel_fixed_effects — 1670 ms</summary><pre><code>WITH cy AS (WITH ag AS (WITH e AS (SELECT LEFT(ori,7) o7, year, MAX(state_abbr) st, MAX(county_name) cty, SUM(COALESCE(male_officers,0)+COALESCE(female_officers,0)) officers, MAX(participated_population) pop FROM crime.cde_police_employment_by_agency WHERE county_name&lt;&gt;'NOT SPECIFIED' AND county_name NOT LIKE '%-%' AND county_name NOT LIKE '%,%' GROUP BY LEFT(ori,7), year), r AS (SELECT ori o7, year, SUM(COALESCE(actual_murder,0)+COALESCE(actual_rape_total,0)+COALESCE(actual_robbery_total,0)+COALESCE(actual_assault_with_a_gun,0)+COALESCE(actual_assault_with_a_knife,0)+COALESCE(actual_assault_other_weapon,0)+COALESCE(actual_assault_unarmed,0)) violent, SUM(COALESCE(actual_burglary_total,0)+COALESCE(actual_theft_total,0)+COALESCE(actual_motor_vehicle_theft_total,0)) prop, MIN(number_of_months_reported) mo FROM crime.cde_reta WHERE year BETWEEN 2010 AND 2024 GROUP BY ori, year) SELECT e.st, e.cty, e.year, e.officers, e.pop, r.violent, r.prop FROM e JOIN r ON e.o7=r.o7 AND e.year=r.year WHERE r.mo=12 AND e.pop&gt;0 AND e.officers&gt;0) SELECT st||'|'||cty AS county, year, LN(SUM(officers)*1000.0/SUM(pop)) AS ln_off, LN(SUM(violent)*100000.0/SUM(pop)+1) AS ln_viol, LN(SUM(prop)*100000.0/SUM(pop)+1) AS ln_prop, SUM(pop) AS pop FROM ag GROUP BY st, cty, year HAVING SUM(pop)&gt;=25000 AND SUM(officers)&gt;0 AND SUM(violent)&gt;0) SELECT county, year, ln_viol, ln_off FROM cy</code></pre></details>
+<details class="sqltoggle"><summary>panel_fixed_effects — 1462 ms</summary><pre><code>WITH cy AS (WITH ag AS (WITH e AS (SELECT LEFT(ori,7) o7, year, MAX(state_abbr) st, MAX(county_name) cty, SUM(COALESCE(male_officers,0)+COALESCE(female_officers,0)) officers, MAX(participated_population) pop FROM crime.cde_police_employment_by_agency WHERE county_name&lt;&gt;'NOT SPECIFIED' AND county_name NOT LIKE '%-%' AND county_name NOT LIKE '%,%' GROUP BY LEFT(ori,7), year), r AS (SELECT ori o7, year, SUM(COALESCE(actual_murder,0)+COALESCE(actual_rape_total,0)+COALESCE(actual_robbery_total,0)+COALESCE(actual_assault_with_a_gun,0)+COALESCE(actual_assault_with_a_knife,0)+COALESCE(actual_assault_other_weapon,0)+COALESCE(actual_assault_unarmed,0)) violent, SUM(COALESCE(actual_burglary_total,0)+COALESCE(actual_theft_total,0)+COALESCE(actual_motor_vehicle_theft_total,0)) prop, MIN(number_of_months_reported) mo FROM crime.cde_reta WHERE year BETWEEN 2010 AND 2024 GROUP BY ori, year) SELECT e.st, e.cty, e.year, e.officers, e.pop, r.violent, r.prop FROM e JOIN r ON e.o7=r.o7 AND e.year=r.year WHERE r.mo=12 AND e.pop&gt;0 AND e.officers&gt;0) SELECT st||'|'||cty AS county, year, LN(SUM(officers)*1000.0/SUM(pop)) AS ln_off, LN(SUM(violent)*100000.0/SUM(pop)+1) AS ln_viol, LN(SUM(prop)*100000.0/SUM(pop)+1) AS ln_prop, SUM(pop) AS pop FROM ag GROUP BY st, cty, year HAVING SUM(pop)&gt;=25000 AND SUM(officers)&gt;0 AND SUM(violent)&gt;0) SELECT county, year, ln_prop, ln_off FROM cy</code></pre></details>
 
 </section>
 <footer>
-<p class="footnote">Source: FBI Crime Data Explorer via crime.cde_police_employment_by_agency and crime.cde_reta, 2010-2024. Associational only.</p>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
 </footer>
 </main>

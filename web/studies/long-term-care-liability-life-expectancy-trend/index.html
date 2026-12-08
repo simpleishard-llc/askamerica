@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>US e65 is up only ~0.5 year since 2010 and back above its 2019 peak by 2024; states differ by ~3.7-3.9 years in level, a gap that matters more than the trend</title>
+<title>Life expectancy at 65 rose about 2 years from 2000 to 2024 (17.6 to 19.7), but state gaps of 3-4 years are large enough to matter for LTC reserving</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -96,6 +96,28 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);font-si
 figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:1px solid var(--rule)}
 .dl{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;text-decoration:none;color:var(--muted);letter-spacing:.03em}
 .dl:hover{color:var(--link)}
+@media screen{
+#s2-t1-s1:checked ~ table tbody.s0{display:none}
+#s2-t1-s1:checked ~ table tbody.s1{display:table-row-group}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"]{color:var(--link)}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"] .srtcue{opacity:1}
+#s2-t1-s1:checked ~ .srtreset{display:inline-block}
+#s2-t1-s2:checked ~ table tbody.s0{display:none}
+#s2-t1-s2:checked ~ table tbody.s2{display:table-row-group}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"]{color:var(--link)}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"] .srtcue{opacity:1}
+#s2-t1-s2:checked ~ .srtreset{display:inline-block}
+#s2-t1-s3:checked ~ table tbody.s0{display:none}
+#s2-t1-s3:checked ~ table tbody.s3{display:table-row-group}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"]{color:var(--link)}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"] .srtcue{opacity:1}
+#s2-t1-s3:checked ~ .srtreset{display:inline-block}
+#s2-t1-s4:checked ~ table tbody.s0{display:none}
+#s2-t1-s4:checked ~ table tbody.s4{display:table-row-group}
+#s2-t1-s4:checked ~ table label[for="s2-t1-s4"]{color:var(--link)}
+#s2-t1-s4:checked ~ table label[for="s2-t1-s4"] .srtcue{opacity:1}
+#s2-t1-s4:checked ~ .srtreset{display:inline-block}
+}
 </style>
 </head>
 <body>
@@ -107,7 +129,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>US e65 is up only ~0.5 year since 2010 and back above its 2019 peak by 2024; states differ by ~3.7-3.9 years in level, a gap that matters more than the trend</h1>
+<h1>Life expectancy at 65 rose about 2 years from 2000 to 2024 (17.6 to 19.7), but state gaps of 3-4 years are large enough to matter for LTC reserving</h1>
+<p class="subtitle">NCHS life tables (warehouse: health.life_table_national 2010-2024, health.life_table_state 2018-2022); 2000-2009 from NCHS Health, United States 2016 Table 15</p>
 </header>
 <figure class="board">
 <!--
@@ -155,123 +178,194 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     }
   </style>
   <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Life expectancy at 65, US 2010-2024</text>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Life expectancy at 65, United States</text>
   <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
   <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
     <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">US e65 (years)</text>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">US e65, both sexes (years)</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="42" y1="263.84" x2="390" y2="263.84" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-0" class="tick" x="34" y="267.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="42" y1="211.88" x2="390" y2="211.88" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-1" class="tick" x="34" y="215.88" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">5</text>
-      <line class="grid" x1="42" y1="159.92" x2="390" y2="159.92" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-2" class="tick" x="34" y="163.92" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
-      <line class="grid" x1="42" y1="107.96" x2="390" y2="107.96" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-3" class="tick" x="34" y="111.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">15</text>
-      <line class="grid" x1="42" y1="56.00" x2="390" y2="56.00" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-4" class="tick" x="34" y="60.00" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20</text>
+      <line class="grid" x1="60" y1="263.84" x2="390" y2="263.84" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-0" class="tick" x="52" y="267.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="60" y1="211.88" x2="390" y2="211.88" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-1" class="tick" x="52" y="215.88" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">5</text>
+      <line class="grid" x1="60" y1="159.92" x2="390" y2="159.92" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-2" class="tick" x="52" y="163.92" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
+      <line class="grid" x1="60" y1="107.96" x2="390" y2="107.96" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-3" class="tick" x="52" y="111.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">15</text>
+      <line class="grid" x1="60" y1="56.00" x2="390" y2="56.00" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-4" class="tick" x="52" y="60.00" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="42" y1="56" x2="42" y2="263.84" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="42" y1="263.84" x2="390" y2="263.84" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="60" y1="56" x2="60" y2="263.84" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="60" y1="263.84" x2="390" y2="263.84" stroke="#9ca3af" stroke-width="1"/>
     </g>
+    <text id="p1-y-axis-title" class="axis-title" x="14" y="159.92" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 159.92)">years</text>
     <g id="p1-x-axis-labels">
-      <text id="p1-xtick-2010" class="tick" x="53.60" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 53.60 277.84)">2010</text>
-      <text id="p1-xtick-2011" class="tick" x="76.80" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 76.80 277.84)">2011</text>
-      <text id="p1-xtick-2012" class="tick" x="100" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 100 277.84)">2012</text>
-      <text id="p1-xtick-2013" class="tick" x="123.20" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 123.20 277.84)">2013</text>
-      <text id="p1-xtick-2014" class="tick" x="146.40" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 146.40 277.84)">2014</text>
-      <text id="p1-xtick-2015" class="tick" x="169.60" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 169.60 277.84)">2015</text>
-      <text id="p1-xtick-2016" class="tick" x="192.80" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 192.80 277.84)">2016</text>
-      <text id="p1-xtick-2017" class="tick" x="216" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 216 277.84)">2017</text>
-      <text id="p1-xtick-2018" class="tick" x="239.20" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 239.20 277.84)">2018</text>
-      <text id="p1-xtick-2019" class="tick" x="262.40" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 262.40 277.84)">2019</text>
-      <text id="p1-xtick-2020" class="tick" x="285.60" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 285.60 277.84)">2020</text>
-      <text id="p1-xtick-2021" class="tick" x="308.80" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 308.80 277.84)">2021</text>
-      <text id="p1-xtick-2022" class="tick" x="332" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 332 277.84)">2022</text>
-      <text id="p1-xtick-2023" class="tick" x="355.20" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 355.20 277.84)">2023</text>
-      <text id="p1-xtick-2024" class="tick" x="378.40" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 378.40 277.84)">2024</text>
+      <text id="p1-xtick-2000" class="tick" x="73.75" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 73.75 277.84)">2000</text>
+      <text id="p1-xtick-2010" class="tick" x="101.25" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 101.25 277.84)">2010</text>
+      <text id="p1-xtick-2012" class="tick" x="128.75" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 128.75 277.84)">2012</text>
+      <text id="p1-xtick-2014" class="tick" x="156.25" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 156.25 277.84)">2014</text>
+      <text id="p1-xtick-2016" class="tick" x="183.75" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 183.75 277.84)">2016</text>
+      <text id="p1-xtick-2018" class="tick" x="211.25" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 211.25 277.84)">2018</text>
+      <text id="p1-xtick-2019" class="tick" x="238.75" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 238.75 277.84)">2019</text>
+      <text id="p1-xtick-2020" class="tick" x="266.25" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 266.25 277.84)">2020</text>
+      <text id="p1-xtick-2021" class="tick" x="293.75" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 293.75 277.84)">2021</text>
+      <text id="p1-xtick-2022" class="tick" x="321.25" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 321.25 277.84)">2022</text>
+      <text id="p1-xtick-2023" class="tick" x="348.75" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 348.75 277.84)">2023</text>
+      <text id="p1-xtick-2024" class="tick" x="376.25" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 376.25 277.84)">2024</text>
     </g>
     <g id="p1-series-e65" class="series">
-      <path id="p1-line-e65" class="line" d="M 53.60 65.04 L 76.80 64.52 L 100 63.38 L 123.20 63.27 L 146.40 62.24 L 169.60 62.96 L 192.80 61.82 L 216 62.24 L 239.20 61.51 L 262.40 60.26 L 285.60 72.00 L 308.80 72.42 L 332 67.33 L 355.20 60.99 L 378.40 59.53" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="p1-line-e65" class="line" d="M 73.75 80.94 L 101.25 65.04 L 128.75 63.38 L 156.25 62.24 L 183.75 61.82 L 211.25 61.51 L 238.75 60.26 L 266.25 72.00 L 293.75 72.42 L 321.25 67.33 L 348.75 60.99 L 376.25 59.53" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <g class="hover">
-        <title>2010 — e65: 19.13</title>
-        <circle id="p1-mark-e65-2010" class="point" cx="53.60" cy="65.04" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="53.60" cy="65.04" r="8" fill="#000" fill-opacity="0"/>
+        <title>2000 — e65: 17.6</title>
+        <circle id="p1-mark-e65-2000" class="point" cx="73.75" cy="80.94" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="73.75" cy="80.94" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2011 — e65: 19.18</title>
-        <circle id="p1-mark-e65-2011" class="point" cx="76.80" cy="64.52" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="76.80" cy="64.52" r="8" fill="#000" fill-opacity="0"/>
+        <title>2010 — e65: 19.13</title>
+        <circle id="p1-mark-e65-2010" class="point" cx="101.25" cy="65.04" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="101.25" cy="65.04" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
         <title>2012 — e65: 19.29</title>
-        <circle id="p1-mark-e65-2012" class="point" cx="100" cy="63.38" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="100" cy="63.38" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2013 — e65: 19.3</title>
-        <circle id="p1-mark-e65-2013" class="point" cx="123.20" cy="63.27" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="123.20" cy="63.27" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-e65-2012" class="point" cx="128.75" cy="63.38" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="128.75" cy="63.38" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
         <title>2014 — e65: 19.4</title>
-        <circle id="p1-mark-e65-2014" class="point" cx="146.40" cy="62.24" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="146.40" cy="62.24" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2015 — e65: 19.33</title>
-        <circle id="p1-mark-e65-2015" class="point" cx="169.60" cy="62.96" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="169.60" cy="62.96" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-e65-2014" class="point" cx="156.25" cy="62.24" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="156.25" cy="62.24" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
         <title>2016 — e65: 19.44</title>
-        <circle id="p1-mark-e65-2016" class="point" cx="192.80" cy="61.82" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="192.80" cy="61.82" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2017 — e65: 19.4</title>
-        <circle id="p1-mark-e65-2017" class="point" cx="216" cy="62.24" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="216" cy="62.24" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-e65-2016" class="point" cx="183.75" cy="61.82" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="183.75" cy="61.82" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
         <title>2018 — e65: 19.47</title>
-        <circle id="p1-mark-e65-2018" class="point" cx="239.20" cy="61.51" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="239.20" cy="61.51" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-e65-2018" class="point" cx="211.25" cy="61.51" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="211.25" cy="61.51" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
         <title>2019 — e65: 19.59</title>
-        <circle id="p1-mark-e65-2019" class="point" cx="262.40" cy="60.26" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="262.40" cy="60.26" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-e65-2019" class="point" cx="238.75" cy="60.26" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="238.75" cy="60.26" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
         <title>2020 — e65: 18.46</title>
-        <circle id="p1-mark-e65-2020" class="point" cx="285.60" cy="72.00" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="285.60" cy="72.00" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-e65-2020" class="point" cx="266.25" cy="72.00" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="266.25" cy="72.00" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
         <title>2021 — e65: 18.42</title>
-        <circle id="p1-mark-e65-2021" class="point" cx="308.80" cy="72.42" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="308.80" cy="72.42" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-e65-2021" class="point" cx="293.75" cy="72.42" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="293.75" cy="72.42" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
         <title>2022 — e65: 18.91</title>
-        <circle id="p1-mark-e65-2022" class="point" cx="332" cy="67.33" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="332" cy="67.33" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-e65-2022" class="point" cx="321.25" cy="67.33" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="321.25" cy="67.33" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
         <title>2023 — e65: 19.52</title>
-        <circle id="p1-mark-e65-2023" class="point" cx="355.20" cy="60.99" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="355.20" cy="60.99" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-e65-2023" class="point" cx="348.75" cy="60.99" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="348.75" cy="60.99" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
         <title>2024 — e65: 19.66</title>
-        <circle id="p1-mark-e65-2024" class="point" cx="378.40" cy="59.53" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="378.40" cy="59.53" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-e65-2024" class="point" cx="376.25" cy="59.53" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="376.25" cy="59.53" r="8" fill="#000" fill-opacity="0"/>
       </g>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
+  </svg>
+  <rect class="panel-edge" x="448" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="448" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
+    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">State e65 2022: top and bottom 5</text>
+    <g id="p2-gridlines">
+      <line class="grid" x1="33" y1="56" x2="33" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-0" class="tick" x="33" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
+      <line class="grid" x1="104.40" y1="56" x2="104.40" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-1" class="tick" x="104.40" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">5</text>
+      <line class="grid" x1="175.80" y1="56" x2="175.80" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-2" class="tick" x="175.80" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10</text>
+      <line class="grid" x1="247.20" y1="56" x2="247.20" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-3" class="tick" x="247.20" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">15</text>
+      <line class="grid" x1="318.60" y1="56" x2="318.60" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-4" class="tick" x="318.60" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">20</text>
+      <line class="grid" x1="390" y1="56" x2="390" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-5" class="tick" x="390" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">25</text>
+    </g>
+    <g id="p2-axes">
+      <line class="axis" x1="33" y1="56" x2="33" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="33" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
+    </g>
+    <g id="p2-category-axis-labels">
+      <text id="p2-xtick-hi" class="tick" x="25" y="71" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">HI</text>
+      <text id="p2-xtick-ct" class="tick" x="25" y="93" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">CT</text>
+      <text id="p2-xtick-ny" class="tick" x="25" y="115" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NY</text>
+      <text id="p2-xtick-ma" class="tick" x="25" y="137" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">MA</text>
+      <text id="p2-xtick-ca" class="tick" x="25" y="159" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">CA</text>
+      <text id="p2-xtick-ar" class="tick" x="25" y="181" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">AR</text>
+      <text id="p2-xtick-ok" class="tick" x="25" y="203" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">OK</text>
+      <text id="p2-xtick-ky" class="tick" x="25" y="225" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">KY</text>
+      <text id="p2-xtick-ms" class="tick" x="25" y="247" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">MS</text>
+      <text id="p2-xtick-wv" class="tick" x="25" y="269" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">WV</text>
+    </g>
+    <g id="p2-series-e65-2022" class="series">
+      <g class="hover">
+        <title>HI — e65 2022: 20.49</title>
+        <rect id="p2-mark-e65-2022-hi" class="bar" x="33" y="59.96" width="292.60" height="13.08" fill="#2563eb"/>
+        <rect class="hit" x="33" y="58.50" width="357" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>CT — e65 2022: 19.8</title>
+        <rect id="p2-mark-e65-2022-ct" class="bar" x="33" y="81.96" width="282.74" height="13.08" fill="#2563eb"/>
+        <rect class="hit" x="33" y="80.50" width="357" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>NY — e65 2022: 19.79</title>
+        <rect id="p2-mark-e65-2022-ny" class="bar" x="33" y="103.96" width="282.60" height="13.08" fill="#2563eb"/>
+        <rect class="hit" x="33" y="102.50" width="357" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>MA — e65 2022: 19.71</title>
+        <rect id="p2-mark-e65-2022-ma" class="bar" x="33" y="125.96" width="281.46" height="13.08" fill="#2563eb"/>
+        <rect class="hit" x="33" y="124.50" width="357" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>CA — e65 2022: 19.69</title>
+        <rect id="p2-mark-e65-2022-ca" class="bar" x="33" y="147.96" width="281.17" height="13.08" fill="#2563eb"/>
+        <rect class="hit" x="33" y="146.50" width="357" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>AR — e65 2022: 16.99</title>
+        <rect id="p2-mark-e65-2022-ar" class="bar" x="33" y="169.96" width="242.62" height="13.08" fill="#2563eb"/>
+        <rect class="hit" x="33" y="168.50" width="357" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>OK — e65 2022: 16.81</title>
+        <rect id="p2-mark-e65-2022-ok" class="bar" x="33" y="191.96" width="240.05" height="13.08" fill="#2563eb"/>
+        <rect class="hit" x="33" y="190.50" width="357" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>KY — e65 2022: 16.77</title>
+        <rect id="p2-mark-e65-2022-ky" class="bar" x="33" y="213.96" width="239.48" height="13.08" fill="#2563eb"/>
+        <rect class="hit" x="33" y="212.50" width="357" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>MS — e65 2022: 16.67</title>
+        <rect id="p2-mark-e65-2022-ms" class="bar" x="33" y="235.96" width="238.05" height="13.08" fill="#2563eb"/>
+        <rect class="hit" x="33" y="234.50" width="357" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>WV — e65 2022: 16.58</title>
+        <rect id="p2-mark-e65-2022-wv" class="bar" x="33" y="257.96" width="236.76" height="13.08" fill="#2563eb"/>
+        <rect class="hit" x="33" y="256.50" width="357" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p2-annotations"><!-- panel annotations --></g>
   </svg>
   <g id="brand">
   <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
@@ -286,33 +380,44 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:56873/a/8a3f7b70fc76600025f948f7557c27a1.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:58033/a/1de22180d3186d1e2d32a24ca0ca8c06.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Summary</h2>
-<p>National e65 (total population, NCHS) rose from 19.13 years in 2010 to 19.59 in 2019 (+0.46), fell to 18.42 in 2021 (-1.17 vs 2019), and recovered to 19.66 in 2024, slightly above 2019. Net 2010-2024: +0.53 years, about 0.04 per year. I could not cover a full two decades: the warehouse has no pre-2010 life tables.</p><p>By state, the level gap matters far more than the trend. In 2019 e65 ranged from 17.52 (Mississippi) to 21.21 (Hawaii), 3.7 years; in 2022 from 16.58 (West Virginia) to 20.49 (Hawaii), 3.9 years. Changes from 2019 to 2022 averaged -0.65 years (SD 0.24 across 51 units, range -1.16 to 0.00), and low-e65 states tended to lose more (r=0.34 between 2019 level and change, wait: positive r means higher-level states lost less negative... higher level, higher change, so low-level states fell more). That is a modest widening, driven by the pandemic rather than a secular trend.</p>
+<p>Period life expectancy at 65 (both sexes) rose from <strong>17.6 years in 2000</strong> to <strong>19.4 in 2015</strong> and <strong>19.66 in 2024</strong>, about +2.0 years (+12%) over 24 years. Nearly all the gain came before 2011; 2010-2019 added only 0.46 years (19.13 to 19.59). COVID cut it to 18.42 in 2021 and it has only just recovered past its 2019 level.</p><p>States differ greatly in level: in 2022 e65 ran from <strong>16.6 (WV) to 20.5 (HI)</strong>, a 3.9-year spread, and the spread was already 3.7 years in 2019. That is large for reserving. What the warehouse cannot show is whether the 20-year <em>trend</em> differs by state, because state tables start in 2018. Within 2019-2022, state changes ranged from 0.0 to -1.1 years (mean -0.64, SD 0.23), and the worst-hit states were low-longevity ones, so the spread widened (SD 0.82 to 0.94).</p>
 </section>
 <section>
-<h2>What it means for LTC reserving</h2>
-<p>A state-specific mortality basis is justified by the 3.7-3.9 year level spread, roughly 20 percent of average e65. The recent trend differences (SD 0.24 years) are small next to this and are pandemic-dominated, so I would not extrapolate state-specific improvement rates from 2018-2022. Caveats: state tables are single-year period tables for 2018-2022 only (small states are noisy; NCHS standard errors not loaded), e65 is a population measure, not an insured or disabled-life measure, and LTC reserving depends on morbidity and duration of care, not only mortality. Note 2022 and 2024 are partial recoveries, so 2019-2022 state change overstates any lasting deterioration. Sample: 50 states plus DC; DC included.</p>
+<h2>National trend</h2>
+<input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><table><tr><th><label class="srth" for="s2-t1-s1">Year<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s2">e65 both sexes<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">Male<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">Female<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>2000 (HUS)</td><td>17.6</td><td>16.0</td><td>19.0</td></tr><tr><td>2010</td><td>19.13</td><td>17.70</td><td>20.33</td></tr><tr><td>2019</td><td>19.59</td><td>18.20</td><td>20.82</td></tr><tr><td>2021</td><td>18.42</td><td>16.99</td><td>19.74</td></tr><tr><td>2024</td><td>19.66</td><td>18.36</td><td>20.83</td></tr></tbody><tbody class="srt s1"><tr><td>2024</td><td>19.66</td><td>18.36</td><td>20.83</td></tr><tr><td>2021</td><td>18.42</td><td>16.99</td><td>19.74</td></tr><tr><td>2019</td><td>19.59</td><td>18.20</td><td>20.82</td></tr><tr><td>2010</td><td>19.13</td><td>17.70</td><td>20.33</td></tr><tr><td>2000 (HUS)</td><td>17.6</td><td>16.0</td><td>19.0</td></tr></tbody><tbody class="srt s2"><tr><td>2024</td><td>19.66</td><td>18.36</td><td>20.83</td></tr><tr><td>2019</td><td>19.59</td><td>18.20</td><td>20.82</td></tr><tr><td>2010</td><td>19.13</td><td>17.70</td><td>20.33</td></tr><tr><td>2021</td><td>18.42</td><td>16.99</td><td>19.74</td></tr><tr><td>2000 (HUS)</td><td>17.6</td><td>16.0</td><td>19.0</td></tr></tbody><tbody class="srt s3"><tr><td>2024</td><td>19.66</td><td>18.36</td><td>20.83</td></tr><tr><td>2019</td><td>19.59</td><td>18.20</td><td>20.82</td></tr><tr><td>2010</td><td>19.13</td><td>17.70</td><td>20.33</td></tr><tr><td>2021</td><td>18.42</td><td>16.99</td><td>19.74</td></tr><tr><td>2000 (HUS)</td><td>17.6</td><td>16.0</td><td>19.0</td></tr></tbody><tbody class="srt s4"><tr><td>2024</td><td>19.66</td><td>18.36</td><td>20.83</td></tr><tr><td>2019</td><td>19.59</td><td>18.20</td><td>20.82</td></tr><tr><td>2010</td><td>19.13</td><td>17.70</td><td>20.33</td></tr><tr><td>2021</td><td>18.42</td><td>16.99</td><td>19.74</td></tr><tr><td>2000 (HUS)</td><td>17.6</td><td>16.0</td><td>19.0</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>Note the 2000 figure uses NCHS's older methodology as revised in Health, United States, so the 2000-2010 step is not perfectly comparable to the 2010+ series. Male gains (+2.3 yrs) outpaced female (+1.8) since 2000, narrowing the sex gap.</p>
+</section>
+<section>
+<h2>State differences</h2>
+<p>Top and bottom in 2022 (e65, total): HI 20.49, CT 19.80, NY 19.79, MA 19.71, CA 19.69 versus AR 16.99, OK 16.81, KY 16.77, MS 16.67, WV 16.58. Across the 50 states (DC excluded) 2019 range was 17.52-21.21; 2022 range 16.58-20.49. Correlation between a state's 2019 level and its 2019-2022 change was +0.40 (n=50), so higher-longevity states tended to lose less (the sign is that high-level states had changes closer to zero); this is a pandemic-era pattern and not a 20-year trend. Dropping DC does not matter to the range, as DC sits mid-table (18.7 in 2022).</p><p>Reserving implication: a 3.9-year gap in remaining life at 65 is roughly 20% of average remaining life, and for LTC the relevant exposure (disabled-life years) scales with longevity, so state-specific mortality assumptions matter more than the national 20-year drift. Caveat: general-population e65 is not insured-lives or disabled-lives mortality; LTC pricing uses select tables with different gradients, and state period tables are single-year estimates with sampling error in small states (NCHS standard-error files are not loaded).</p>
+</section>
+<section>
+<h2>Limits</h2>
+<ul><li>No state series before 2018 in the warehouse; I did not obtain 1999-2001 state tables, so state trend divergence over 20 years is unmeasured.</li><li>Period (not cohort) life expectancy; ignores future improvement.</li><li>2020-2022 are COVID-distorted, so 2018-2022 state changes mostly measure pandemic exposure.</li></ul>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>National change over two decades</strong>: Warehouse national tables start 2010, state tables 2018-2022. 2004-2009 is not loaded; I did not fetch outside sources. Coverage is about 15 years, not 20.</li></ul>
+<ul><li><strong>State-level trend differences</strong>: State tables in the warehouse begin 2018, so only the 2018-2022 window (COVID-affected) is measured at state grain; no 20-year state trend exists here. Level differences are measured; long-run state trend divergence is not.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>3 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 15 rows — 6808 ms</summary><pre><code>SELECT data_year, life_expectancy_years FROM health.life_table_national WHERE age=65 AND sex='total' AND population_group='Total population' ORDER BY data_year</code></pre></details>
-<details class="sqltoggle"><summary>query — 51 rows — 3211 ms</summary><pre><code>SELECT s.state_fips, r.state_name, MAX(CASE WHEN data_year=2018 THEN life_expectancy_years END) e18, MAX(CASE WHEN data_year=2019 THEN life_expectancy_years END) e19, MAX(CASE WHEN data_year=2021 THEN life_expectancy_years END) e21, MAX(CASE WHEN data_year=2022 THEN life_expectancy_years END) e22 FROM health.life_table_state s JOIN geo.state_ref r ON r.state_fips=s.state_fips WHERE age=65 AND sex='total' GROUP BY s.state_fips, r.state_name ORDER BY e22</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 579 ms</summary><pre><code>WITH t AS (SELECT state_fips, MAX(CASE WHEN data_year=2019 THEN life_expectancy_years END) a, MAX(CASE WHEN data_year=2022 THEN life_expectancy_years END) b, MAX(CASE WHEN data_year=2018 THEN life_expectancy_years END) c FROM health.life_table_state WHERE age=65 AND sex='total' GROUP BY state_fips) SELECT COUNT(*) n, MIN(a) min19, MAX(a) max19, MAX(a)-MIN(a) range19, MIN(b) min22, MAX(b) max22, MAX(b)-MIN(b) range22, AVG(b-a) avg_chg_19_22, MIN(b-a) min_chg, MAX(b-a) max_chg, stddev_samp(b-a) sd_chg, AVG(b-c) avg_chg_18_22, stddev_samp(b-c) sd18, corr(a,b-a) corr_lvl_chg FROM t</code></pre></details>
+<p>5 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 1661 ms</summary><pre><code>SELECT data_year, life_expectancy_years FROM health.life_table_national WHERE age=65 AND sex='Total' AND population_group='Total population' ORDER BY data_year</code></pre></details>
+<details class="sqltoggle"><summary>query — 3 rows — 1999 ms</summary><pre><code>SELECT DISTINCT sex FROM health.life_table_state FETCH FIRST 5 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 45 rows — 1110 ms</summary><pre><code>SELECT data_year, sex, population_group, life_expectancy_years FROM health.life_table_national WHERE age=65 AND population_group='Total population' ORDER BY sex, data_year</code></pre></details>
+<details class="sqltoggle"><summary>query — 51 rows — 2147 ms</summary><pre><code>SELECT s.state_abbr, MAX(CASE WHEN data_year=2018 THEN life_expectancy_years END) e2018, MAX(CASE WHEN data_year=2019 THEN life_expectancy_years END) e2019, MAX(CASE WHEN data_year=2021 THEN life_expectancy_years END) e2021, MAX(CASE WHEN data_year=2022 THEN life_expectancy_years END) e2022 FROM health.life_table_state t JOIN geo.state_ref s ON s.state_fips=t.state_fips WHERE age=65 AND sex='total' GROUP BY s.state_abbr ORDER BY e2022 DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 887 ms</summary><pre><code>WITH t AS (SELECT s.state_abbr a, MAX(CASE WHEN data_year=2019 THEN life_expectancy_years END) e19, MAX(CASE WHEN data_year=2022 THEN life_expectancy_years END) e22 FROM health.life_table_state t JOIN geo.state_ref s ON s.state_fips=t.state_fips WHERE age=65 AND sex='total' AND s.state_abbr&lt;&gt;'DC' GROUP BY s.state_abbr) SELECT MIN(e19) min19, MAX(e19) max19, MIN(e22) min22, MAX(e22) max22, stddev_samp(e19) sd19, stddev_samp(e22) sd22, AVG(e22-e19) avgchg, MIN(e22-e19) minchg, MAX(e22-e19) maxchg, stddev_samp(e22-e19) sdchg, corr(e19,e22-e19) c FROM t</code></pre></details>
 
 </section>
 <section class="sources">
 <h2>Sources</h2>
 <ol>
-<li><a href="https://www.cdc.gov/nchs/products/life_tables.htm">health.life_table_national (NCHS)</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT data_year, life_expectancy_years FROM health.life_table_national WHERE age=65 AND sex='total' AND population_group='Total population'</code></pre></details></li>
-<li><a href="https://www.cdc.gov/nchs/nvss/life-expectancy.htm">health.life_table_state (NCHS NVSR state life tables)</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT state_fips, data_year, life_expectancy_years FROM health.life_table_state WHERE age=65 AND sex='total'</code></pre></details></li>
+<li><a href="https://www.cdc.gov/nchs/products/life_tables.htm">health.life_table_national (NCHS)</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT data_year, sex, life_expectancy_years FROM health.life_table_national WHERE age=65 AND population_group='Total population' ORDER BY sex, data_year</code></pre></details></li>
+<li><a href="https://www.cdc.gov/nchs/products/life_tables.htm">health.life_table_state (NCHS state life tables)</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT s.state_abbr, data_year, life_expectancy_years FROM health.life_table_state t JOIN geo.state_ref s ON s.state_fips=t.state_fips WHERE age=65 AND sex='total'</code></pre></details></li>
+<li><a href="https://www.cdc.gov/nchs/data/hus/2016/015.pdf">NCHS Health, United States 2016, Table 15 (2000-2015 e65)</a></li>
 </ol>
 </section>
 <footer>
