@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Outage duration has risen modestly in data-center states, but about as much as everywhere else; frequency is flat, and business-interruption exposure cannot be measured here</title>
+<title>In the five states where commercial power demand grew fastest, normal-conditions outage minutes rose about 17% in 2013-15 versus 2022-24, against about 6% elsewhere; a business-interruption dollar figure cannot be built from this data</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -96,6 +96,33 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);font-si
 figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:1px solid var(--rule)}
 .dl{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;text-decoration:none;color:var(--muted);letter-spacing:.03em}
 .dl:hover{color:var(--link)}
+@media screen{
+#s2-t1-s1:checked ~ table tbody.s0{display:none}
+#s2-t1-s1:checked ~ table tbody.s1{display:table-row-group}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"]{color:var(--link)}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"] .srtcue{opacity:1}
+#s2-t1-s1:checked ~ .srtreset{display:inline-block}
+#s2-t1-s2:checked ~ table tbody.s0{display:none}
+#s2-t1-s2:checked ~ table tbody.s2{display:table-row-group}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"]{color:var(--link)}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"] .srtcue{opacity:1}
+#s2-t1-s2:checked ~ .srtreset{display:inline-block}
+#s2-t1-s3:checked ~ table tbody.s0{display:none}
+#s2-t1-s3:checked ~ table tbody.s3{display:table-row-group}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"]{color:var(--link)}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"] .srtcue{opacity:1}
+#s2-t1-s3:checked ~ .srtreset{display:inline-block}
+#s2-t1-s4:checked ~ table tbody.s0{display:none}
+#s2-t1-s4:checked ~ table tbody.s4{display:table-row-group}
+#s2-t1-s4:checked ~ table label[for="s2-t1-s4"]{color:var(--link)}
+#s2-t1-s4:checked ~ table label[for="s2-t1-s4"] .srtcue{opacity:1}
+#s2-t1-s4:checked ~ .srtreset{display:inline-block}
+#s2-t1-s5:checked ~ table tbody.s0{display:none}
+#s2-t1-s5:checked ~ table tbody.s5{display:table-row-group}
+#s2-t1-s5:checked ~ table label[for="s2-t1-s5"]{color:var(--link)}
+#s2-t1-s5:checked ~ table label[for="s2-t1-s5"] .srtcue{opacity:1}
+#s2-t1-s5:checked ~ .srtreset{display:inline-block}
+}
 </style>
 </head>
 <body>
@@ -107,8 +134,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Outage duration has risen modestly in data-center states, but about as much as everywhere else; frequency is flat, and business-interruption exposure cannot be measured here</h1>
-<p class="subtitle">EIA-861 reliability, 2013-2023, customer-weighted, excluding major event days; IEEE and non-IEEE reporters combined</p>
+<h1>In the five states where commercial power demand grew fastest, normal-conditions outage minutes rose about 17% in 2013-15 versus 2022-24, against about 6% elsewhere; a business-interruption dollar figure cannot be built from this data</h1>
+<p class="subtitle">EIA-861 reliability (SAIDI/SAIFI, excluding major event days, IEEE + utility-own standards, customer-weighted), 2013-2024; commercial sales from EIA-861</p>
 </header>
 <figure class="board">
 <!--
@@ -156,104 +183,152 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     }
   </style>
   <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">SAIDI without major events, early vs late</text>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Outage minutes: data-center-growth states vs rest</text>
   <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
   <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
     <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">Change in outage minutes, 2013-15 avg to 2021-23 avg (%)</text>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="12" style="font-size:12px" font-weight="600" text-anchor="middle">Median change in SAIDI, 2013-15 to 2022-24 (minutes)</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="100" y1="56" x2="100" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-0" class="tick" x="100" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-40</text>
-      <line class="grid" x1="133.50" y1="56" x2="133.50" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-1" class="tick" x="133.50" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-30</text>
-      <line class="grid" x1="167" y1="56" x2="167" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-2" class="tick" x="167" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-20</text>
-      <line class="grid" x1="200.50" y1="56" x2="200.50" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-3" class="tick" x="200.50" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-10</text>
-      <line class="grid" x1="234" y1="56" x2="234" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-4" class="tick" x="234" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
-      <line class="grid" x1="267.50" y1="56" x2="267.50" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-5" class="tick" x="267.50" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10</text>
-      <line class="grid" x1="301" y1="56" x2="301" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-6" class="tick" x="301" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">20</text>
-      <line class="grid" x1="334.50" y1="56" x2="334.50" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-7" class="tick" x="334.50" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">30</text>
-      <line class="grid" x1="368" y1="56" x2="368" y2="262" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-8" class="tick" x="368" y="278" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">40</text>
+      <line class="grid" x1="42" y1="276" x2="390" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-0" class="tick" x="34" y="280" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="42" y1="221" x2="390" y2="221" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-1" class="tick" x="34" y="225" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">5</text>
+      <line class="grid" x1="42" y1="166" x2="390" y2="166" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-2" class="tick" x="34" y="170" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
+      <line class="grid" x1="42" y1="111" x2="390" y2="111" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-3" class="tick" x="34" y="115" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">15</text>
+      <line class="grid" x1="42" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-4" class="tick" x="34" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="234" y1="56" x2="234" y2="262" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="100" y1="262" x2="368" y2="262" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="42" y1="56" x2="42" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="42" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <text id="p1-value-axis-title" class="axis-title" x="234" y="306" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">% change</text>
-    <g id="p1-category-axis-labels">
-      <text id="p1-xtick-nv" class="tick" x="62" y="71.44" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NV</text>
-      <text id="p1-xtick-ga" class="tick" x="62" y="94.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">GA</text>
-      <text id="p1-xtick-or" class="tick" x="62" y="117.22" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">OR</text>
-      <text id="p1-xtick-va" class="tick" x="62" y="140.11" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">VA</text>
-      <text id="p1-xtick-rest-of-us" class="tick" x="62" y="163" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Rest of US</text>
-      <text id="p1-xtick-az" class="tick" x="62" y="185.89" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">AZ</text>
-      <text id="p1-xtick-tx" class="tick" x="62" y="208.78" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">TX</text>
-      <text id="p1-xtick-oh" class="tick" x="62" y="231.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">OH</text>
-      <text id="p1-xtick-il" class="tick" x="62" y="254.56" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">IL</text>
+    <g id="p1-x-axis-labels">
+      <text id="p1-xtick-exposed-5-states" class="tick" x="100" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Exposed 5 states</text>
+      <text id="p1-xtick-exposed-excl-va" class="tick" x="216" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Exposed excl. VA</text>
+      <text id="p1-xtick-other-46-dc" class="tick" x="332" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Other 46 + DC</text>
     </g>
-    <g id="p1-series-change" class="series">
+    <g id="p1-series-minutes" class="series">
       <g class="hover">
-        <title>NV — % change: 33</title>
-        <rect id="p1-mark-change-nv" class="bar" x="234" y="60.12" width="110.55" height="13.65" fill="#2563eb"/>
-        <rect class="hit" x="100" y="58.94" width="268" height="16" fill="#000" fill-opacity="0"/>
+        <title>Exposed 5 states — Minutes: 16.8</title>
+        <rect id="p1-mark-minutes-exposed-5-states" class="bar" x="62.88" y="91.20" width="73.24" height="184.80" fill="#2563eb"/>
+        <rect class="hit" x="62.88" y="56" width="73.24" height="220" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-change-nv" class="value-label" x="348.55" y="71.44" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">33</text>
+      <text id="p1-value-minutes-exposed-5-states" class="value-label" x="99.50" y="87.20" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">16.8</text>
       <g class="hover">
-        <title>GA — % change: 32</title>
-        <rect id="p1-mark-change-ga" class="bar" x="234" y="83.01" width="107.20" height="13.65" fill="#2563eb"/>
-        <rect class="hit" x="100" y="81.83" width="268" height="16" fill="#000" fill-opacity="0"/>
+        <title>Exposed excl. VA — Minutes: 11.3</title>
+        <rect id="p1-mark-minutes-exposed-excl-va" class="bar" x="178.88" y="151.70" width="73.24" height="124.30" fill="#2563eb"/>
+        <rect class="hit" x="178.88" y="56" width="73.24" height="220" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-change-ga" class="value-label" x="345.20" y="94.33" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">32</text>
+      <text id="p1-value-minutes-exposed-excl-va" class="value-label" x="215.50" y="147.70" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">11.3</text>
       <g class="hover">
-        <title>OR — % change: 18</title>
-        <rect id="p1-mark-change-or" class="bar" x="234" y="105.90" width="60.30" height="13.65" fill="#2563eb"/>
-        <rect class="hit" x="100" y="104.72" width="268" height="16" fill="#000" fill-opacity="0"/>
+        <title>Other 46 + DC — Minutes: 5.6</title>
+        <rect id="p1-mark-minutes-other-46-dc" class="bar" x="294.88" y="214.40" width="73.24" height="61.60" fill="#2563eb"/>
+        <rect class="hit" x="294.88" y="56" width="73.24" height="220" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-change-or" class="value-label" x="298.30" y="117.22" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">18</text>
-      <g class="hover">
-        <title>VA — % change: 17</title>
-        <rect id="p1-mark-change-va" class="bar" x="234" y="128.79" width="56.95" height="13.65" fill="#2563eb"/>
-        <rect class="hit" x="100" y="127.61" width="268" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-change-va" class="value-label" x="294.95" y="140.11" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">17</text>
-      <g class="hover">
-        <title>Rest of US — % change: 13</title>
-        <rect id="p1-mark-change-rest-of-us" class="bar" x="234" y="151.68" width="43.55" height="13.65" fill="#2563eb"/>
-        <rect class="hit" x="100" y="150.50" width="268" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-change-rest-of-us" class="value-label" x="281.55" y="163" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">13</text>
-      <g class="hover">
-        <title>AZ — % change: 12</title>
-        <rect id="p1-mark-change-az" class="bar" x="234" y="174.56" width="40.20" height="13.65" fill="#2563eb"/>
-        <rect class="hit" x="100" y="173.39" width="268" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-change-az" class="value-label" x="278.20" y="185.89" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">12</text>
-      <g class="hover">
-        <title>TX — % change: 8</title>
-        <rect id="p1-mark-change-tx" class="bar" x="234" y="197.45" width="26.80" height="13.65" fill="#2563eb"/>
-        <rect class="hit" x="100" y="196.28" width="268" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-change-tx" class="value-label" x="264.80" y="208.78" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">8</text>
-      <g class="hover">
-        <title>OH — % change: 6</title>
-        <rect id="p1-mark-change-oh" class="bar" x="234" y="220.34" width="20.10" height="13.65" fill="#2563eb"/>
-        <rect class="hit" x="100" y="219.17" width="268" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-change-oh" class="value-label" x="258.10" y="231.67" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">6</text>
-      <g class="hover">
-        <title>IL — % change: -32</title>
-        <rect id="p1-mark-change-il" class="bar" x="126.80" y="243.23" width="107.20" height="13.65" fill="#2563eb"/>
-        <rect class="hit" x="100" y="242.06" width="268" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-change-il" class="value-label" x="122.80" y="254.56" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="end">-32</text>
+      <text id="p1-value-minutes-other-46-dc" class="value-label" x="331.50" y="210.40" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">5.6</text>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
+  </svg>
+  <rect class="panel-edge" x="448" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="448" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
+    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Virginia SAIDI excl. major events (min)</text>
+    <g id="p2-gridlines">
+      <line class="grid" x1="49" y1="263.84" x2="390" y2="263.84" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-0" class="tick" x="41" y="267.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="49" y1="211.88" x2="390" y2="211.88" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-1" class="tick" x="41" y="215.88" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">50</text>
+      <line class="grid" x1="49" y1="159.92" x2="390" y2="159.92" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-2" class="tick" x="41" y="163.92" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">100</text>
+      <line class="grid" x1="49" y1="107.96" x2="390" y2="107.96" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-3" class="tick" x="41" y="111.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">150</text>
+      <line class="grid" x1="49" y1="56.00" x2="390" y2="56.00" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-4" class="tick" x="41" y="60.00" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">200</text>
+    </g>
+    <g id="p2-axes">
+      <line class="axis" x1="49" y1="56" x2="49" y2="263.84" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="49" y1="263.84" x2="390" y2="263.84" stroke="#9ca3af" stroke-width="1"/>
+    </g>
+    <g id="p2-x-axis-labels">
+      <text id="p2-xtick-2013" class="tick" x="63.21" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 63.21 277.84)">2013</text>
+      <text id="p2-xtick-2014" class="tick" x="91.63" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 91.63 277.84)">2014</text>
+      <text id="p2-xtick-2015" class="tick" x="120.04" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 120.04 277.84)">2015</text>
+      <text id="p2-xtick-2016" class="tick" x="148.46" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 148.46 277.84)">2016</text>
+      <text id="p2-xtick-2017" class="tick" x="176.88" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 176.88 277.84)">2017</text>
+      <text id="p2-xtick-2018" class="tick" x="205.29" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 205.29 277.84)">2018</text>
+      <text id="p2-xtick-2019" class="tick" x="233.71" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 233.71 277.84)">2019</text>
+      <text id="p2-xtick-2020" class="tick" x="262.13" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 262.13 277.84)">2020</text>
+      <text id="p2-xtick-2021" class="tick" x="290.54" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 290.54 277.84)">2021</text>
+      <text id="p2-xtick-2022" class="tick" x="318.96" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 318.96 277.84)">2022</text>
+      <text id="p2-xtick-2023" class="tick" x="347.38" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 347.38 277.84)">2023</text>
+      <text id="p2-xtick-2024" class="tick" x="375.79" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 375.79 277.84)">2024</text>
+    </g>
+    <g id="p2-series-va" class="series">
+      <path id="p2-line-va" class="line" d="M 63.21 114.92 L 91.63 109.73 L 120.04 110.04 L 148.46 92.58 L 176.88 116.07 L 205.29 68.68 L 233.71 74.60 L 262.13 92.06 L 290.54 92.48 L 318.96 68.99 L 347.38 98.30 L 375.79 90.92" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <g class="hover">
+        <title>2013 — VA: 143.3</title>
+        <circle id="p2-mark-va-2013" class="point" cx="63.21" cy="114.92" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="63.21" cy="114.92" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2014 — VA: 148.3</title>
+        <circle id="p2-mark-va-2014" class="point" cx="91.63" cy="109.73" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="91.63" cy="109.73" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2015 — VA: 148</title>
+        <circle id="p2-mark-va-2015" class="point" cx="120.04" cy="110.04" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="120.04" cy="110.04" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2016 — VA: 164.8</title>
+        <circle id="p2-mark-va-2016" class="point" cx="148.46" cy="92.58" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="148.46" cy="92.58" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2017 — VA: 142.2</title>
+        <circle id="p2-mark-va-2017" class="point" cx="176.88" cy="116.07" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="176.88" cy="116.07" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2018 — VA: 187.8</title>
+        <circle id="p2-mark-va-2018" class="point" cx="205.29" cy="68.68" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="205.29" cy="68.68" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2019 — VA: 182.1</title>
+        <circle id="p2-mark-va-2019" class="point" cx="233.71" cy="74.60" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="233.71" cy="74.60" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2020 — VA: 165.3</title>
+        <circle id="p2-mark-va-2020" class="point" cx="262.13" cy="92.06" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="262.13" cy="92.06" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2021 — VA: 164.9</title>
+        <circle id="p2-mark-va-2021" class="point" cx="290.54" cy="92.48" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="290.54" cy="92.48" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2022 — VA: 187.5</title>
+        <circle id="p2-mark-va-2022" class="point" cx="318.96" cy="68.99" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="318.96" cy="68.99" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2023 — VA: 159.3</title>
+        <circle id="p2-mark-va-2023" class="point" cx="347.38" cy="98.30" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="347.38" cy="98.30" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2024 — VA: 166.4</title>
+        <circle id="p2-mark-va-2024" class="point" cx="375.79" cy="90.92" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="375.79" cy="90.92" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p2-annotations"><!-- panel annotations --></g>
   </svg>
   <g id="brand">
   <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
@@ -268,58 +343,62 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:51222/a/53bbc54eb15e1b350cd732b8e37601d2.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:64758/a/152907543b9fc836f5fb20afd64e56a0.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Summary</h2>
-<p>Outage minutes per customer (SAIDI, normal conditions) rose from the 2013-15 average to the 2021-23 average in most big data-center states: Virginia +17% (145 to 171 min), Georgia +32% (100 to 132), Nevada +33%, Oregon +18%, Arizona +12%, Texas +8%, Ohio +6%. Illinois fell 32%. All other states combined rose 13% (108 to 122). So Virginia is only modestly above the national drift, and the group is not clearly different from the rest. Outage frequency (SAIFI) is roughly flat: Virginia 1.21 to 1.29, Texas 1.24 to 1.19, Ohio 1.07 to 1.05, rest of US 0.99 to 1.02.</p><p>Business-interruption exposure: this warehouse has no data on losses, claims, insurance or commercial outage costs, so that half of the question is not answered with data. Longer outages imply some more exposure, but nothing here ties the change to data centers.</p>
+<p>Yes for duration, mostly no for frequency, and the data cannot price business interruption. I picked the strained regions by measurement: the five states with the largest 2015-2024 growth in commercial-sector electricity sales (where most data centers are metered): ND +80%, NV +73%, VA +71%, OR +53%, NE +38%. Comparing 2013-15 with 2022-24, the median change in SAIDI (outage minutes per customer, excluding major-event days) was +16.8 minutes (+17.7%) in those five states against +5.6 minutes (+5.6%) in the other 46 states and DC. Median change in SAIFI (outages per customer) was +0.057 against -0.032. Four of the five exposed states rose on SAIDI; ND did not (-3 minutes). This is an association across 5 states and not proof that data centers caused it.</p>
 </section>
 <section>
-<h2>Exclusions</h2>
-<p>Excluded rows: utility-years where SAIDI, SAIFI, with-MED SAIDI (saidi_m IS NOT NULL) or a customer count was missing under both the IEEE and utility-own standards. Those utilities were not named. Checking the effect: without the saidi_m filter, Virginia SAIDI goes from 146.6 to 170.5 min (+16%) versus 145.4 to 170.6 (+17%) with it, and the non-data-center states rise about 12% versus 13%. Also excluded from the 'rest of US' group are the eight chosen states (VA, TX, GA, AZ, OH, IL, OR, NV), shown separately. A cross-check query also excluded rows where ieee_saidi_without_med IS NOT NULL failed only in the sense of the coalesced saidi being null; it did not use the IEEE column alone, so Dominion remains included. Major event days are excluded by using the without-MED series.</p>
+<h2>Exposed states: SAIDI and SAIFI, early vs late window</h2>
+<input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s5"><table><tr><th><label class="srth" for="s2-t1-s1">State<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s2">SAIDI 2013-15<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">SAIDI 2022-24<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">SAIFI 2013-15<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s5">SAIFI 2022-24<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>VA</td><td>145.6</td><td>171.2</td><td>1.22</td><td>1.32</td></tr><tr><td>OR</td><td>98.2</td><td>119.7</td><td>0.75</td><td>0.81</td></tr><tr><td>NV</td><td>57.1</td><td>73.9</td><td>0.59</td><td>0.71</td></tr><tr><td>NE</td><td>56.0</td><td>61.8</td><td>0.61</td><td>0.54</td></tr><tr><td>ND</td><td>93.8</td><td>90.6</td><td>2.50</td><td>0.93</td></tr></tbody><tbody class="srt s1"><tr><td>ND</td><td>93.8</td><td>90.6</td><td>2.50</td><td>0.93</td></tr><tr><td>NE</td><td>56.0</td><td>61.8</td><td>0.61</td><td>0.54</td></tr><tr><td>NV</td><td>57.1</td><td>73.9</td><td>0.59</td><td>0.71</td></tr><tr><td>OR</td><td>98.2</td><td>119.7</td><td>0.75</td><td>0.81</td></tr><tr><td>VA</td><td>145.6</td><td>171.2</td><td>1.22</td><td>1.32</td></tr></tbody><tbody class="srt s2"><tr><td>VA</td><td>145.6</td><td>171.2</td><td>1.22</td><td>1.32</td></tr><tr><td>OR</td><td>98.2</td><td>119.7</td><td>0.75</td><td>0.81</td></tr><tr><td>ND</td><td>93.8</td><td>90.6</td><td>2.50</td><td>0.93</td></tr><tr><td>NV</td><td>57.1</td><td>73.9</td><td>0.59</td><td>0.71</td></tr><tr><td>NE</td><td>56.0</td><td>61.8</td><td>0.61</td><td>0.54</td></tr></tbody><tbody class="srt s3"><tr><td>VA</td><td>145.6</td><td>171.2</td><td>1.22</td><td>1.32</td></tr><tr><td>OR</td><td>98.2</td><td>119.7</td><td>0.75</td><td>0.81</td></tr><tr><td>ND</td><td>93.8</td><td>90.6</td><td>2.50</td><td>0.93</td></tr><tr><td>NV</td><td>57.1</td><td>73.9</td><td>0.59</td><td>0.71</td></tr><tr><td>NE</td><td>56.0</td><td>61.8</td><td>0.61</td><td>0.54</td></tr></tbody><tbody class="srt s4"><tr><td>ND</td><td>93.8</td><td>90.6</td><td>2.50</td><td>0.93</td></tr><tr><td>VA</td><td>145.6</td><td>171.2</td><td>1.22</td><td>1.32</td></tr><tr><td>OR</td><td>98.2</td><td>119.7</td><td>0.75</td><td>0.81</td></tr><tr><td>NE</td><td>56.0</td><td>61.8</td><td>0.61</td><td>0.54</td></tr><tr><td>NV</td><td>57.1</td><td>73.9</td><td>0.59</td><td>0.71</td></tr></tbody><tbody class="srt s5"><tr><td>VA</td><td>145.6</td><td>171.2</td><td>1.22</td><td>1.32</td></tr><tr><td>ND</td><td>93.8</td><td>90.6</td><td>2.50</td><td>0.93</td></tr><tr><td>OR</td><td>98.2</td><td>119.7</td><td>0.75</td><td>0.81</td></tr><tr><td>NV</td><td>57.1</td><td>73.9</td><td>0.59</td><td>0.71</td></tr><tr><td>NE</td><td>56.0</td><td>61.8</td><td>0.61</td><td>0.54</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>Virginia's year-by-year series (Dominion included via its non-IEEE reporting) ran 143-148 minutes in 2013-15 and 159-188 in 2021-24 (2018: 187.8, 2022: 187.5, 2023: 159.3, 2024: 166.4): a step up, but noisy and not a steady climb. ND's early SAIFI (2.5) is inflated by 2013 (3.4) and is not a real improvement. Including major event days, levels are dominated by storms (e.g. OR 1,489 min in 2021, ND 560 in 2022), so with-storm figures say little about data centers.</p>
 </section>
 <section>
-<h2>Method and caveats</h2>
-<p>Table energy.eia_utility_reliability. Each utility-year uses the IEEE value where reported, else the utility's own standard, weighted by covered customers (so Dominion is included). With-MED values swing wildly with storms (Texas 2021 1,197 min, Oregon 2021 1,567 min, Georgia 2017 1,045 min). Data end in 2023, and much data-center build-out is later, so an effect may not show yet. Statewide averages are not data-center-county averages; I chose the eight states from general knowledge, not a load table. Utility reporting coverage varies by year and I did not hold the utility panel fixed or test dropping the largest contributor. Windows are 3 years each, endpoints noisy: Virginia ranged 142-188 between years. Association only; weather, aging lines and reporting changes are not controlled.</p>
+<h2>Exclusions and what they changed</h2>
+<p>Excluded by the predicates <code>sd IS NOT NULL</code>, <code>sf IS NOT NULL</code> and <code>state_abbr IS NOT NULL</code> (and the IEEE/other coalesce, so ieee_saidi_without_med IS NOT NULL is not required): utility-years with no reported SAIDI, SAIFI or customer count were excluded from the state averages. These are mostly small, voluntary reporters whose coverage varies. No state was excluded, since all 51 units (50 states + DC) have data in both windows. Two further exclusions were tested: excluding Virginia (state_abbr &lt;&gt; 'VA') from the exposed group moves its median SAIDI change from +16.8 to +11.3 minutes (+17.7% to +16.2%) and its SAIFI change to about 0; excluding DC (state_abbr &lt;&gt; 'DC') from the comparison moves its median from +5.6 to +6.2 minutes. The exposed-versus-comparison gap persists but narrows without Virginia.</p>
+</section>
+<section>
+<h2>Other caveats</h2>
+<ul><li>Windows are two 3-year averages, chosen to smooth storm years; the reporting utility set is not held fixed, so some change is composition.</li><li>The table ends at 2024 data. Most data-center load additions and the large-load events postdate much of this window, so recent strain may not yet show.</li><li>Confounders not held fixed: weather, wildfire (OR, NV), vegetation, and utility reporting practice. n=5 vs 46 cannot support a causal estimate.</li><li>Distribution-level indices (SAIDI/SAIFI) do not capture the grid-level risk data centers pose directly. NERC's review of a July 2024 Northern Virginia event found about 1,500 MW of data center load dropped off at once; the event did not cause customer outages, and PJM later cited a roughly 3,800 MW large-load transfer. That is a bulk-system stability risk not yet visible in customer outage minutes.</li></ul>
+</section>
+<section>
+<h2>Business-interruption exposure</h2>
+<p>I could not quantify this. The warehouse has no outage cost-per-minute or business-interruption loss series, and I did not retrieve the LBNL Interruption Cost Estimate values. What the data supports is exposure in minutes: in Virginia, the average customer saw about 26 more normal-conditions outage minutes per year than in 2013-15, and Oregon about 21. Multiplying by local commercial customer counts and a sector cost per minute would give a dollar figure, but I have not done so and would not present one. Businesses with backup power are less exposed.</p>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Business-interruption exposure for local businesses</strong>: No loss, claims or insurance data in the warehouse; not computed and no outside sources fetched.</li></ul>
+<ul><li><strong>Business-interruption exposure for local businesses</strong>: No cost-per-minute or loss data in the warehouse; LBNL ICE values not retrieved. Delivered outage-minute exposure only, with no dollar estimate.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>3 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 88 rows — 1866 ms</summary><pre><code>WITH u AS (SELECT report_year yr, state_abbr st, utility_id,
- COALESCE(ieee_saidi_without_med, other_saidi_without_med) saidi,
- COALESCE(ieee_saifi_without_med, other_saifi_without_med) saifi,
- COALESCE(ieee_saidi_with_med, other_saidi_with_med) saidi_m,
- CASE WHEN ieee_saidi_without_med IS NOT NULL THEN ieee_customers ELSE other_customers END c
- FROM energy.eia_utility_reliability)
-SELECT st, yr, SUM(saidi*c)/SUM(c) saidi, SUM(saifi*c)/SUM(c) saifi, SUM(saidi_m*c)/SUM(c) saidi_med, SUM(c) cust
-FROM u WHERE saidi IS NOT NULL AND saifi IS NOT NULL AND saidi_m IS NOT NULL AND c&gt;0 AND st IN ('VA','TX','GA','AZ','OH','IL','OR','NV')
-GROUP BY st, yr ORDER BY st, yr</code></pre></details>
-<details class="sqltoggle"><summary>query — 11 rows — 1516 ms</summary><pre><code>WITH u AS (SELECT report_year yr, state_abbr st,
- COALESCE(ieee_saidi_without_med, other_saidi_without_med) saidi,
- COALESCE(ieee_saifi_without_med, other_saifi_without_med) saifi,
- COALESCE(ieee_saidi_with_med, other_saidi_with_med) saidi_m,
- CASE WHEN ieee_saidi_without_med IS NOT NULL THEN ieee_customers ELSE other_customers END c
- FROM energy.eia_utility_reliability)
-SELECT yr, SUM(saidi*c)/SUM(c) saidi, SUM(saifi*c)/SUM(c) saifi, SUM(saidi_m*c)/SUM(c) saidi_med, SUM(c) cust
-FROM u WHERE saidi IS NOT NULL AND saifi IS NOT NULL AND saidi_m IS NOT NULL AND c&gt;0 AND st NOT IN ('VA','TX','GA','AZ','OH','IL','OR','NV')
-GROUP BY yr ORDER BY yr</code></pre></details>
-<details class="sqltoggle"><summary>query — 4 rows — 1281 ms</summary><pre><code>WITH u AS (SELECT report_year yr, state_abbr st,
- COALESCE(ieee_saidi_without_med, other_saidi_without_med) saidi,
- CASE WHEN ieee_saidi_without_med IS NOT NULL THEN ieee_customers ELSE other_customers END c
- FROM energy.eia_utility_reliability)
-SELECT CASE WHEN yr&lt;=2015 THEN 'early' ELSE 'late' END per, CASE WHEN st='VA' THEN 'VA' ELSE 'rest' END g, SUM(saidi*c)/SUM(c) saidi
-FROM u WHERE saidi IS NOT NULL AND c&gt;0 AND (yr&lt;=2015 OR yr&gt;=2021) AND st NOT IN ('TX','GA','AZ','OH','IL','OR','NV')
-GROUP BY CASE WHEN yr&lt;=2015 THEN 'early' ELSE 'late' END, CASE WHEN st='VA' THEN 'VA' ELSE 'rest' END</code></pre></details>
+<p>5 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 51 rows — 2192 ms</summary><pre><code>WITH s AS (SELECT state_abbr, report_year, SUM(sales_commercial_mwh) c FROM energy.eia_utility_annual WHERE report_year IN (2015,2024) AND state_abbr IS NOT NULL GROUP BY state_abbr, report_year)
+SELECT a.state_abbr, a.c c15, b.c c24, 100.0*(b.c/a.c-1) g FROM s a JOIN s b ON a.state_abbr=b.state_abbr AND a.report_year=2015 AND b.report_year=2024 WHERE a.c&gt;1e6 ORDER BY g DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 13 rows — 1311 ms</summary><pre><code>SELECT report_year, COUNT(*) n, SUM(CASE WHEN ieee_saidi_without_med IS NOT NULL THEN 1 ELSE 0 END) ieee_n FROM energy.eia_utility_reliability GROUP BY report_year ORDER BY report_year</code></pre></details>
+<details class="sqltoggle"><summary>query — 60 rows — 569 ms</summary><pre><code>SELECT state_abbr, report_year,
+ SUM(COALESCE(ieee_saidi_without_med, other_saidi_without_med)*CASE WHEN ieee_saidi_without_med IS NOT NULL THEN ieee_customers ELSE other_customers END)/NULLIF(SUM(CASE WHEN COALESCE(ieee_saidi_without_med, other_saidi_without_med) IS NOT NULL THEN CASE WHEN ieee_saidi_without_med IS NOT NULL THEN ieee_customers ELSE other_customers END END),0) saidi,
+ SUM(COALESCE(ieee_saifi_without_med, other_saifi_without_med)*CASE WHEN ieee_saifi_without_med IS NOT NULL THEN ieee_customers ELSE other_customers END)/NULLIF(SUM(CASE WHEN COALESCE(ieee_saifi_without_med, other_saifi_without_med) IS NOT NULL THEN CASE WHEN ieee_saifi_without_med IS NOT NULL THEN ieee_customers ELSE other_customers END END),0) saifi,
+ SUM(COALESCE(ieee_saidi_with_med, other_saidi_with_med)*CASE WHEN ieee_saidi_with_med IS NOT NULL THEN ieee_customers ELSE other_customers END)/NULLIF(SUM(CASE WHEN COALESCE(ieee_saidi_with_med, other_saidi_with_med) IS NOT NULL THEN CASE WHEN ieee_saidi_with_med IS NOT NULL THEN ieee_customers ELSE other_customers END END),0) saidi_med,
+ SUM(CASE WHEN ieee_saidi_without_med IS NOT NULL THEN ieee_customers ELSE other_customers END) cust
+FROM energy.eia_utility_reliability WHERE state_abbr IN ('ND','NV','VA','OR','NE') AND report_year BETWEEN 2013 AND 2024 GROUP BY state_abbr, report_year ORDER BY state_abbr, report_year</code></pre></details>
+<details class="sqltoggle"><summary>query — 51 rows — 903 ms</summary><pre><code>WITH u AS (SELECT state_abbr, report_year, COALESCE(ieee_saidi_without_med, other_saidi_without_med) sd, COALESCE(ieee_saifi_without_med, other_saifi_without_med) sf, CASE WHEN ieee_saidi_without_med IS NOT NULL THEN ieee_customers ELSE other_customers END w FROM energy.eia_utility_reliability WHERE report_year BETWEEN 2013 AND 2024 AND state_abbr IS NOT NULL),
+p AS (SELECT state_abbr, CASE WHEN report_year&lt;=2015 THEN 'early' WHEN report_year&gt;=2022 THEN 'late' END per, SUM(sd*w)/SUM(w) saidi, SUM(sf*w)/SUM(w) saifi, SUM(w)/3 cust FROM u WHERE sd IS NOT NULL AND sf IS NOT NULL AND w&gt;0 AND (report_year&lt;=2015 OR report_year&gt;=2022) GROUP BY state_abbr, CASE WHEN report_year&lt;=2015 THEN 'early' WHEN report_year&gt;=2022 THEN 'late' END)
+SELECT a.state_abbr, a.saidi s0, b.saidi s1, a.saifi f0, b.saifi f1, b.cust FROM p a JOIN p b ON a.state_abbr=b.state_abbr AND a.per='early' AND b.per='late' ORDER BY a.state_abbr</code></pre></details>
+<details class="sqltoggle"><summary>query — 4 rows — 4079 ms</summary><pre><code>WITH u AS (SELECT state_abbr, report_year, COALESCE(ieee_saidi_without_med, other_saidi_without_med) sd, COALESCE(ieee_saifi_without_med, other_saifi_without_med) sf, CASE WHEN ieee_saidi_without_med IS NOT NULL THEN ieee_customers ELSE other_customers END w FROM energy.eia_utility_reliability WHERE report_year BETWEEN 2013 AND 2024 AND state_abbr IS NOT NULL),
+p AS (SELECT state_abbr, CASE WHEN report_year&lt;=2015 THEN 0 ELSE 1 END pr, SUM(sd*w)/SUM(w) saidi, SUM(sf*w)/SUM(w) saifi FROM u WHERE sd IS NOT NULL AND sf IS NOT NULL AND w&gt;0 AND (report_year&lt;=2015 OR report_year&gt;=2022) GROUP BY state_abbr, CASE WHEN report_year&lt;=2015 THEN 0 ELSE 1 END),
+d AS (SELECT a.state_abbr, b.saidi-a.saidi dsd, 100.0*(b.saidi/a.saidi-1) psd, b.saifi-a.saifi dsf, CASE WHEN a.state_abbr IN ('ND','NV','VA','OR','NE') THEN 'exposed' ELSE 'comparison' END grp FROM p a JOIN p b ON a.state_abbr=b.state_abbr AND a.pr=0 AND b.pr=1)
+SELECT grp, COUNT(*) n, median(dsd) med_dsaidi, median(psd) med_pct, median(dsf) med_dsaifi, SUM(CASE WHEN dsd&gt;0 THEN 1 ELSE 0 END) n_up FROM d GROUP BY grp
+UNION ALL SELECT 'exposed_noVA', COUNT(*), median(dsd), median(psd), median(dsf), SUM(CASE WHEN dsd&gt;0 THEN 1 ELSE 0 END) FROM d WHERE grp='exposed' AND state_abbr&lt;&gt;'VA'
+UNION ALL SELECT 'comparison_noDC', COUNT(*), median(dsd), median(psd), median(dsf), SUM(CASE WHEN dsd&gt;0 THEN 1 ELSE 0 END) FROM d WHERE grp='comparison' AND state_abbr&lt;&gt;'DC'</code></pre></details>
 
 </section>
 <section class="sources">
 <h2>Sources</h2>
 <ol>
-<li><a href="https://www.eia.gov/electricity/data/eia861/">energy.eia_utility_reliability (EIA-861)</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>customer-weighted COALESCE(ieee,other) without_med SAIDI/SAIFI by state-year, 2013-2023</code></pre></details></li>
+<li><a href="https://www.eia.gov/electricity/data/eia861/">energy.eia_utility_reliability (EIA-861 Reliability)</a></li>
+<li><a href="https://www.eia.gov/electricity/data/eia861/">energy.eia_utility_annual (EIA-861 sales)</a></li>
+<li><a href="https://datacenterdynamics.com/en/news/virginia-narrowly-avoided-power-cuts-when-60-data-centers-dropped-off-the-grid-at-once">DatacenterDynamics: Virginia narrowly avoided power cuts when 60 data centers dropped off the grid</a></li>
+<li><a href="https://insidelines.pjm.com/pjm-dominion-review-large-load-transfer-event/">PJM Inside Lines: PJM, Dominion Review Large Load Transfer Event</a></li>
 </ol>
 </section>
 <footer>
