@@ -445,7 +445,7 @@ def _leaf_html(items, by_id, fill):
 
 
 def _speaker_key(name):
-    return name.split()[-1].lower()
+    return (name.split()[-1].lower(), name.lower())
 
 
 def _speaker_label(s):
