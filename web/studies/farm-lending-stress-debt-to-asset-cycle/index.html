@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Farm debt-to-asset is back near 13.4% after a 2020 peak, but crop margins are deeply negative and interest burden has risen in the Northeast, Mountain and Corn Belt hot spots</title>
+<title>Farm leverage is only modestly higher (debt/assets 12.9% in 2023 to 13.6% in 2026F), but debt-service burden has roughly doubled since 2022, hitting Lake States, Corn Belt and Plains row-crop areas hardest</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -107,8 +107,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Farm debt-to-asset is back near 13.4% after a 2020 peak, but crop margins are deeply negative and interest burden has risen in the Northeast, Mountain and Corn Belt hot spots</h1>
-<p class="subtitle">USDA ERS Farm Income and Wealth Statistics (Feb 2026 release; 2026 = forecast) and Commodity Costs and Returns</p>
+<h1>Farm leverage is only modestly higher (debt/assets 12.9% in 2023 to 13.6% in 2026F), but debt-service burden has roughly doubled since 2022, hitting Lake States, Corn Belt and Plains row-crop areas hardest</h1>
+<p class="subtitle">USDA ERS Farm Income and Wealth Statistics (ag.ers_farm_income, Feb 2026 release; 2025 and 2026 are ERS estimates/forecasts) and ERS Commodity Costs and Returns</p>
 </header>
 <figure class="board">
 <!--
@@ -156,111 +156,110 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     }
   </style>
   <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Farm leverage and regional interest burden</text>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Farm debt-to-asset ratio and interest burden</text>
   <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
   <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
     <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">US farm debt-to-asset ratio (%)</text>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">US debt-to-asset ratio (%)</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="60" y1="260.96" x2="390" y2="260.96" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-0" class="tick" x="52" y="264.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="60" y1="235.34" x2="390" y2="235.34" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-1" class="tick" x="52" y="239.34" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2</text>
-      <line class="grid" x1="60" y1="209.72" x2="390" y2="209.72" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-2" class="tick" x="52" y="213.72" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">4</text>
-      <line class="grid" x1="60" y1="184.10" x2="390" y2="184.10" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-3" class="tick" x="52" y="188.10" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">6</text>
-      <line class="grid" x1="60" y1="158.48" x2="390" y2="158.48" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-4" class="tick" x="52" y="162.48" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">8</text>
-      <line class="grid" x1="60" y1="132.86" x2="390" y2="132.86" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-5" class="tick" x="52" y="136.86" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
-      <line class="grid" x1="60" y1="107.24" x2="390" y2="107.24" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-6" class="tick" x="52" y="111.24" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">12</text>
-      <line class="grid" x1="60" y1="81.62" x2="390" y2="81.62" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-7" class="tick" x="52" y="85.62" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">14</text>
-      <line class="grid" x1="60" y1="56.00" x2="390" y2="56.00" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-8" class="tick" x="52" y="60.00" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">16</text>
+      <line class="grid" x1="42" y1="259.52" x2="390" y2="259.52" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-0" class="tick" x="34" y="263.52" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="42" y1="234.08" x2="390" y2="234.08" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-1" class="tick" x="34" y="238.08" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2</text>
+      <line class="grid" x1="42" y1="208.64" x2="390" y2="208.64" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-2" class="tick" x="34" y="212.64" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">4</text>
+      <line class="grid" x1="42" y1="183.20" x2="390" y2="183.20" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-3" class="tick" x="34" y="187.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">6</text>
+      <line class="grid" x1="42" y1="157.76" x2="390" y2="157.76" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-4" class="tick" x="34" y="161.76" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">8</text>
+      <line class="grid" x1="42" y1="132.32" x2="390" y2="132.32" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-5" class="tick" x="34" y="136.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
+      <line class="grid" x1="42" y1="106.88" x2="390" y2="106.88" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-6" class="tick" x="34" y="110.88" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">12</text>
+      <line class="grid" x1="42" y1="81.44" x2="390" y2="81.44" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-7" class="tick" x="34" y="85.44" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">14</text>
+      <line class="grid" x1="42" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-8" class="tick" x="34" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">16</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="60" y1="56" x2="60" y2="260.96" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="60" y1="260.96" x2="390" y2="260.96" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="42" y1="56" x2="42" y2="259.52" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="42" y1="259.52" x2="390" y2="259.52" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <text id="p1-y-axis-title" class="axis-title" x="14" y="158.48" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 158.48)">%</text>
     <g id="p1-x-axis-labels">
-      <text id="p1-xtick-2015" class="tick" x="73.75" y="274.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 73.75 274.96)">2015</text>
-      <text id="p1-xtick-2016" class="tick" x="101.25" y="274.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 101.25 274.96)">2016</text>
-      <text id="p1-xtick-2017" class="tick" x="128.75" y="274.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 128.75 274.96)">2017</text>
-      <text id="p1-xtick-2018" class="tick" x="156.25" y="274.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 156.25 274.96)">2018</text>
-      <text id="p1-xtick-2019" class="tick" x="183.75" y="274.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 183.75 274.96)">2019</text>
-      <text id="p1-xtick-2020" class="tick" x="211.25" y="274.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 211.25 274.96)">2020</text>
-      <text id="p1-xtick-2021" class="tick" x="238.75" y="274.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 238.75 274.96)">2021</text>
-      <text id="p1-xtick-2022" class="tick" x="266.25" y="274.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 266.25 274.96)">2022</text>
-      <text id="p1-xtick-2023" class="tick" x="293.75" y="274.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 293.75 274.96)">2023</text>
-      <text id="p1-xtick-2024" class="tick" x="321.25" y="274.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 321.25 274.96)">2024</text>
-      <text id="p1-xtick-2025" class="tick" x="348.75" y="274.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 348.75 274.96)">2025</text>
-      <text id="p1-xtick-2026f" class="tick" x="376.25" y="274.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 376.25 274.96)">2026f</text>
+      <text id="p1-xtick-2015" class="tick" x="56.50" y="273.52" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 56.50 273.52)">2015</text>
+      <text id="p1-xtick-2016" class="tick" x="85.50" y="273.52" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 85.50 273.52)">2016</text>
+      <text id="p1-xtick-2017" class="tick" x="114.50" y="273.52" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 114.50 273.52)">2017</text>
+      <text id="p1-xtick-2018" class="tick" x="143.50" y="273.52" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 143.50 273.52)">2018</text>
+      <text id="p1-xtick-2019" class="tick" x="172.50" y="273.52" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 172.50 273.52)">2019</text>
+      <text id="p1-xtick-2020" class="tick" x="201.50" y="273.52" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 201.50 273.52)">2020</text>
+      <text id="p1-xtick-2021" class="tick" x="230.50" y="273.52" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 230.50 273.52)">2021</text>
+      <text id="p1-xtick-2022" class="tick" x="259.50" y="273.52" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 259.50 273.52)">2022</text>
+      <text id="p1-xtick-2023" class="tick" x="288.50" y="273.52" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 288.50 273.52)">2023</text>
+      <text id="p1-xtick-2024" class="tick" x="317.50" y="273.52" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 317.50 273.52)">2024</text>
+      <text id="p1-xtick-2025" class="tick" x="346.50" y="273.52" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 346.50 273.52)">2025</text>
+      <text id="p1-xtick-2026f" class="tick" x="375.50" y="273.52" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 375.50 273.52)">2026F</text>
     </g>
     <g id="p1-series-debt-assets" class="series">
-      <path id="p1-line-debt-assets" class="line" d="M 73.75 102.24 L 101.25 96.48 L 128.75 94.56 L 156.25 90.07 L 183.75 84.31 L 211.25 80.34 L 238.75 83.54 L 266.25 93.15 L 293.75 95.20 L 321.25 89.82 L 348.75 90.07 L 376.25 87.51" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="p1-line-debt-assets" class="line" d="M 56.50 101.92 L 85.50 96.20 L 114.50 94.29 L 143.50 89.84 L 172.50 84.11 L 201.50 80.17 L 230.50 83.35 L 259.50 92.89 L 288.50 94.92 L 317.50 89.58 L 346.50 89.84 L 375.50 86.40" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <g class="hover">
         <title>2015 — Debt/assets %: 12.39</title>
-        <circle id="p1-mark-debt-assets-2015" class="point" cx="73.75" cy="102.24" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="73.75" cy="102.24" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-debt-assets-2015" class="point" cx="56.50" cy="101.92" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="56.50" cy="101.92" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
         <title>2016 — Debt/assets %: 12.84</title>
-        <circle id="p1-mark-debt-assets-2016" class="point" cx="101.25" cy="96.48" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="101.25" cy="96.48" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-debt-assets-2016" class="point" cx="85.50" cy="96.20" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="85.50" cy="96.20" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
         <title>2017 — Debt/assets %: 12.99</title>
-        <circle id="p1-mark-debt-assets-2017" class="point" cx="128.75" cy="94.56" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="128.75" cy="94.56" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-debt-assets-2017" class="point" cx="114.50" cy="94.29" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="114.50" cy="94.29" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
         <title>2018 — Debt/assets %: 13.34</title>
-        <circle id="p1-mark-debt-assets-2018" class="point" cx="156.25" cy="90.07" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="156.25" cy="90.07" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-debt-assets-2018" class="point" cx="143.50" cy="89.84" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="143.50" cy="89.84" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
         <title>2019 — Debt/assets %: 13.79</title>
-        <circle id="p1-mark-debt-assets-2019" class="point" cx="183.75" cy="84.31" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="183.75" cy="84.31" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-debt-assets-2019" class="point" cx="172.50" cy="84.11" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="172.50" cy="84.11" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
         <title>2020 — Debt/assets %: 14.1</title>
-        <circle id="p1-mark-debt-assets-2020" class="point" cx="211.25" cy="80.34" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="211.25" cy="80.34" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-debt-assets-2020" class="point" cx="201.50" cy="80.17" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="201.50" cy="80.17" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
         <title>2021 — Debt/assets %: 13.85</title>
-        <circle id="p1-mark-debt-assets-2021" class="point" cx="238.75" cy="83.54" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="238.75" cy="83.54" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-debt-assets-2021" class="point" cx="230.50" cy="83.35" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="230.50" cy="83.35" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
         <title>2022 — Debt/assets %: 13.1</title>
-        <circle id="p1-mark-debt-assets-2022" class="point" cx="266.25" cy="93.15" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="266.25" cy="93.15" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-debt-assets-2022" class="point" cx="259.50" cy="92.89" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="259.50" cy="92.89" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
         <title>2023 — Debt/assets %: 12.94</title>
-        <circle id="p1-mark-debt-assets-2023" class="point" cx="293.75" cy="95.20" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="293.75" cy="95.20" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-debt-assets-2023" class="point" cx="288.50" cy="94.92" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="288.50" cy="94.92" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
         <title>2024 — Debt/assets %: 13.36</title>
-        <circle id="p1-mark-debt-assets-2024" class="point" cx="321.25" cy="89.82" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="321.25" cy="89.82" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-debt-assets-2024" class="point" cx="317.50" cy="89.58" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="317.50" cy="89.58" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
         <title>2025 — Debt/assets %: 13.34</title>
-        <circle id="p1-mark-debt-assets-2025" class="point" cx="348.75" cy="90.07" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="348.75" cy="90.07" r="8" fill="#000" fill-opacity="0"/>
+        <circle id="p1-mark-debt-assets-2025" class="point" cx="346.50" cy="89.84" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="346.50" cy="89.84" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2026f — Debt/assets %: 13.54</title>
-        <circle id="p1-mark-debt-assets-2026f" class="point" cx="376.25" cy="87.51" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="376.25" cy="87.51" r="8" fill="#000" fill-opacity="0"/>
+        <title>2026F — Debt/assets %: 13.61</title>
+        <circle id="p1-mark-debt-assets-2026f" class="point" cx="375.50" cy="86.40" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="375.50" cy="86.40" r="8" fill="#000" fill-opacity="0"/>
       </g>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
@@ -268,90 +267,148 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   <rect class="panel-edge" x="448" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
   <svg x="448" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
     <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">Change in interest/net cash income, 2019 to 2025 (pct pts)</text>
+    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="12" style="font-size:12px" font-weight="600" text-anchor="middle">Interest expense as % of net cash income, 2022 vs 2025</text>
     <g id="p2-gridlines">
-      <line class="grid" x1="75" y1="56" x2="75" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-0" class="tick" x="75" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-6</text>
-      <line class="grid" x1="127.50" y1="56" x2="127.50" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-1" class="tick" x="127.50" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-4</text>
-      <line class="grid" x1="180" y1="56" x2="180" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-2" class="tick" x="180" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-2</text>
-      <line class="grid" x1="232.50" y1="56" x2="232.50" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-3" class="tick" x="232.50" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
-      <line class="grid" x1="285" y1="56" x2="285" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-4" class="tick" x="285" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2</text>
-      <line class="grid" x1="337.50" y1="56" x2="337.50" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-5" class="tick" x="337.50" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">4</text>
-      <line class="grid" x1="390" y1="56" x2="390" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-6" class="tick" x="390" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">6</text>
+      <line class="grid" x1="115" y1="56" x2="115" y2="252" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-0" class="tick" x="115" y="268" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
+      <line class="grid" x1="160.83" y1="56" x2="160.83" y2="252" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-1" class="tick" x="160.83" y="268" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">5</text>
+      <line class="grid" x1="206.67" y1="56" x2="206.67" y2="252" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-2" class="tick" x="206.67" y="268" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10</text>
+      <line class="grid" x1="252.50" y1="56" x2="252.50" y2="252" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-3" class="tick" x="252.50" y="268" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">15</text>
+      <line class="grid" x1="298.33" y1="56" x2="298.33" y2="252" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-4" class="tick" x="298.33" y="268" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">20</text>
+      <line class="grid" x1="344.17" y1="56" x2="344.17" y2="252" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-5" class="tick" x="344.17" y="268" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">25</text>
+      <line class="grid" x1="390" y1="56" x2="390" y2="252" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-6" class="tick" x="390" y="268" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">30</text>
     </g>
     <g id="p2-axes">
-      <line class="axis" x1="232.50" y1="56" x2="232.50" y2="276" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="75" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="115" y1="56" x2="115" y2="252" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="115" y1="252" x2="390" y2="252" stroke="#9ca3af" stroke-width="1"/>
     </g>
     <g id="p2-category-axis-labels">
-      <text id="p2-xtick-northeast" class="tick" x="67" y="71" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Northeast</text>
-      <text id="p2-xtick-mountain" class="tick" x="67" y="93" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Mountain</text>
-      <text id="p2-xtick-pacific" class="tick" x="67" y="115" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Pacific</text>
-      <text id="p2-xtick-southeast" class="tick" x="67" y="137" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Southeast</text>
-      <text id="p2-xtick-delta" class="tick" x="67" y="159" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Delta</text>
-      <text id="p2-xtick-appalachia" class="tick" x="67" y="181" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Appalachia</text>
-      <text id="p2-xtick-corn-belt" class="tick" x="67" y="203" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Corn Belt</text>
-      <text id="p2-xtick-n-plains" class="tick" x="67" y="225" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">N Plains</text>
-      <text id="p2-xtick-s-plains" class="tick" x="67" y="247" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">S Plains</text>
-      <text id="p2-xtick-lake-states" class="tick" x="67" y="269" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Lake States</text>
+      <text id="p2-xtick-lake-states" class="tick" x="107" y="69.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Lake States</text>
+      <text id="p2-xtick-corn-belt" class="tick" x="107" y="89.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Corn Belt</text>
+      <text id="p2-xtick-n-central-plains" class="tick" x="107" y="109" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">N+Central Plains</text>
+      <text id="p2-xtick-mountain" class="tick" x="107" y="128.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Mountain</text>
+      <text id="p2-xtick-northeast" class="tick" x="107" y="148.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Northeast</text>
+      <text id="p2-xtick-appalachia-midatl" class="tick" x="107" y="167.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Appalachia/MidAtl</text>
+      <text id="p2-xtick-pacific" class="tick" x="107" y="187.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Pacific</text>
+      <text id="p2-xtick-delta" class="tick" x="107" y="207" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Delta</text>
+      <text id="p2-xtick-southern-plains" class="tick" x="107" y="226.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Southern Plains</text>
+      <text id="p2-xtick-southeast" class="tick" x="107" y="246.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Southeast</text>
     </g>
-    <g id="p2-series-pts" class="series">
+    <g id="p2-series-2022" class="series">
       <g class="hover">
-        <title>Northeast — pts: 5</title>
-        <rect id="p2-mark-pts-northeast" class="bar" x="232.50" y="59.96" width="131.25" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="75" y="58.50" width="315" height="16" fill="#000" fill-opacity="0"/>
+        <title>Lake States — 2022: 14.4</title>
+        <rect id="p2-mark-2022-lake-states" class="bar" x="115" y="59.53" width="132" height="5.27" fill="#2563eb"/>
+        <rect class="hit" x="115" y="54.16" width="275" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Mountain — pts: 1.7</title>
-        <rect id="p2-mark-pts-mountain" class="bar" x="232.50" y="81.96" width="44.63" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="75" y="80.50" width="315" height="16" fill="#000" fill-opacity="0"/>
+        <title>Corn Belt — 2022: 11.4</title>
+        <rect id="p2-mark-2022-corn-belt" class="bar" x="115" y="79.13" width="104.50" height="5.27" fill="#2563eb"/>
+        <rect class="hit" x="115" y="73.76" width="275" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Pacific — pts: 0.8</title>
-        <rect id="p2-mark-pts-pacific" class="bar" x="232.50" y="103.96" width="21" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="75" y="102.50" width="315" height="16" fill="#000" fill-opacity="0"/>
+        <title>N+Central Plains — 2022: 11.8</title>
+        <rect id="p2-mark-2022-n-central-plains" class="bar" x="115" y="98.73" width="108.17" height="5.27" fill="#2563eb"/>
+        <rect class="hit" x="115" y="93.36" width="275" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Southeast — pts: 0.5</title>
-        <rect id="p2-mark-pts-southeast" class="bar" x="232.50" y="125.96" width="13.13" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="75" y="124.50" width="315" height="16" fill="#000" fill-opacity="0"/>
+        <title>Mountain — 2022: 12</title>
+        <rect id="p2-mark-2022-mountain" class="bar" x="115" y="118.33" width="110" height="5.27" fill="#2563eb"/>
+        <rect class="hit" x="115" y="112.96" width="275" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Delta — pts: 0.2</title>
-        <rect id="p2-mark-pts-delta" class="bar" x="232.50" y="147.96" width="5.25" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="75" y="146.50" width="315" height="16" fill="#000" fill-opacity="0"/>
+        <title>Northeast — 2022: 8.9</title>
+        <rect id="p2-mark-2022-northeast" class="bar" x="115" y="137.93" width="81.58" height="5.27" fill="#2563eb"/>
+        <rect class="hit" x="115" y="132.56" width="275" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Appalachia — pts: -0.8</title>
-        <rect id="p2-mark-pts-appalachia" class="bar" x="211.50" y="169.96" width="21" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="75" y="168.50" width="315" height="16" fill="#000" fill-opacity="0"/>
+        <title>Appalachia/MidAtl — 2022: 8.8</title>
+        <rect id="p2-mark-2022-appalachia-midatl" class="bar" x="115" y="157.53" width="80.67" height="5.27" fill="#2563eb"/>
+        <rect class="hit" x="115" y="152.16" width="275" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Corn Belt — pts: -0.9</title>
-        <rect id="p2-mark-pts-corn-belt" class="bar" x="208.88" y="191.96" width="23.63" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="75" y="190.50" width="315" height="16" fill="#000" fill-opacity="0"/>
+        <title>Pacific — 2022: 13.6</title>
+        <rect id="p2-mark-2022-pacific" class="bar" x="115" y="177.13" width="124.67" height="5.27" fill="#2563eb"/>
+        <rect class="hit" x="115" y="171.76" width="275" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>N Plains — pts: -0.9</title>
-        <rect id="p2-mark-pts-n-plains" class="bar" x="208.88" y="213.96" width="23.63" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="75" y="212.50" width="315" height="16" fill="#000" fill-opacity="0"/>
+        <title>Delta — 2022: 9.2</title>
+        <rect id="p2-mark-2022-delta" class="bar" x="115" y="196.73" width="84.33" height="5.27" fill="#2563eb"/>
+        <rect class="hit" x="115" y="191.36" width="275" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>S Plains — pts: -3.5</title>
-        <rect id="p2-mark-pts-s-plains" class="bar" x="140.63" y="235.96" width="91.88" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="75" y="234.50" width="315" height="16" fill="#000" fill-opacity="0"/>
+        <title>Southern Plains — 2022: 10.3</title>
+        <rect id="p2-mark-2022-southern-plains" class="bar" x="115" y="216.33" width="94.42" height="5.27" fill="#2563eb"/>
+        <rect class="hit" x="115" y="210.96" width="275" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Lake States — pts: -4.4</title>
-        <rect id="p2-mark-pts-lake-states" class="bar" x="117" y="257.96" width="115.50" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="75" y="256.50" width="315" height="16" fill="#000" fill-opacity="0"/>
+        <title>Southeast — 2022: 8.1</title>
+        <rect id="p2-mark-2022-southeast" class="bar" x="115" y="235.93" width="74.25" height="5.27" fill="#2563eb"/>
+        <rect class="hit" x="115" y="230.56" width="275" height="16" fill="#000" fill-opacity="0"/>
       </g>
+    </g>
+    <g id="p2-series-2025" class="series">
+      <g class="hover">
+        <title>Lake States — 2025: 26.8</title>
+        <rect id="p2-mark-2025-lake-states" class="bar" x="115" y="65.80" width="245.67" height="5.27" fill="#ea580c"/>
+        <rect class="hit" x="115" y="60.44" width="275" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Corn Belt — 2025: 22.4</title>
+        <rect id="p2-mark-2025-corn-belt" class="bar" x="115" y="85.40" width="205.33" height="5.27" fill="#ea580c"/>
+        <rect class="hit" x="115" y="80.04" width="275" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>N+Central Plains — 2025: 20.1</title>
+        <rect id="p2-mark-2025-n-central-plains" class="bar" x="115" y="105.00" width="184.25" height="5.27" fill="#ea580c"/>
+        <rect class="hit" x="115" y="99.64" width="275" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Mountain — 2025: 18.6</title>
+        <rect id="p2-mark-2025-mountain" class="bar" x="115" y="124.60" width="170.50" height="5.27" fill="#ea580c"/>
+        <rect class="hit" x="115" y="119.24" width="275" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Northeast — 2025: 18</title>
+        <rect id="p2-mark-2025-northeast" class="bar" x="115" y="144.20" width="165" height="5.27" fill="#ea580c"/>
+        <rect class="hit" x="115" y="138.84" width="275" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Appalachia/MidAtl — 2025: 15.9</title>
+        <rect id="p2-mark-2025-appalachia-midatl" class="bar" x="115" y="163.80" width="145.75" height="5.27" fill="#ea580c"/>
+        <rect class="hit" x="115" y="158.44" width="275" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Pacific — 2025: 15.6</title>
+        <rect id="p2-mark-2025-pacific" class="bar" x="115" y="183.40" width="143" height="5.27" fill="#ea580c"/>
+        <rect class="hit" x="115" y="178.04" width="275" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Delta — 2025: 15.3</title>
+        <rect id="p2-mark-2025-delta" class="bar" x="115" y="203" width="140.25" height="5.27" fill="#ea580c"/>
+        <rect class="hit" x="115" y="197.64" width="275" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Southern Plains — 2025: 13.9</title>
+        <rect id="p2-mark-2025-southern-plains" class="bar" x="115" y="222.60" width="127.42" height="5.27" fill="#ea580c"/>
+        <rect class="hit" x="115" y="217.24" width="275" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Southeast — 2025: 13</title>
+        <rect id="p2-mark-2025-southeast" class="bar" x="115" y="242.20" width="119.17" height="5.27" fill="#ea580c"/>
+        <rect class="hit" x="115" y="236.84" width="275" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p2-legend">
+      <rect id="p2-legend-swatch-2022" x="154" y="296" width="11" height="11" fill="#2563eb"/>
+      <text id="p2-legend-label-2022" class="legend-label" x="170" y="305" fill="#1f2328" font-size="11" style="font-size:11px">2022</text>
+      <rect id="p2-legend-swatch-2025" x="214" y="296" width="11" height="11" fill="#ea580c"/>
+      <text id="p2-legend-label-2025" class="legend-label" x="230" y="305" fill="#1f2328" font-size="11" style="font-size:11px">2025</text>
     </g>
     <g id="p2-annotations"><!-- panel annotations --></g>
   </svg>
@@ -368,26 +425,125 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:49672/a/d28e77713562eaa9c3abc7ce7d610083.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:54641/a/e0233922ee6c04b7557f6c5a45530bd3.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
-<h2>Summary</h2>
-<p>National farm debt-to-asset (ERS) rose from 11.3% (2012) to a 14.1% peak in 2020, fell to 12.9% in 2023 as land values jumped, and has risen again to 13.4% (2024-25) and 13.5% (2026 forecast). Debt is $579B in 2025 against $4.34T of assets: debt up about 22% since 2021 ($474B to $579B), assets up about 27%. Leverage is moderate; the pressure is liquidity: current debt share rose from 19% (2021) to 26% (2025) and times-interest-earned fell from 8.7 to about 5-6.</p><p>Stress is better seen in income than the balance sheet, and there are no state or crop balance sheets. Using interest expense as a share of net cash income by state (a proxy): Northeast rose 11.8% to 16.8% (2019 to 2025), Mountain 17.1% to 18.7%; Lake States and Southern Plains fell (2019 had weak income). Corn Belt and N. Plains slightly lower overall but IL (18% to 33%) and ND (20% to 27%) sharply worse. State change correlates with crop share of production value at r=0.41 (n=48; level r=0.27), weak evidence only.</p><p>Crops: per-acre net returns after all costs are negative in 2025 for all 9 crops: corn -$118, soybeans -$98, wheat -$128, cotton -$201, rice -$277 (from +$196 in 2022), barley -$130. Row-crop, rice and cotton economics are the weak spot, while 2022 was strongly positive for corn, soy and rice.</p><h3>Exclusions</h3><p>The US national total row (state='US') was excluded from the state panel because it is the sum of the states; Alaska and Hawaii were dropped as tiny, and states with non-positive net cash income in 2019 or 2025 were also left out, leaving n=48 (DC is not in the ERS state rows). The headline national ratio uses the US row and no exclusions. Regions are my own grouping of states into ERS-style farm production regions.</p><p>Caveats: ratio is sector-wide; burden is a proxy; government payments prop up net cash income; small states (MA, NH) are volatile.</p>
+<h2>Answer</h2>
+<p>The headline leverage ratio barely moved. ERS puts US farm debt-to-asset at 12.4% in 2015, a peak of 14.1% in 2020, a trough of 12.9% in 2023, then 13.3% (2025) and 13.6% (2026 forecast). Debt rose from $357B (2015) to $579B (2025) and $607B (2026F), but asset values rose almost as fast (real estate $2.6T in 2020 to $3.6T in 2025), so equity-to-asset is still about 86%.</p><p>The stress shows up in cash flow, not the balance sheet. Interest expense relative to net cash income (my computation from state rows) went from 11.3% in 2022 to 21.3% in 2024 and 18.4% in 2025. Interest expense grew from $23.7B to $32.1B while net cash income fell from $210B to $144B (2024) then partly recovered to $175B. ERS's debt service ratio rose from 0.21 (2022) to 0.27 (2024).</p><p>Regionally it is concentrated in the Upper Midwest and Plains. Lake States rose from 14.4% to 26.8% and the Corn Belt from 11.4% to 22.4% (2022 to 2025); the Northern/Central Plains went 11.8% to 20.1%. The Southeast, Southern Plains and Delta stayed lowest at 13 to 15%. Largest state jumps: MN +19.7 points, IL +19.7, ND +17.1, WA +15.3, IA +12.8 (MA +39.7 is a small-income artifact).</p><p>By crop: pressure tracks row crops. ERS national net returns per planted acre went from +$242 (2022) to -$118 (2025) for corn, +$80 to -$98 for soybeans, +$196 to -$277 for rice, and were already negative for cotton, sorghum, wheat, oats and peanuts. Cow-calf losses narrowed (-$945 to -$335 per head). But the cross-state link between crop share of receipts and burden increase is weak: r=0.30 (n=49), 0.19 with MA left out. Crop returns fit the regional pattern but do not statistically pin it.</p>
+</section>
+<section>
+<h2>Exclusions and caveats</h2>
+<p>Exclusions: the state-level queries removed the national row (state='US') so states are not double counted; the state sums therefore cover 49 states with reported rows. The correlation was recomputed with Massachusetts left out (r=0.30 with it, 0.19 without it), because its tiny net cash income makes its burden jump an outlier. Alaska and DC are not in the state rows used.</p><ul><li>ERS publishes no state balance sheets; interest/net cash income is a proxy for debt-service stress, and government payments inflate net cash income recently.</li><li>2025 and 2026 are ERS estimates or forecasts; state rows stop at 2025.</li><li>Regions are my own grouping of states, not an official classification. These are state aggregates, not individual farms.</li><li>Crop net returns are national per-acre figures, not tied to the debt of the farms that grow them.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>10 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 18 rows — 760 ms</summary><pre><code>SELECT category, subcategory, unit_desc, COUNT(*) n FROM ag.ers_farm_income WHERE year=2024 AND state='US' AND (category ILIKE '%debt%' OR category ILIKE '%asset%' OR subcategory ILIKE '%interest%' OR category ILIKE '%net cash%' OR subcategory ILIKE '%net cash%' OR category ILIKE '%receipts%') GROUP BY category, subcategory, unit_desc ORDER BY 1,2</code></pre></details>
-<details class="sqltoggle"><summary>query — 15 rows — 690 ms</summary><pre><code>SELECT year, MAX(CASE WHEN category='Farm sector debt' THEN amount END)/1e6 debt_b, MAX(CASE WHEN category='Farm sector assets' THEN amount END)/1e6 assets_b, 100*MAX(CASE WHEN category='Farm sector debt' THEN amount END)/MAX(CASE WHEN category='Farm sector assets' THEN amount END) ratio, 100*MAX(CASE WHEN category='Farm sector debt, current debt' THEN amount END)/MAX(CASE WHEN category='Farm sector debt' THEN amount END) cur_share, MAX(CASE WHEN category='Real estate, non-current debt' THEN amount END)/1e6 re_noncur, MAX(CASE WHEN category='Liquidity' THEN amount END) tie FROM ag.ers_farm_income WHERE state='US' AND year BETWEEN 2012 AND 2026 AND subcategory IN ('All','Times interest earned') GROUP BY year ORDER BY year</code></pre></details>
-<details class="sqltoggle"><summary>query — 17 rows — 622 ms</summary><pre><code>SELECT DISTINCT category, subcategory FROM ag.ers_farm_income WHERE state='CA' AND year=2024 AND (category ILIKE '%interest%' OR subcategory ILIKE '%interest%' OR category ILIKE '%net cash%' OR subcategory ILIKE '%net cash%' OR category ILIKE '%receipts%' OR category ILIKE '%income%')</code></pre></details>
-<details class="sqltoggle"><summary>query — 10 rows — 600 ms</summary><pre><code>SELECT DISTINCT category, subcategory FROM ag.ers_farm_income WHERE state='IA' AND year=2024 AND (category ILIKE '%receipt%' OR category ILIKE '%crop%' OR category ILIKE '%livestock%' OR subcategory ILIKE '%crop%' OR subcategory ILIKE '%livestock%')</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT year, state, MAX(CASE WHEN category='Interest expenses' AND subcategory='All' THEN amount END) intr, MAX(CASE WHEN category='Net income' AND subcategory='Cash income' THEN amount END) ncfi, MAX(CASE WHEN category='Value of production' AND subcategory='Crops' THEN amount END) vcrop, MAX(CASE WHEN category='Value of production' AND subcategory='Livestock' THEN amount END) vlive FROM ag.ers_farm_income WHERE state&lt;&gt;'US' AND year IN (2019,2021,2023,2024,2025) GROUP BY year, state</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT a.state, CASE WHEN a.state IN ('MN','WI','MI') THEN 'Lake States' WHEN a.state IN ('IA','IL','IN','OH','MO') THEN 'Corn Belt' WHEN a.state IN ('ND','SD','NE','KS') THEN 'Northern Plains' WHEN a.state IN ('TX','OK') THEN 'Southern Plains' WHEN a.state IN ('AR','LA','MS') THEN 'Delta' WHEN a.state IN ('AL','GA','FL','SC') THEN 'Southeast' WHEN a.state IN ('KY','TN','NC','VA','WV') THEN 'Appalachia' WHEN a.state IN ('MT','WY','CO','ID','UT','NV','AZ','NM') THEN 'Mountain' WHEN a.state IN ('CA','OR','WA') THEN 'Pacific' ELSE 'Northeast' END region, 100*a.intr/a.ncfi b2019, 100*b.intr/b.ncfi b2023, 100*c.intr/c.ncfi b2025, a.intr i19, c.intr i25, a.ncfi n19, c.ncfi n25, 100*c.vcrop/(c.vcrop+c.vlive) cropshare FROM st a JOIN st b ON a.state=b.state AND b.&quot;year&quot;=2023 JOIN st c ON a.state=c.state AND c.&quot;year&quot;=2025 WHERE a.&quot;year&quot;=2019 AND a.ncfi&gt;0 AND c.ncfi&gt;0 AND a.state&lt;&gt;'AK' AND a.state&lt;&gt;'HI'</code></pre></details>
-<details class="sqltoggle"><summary>query — 10 rows — 2473 ms</summary><pre><code>WITH p AS (WITH st AS (SELECT year, state, MAX(CASE WHEN category='Interest expenses' AND subcategory='All' THEN amount END) intr, MAX(CASE WHEN category='Net income' AND subcategory='Cash income' THEN amount END) ncfi, MAX(CASE WHEN category='Value of production' AND subcategory='Crops' THEN amount END) vcrop, MAX(CASE WHEN category='Value of production' AND subcategory='Livestock' THEN amount END) vlive FROM ag.ers_farm_income WHERE state&lt;&gt;'US' AND year IN (2019,2021,2023,2024,2025) GROUP BY year, state) SELECT a.state, CASE WHEN a.state IN ('MN','WI','MI') THEN 'Lake States' WHEN a.state IN ('IA','IL','IN','OH','MO') THEN 'Corn Belt' WHEN a.state IN ('ND','SD','NE','KS') THEN 'Northern Plains' WHEN a.state IN ('TX','OK') THEN 'Southern Plains' WHEN a.state IN ('AR','LA','MS') THEN 'Delta' WHEN a.state IN ('AL','GA','FL','SC') THEN 'Southeast' WHEN a.state IN ('KY','TN','NC','VA','WV') THEN 'Appalachia' WHEN a.state IN ('MT','WY','CO','ID','UT','NV','AZ','NM') THEN 'Mountain' WHEN a.state IN ('CA','OR','WA') THEN 'Pacific' ELSE 'Northeast' END region, 100*a.intr/a.ncfi b2019, 100*b.intr/b.ncfi b2023, 100*c.intr/c.ncfi b2025, a.intr i19, c.intr i25, a.ncfi n19, c.ncfi n25, 100*c.vcrop/(c.vcrop+c.vlive) cropshare FROM st a JOIN st b ON a.state=b.state AND b.&quot;year&quot;=2023 JOIN st c ON a.state=c.state AND c.&quot;year&quot;=2025 WHERE a.&quot;year&quot;=2019 AND a.ncfi&gt;0 AND c.ncfi&gt;0 AND a.state&lt;&gt;'AK' AND a.state&lt;&gt;'HI') SELECT region, COUNT(*) n, 100*SUM(i19)/SUM(n19) b19, 100*SUM(i25)/SUM(n25) b25, 100*SUM(i25)/SUM(n25)-100*SUM(i19)/SUM(n19) chg, AVG(cropshare) crop FROM p GROUP BY region ORDER BY chg DESC</code></pre></details>
-<details class="sqltoggle"><summary>query — 12 rows — 1639 ms</summary><pre><code>WITH p AS (WITH st AS (SELECT year, state, MAX(CASE WHEN category='Interest expenses' AND subcategory='All' THEN amount END) intr, MAX(CASE WHEN category='Net income' AND subcategory='Cash income' THEN amount END) ncfi, MAX(CASE WHEN category='Value of production' AND subcategory='Crops' THEN amount END) vcrop, MAX(CASE WHEN category='Value of production' AND subcategory='Livestock' THEN amount END) vlive FROM ag.ers_farm_income WHERE state&lt;&gt;'US' AND year IN (2019,2021,2023,2024,2025) GROUP BY year, state) SELECT a.state, CASE WHEN a.state IN ('MN','WI','MI') THEN 'Lake States' WHEN a.state IN ('IA','IL','IN','OH','MO') THEN 'Corn Belt' WHEN a.state IN ('ND','SD','NE','KS') THEN 'Northern Plains' WHEN a.state IN ('TX','OK') THEN 'Southern Plains' WHEN a.state IN ('AR','LA','MS') THEN 'Delta' WHEN a.state IN ('AL','GA','FL','SC') THEN 'Southeast' WHEN a.state IN ('KY','TN','NC','VA','WV') THEN 'Appalachia' WHEN a.state IN ('MT','WY','CO','ID','UT','NV','AZ','NM') THEN 'Mountain' WHEN a.state IN ('CA','OR','WA') THEN 'Pacific' ELSE 'Northeast' END region, 100*a.intr/a.ncfi b2019, 100*b.intr/b.ncfi b2023, 100*c.intr/c.ncfi b2025, a.intr i19, c.intr i25, a.ncfi n19, c.ncfi n25, 100*c.vcrop/(c.vcrop+c.vlive) cropshare FROM st a JOIN st b ON a.state=b.state AND b.&quot;year&quot;=2023 JOIN st c ON a.state=c.state AND c.&quot;year&quot;=2025 WHERE a.&quot;year&quot;=2019 AND a.ncfi&gt;0 AND c.ncfi&gt;0 AND a.state&lt;&gt;'AK' AND a.state&lt;&gt;'HI') SELECT state, region, b2019, b2023, b2025, b2025-b2019 chg, cropshare FROM p ORDER BY chg DESC FETCH FIRST 12 ROWS ONLY</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 2216 ms</summary><pre><code>WITH p AS (WITH st AS (SELECT year, state, MAX(CASE WHEN category='Interest expenses' AND subcategory='All' THEN amount END) intr, MAX(CASE WHEN category='Net income' AND subcategory='Cash income' THEN amount END) ncfi, MAX(CASE WHEN category='Value of production' AND subcategory='Crops' THEN amount END) vcrop, MAX(CASE WHEN category='Value of production' AND subcategory='Livestock' THEN amount END) vlive FROM ag.ers_farm_income WHERE state&lt;&gt;'US' AND year IN (2019,2021,2023,2024,2025) GROUP BY year, state) SELECT a.state, CASE WHEN a.state IN ('MN','WI','MI') THEN 'Lake States' WHEN a.state IN ('IA','IL','IN','OH','MO') THEN 'Corn Belt' WHEN a.state IN ('ND','SD','NE','KS') THEN 'Northern Plains' WHEN a.state IN ('TX','OK') THEN 'Southern Plains' WHEN a.state IN ('AR','LA','MS') THEN 'Delta' WHEN a.state IN ('AL','GA','FL','SC') THEN 'Southeast' WHEN a.state IN ('KY','TN','NC','VA','WV') THEN 'Appalachia' WHEN a.state IN ('MT','WY','CO','ID','UT','NV','AZ','NM') THEN 'Mountain' WHEN a.state IN ('CA','OR','WA') THEN 'Pacific' ELSE 'Northeast' END region, 100*a.intr/a.ncfi b2019, 100*b.intr/b.ncfi b2023, 100*c.intr/c.ncfi b2025, a.intr i19, c.intr i25, a.ncfi n19, c.ncfi n25, 100*c.vcrop/(c.vcrop+c.vlive) cropshare FROM st a JOIN st b ON a.state=b.state AND b.&quot;year&quot;=2023 JOIN st c ON a.state=c.state AND c.&quot;year&quot;=2025 WHERE a.&quot;year&quot;=2019 AND a.ncfi&gt;0 AND c.ncfi&gt;0 AND a.state&lt;&gt;'AK' AND a.state&lt;&gt;'HI') SELECT COUNT(*) n, corr(b2025-b2019, cropshare) r_chg, corr(b2025, cropshare) r_lvl FROM p</code></pre></details>
-<details class="sqltoggle"><summary>query — 36 rows — 649 ms</summary><pre><code>SELECT commodity, year, MAX(value) nv FROM ag.ers_commodity_costs_returns WHERE region='U.S. total' AND category ILIKE 'net value%' AND item ILIKE '%Value of production less total costs listed%' AND year IN (2019,2022,2024,2025) AND commodity IN ('corn','soybeans','wheat','cotton','rice','sorghum','peanuts','barley','oats') GROUP BY commodity, year ORDER BY commodity, year</code></pre></details>
+<p>12 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 333 rows — 4165 ms</summary><pre><code>SELECT &quot;year&quot;, category, subcategory, amount, unit_desc FROM ag.ers_farm_income WHERE state='US' AND &quot;year&quot;&gt;=2015 AND (variable_description_total ILIKE '%debt%' OR variable_description_total ILIKE '%total assets%' OR variable_description_total ILIKE '%real estate%assets%' OR variable_description_total ILIKE '%equity%') ORDER BY category, subcategory, &quot;year&quot;</code></pre></details>
+<details class="sqltoggle"><summary>query — 6 rows — 629 ms</summary><pre><code>SELECT category, subcategory, COUNT(*) n FROM ag.ers_farm_income WHERE state='IA' AND &quot;year&quot;=2024 AND (variable_description_total ILIKE '%interest%' OR variable_description_total ILIKE '%net cash%' OR category ILIKE '%receipts%' OR variable_description_total ILIKE '%government%') GROUP BY category, subcategory ORDER BY category, subcategory</code></pre></details>
+<details class="sqltoggle"><summary>query — 10 rows — 689 ms</summary><pre><code>SELECT variable_description_total, category, subcategory, unit_desc, type, amount FROM ag.ers_farm_income WHERE state='IA' AND &quot;year&quot;=2024 AND (category IN ('Interest expenses','Net income') OR category ILIKE '%cash receipts%')</code></pre></details>
+<details class="sqltoggle"><summary>query — 29 rows — 636 ms</summary><pre><code>SELECT DISTINCT variable_description_total FROM ag.ers_farm_income WHERE state='IA' AND &quot;year&quot;=2024 AND (variable_description_total ILIKE '%receipts%') ORDER BY 1</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT f.&quot;year&quot;, f.state, s.region_name,
+ MAX(CASE WHEN variable_description_total='Interest expenses, all, excl. operator dwellings' THEN amount END) AS interest,
+ MAX(CASE WHEN variable_description_total='Net cash income' THEN amount END) AS ncfi,
+ MAX(CASE WHEN variable_description_total='Cash receipts value, crops , all' THEN amount END) AS crops,
+ MAX(CASE WHEN variable_description_total='Cash receipts value, all commodities , all' THEN amount END) AS rcpts
+FROM ag.ers_farm_income f LEFT JOIN geo.state_ref s ON s.state_abbr=f.state
+WHERE f.state&lt;&gt;'US' AND f.&quot;year&quot; BETWEEN 2015 AND 2026 GROUP BY f.&quot;year&quot;, f.state, s.region_name</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>SELECT f.&quot;year&quot;, f.state,
+ CASE WHEN f.state IN ('ME','NH','VT','MA','RI','CT','NY','NJ','PA') THEN 'Northeast'
+  WHEN f.state IN ('MI','WI','MN') THEN 'Lake States'
+  WHEN f.state IN ('IA','IL','IN','OH','MO') THEN 'Corn Belt'
+  WHEN f.state IN ('ND','SD','NE','KS') THEN 'Northern+Central Plains'
+  WHEN f.state IN ('TX','OK') THEN 'Southern Plains'
+  WHEN f.state IN ('MT','WY','CO','ID','UT','NV','NM','AZ') THEN 'Mountain'
+  WHEN f.state IN ('WA','OR','CA','AK','HI') THEN 'Pacific'
+  WHEN f.state IN ('AR','LA','MS') THEN 'Delta'
+  WHEN f.state IN ('KY','TN','NC','VA','WV','MD','DE','DC') THEN 'Appalachia/MidAtl'
+  ELSE 'Southeast' END AS region,
+ MAX(CASE WHEN variable_description_total='Interest expenses, all, excl. operator dwellings' THEN amount END) AS interest,
+ MAX(CASE WHEN variable_description_total='Net cash income' THEN amount END) AS ncfi,
+ MAX(CASE WHEN variable_description_total='Cash receipts value, crops , all' THEN amount END) AS crops,
+ MAX(CASE WHEN variable_description_total='Cash receipts value, all commodities , all' THEN amount END) AS rcpts
+FROM ag.ers_farm_income f
+WHERE f.state&lt;&gt;'US' AND f.&quot;year&quot; BETWEEN 2015 AND 2026 GROUP BY f.&quot;year&quot;, f.state</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT region, &quot;year&quot;, SUM(interest) i, SUM(ncfi) n, SUM(interest)/SUM(ncfi) AS burden, SUM(crops)/SUM(rcpts) crop_share, COUNT(*) k FROM burden GROUP BY region, &quot;year&quot;</code></pre></details>
+<details class="sqltoggle"><summary>query — 10 rows — 1641 ms</summary><pre><code>WITH reg AS (WITH burden AS (SELECT f.&quot;year&quot;, f.state,
+ CASE WHEN f.state IN ('ME','NH','VT','MA','RI','CT','NY','NJ','PA') THEN 'Northeast'
+  WHEN f.state IN ('MI','WI','MN') THEN 'Lake States'
+  WHEN f.state IN ('IA','IL','IN','OH','MO') THEN 'Corn Belt'
+  WHEN f.state IN ('ND','SD','NE','KS') THEN 'Northern+Central Plains'
+  WHEN f.state IN ('TX','OK') THEN 'Southern Plains'
+  WHEN f.state IN ('MT','WY','CO','ID','UT','NV','NM','AZ') THEN 'Mountain'
+  WHEN f.state IN ('WA','OR','CA','AK','HI') THEN 'Pacific'
+  WHEN f.state IN ('AR','LA','MS') THEN 'Delta'
+  WHEN f.state IN ('KY','TN','NC','VA','WV','MD','DE','DC') THEN 'Appalachia/MidAtl'
+  ELSE 'Southeast' END AS region,
+ MAX(CASE WHEN variable_description_total='Interest expenses, all, excl. operator dwellings' THEN amount END) AS interest,
+ MAX(CASE WHEN variable_description_total='Net cash income' THEN amount END) AS ncfi,
+ MAX(CASE WHEN variable_description_total='Cash receipts value, crops , all' THEN amount END) AS crops,
+ MAX(CASE WHEN variable_description_total='Cash receipts value, all commodities , all' THEN amount END) AS rcpts
+FROM ag.ers_farm_income f
+WHERE f.state&lt;&gt;'US' AND f.&quot;year&quot; BETWEEN 2015 AND 2026 GROUP BY f.&quot;year&quot;, f.state) SELECT region, &quot;year&quot;, SUM(interest) i, SUM(ncfi) n, SUM(interest)/SUM(ncfi) AS burden, SUM(crops)/SUM(rcpts) crop_share, COUNT(*) k FROM burden GROUP BY region, &quot;year&quot;) SELECT region, MAX(k) states, ROUND(100*MAX(CASE WHEN &quot;year&quot;=2021 THEN burden END),1) b2021, ROUND(100*MAX(CASE WHEN &quot;year&quot;=2022 THEN burden END),1) b2022, ROUND(100*MAX(CASE WHEN &quot;year&quot;=2023 THEN burden END),1) b2023, ROUND(100*MAX(CASE WHEN &quot;year&quot;=2024 THEN burden END),1) b2024, ROUND(100*MAX(CASE WHEN &quot;year&quot;=2025 THEN burden END),1) b2025, ROUND(100*MAX(CASE WHEN &quot;year&quot;=2026 THEN burden END),1) b2026F, ROUND(100*MAX(CASE WHEN &quot;year&quot;=2024 THEN crop_share END),0) crop_pct FROM reg GROUP BY region ORDER BY b2025 DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 11 rows — 1470 ms</summary><pre><code>WITH burden AS (SELECT f.&quot;year&quot;, f.state,
+ CASE WHEN f.state IN ('ME','NH','VT','MA','RI','CT','NY','NJ','PA') THEN 'Northeast'
+  WHEN f.state IN ('MI','WI','MN') THEN 'Lake States'
+  WHEN f.state IN ('IA','IL','IN','OH','MO') THEN 'Corn Belt'
+  WHEN f.state IN ('ND','SD','NE','KS') THEN 'Northern+Central Plains'
+  WHEN f.state IN ('TX','OK') THEN 'Southern Plains'
+  WHEN f.state IN ('MT','WY','CO','ID','UT','NV','NM','AZ') THEN 'Mountain'
+  WHEN f.state IN ('WA','OR','CA','AK','HI') THEN 'Pacific'
+  WHEN f.state IN ('AR','LA','MS') THEN 'Delta'
+  WHEN f.state IN ('KY','TN','NC','VA','WV','MD','DE','DC') THEN 'Appalachia/MidAtl'
+  ELSE 'Southeast' END AS region,
+ MAX(CASE WHEN variable_description_total='Interest expenses, all, excl. operator dwellings' THEN amount END) AS interest,
+ MAX(CASE WHEN variable_description_total='Net cash income' THEN amount END) AS ncfi,
+ MAX(CASE WHEN variable_description_total='Cash receipts value, crops , all' THEN amount END) AS crops,
+ MAX(CASE WHEN variable_description_total='Cash receipts value, all commodities , all' THEN amount END) AS rcpts
+FROM ag.ers_farm_income f
+WHERE f.state&lt;&gt;'US' AND f.&quot;year&quot; BETWEEN 2015 AND 2026 GROUP BY f.&quot;year&quot;, f.state) SELECT b.&quot;year&quot;, ROUND(100*SUM(interest)/SUM(ncfi),1) us_burden, ROUND(SUM(ncfi)/1e6,1) ncfi_bn, ROUND(SUM(interest)/1e6,1) int_bn FROM burden b GROUP BY b.&quot;year&quot; ORDER BY 1</code></pre></details>
+<details class="sqltoggle"><summary>query — 49 rows — 3869 ms</summary><pre><code>WITH burden AS (SELECT f.&quot;year&quot;, f.state,
+ CASE WHEN f.state IN ('ME','NH','VT','MA','RI','CT','NY','NJ','PA') THEN 'Northeast'
+  WHEN f.state IN ('MI','WI','MN') THEN 'Lake States'
+  WHEN f.state IN ('IA','IL','IN','OH','MO') THEN 'Corn Belt'
+  WHEN f.state IN ('ND','SD','NE','KS') THEN 'Northern+Central Plains'
+  WHEN f.state IN ('TX','OK') THEN 'Southern Plains'
+  WHEN f.state IN ('MT','WY','CO','ID','UT','NV','NM','AZ') THEN 'Mountain'
+  WHEN f.state IN ('WA','OR','CA','AK','HI') THEN 'Pacific'
+  WHEN f.state IN ('AR','LA','MS') THEN 'Delta'
+  WHEN f.state IN ('KY','TN','NC','VA','WV','MD','DE','DC') THEN 'Appalachia/MidAtl'
+  ELSE 'Southeast' END AS region,
+ MAX(CASE WHEN variable_description_total='Interest expenses, all, excl. operator dwellings' THEN amount END) AS interest,
+ MAX(CASE WHEN variable_description_total='Net cash income' THEN amount END) AS ncfi,
+ MAX(CASE WHEN variable_description_total='Cash receipts value, crops , all' THEN amount END) AS crops,
+ MAX(CASE WHEN variable_description_total='Cash receipts value, all commodities , all' THEN amount END) AS rcpts
+FROM ag.ers_farm_income f
+WHERE f.state&lt;&gt;'US' AND f.&quot;year&quot; BETWEEN 2015 AND 2026 GROUP BY f.&quot;year&quot;, f.state) SELECT a.state, 100*a.interest/a.ncfi b22, 100*c.interest/c.ncfi b25, 100*(c.interest/c.ncfi - a.interest/a.ncfi) d, 100*c.crops/c.rcpts crop_share FROM burden a JOIN burden c ON a.state=c.state AND a.&quot;year&quot;=2022 AND c.&quot;year&quot;=2025 WHERE a.ncfi&gt;0 AND c.ncfi&gt;0 ORDER BY d DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 4430 ms</summary><pre><code>WITH burden AS (SELECT f.&quot;year&quot;, f.state,
+ CASE WHEN f.state IN ('ME','NH','VT','MA','RI','CT','NY','NJ','PA') THEN 'Northeast'
+  WHEN f.state IN ('MI','WI','MN') THEN 'Lake States'
+  WHEN f.state IN ('IA','IL','IN','OH','MO') THEN 'Corn Belt'
+  WHEN f.state IN ('ND','SD','NE','KS') THEN 'Northern+Central Plains'
+  WHEN f.state IN ('TX','OK') THEN 'Southern Plains'
+  WHEN f.state IN ('MT','WY','CO','ID','UT','NV','NM','AZ') THEN 'Mountain'
+  WHEN f.state IN ('WA','OR','CA','AK','HI') THEN 'Pacific'
+  WHEN f.state IN ('AR','LA','MS') THEN 'Delta'
+  WHEN f.state IN ('KY','TN','NC','VA','WV','MD','DE','DC') THEN 'Appalachia/MidAtl'
+  ELSE 'Southeast' END AS region,
+ MAX(CASE WHEN variable_description_total='Interest expenses, all, excl. operator dwellings' THEN amount END) AS interest,
+ MAX(CASE WHEN variable_description_total='Net cash income' THEN amount END) AS ncfi,
+ MAX(CASE WHEN variable_description_total='Cash receipts value, crops , all' THEN amount END) AS crops,
+ MAX(CASE WHEN variable_description_total='Cash receipts value, all commodities , all' THEN amount END) AS rcpts
+FROM ag.ers_farm_income f
+WHERE f.state&lt;&gt;'US' AND f.&quot;year&quot; BETWEEN 2015 AND 2026 GROUP BY f.&quot;year&quot;, f.state) SELECT COUNT(*) n, corr(d, cs) r_all, corr(CASE WHEN st&lt;&gt;'MA' THEN d END, CASE WHEN st&lt;&gt;'MA' THEN cs END) r_exMA FROM (SELECT a.state st, 100*(c.interest/c.ncfi - a.interest/a.ncfi) d, 100*c.crops/c.rcpts cs FROM burden a JOIN burden c ON a.state=c.state AND a.&quot;year&quot;=2022 AND c.&quot;year&quot;=2025 WHERE a.ncfi&gt;0 AND c.ncfi&gt;0) t</code></pre></details>
+<details class="sqltoggle"><summary>query — 75 rows — 1295 ms</summary><pre><code>SELECT commodity_name, &quot;year&quot;, ROUND(value,0) net FROM ag.ers_commodity_costs_returns WHERE region='U.S. total' AND category ILIKE '%net value%' AND item ILIKE '%Value of production less total costs listed%' AND &quot;year&quot; IN (2021,2022,2023,2024,2025) ORDER BY commodity_name, &quot;year&quot;</code></pre></details>
 
+</section>
+<section class="sources">
+<h2>Sources</h2>
+<ol>
+<li><a href="https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics">USDA ERS Farm Income and Wealth Statistics (ag.ers_farm_income)</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT year, category, subcategory, amount FROM ag.ers_farm_income WHERE state='US' AND category IN ('Solvency','Farm sector debt')</code></pre></details></li>
+<li><a href="https://www.ers.usda.gov/data-products/commodity-costs-and-returns">USDA ERS Commodity Costs and Returns</a></li>
+</ol>
 </section>
 <footer>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
