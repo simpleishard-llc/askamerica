@@ -49,19 +49,22 @@ ICONS = {
     "law": "⚖️", "fisheries": "🐟",
 }
 
-# Tables the govdata schema YAMLs declare but the warehouse does not hold yet. The list is
-# maintained in calcite beside the schemas; the catalog publishes only queryable data. A missing
-# file fails the build: without it unloaded tables would be published.
-UNMATERIALIZED = os.environ.get(
-    "GOVDATA_UNMATERIALIZED",
-    "/home/kstott/calcite/pgwire-govdata/unmaterialized-tables.txt",
-)
+def seeded_tables():
+    """schema.table for every table and view in the release's seed listing.
 
-
-def unmaterialized():
-    with open(UNMATERIALIZED) as f:
-        entries = (line.split("#", 1)[0].strip() for line in f)
-        return {e.lower() for e in entries if e}
+    The engine serves only what its seed carries, so the catalog lists exactly those names.
+    GOVDATA_RESOURCES must therefore be the resources of the released engine.
+    """
+    path = os.path.join(GOVDATA, "duckdb", "seed", "govdata-seed.schema")
+    names = set()
+    with open(path) as f:
+        for line in f:
+            parts = line.strip().split(".", 2)
+            if len(parts) == 3:
+                names.add(f"{parts[0]}.{parts[1]}".lower())
+    if not names:
+        raise SystemExit(f"{path} declares no tables; refusing to publish an empty catalog")
+    return names
 
 
 def schema_name(d, path):
@@ -100,7 +103,7 @@ EXTRA_CSS = """/* snake_case identifiers break only at the <wbr> after each unde
 def load():
     files = sorted(glob.glob(os.path.join(GOVDATA, "*", "*-schema.yaml")))
     files = [f for f in files if "deprecated" not in f]
-    not_loaded = unmaterialized()
+    served = seeded_tables()
     cat = []
     for f in files:
         d = yaml.safe_load(open(f))
@@ -109,7 +112,7 @@ def load():
         for key, ttype in (("tables", "table"), ("partitionedTables", "table"), ("views", "view")):
             for t in (d.get(key) or []):
                 name = t.get("name")
-                if not name or name in seen or f"{sch['schema']}.{name}".lower() in not_loaded:
+                if not name or name in seen or f"{sch['schema']}.{name}".lower() not in served:
                     continue
                 seen.add(name)
                 cols = [{"name": c.get("name"), "type": c.get("type"),
