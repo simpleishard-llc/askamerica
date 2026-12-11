@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>No dataset measures how much road and bridge infrastructure sits in flood zones over successive FEMA maps; the best measurable pieces: ~7,000-9,500 NHS bridges in storm-surge zones, ~a quarter of US roads at risk per First Street</title>
+<title>No dataset measures bridge or road floodplain exposure over successive flood maps; the closest proxies show 8% of NHS bridges in modeled surge zones and about 40% on maps redrawn since 2015</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -107,7 +107,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>No dataset measures how much road and bridge infrastructure sits in flood zones over successive FEMA maps; the best measurable pieces: ~7,000-9,500 NHS bridges in storm-surge zones, ~a quarter of US roads at risk per First Street</h1>
+<h1>No dataset measures bridge or road floodplain exposure over successive flood maps; the closest proxies show 8% of NHS bridges in modeled surge zones and about 40% on maps redrawn since 2015</h1>
+<p class="subtitle">BTS NTAD bridge hazard layer (147,633 NHS bridges), FEMA NFHL FIRM panels (~184k), First Street 2021. Snapshot data, no map-vintage history.</p>
 </header>
 <figure class="board">
 <!--
@@ -127,7 +128,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 446" width="880" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 570" width="880" height="570" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -154,116 +155,75 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Transportation flood exposure: what can be measured</text>
-  <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="13" style="font-size:13px" font-weight="600" text-anchor="middle">NHS bridges by newest FEMA map vintage in county</text>
-    <g id="p1-gridlines">
-      <line class="grid" x1="66" y1="276" x2="390" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-0" class="tick" x="58" y="280" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="66" y1="239.33" x2="390" y2="239.33" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-1" class="tick" x="58" y="243.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10,000</text>
-      <line class="grid" x1="66" y1="202.67" x2="390" y2="202.67" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-2" class="tick" x="58" y="206.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20,000</text>
-      <line class="grid" x1="66" y1="166" x2="390" y2="166" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-3" class="tick" x="58" y="170" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">30,000</text>
-      <line class="grid" x1="66" y1="129.33" x2="390" y2="129.33" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-4" class="tick" x="58" y="133.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">40,000</text>
-      <line class="grid" x1="66" y1="92.67" x2="390" y2="92.67" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-5" class="tick" x="58" y="96.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">50,000</text>
-      <line class="grid" x1="66" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-6" class="tick" x="58" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">60,000</text>
-    </g>
-    <g id="p1-axes">
-      <line class="axis" x1="66" y1="56" x2="66" y2="276" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="66" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
-    </g>
-    <g id="p1-x-axis-labels">
-      <text id="p1-xtick-pre-2010" class="tick" x="98.40" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">pre-2010</text>
-      <text id="p1-xtick-2010-14" class="tick" x="163.20" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2010-14</text>
-      <text id="p1-xtick-2015-19" class="tick" x="228" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2015-19</text>
-      <text id="p1-xtick-2020" class="tick" x="292.80" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2020+</text>
-      <text id="p1-xtick-no-panel" class="tick" x="357.60" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">no panel</text>
-    </g>
-    <g id="p1-series-bridges" class="series">
-      <g class="hover">
-        <title>pre-2010 — Bridges: 12,595</title>
-        <rect id="p1-mark-bridges-pre-2010" class="bar" x="77.66" y="229.82" width="40.47" height="46.18" fill="#2563eb"/>
-        <rect class="hit" x="77.66" y="56" width="40.47" height="220" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2010-14 — Bridges: 28,465</title>
-        <rect id="p1-mark-bridges-2010-14" class="bar" x="142.46" y="171.63" width="40.47" height="104.37" fill="#2563eb"/>
-        <rect class="hit" x="142.46" y="56" width="40.47" height="220" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2015-19 — Bridges: 32,837</title>
-        <rect id="p1-mark-bridges-2015-19" class="bar" x="207.26" y="155.60" width="40.47" height="120.40" fill="#2563eb"/>
-        <rect class="hit" x="207.26" y="56" width="40.47" height="220" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2020+ — Bridges: 56,626</title>
-        <rect id="p1-mark-bridges-2020" class="bar" x="272.06" y="68.37" width="40.47" height="207.63" fill="#2563eb"/>
-        <rect class="hit" x="272.06" y="56" width="40.47" height="220" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>no panel — Bridges: 17,110</title>
-        <rect id="p1-mark-bridges-no-panel" class="bar" x="336.86" y="213.26" width="40.47" height="62.74" fill="#2563eb"/>
-        <rect class="hit" x="336.86" y="56" width="40.47" height="220" fill="#000" fill-opacity="0"/>
-      </g>
-    </g>
-    <g id="p1-annotations"><!-- panel annotations --></g>
-  </svg>
-  <rect class="panel-edge" x="448" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="448" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Bridges flagged in storm surge zone</text>
+  <rect class="dash-bg" x="0" y="0" width="880" height="570" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">NHS bridges: flood-related exposure proxies</text>
+  <g id="p1-stat">
+  <rect class="panel-edge" x="20" y="237" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="36" y="273" fill="#6b7280" style="font-size:11px">NHS bridges in modeled hurricane-surge zone (any category)</text>
+  <text class="stat-value" x="36" y="303" fill="#1f2328">12,313 of 147,633</text>
+  <text class="stat-delta" x="36" y="323" fill="#6b7280">8.3%</text>
+  </g>
+  <rect class="panel-edge" x="448" y="64" width="412" height="422" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="448" y="64" width="412" height="422" viewBox="0 0 412 422" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="422" class="chart-bg" fill="#ffffff"/>
+    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="10" style="font-size:10px" font-weight="600" text-anchor="middle">NHS bridges by effective date of newest FIRM panel covering them</text>
     <g id="p2-gridlines">
-      <line class="grid" x1="66" y1="276" x2="390" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-0" class="tick" x="58" y="280" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="66" y1="232" x2="390" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-1" class="tick" x="58" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2,000</text>
-      <line class="grid" x1="66" y1="188" x2="390" y2="188" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-2" class="tick" x="58" y="192" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">4,000</text>
-      <line class="grid" x1="66" y1="144" x2="390" y2="144" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-3" class="tick" x="58" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">6,000</text>
-      <line class="grid" x1="66" y1="100" x2="390" y2="100" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-4" class="tick" x="58" y="104" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">8,000</text>
-      <line class="grid" x1="66" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-5" class="tick" x="58" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10,000</text>
+      <line class="grid" x1="84" y1="368" x2="390" y2="368" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-0" class="tick" x="76" y="372" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="84" y1="305.60" x2="390" y2="305.60" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-1" class="tick" x="76" y="309.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10,000</text>
+      <line class="grid" x1="84" y1="243.20" x2="390" y2="243.20" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-2" class="tick" x="76" y="247.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20,000</text>
+      <line class="grid" x1="84" y1="180.80" x2="390" y2="180.80" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-3" class="tick" x="76" y="184.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">30,000</text>
+      <line class="grid" x1="84" y1="118.40" x2="390" y2="118.40" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-4" class="tick" x="76" y="122.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">40,000</text>
+      <line class="grid" x1="84" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-5" class="tick" x="76" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">50,000</text>
     </g>
     <g id="p2-axes">
-      <line class="axis" x1="66" y1="56" x2="66" y2="276" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="66" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="84" y1="56" x2="84" y2="368" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="84" y1="368" x2="390" y2="368" stroke="#9ca3af" stroke-width="1"/>
     </g>
+    <text id="p2-y-axis-title" class="axis-title" x="14" y="212" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 212)">Bridges</text>
     <g id="p2-x-axis-labels">
-      <text id="p2-xtick-cat-1" class="tick" x="120" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Cat 1</text>
-      <text id="p2-xtick-cat-3" class="tick" x="228" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Cat 3</text>
-      <text id="p2-xtick-cat-5" class="tick" x="336" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Cat 5</text>
+      <text id="p2-xtick-before-2010" class="tick" x="122.25" y="386" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Before 2010</text>
+      <text id="p2-xtick-2010-2014" class="tick" x="198.75" y="386" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2010-2014</text>
+      <text id="p2-xtick-2015-2019" class="tick" x="275.25" y="386" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2015-2019</text>
+      <text id="p2-xtick-2020-or-later" class="tick" x="351.75" y="386" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2020 or later</text>
     </g>
     <g id="p2-series-bridges" class="series">
       <g class="hover">
-        <title>Cat 1 — Bridges: 7,090</title>
-        <rect id="p2-mark-bridges-cat-1" class="bar" x="85.44" y="120.02" width="68.12" height="155.98" fill="#2563eb"/>
-        <rect class="hit" x="85.44" y="56" width="68.12" height="220" fill="#000" fill-opacity="0"/>
+        <title>Before 2010 — Bridges: 34,416</title>
+        <rect id="p2-mark-bridges-before-2010" class="bar" x="97.77" y="153.24" width="47.96" height="214.76" fill="#2563eb"/>
+        <rect class="hit" x="97.77" y="56" width="47.96" height="312" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p2-value-bridges-before-2010" class="value-label" x="121.75" y="149.24" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">34,416</text>
       <g class="hover">
-        <title>Cat 3 — Bridges: 9,511</title>
-        <rect id="p2-mark-bridges-cat-3" class="bar" x="193.44" y="66.76" width="68.12" height="209.24" fill="#2563eb"/>
-        <rect class="hit" x="193.44" y="56" width="68.12" height="220" fill="#000" fill-opacity="0"/>
+        <title>2010-2014 — Bridges: 43,717</title>
+        <rect id="p2-mark-bridges-2010-2014" class="bar" x="174.27" y="95.21" width="47.96" height="272.79" fill="#2563eb"/>
+        <rect class="hit" x="174.27" y="56" width="47.96" height="312" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p2-value-bridges-2010-2014" class="value-label" x="198.25" y="91.21" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">43,717</text>
       <g class="hover">
-        <title>Cat 5 — Bridges: 6,855</title>
-        <rect id="p2-mark-bridges-cat-5" class="bar" x="301.44" y="125.19" width="68.12" height="150.81" fill="#2563eb"/>
-        <rect class="hit" x="301.44" y="56" width="68.12" height="220" fill="#000" fill-opacity="0"/>
+        <title>2015-2019 — Bridges: 25,819</title>
+        <rect id="p2-mark-bridges-2015-2019" class="bar" x="250.77" y="206.89" width="47.96" height="161.11" fill="#2563eb"/>
+        <rect class="hit" x="250.77" y="56" width="47.96" height="312" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p2-value-bridges-2015-2019" class="value-label" x="274.75" y="202.89" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">25,819</text>
+      <g class="hover">
+        <title>2020 or later — Bridges: 25,593</title>
+        <rect id="p2-mark-bridges-2020-or-later" class="bar" x="327.27" y="208.30" width="47.96" height="159.70" fill="#2563eb"/>
+        <rect class="hit" x="327.27" y="56" width="47.96" height="312" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p2-value-bridges-2020-or-later" class="value-label" x="351.25" y="204.30" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">25,593</text>
     </g>
     <g id="p2-annotations"><!-- panel annotations --></g>
   </svg>
+  <text class="caption" x="452" y="499" fill="#6b7280">129,545 of 147,633 bridges matched to a panel by county and bounding</text>
+  <text class="caption" x="452" y="512" fill="#6b7280">box; panels overlap, so the newest is used.</text>
   <g id="brand">
-  <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="529" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -272,40 +232,51 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="544" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:61137/a/34c78fcb271945f3aa614fba0ed57de8.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:61352/a/0857ad5500ad26506a8d39c00e9e40e0.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Summary</h2>
-<p><strong>Bridges:</strong> In the BTS/NTAD hazard layer for 147,633 National Highway System bridges, only about 12,000 (8%) were evaluated for hurricane storm surge; of those, 9,511 are flagged inundated in a Category 3 storm (7,090 in Cat 1, 6,855 in Cat 5 as labelled; see caveat). So roughly 5-6% of all NHS bridges, and over half of the coastal ones evaluated, are in surge zones. Riverine exposure is only available as a county-level FEMA NRI event frequency, not a floodplain flag: 135,142 bridges (92%) sit in counties with at least 0.5 riverine flood events per year, which says little about individual bridges.</p><p><strong>Roads:</strong> the warehouse has no road flood layer. First Street Foundation (2021) estimated about 2 million miles, almost a quarter of US roads, at risk of becoming inoperable from flooding, rising to about 2.2 million miles (about 26%) in 30 years (CBS, NPR/Gizmodo summaries; I read only the CBS article, not the PDF).</p><p><strong>Growth as maps update:</strong> cannot be quantified from available data. The warehouse holds FEMA panel dates but not the floodplain polygons, so it cannot show how many bridges or road miles entered the Special Flood Hazard Area. What it shows: about 38% of the ~184,000 effective FIRM panels took effect in 2015 or later and about 26% date from before 2010; roughly 56,600 bridges (38%) are in counties whose newest panel is 2020 or later. Outside studies say maps understate risk (a 2018 study found 41 million people exposed, over 3 times FEMA's estimate), so updates and independent models usually reveal more, not less, exposure.</p>
+<p>The warehouse cannot answer either half directly. It has no per-bridge or per-road flag for FEMA's 1%-annual-chance floodplain, and it holds no time series of flood-map changes. What it does hold gives two proxies. First, <strong>12,313 of 147,633 National Highway System bridges (8.3%)</strong> sit in a modeled hurricane storm-surge zone. SLOSH coverage is only about 19% of bridges, so this is a floor and covers the coast only. Second, <strong>about 40% of NHS bridges (51,412 of 129,545 matched)</strong> lie on a map panel redrawn since 2015, and 20% (25,593) on one redrawn since 2020. That shows where exposure has had a chance to change, not that it grew. For roads, the best available figure is First Street's 2021 estimate of roughly 2 million road miles (about a quarter) at flood risk. It rises to about 2.2 million miles in 30 years, and the estimate is modeled rather than FEMA-based.</p>
 </section>
 <section>
-<h2>Method and caveats</h2>
-<ul><li>transport.bridge_hazard_exposure: single snapshot, no year dimension; SLOSH evaluates coastal bridges only (135,701 are No Data). The cat1/cat3/cat5 flags are non-monotonic (more Yes at Cat 3 than Cat 5; 1,902 bridges No at Cat 1 and 3 but Yes at Cat 5), which is physically odd and likely reflects source labelling; treat counts as approximate.</li><li>riverine_flooding_annual_freq is county-level FEMA NRI frequency, not a per-bridge floodplain test; the median bridge county has 1.94 events/year.</li><li>Map vintage: bridge-to-county join on the county's most recent panel date; 17,110 bridges have no matching panel. Panel date marks when maps were redrawn, not whether exposure grew. prior_effective_date exists for only about 10,600 panels, concentrated in 2016-2021.</li><li>Flood-zone join by bounding box was not used because bounding boxes overlap many bridges.</li><li>Not tested: whether bridges in recently remapped counties show more or less exposure; the data cannot test it.</li></ul>
+<h2>What I computed</h2>
+<ul><li>Surge: any 'Yes' across the five SLOSH categories gives 12,313 bridges (cat. 1 alone: 7,090). 28,771 bridges have a SLOSH result for at least one category.</li><li>The NRI county riverine-flooding frequency is positive for 147,061 of 147,633 bridges (p90 5.25 events per year). It is county-level and does not locate a bridge in a floodplain, so I did not use it as an exposure share.</li><li>Map vintage: I joined each bridge to the FIRM panels containing it (county plus bounding box). By newest panel effective date, 34,416 bridges fall before 2010, 43,717 in 2010-14, 25,819 in 2015-19 and 25,593 in 2020 or later. Only a few thousand panels record a prior effective date, almost all from 2015 to 2021, so before-and-after comparison is not possible. Panels per effective year peaked around 2008-2012 (up to 19,237 in 2010) and about 4,000-7,500 a year since.</li></ul>
 </section>
 <section>
-<h2>Sources</h2>
-<p>AskAmerica tables transport.bridge_hazard_exposure and disasters.fema_firm_panels (queried 2026-12-03). <a href='https://www.cbsnews.com/amp/news/a-quarter-of-the-nations-roads-in-peril-against-flooding-report-on-infrastructure-risk-says'>CBS News on First Street Infrastructure on the Brink</a>; <a href='https://gizmodo.com/a-quarter-of-u-s-roads-could-be-regularly-flooded-in-3-1848090519'>Gizmodo</a> and <a href='https://e360.yale.edu/digest/41-million-americans-live-in-flood-zones-three-times-the-fema-estimate-finds-new-study'>Yale e360 on the 2018 study</a> (search snippets only); <a href='https://fortune.com/2026/11/08/fema-flood-maps-6-million-homes-flood-risk-houston/'>Fortune 2026</a> (snippet).</p>
+<h2>Has exposure grown with map updates?</h2>
+<p>This is not measurable here. The flood-zone polygons that show which parcels entered or left the SFHA are not loaded, and the bridge layer has no year dimension. External evidence points one way. First Street's model, which includes rainfall and sea-level rise, roughly doubles the properties FEMA's SFHA flags (per ENR). It also finds 25% of critical facilities (35,776) and about a quarter of roads at risk today, rising modestly by 2051 (37,786 facilities; 2.2 million road miles). Most of that gap comes from the model's scope and not from FEMA updates. I found no source giving a national percentage of bridges inside the SFHA, nor a before-and-after remapping figure for bridges or roads.</p>
+</section>
+<section>
+<h2>Caveats</h2>
+<ul><li>Surge flags are a coastal subset with uneven coverage. The 8.3% is not a national floodplain share.</li><li>The bounding-box join is approximate. Panel bounding boxes overlap, and taking the newest date overstates recency.</li><li>I read the First Street figures through NPR/WHYY (WebFetch). I did not open the First Street report itself, and press accounts differ (23% vs 25% for roads).</li><li>Only National Highway System bridges are covered, not all 600,000 NBI bridges, and no road-segment data is loaded.</li></ul>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Growth of exposure as flood maps are updated</strong>: Not measurable: FEMA flood-zone polygons are not loaded and the bridge layer is a single snapshot. Only map-vintage (age) data was computed; it dates maps but does not show area added to floodplains.</li></ul>
+<ul><li><strong>Growth of exposure as flood maps are updated</strong>: Cannot be computed. The flood-zone polygons are not loaded and the bridge layer is an unversioned snapshot. I report how many bridges sit on recently remapped panels, which shows where exposure could have changed, not how much it did.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>7 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 2 rows — 3659 ms</summary><pre><code>select * from transport.bridge_hazard_exposure fetch first 2 rows only</code></pre></details>
-<details class="sqltoggle"><summary>query — 2 rows — 3675 ms</summary><pre><code>select * from disasters.fema_firm_panels fetch first 2 rows only</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 867 ms</summary><pre><code>select count(*) n, sum(case when surge_cat1_inundated='Yes' then 1 else 0 end) c1, sum(case when surge_cat3_inundated='Yes' then 1 else 0 end) c3, sum(case when surge_cat5_inundated='Yes' then 1 else 0 end) c5, sum(case when surge_cat5_inundated='No Data' then 1 else 0 end) nodata, sum(case when riverine_flooding_annual_freq&gt;=0.5 then 1 else 0 end) r05, sum(case when riverine_flooding_annual_freq&gt;=1 then 1 else 0 end) r1, sum(case when riverine_flooding_annual_freq&gt;=0.25 then 1 else 0 end) r025, sum(case when riverine_flooding_annual_freq is null then 1 else 0 end) rnull, median(riverine_flooding_annual_freq) rmed, quantile_cont(riverine_flooding_annual_freq,0.9) r90 from transport.bridge_hazard_exposure</code></pre></details>
-<details class="sqltoggle"><summary>query — 36 rows — 537 ms</summary><pre><code>select substr(effective_date,1,4) yr, count(*) n, sum(case when prior_effective_date is not null then 1 else 0 end) with_prior from disasters.fema_firm_panels group by substr(effective_date,1,4) order by yr</code></pre></details>
-<details class="sqltoggle"><summary>query — 12 rows — 723 ms</summary><pre><code>select surge_cat1_inundated a, surge_cat3_inundated b, surge_cat5_inundated c, count(*) n from transport.bridge_hazard_exposure group by surge_cat1_inundated, surge_cat3_inundated, surge_cat5_inundated order by n desc fetch first 12 rows only</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 2367 ms</summary><pre><code>select count(*) n, sum(case when p.effective_date&gt;='2015-01-01' then 1 else 0 end) eff2015, sum(case when p.effective_date&gt;='2020-01-01' then 1 else 0 end) eff2020, sum(case when p.effective_date&lt;'2010-01-01' then 1 else 0 end) pre2010 from (select distinct b.structure_number sn, b.state_code sc, min(p2.effective_date) ed from transport.bridge_hazard_exposure b join disasters.fema_firm_panels p2 on b.latitude between p2.min_lat and p2.max_lat and b.longitude between p2.min_lon and p2.max_lon where b.state_code='53' group by b.structure_number, b.state_code) x join (select 1 a) z on 1=1 join (select min(effective_date) effective_date from disasters.fema_firm_panels) p on 1=1</code></pre></details>
-<details class="sqltoggle"><summary>query — 5 rows — 2808 ms</summary><pre><code>select case when c.mx is null then 'no panel' when c.mx&gt;='2020-01-01' then '2020+' when c.mx&gt;='2015-01-01' then '2015-2019' when c.mx&gt;='2010-01-01' then '2010-2014' else 'pre-2010' end vintage, count(*) bridges, sum(case when b.riverine_flooding_annual_freq&gt;=1 then 1 else 0 end) riv1, sum(case when b.surge_cat3_inundated='Yes' then 1 else 0 end) surge3 from transport.bridge_hazard_exposure b left join (select county_fips, max(effective_date) mx from disasters.fema_firm_panels group by county_fips) c on c.county_fips=b.county_fips group by case when c.mx is null then 'no panel' when c.mx&gt;='2020-01-01' then '2020+' when c.mx&gt;='2015-01-01' then '2015-2019' when c.mx&gt;='2010-01-01' then '2010-2014' else 'pre-2010' end</code></pre></details>
+<p>4 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 3 rows — 2778 ms</summary><pre><code>SELECT * FROM disasters.fema_firm_panels FETCH FIRST 3 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 2437 ms</summary><pre><code>SELECT count(*) n, sum(CASE WHEN 'Yes' IN (surge_cat1_inundated,surge_cat2_inundated,surge_cat3_inundated,surge_cat4_inundated,surge_cat5_inundated) THEN 1 ELSE 0 END) surge_any, sum(CASE WHEN surge_cat1_inundated='Yes' THEN 1 ELSE 0 END) cat1, sum(CASE WHEN surge_cat1_inundated&lt;&gt;'No Data' OR surge_cat2_inundated&lt;&gt;'No Data' OR surge_cat3_inundated&lt;&gt;'No Data' OR surge_cat4_inundated&lt;&gt;'No Data' OR surge_cat5_inundated&lt;&gt;'No Data' THEN 1 ELSE 0 END) any_result, sum(CASE WHEN riverine_flooding_annual_freq&gt;0 THEN 1 ELSE 0 END) riv_pos, avg(riverine_flooding_annual_freq) riv_avg, quantile_cont(riverine_flooding_annual_freq,0.9) p90 FROM transport.bridge_hazard_exposure</code></pre></details>
+<details class="sqltoggle"><summary>query — 36 rows — 363 ms</summary><pre><code>SELECT substr(effective_date,1,4) yr, count(*) panels, sum(CASE WHEN prior_effective_date IS NOT NULL THEN 1 ELSE 0 END) with_prior FROM disasters.fema_firm_panels GROUP BY substr(effective_date,1,4) ORDER BY 1</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1062 ms</summary><pre><code>WITH m AS (SELECT b.state_code||b.structure_number k, max(p.effective_date) eff FROM transport.bridge_hazard_exposure b JOIN disasters.fema_firm_panels p ON p.county_fips=b.county_fips AND b.longitude BETWEEN p.min_lon AND p.max_lon AND b.latitude BETWEEN p.min_lat AND p.max_lat GROUP BY b.state_code||b.structure_number) SELECT count(*) matched, sum(CASE WHEN eff&gt;='2020-01-01' THEN 1 ELSE 0 END) since2020, sum(CASE WHEN eff&gt;='2015-01-01' THEN 1 ELSE 0 END) since2015, sum(CASE WHEN eff&lt;'2010-01-01' THEN 1 ELSE 0 END) before2010 FROM m</code></pre></details>
 
 </section>
+<section class="sources">
+<h2>Sources</h2>
+<ol>
+<li><a href="https://catalog.data.gov/dataset/beta-hazard-exposure-national-highway-system-bridges-4cfa2">BTS NTAD BETA Hazard Exposure: NHS Bridges (transport.bridge_hazard_exposure)</a></li>
+<li><a href="https://hazards.fema.gov/">FEMA NFHL FIRM panels (disasters.fema_firm_panels)</a></li>
+<li><a href="https://whyy.org/npr-story/floods-threaten-to-shut-down-a-quarter-of-u-s-roads-and-critical-buildings/">NPR/WHYY on First Street 2021 report</a></li>
+<li><a href="https://www.enr.com/articles/49718-first-street-foundation-model-expands-flood-risk-parameters">ENR on First Street model vs FEMA SFHA</a></li>
+</ol>
+</section>
 <footer>
+<p class="footnote">Proxies only; the warehouse has no flood-zone polygons and no versioned flood-map history.</p>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
 </footer>
 </main>

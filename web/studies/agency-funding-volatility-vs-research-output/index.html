@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Across 23 NIH institutes, budget volatility shows no detectable link to publications per dollar, but the data can only rule out large effects</title>
+<title>Year-to-year budget volatility at NIH institutes shows no detectable footprint in publication output, but the output data covers only four years</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -96,6 +96,33 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);font-si
 figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:1px solid var(--rule)}
 .dl{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;text-decoration:none;color:var(--muted);letter-spacing:.03em}
 .dl:hover{color:var(--link)}
+@media screen{
+#s3-t1-s1:checked ~ table tbody.s0{display:none}
+#s3-t1-s1:checked ~ table tbody.s1{display:table-row-group}
+#s3-t1-s1:checked ~ table label[for="s3-t1-s1"]{color:var(--link)}
+#s3-t1-s1:checked ~ table label[for="s3-t1-s1"] .srtcue{opacity:1}
+#s3-t1-s1:checked ~ .srtreset{display:inline-block}
+#s3-t1-s2:checked ~ table tbody.s0{display:none}
+#s3-t1-s2:checked ~ table tbody.s2{display:table-row-group}
+#s3-t1-s2:checked ~ table label[for="s3-t1-s2"]{color:var(--link)}
+#s3-t1-s2:checked ~ table label[for="s3-t1-s2"] .srtcue{opacity:1}
+#s3-t1-s2:checked ~ .srtreset{display:inline-block}
+#s3-t1-s3:checked ~ table tbody.s0{display:none}
+#s3-t1-s3:checked ~ table tbody.s3{display:table-row-group}
+#s3-t1-s3:checked ~ table label[for="s3-t1-s3"]{color:var(--link)}
+#s3-t1-s3:checked ~ table label[for="s3-t1-s3"] .srtcue{opacity:1}
+#s3-t1-s3:checked ~ .srtreset{display:inline-block}
+#s3-t1-s4:checked ~ table tbody.s0{display:none}
+#s3-t1-s4:checked ~ table tbody.s4{display:table-row-group}
+#s3-t1-s4:checked ~ table label[for="s3-t1-s4"]{color:var(--link)}
+#s3-t1-s4:checked ~ table label[for="s3-t1-s4"] .srtcue{opacity:1}
+#s3-t1-s4:checked ~ .srtreset{display:inline-block}
+#s3-t1-s5:checked ~ table tbody.s0{display:none}
+#s3-t1-s5:checked ~ table tbody.s5{display:table-row-group}
+#s3-t1-s5:checked ~ table label[for="s3-t1-s5"]{color:var(--link)}
+#s3-t1-s5:checked ~ table label[for="s3-t1-s5"] .srtcue{opacity:1}
+#s3-t1-s5:checked ~ .srtreset{display:inline-block}
+}
 </style>
 </head>
 <body>
@@ -107,8 +134,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Across 23 NIH institutes, budget volatility shows no detectable link to publications per dollar, but the data can only rule out large effects</h1>
-<p class="subtitle">NIH RePORTER awards FY2010-2025 (research.nih_award_projects) and linked papers (research.nih_publications), pub years 2022-2025</p>
+<h1>Year-to-year budget volatility at NIH institutes shows no detectable footprint in publication output, but the output data covers only four years</h1>
+<p class="subtitle">NIH RePORTER awards FY2010-2025 and linked publications FY2022-2025; 22 institutes (excl. OD, NCATS)</p>
 </header>
 <figure class="board">
 <!--
@@ -128,7 +155,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 446" width="880" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 446" width="460" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -155,162 +182,158 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">NIH institute budget volatility vs publications per $M</text>
-  <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="10" style="font-size:10px" font-weight="600" text-anchor="middle">Volatility (SD of YoY budget change) vs pubs per $M, avg 2022-25</text>
+  <rect class="dash-bg" x="0" y="0" width="460" height="446" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:13px">NIH institute funding volatility vs publications per aw…</text>
+  <rect class="panel-edge" x="20" y="64" width="420" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="64" width="420" height="330" viewBox="0 0 420 330" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="420" height="330" class="chart-bg" fill="#ffffff"/>
+    <text id="p1-chart-title" class="title" x="210" y="26" fill="#1f2328" font-size="9" style="font-size:9px" font-weight="600" text-anchor="middle">Funding volatility (FY2010-21) vs papers per award (FY2022-25 avg)</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="60" y1="258" x2="386" y2="258" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-0" class="tick" x="52" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="60" y1="229.14" x2="386" y2="229.14" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-1" class="tick" x="52" y="233.14" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2</text>
-      <line class="grid" x1="60" y1="200.29" x2="386" y2="200.29" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-2" class="tick" x="52" y="204.29" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">4</text>
-      <line class="grid" x1="60" y1="171.43" x2="386" y2="171.43" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-3" class="tick" x="52" y="175.43" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">6</text>
-      <line class="grid" x1="60" y1="142.57" x2="386" y2="142.57" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-4" class="tick" x="52" y="146.57" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">8</text>
-      <line class="grid" x1="60" y1="113.71" x2="386" y2="113.71" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-5" class="tick" x="52" y="117.71" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
-      <line class="grid" x1="60" y1="84.86" x2="386" y2="84.86" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-6" class="tick" x="52" y="88.86" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">12</text>
-      <line class="grid" x1="60" y1="56" x2="386" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-7" class="tick" x="52" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">14</text>
+      <line class="grid" x1="63" y1="258" x2="394" y2="258" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-0" class="tick" x="55" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.5</text>
+      <line class="grid" x1="63" y1="217.60" x2="394" y2="217.60" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-1" class="tick" x="55" y="221.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2.0</text>
+      <line class="grid" x1="63" y1="177.20" x2="394" y2="177.20" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-2" class="tick" x="55" y="181.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2.5</text>
+      <line class="grid" x1="63" y1="136.80" x2="394" y2="136.80" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-3" class="tick" x="55" y="140.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">3.0</text>
+      <line class="grid" x1="63" y1="96.40" x2="394" y2="96.40" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-4" class="tick" x="55" y="100.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">3.5</text>
+      <line class="grid" x1="63" y1="56" x2="394" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-5" class="tick" x="55" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">4.0</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="60" y1="56" x2="60" y2="258" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="60" y1="258" x2="386" y2="258" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="63" y1="56" x2="63" y2="258" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="63" y1="258" x2="394" y2="258" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <text id="p1-x-axis-title" class="axis-title" x="223" y="306" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">Budget volatility</text>
-    <text id="p1-y-axis-title" class="axis-title" x="14" y="157" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 157)">Pubs per $M</text>
+    <text id="p1-x-axis-title" class="axis-title" x="228.50" y="306" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">SD of log YoY funding change</text>
+    <text id="p1-y-axis-title" class="axis-title" x="14" y="157" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 157)">Papers per award</text>
     <g id="p1-x-axis-labels">
-      <text id="p1-xtick-0" class="tick" x="60" y="276" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.02</text>
-      <text id="p1-xtick-1" class="tick" x="125.20" y="276" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.04</text>
-      <text id="p1-xtick-2" class="tick" x="190.40" y="276" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.06</text>
-      <text id="p1-xtick-3" class="tick" x="255.60" y="276" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.08</text>
-      <text id="p1-xtick-4" class="tick" x="320.80" y="276" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.10</text>
-      <text id="p1-xtick-5" class="tick" x="386.00" y="276" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.12</text>
+      <text id="p1-xtick-0" class="tick" x="63" y="276" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.04</text>
+      <text id="p1-xtick-1" class="tick" x="129.20" y="276" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.06</text>
+      <text id="p1-xtick-2" class="tick" x="195.40" y="276" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.08</text>
+      <text id="p1-xtick-3" class="tick" x="261.60" y="276" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.10</text>
+      <text id="p1-xtick-4" class="tick" x="327.80" y="276" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.12</text>
+      <text id="p1-xtick-5" class="tick" x="394" y="276" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.14</text>
     </g>
-    <g id="p1-series-institutes" class="series">
+    <g id="p1-series-nih-institutes" class="series">
       <g class="hover">
-        <title>Institutes: (0.119, 2.99)</title>
-        <circle id="p1-mark-institutes-0" class="point" cx="382.74" cy="214.86" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="382.74" cy="214.86" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.049, 2.55)</title>
+        <circle id="p1-mark-nih-institutes-0" class="point" cx="92.79" cy="173.16" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="92.79" cy="173.16" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.112, 2.7)</title>
-        <circle id="p1-mark-institutes-1" class="point" cx="359.92" cy="219.04" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="359.92" cy="219.04" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.051, 2.55)</title>
+        <circle id="p1-mark-nih-institutes-1" class="point" cx="99.41" cy="173.16" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="99.41" cy="173.16" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.11, 4.6)</title>
-        <circle id="p1-mark-institutes-2" class="point" cx="353.40" cy="191.63" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="353.40" cy="191.63" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.056, 3.23)</title>
+        <circle id="p1-mark-nih-institutes-2" class="point" cx="115.96" cy="118.22" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="115.96" cy="118.22" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.109, 1.71)</title>
-        <circle id="p1-mark-institutes-3" class="point" cx="350.14" cy="233.33" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="350.14" cy="233.33" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.059, 2.54)</title>
+        <circle id="p1-mark-nih-institutes-3" class="point" cx="125.89" cy="173.97" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="125.89" cy="173.97" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.103, 12.01)</title>
-        <circle id="p1-mark-institutes-4" class="point" cx="330.58" cy="84.71" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="330.58" cy="84.71" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.059, 3.32)</title>
+        <circle id="p1-mark-nih-institutes-4" class="point" cx="125.89" cy="110.94" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="125.89" cy="110.94" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.102, 2.48)</title>
-        <circle id="p1-mark-institutes-5" class="point" cx="327.32" cy="222.22" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="327.32" cy="222.22" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.059, 2.76)</title>
+        <circle id="p1-mark-nih-institutes-5" class="point" cx="125.89" cy="156.19" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="125.89" cy="156.19" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.088, 5.1)</title>
-        <circle id="p1-mark-institutes-6" class="point" cx="281.68" cy="184.41" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="281.68" cy="184.41" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.069, 3.17)</title>
+        <circle id="p1-mark-nih-institutes-8" class="point" cx="158.99" cy="123.06" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="158.99" cy="123.06" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.083, 3.38)</title>
-        <circle id="p1-mark-institutes-7" class="point" cx="265.38" cy="209.23" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="265.38" cy="209.23" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.07, 2.86)</title>
+        <circle id="p1-mark-nih-institutes-9" class="point" cx="162.30" cy="148.11" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="162.30" cy="148.11" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.082, 3.21)</title>
-        <circle id="p1-mark-institutes-8" class="point" cx="262.12" cy="211.68" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="262.12" cy="211.68" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.073, 3.53)</title>
+        <circle id="p1-mark-nih-institutes-10" class="point" cx="172.23" cy="93.98" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="172.23" cy="93.98" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.077, 6.03)</title>
-        <circle id="p1-mark-institutes-9" class="point" cx="245.82" cy="171.00" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="245.82" cy="171.00" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.079, 3.42)</title>
+        <circle id="p1-mark-nih-institutes-12" class="point" cx="192.09" cy="102.86" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="192.09" cy="102.86" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.063, 3.03)</title>
-        <circle id="p1-mark-institutes-10" class="point" cx="200.18" cy="214.28" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="200.18" cy="214.28" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.085, 2.99)</title>
+        <circle id="p1-mark-nih-institutes-14" class="point" cx="211.95" cy="137.61" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="211.95" cy="137.61" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.061, 3.77)</title>
-        <circle id="p1-mark-institutes-11" class="point" cx="193.66" cy="203.60" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="193.66" cy="203.60" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.096, 3.45)</title>
+        <circle id="p1-mark-nih-institutes-15" class="point" cx="248.36" cy="100.44" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="248.36" cy="100.44" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.053, 3.62)</title>
-        <circle id="p1-mark-institutes-12" class="point" cx="167.58" cy="205.77" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="167.58" cy="205.77" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.098, 2.55)</title>
+        <circle id="p1-mark-nih-institutes-16" class="point" cx="254.98" cy="173.16" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="254.98" cy="173.16" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.05, 3.93)</title>
-        <circle id="p1-mark-institutes-13" class="point" cx="157.80" cy="201.30" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="157.80" cy="201.30" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.119, 2.98)</title>
+        <circle id="p1-mark-nih-institutes-17" class="point" cx="324.49" cy="138.42" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="324.49" cy="138.42" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.046, 3.39)</title>
-        <circle id="p1-mark-institutes-14" class="point" cx="144.76" cy="209.09" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="144.76" cy="209.09" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.12, 2.49)</title>
+        <circle id="p1-mark-nih-institutes-18" class="point" cx="327.80" cy="178.01" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="327.80" cy="178.01" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.046, 2.36)</title>
-        <circle id="p1-mark-institutes-15" class="point" cx="144.76" cy="223.95" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="144.76" cy="223.95" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.124, 2.83)</title>
+        <circle id="p1-mark-nih-institutes-19" class="point" cx="341.04" cy="150.54" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="341.04" cy="150.54" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.041, 1.98)</title>
-        <circle id="p1-mark-institutes-16" class="point" cx="128.46" cy="229.43" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="128.46" cy="229.43" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.134, 2.51)</title>
+        <circle id="p1-mark-nih-institutes-20" class="point" cx="374.14" cy="176.39" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="374.14" cy="176.39" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.037, 3.88)</title>
-        <circle id="p1-mark-institutes-17" class="point" cx="115.42" cy="202.02" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="115.42" cy="202.02" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.059, 2.23)</title>
+        <circle id="p1-mark-nih-institutes-6" class="point" cx="125.89" cy="199.02" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="125.89" cy="199.02" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.037, 3.07)</title>
-        <circle id="p1-mark-institutes-18" class="point" cx="115.42" cy="213.70" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="115.42" cy="213.70" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.066, 2.22)</title>
+        <circle id="p1-mark-nih-institutes-7" class="point" cx="149.06" cy="199.82" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="149.06" cy="199.82" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.036, 3.92)</title>
-        <circle id="p1-mark-institutes-19" class="point" cx="112.16" cy="201.44" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="112.16" cy="201.44" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.073, 3.9)</title>
+        <circle id="p1-mark-nih-institutes-11" class="point" cx="172.23" cy="64.08" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="172.23" cy="64.08" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.036, 3.34)</title>
-        <circle id="p1-mark-institutes-20" class="point" cx="112.16" cy="209.81" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="112.16" cy="209.81" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.083, 3.59)</title>
+        <circle id="p1-mark-nih-institutes-13" class="point" cx="205.33" cy="89.13" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="205.33" cy="89.13" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Institutes: (0.035, 5.49)</title>
-        <circle id="p1-mark-institutes-21" class="point" cx="108.90" cy="178.79" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="108.90" cy="178.79" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>Institutes: (0.03, 4.16)</title>
-        <circle id="p1-mark-institutes-22" class="point" cx="92.60" cy="197.98" r="4" fill="#2563eb" fill-opacity="0.85"/>
-        <circle class="hit" cx="92.60" cy="197.98" r="8" fill="#000" fill-opacity="0"/>
+        <title>NIH institutes: (0.135, 1.91)</title>
+        <circle id="p1-mark-nih-institutes-21" class="point" cx="377.45" cy="224.87" r="4" fill="#2563eb" fill-opacity="0.85"/>
+        <circle class="hit" cx="377.45" cy="224.87" r="8" fill="#000" fill-opacity="0"/>
       </g>
     </g>
     <g id="p1-point-labels" class="labels">
+      <text id="p1-label-6" class="point-label" x="132.89" y="203.02" fill="#1f2328" font-size="11" style="font-size:11px">NICHD</text>
+      <text id="p1-label-7" class="point-label" x="156.06" y="227.82" fill="#1f2328" font-size="11" style="font-size:11px">NCI</text>
+      <text id="p1-label-11" class="point-label" x="179.23" y="68.08" fill="#1f2328" font-size="11" style="font-size:11px">NHGRI</text>
+      <text id="p1-label-13" class="point-label" x="212.33" y="93.13" fill="#1f2328" font-size="11" style="font-size:11px">NHLBI</text>
+      <text id="p1-label-21" class="point-label" x="334.45" y="228.87" fill="#1f2328" font-size="11" style="font-size:11px">NIMHD</text>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
   </svg>
@@ -327,38 +350,49 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:60652/a/8e133f62776944470a1758bb5e0e4437.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:63218/a/ab5616fbc848c16818f85fcf43536f57.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
-<h2>Answer</h2>
-<p>Within what the warehouse can measure, not much, and not detectably. Across 23 NIH institutes, a more volatile budget history is not associated with fewer publications per grant dollar: the coefficient is -0.33 log points per 1.00 of volatility (SE 2.56, p=0.90, n=92 institute-years, 23 clusters). Per one standard deviation of volatility (about 3 percentage points) that is roughly -1%, but the 95% interval is about +/-16%, so the test cannot exclude moderate effects. Year-by-year, an institute's own larger budget swing did not predict its publications per dollar either (-0.17 per unit of |YoY change|, SE 0.35, p=0.63).</p>
+<h2>Summary</h2>
+<p>In what the warehouse can measure, not much, and it cannot show a precise answer. Across 22 NIH institutes, funding volatility (SD of log year-over-year change in awarded dollars) ran from about 5% (NIDCD) to 13.5% (NIMHD). Institutes with more volatile budgets did not publish measurably fewer papers per award: the cross-sectional slope of log papers-per-award on volatility is -1.18 (SE 1.90, p=0.54, n=22), and it flips sign when one institute (NIMHD) is dropped. Within an institute, a 1-log-point funding change was associated with a -0.75 change in publication links (SE 0.54, p=0.17, n=66), also null.</p><p>This is an absence of detectable evidence, not evidence of no effect. The output data cover only FY2022-2025 and only NIH, so the test is low-powered and cannot capture lagged effects.</p>
 </section>
 <section>
-<h2>Method</h2>
-<p>Budget = sum of award_amount per institute and fiscal year (OD excluded, since its budget mixes transfers; 2026 excluded as partial). Volatility = standard deviation of YoY % change, FY2013-2025. Output = distinct PMIDs by publication year linked to the institute's awards, per $M of that year's awards, pub years 2022-2025. Controls: log average budget size (larger institutes show lower pubs/$, p=0.05). Two-way fixed effects for the within-institute version.</p><h3>Caveats that matter</h3><ul><li>Publication links exist only for grants active FY2022 onward, and RePORTER credits a renewed project's whole history to each year, so output is a portfolio-accumulation measure, not output produced that year. Pre-2022 and 2026 counts are artefacts and were not used.</li><li>Only 4 output years and 23 institutes: low power. Volatility itself is modest (3-12% SD); NIH never saw the large shocks (e.g. FY2026 drops of 20-30% at several institutes) in the output window, which is too recent for papers to show up.</li><li>Papers lag funding by years, so contemporaneous matching understates any effect.</li><li>NIH only; NSF and other agencies have no publication or patent linkage here. Institutes are not independent agencies.</li><li>I did not run leave-one-out sensitivity; FIC (12 pubs/$M, small budget) is an outlier.</li></ul>
+<h2>Method and data</h2>
+<ul><li>Funding: research.nih_award_projects, award dollars summed by institute and fiscal year (FY2010-2025). Volatility is computed on FY2010-2021 so it predates the output window.</li><li>Output: research.nih_publications, distinct PMIDs linked to an institute's awards per funding fiscal year, FY2022-2025. RePORTER credits a renewed project's whole publication history to each year, so this counts accumulated portfolio output, not papers produced that year. A same-year-paper variant gave the same null.</li><li>Excluded: OD (central pass-through, jumps from $0.2B to $2.4B) and NCATS (starts FY2012). Including them was not tested.</li><li>Joined sums fan out; funding totals were computed from the awards table alone.</li><li>Tools: ols_regression, panel_fixed_effects (institute and year effects, clustered; 22 clusters is few), sensitivity_analysis (leave-one-out).</li></ul>
+</section>
+<section>
+<h2>Results</h2>
+<input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s0" checked><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s1"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s2"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s3"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s4"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s5"><table><tr><th><label class="srth" for="s3-t1-s1">Specification<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s3-t1-s2">Coefficient<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s3">SE<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s4">p<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s5">n<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>Cross-section: ln(papers per award) on volatility, FY2024, controlling ln(funding)</td><td>-1.18</td><td>1.90</td><td>0.54</td><td>22</td></tr><tr><td>Leave-one-out range (volatility only)</td><td>-1.95 to +1.28</td><td></td><td></td><td>sign flips dropping NIMHD</td></tr><tr><td>Within-institute: change in ln papers on change in ln funding (pooled)</td><td>-0.75</td><td>0.54</td><td>0.17</td><td>66</td></tr><tr><td>Same, institute and year fixed effects, clustered</td><td>-0.97</td><td>2.75</td><td>0.73</td><td>44</td></tr><tr><td>Same, papers published in the same year</td><td>-0.42</td><td>0.41</td><td>0.31</td><td>66</td></tr></tbody><tbody class="srt s1"><tr><td>Cross-section: ln(papers per award) on volatility, FY2024, controlling ln(funding)</td><td>-1.18</td><td>1.90</td><td>0.54</td><td>22</td></tr><tr><td>Leave-one-out range (volatility only)</td><td>-1.95 to +1.28</td><td></td><td></td><td>sign flips dropping NIMHD</td></tr><tr><td>Same, institute and year fixed effects, clustered</td><td>-0.97</td><td>2.75</td><td>0.73</td><td>44</td></tr><tr><td>Same, papers published in the same year</td><td>-0.42</td><td>0.41</td><td>0.31</td><td>66</td></tr><tr><td>Within-institute: change in ln papers on change in ln funding (pooled)</td><td>-0.75</td><td>0.54</td><td>0.17</td><td>66</td></tr></tbody><tbody class="srt s2"><tr><td>Same, papers published in the same year</td><td>-0.42</td><td>0.41</td><td>0.31</td><td>66</td></tr><tr><td>Within-institute: change in ln papers on change in ln funding (pooled)</td><td>-0.75</td><td>0.54</td><td>0.17</td><td>66</td></tr><tr><td>Same, institute and year fixed effects, clustered</td><td>-0.97</td><td>2.75</td><td>0.73</td><td>44</td></tr><tr><td>Cross-section: ln(papers per award) on volatility, FY2024, controlling ln(funding)</td><td>-1.18</td><td>1.90</td><td>0.54</td><td>22</td></tr><tr><td>Leave-one-out range (volatility only)</td><td>-1.95 to +1.28</td><td></td><td></td><td>sign flips dropping NIMHD</td></tr></tbody><tbody class="srt s3"><tr><td>Same, institute and year fixed effects, clustered</td><td>-0.97</td><td>2.75</td><td>0.73</td><td>44</td></tr><tr><td>Cross-section: ln(papers per award) on volatility, FY2024, controlling ln(funding)</td><td>-1.18</td><td>1.90</td><td>0.54</td><td>22</td></tr><tr><td>Within-institute: change in ln papers on change in ln funding (pooled)</td><td>-0.75</td><td>0.54</td><td>0.17</td><td>66</td></tr><tr><td>Same, papers published in the same year</td><td>-0.42</td><td>0.41</td><td>0.31</td><td>66</td></tr><tr><td>Leave-one-out range (volatility only)</td><td>-1.95 to +1.28</td><td></td><td></td><td>sign flips dropping NIMHD</td></tr></tbody><tbody class="srt s4"><tr><td>Same, institute and year fixed effects, clustered</td><td>-0.97</td><td>2.75</td><td>0.73</td><td>44</td></tr><tr><td>Cross-section: ln(papers per award) on volatility, FY2024, controlling ln(funding)</td><td>-1.18</td><td>1.90</td><td>0.54</td><td>22</td></tr><tr><td>Same, papers published in the same year</td><td>-0.42</td><td>0.41</td><td>0.31</td><td>66</td></tr><tr><td>Within-institute: change in ln papers on change in ln funding (pooled)</td><td>-0.75</td><td>0.54</td><td>0.17</td><td>66</td></tr><tr><td>Leave-one-out range (volatility only)</td><td>-1.95 to +1.28</td><td></td><td></td><td>sign flips dropping NIMHD</td></tr></tbody><tbody class="srt s5"><tr><td>Within-institute: change in ln papers on change in ln funding (pooled)</td><td>-0.75</td><td>0.54</td><td>0.17</td><td>66</td></tr><tr><td>Same, papers published in the same year</td><td>-0.42</td><td>0.41</td><td>0.31</td><td>66</td></tr><tr><td>Same, institute and year fixed effects, clustered</td><td>-0.97</td><td>2.75</td><td>0.73</td><td>44</td></tr><tr><td>Cross-section: ln(papers per award) on volatility, FY2024, controlling ln(funding)</td><td>-1.18</td><td>1.90</td><td>0.54</td><td>22</td></tr><tr><td>Leave-one-out range (volatility only)</td><td>-1.95 to +1.28</td><td></td><td></td><td>sign flips dropping NIMHD</td></tr></tbody></table><label class="srtreset" for="s3-t1-s0">reset order</label><p>Correlation of volatility with log papers per award across institute-years is -0.16 (n=88), also weak. Output per dollar differs far more by field (NLM 1,800 papers per $B versus FIC 10,400, NIGMS 8,400) than by volatility, so institute mix dominates.</p>
+</section>
+<section>
+<h2>Caveats and what would answer it properly</h2>
+<ul><li>Only four output years and 22 units; confidence intervals include large effects in either direction.</li><li>Negative within-institute coefficients are not a sign that funding cuts raise output; they reflect the accumulated-credit measure and the 2025 jump in reported award totals.</li><li>Awards are multi-year, so one year's budget swing is cushioned by committed grants. Real volatility in appropriations flows through new awards with a lag, which four years cannot see.</li><li>NIH FY2018 NCI sits at exactly 15,000 awards, near the API cap, and FY2026 is incomplete and was excluded.</li><li>NSF award-to-publication links are loaded only for FY2026, and no award-to-patent link exists, so no other agency could be tested. A proper answer needs NIH publications back to FY2010 (RePORTER goes back to 1985) and published literature on grant-funding instability and productivity, which I did not review here.</li></ul>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Agencies beyond NIH (NSF, DOE etc.)</strong>: Only NIH has award-to-publication links loaded; NSF publication linkage and NIH-patent linkage are not in the warehouse. Institutes stand in for agencies.</li></ul>
+<ul><li><strong>Other agencies (NSF, DOE, NASA)</strong>: NSF publication links loaded only for FY2026 so no volatility-output test is possible; non-NIH agencies have no output data in the warehouse</li><li><strong>Patents or other output</strong>: No award-to-patent linkage exists in the warehouse</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>7 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 406 rows — 33249 ms</summary><pre><code>SELECT agency_ic, fiscal_year, SUM(award_amount)/1e6 AS musd, COUNT(*) n FROM research.nih_award_projects WHERE fiscal_year BETWEEN 2010 AND 2026 GROUP BY agency_ic, fiscal_year ORDER BY agency_ic, fiscal_year</code></pre></details>
-<details class="sqltoggle"><summary>query — 264 rows — 2342 ms</summary><pre><code>SELECT a.agency_ic, p.pub_year, COUNT(DISTINCT p.pmid) pubs FROM research.nih_publications p JOIN (SELECT DISTINCT appl_id, agency_ic FROM research.nih_award_projects) a ON a.appl_id=p.appl_id WHERE p.record_status='valid' AND p.pub_year BETWEEN 2016 AND 2026 GROUP BY a.agency_ic, p.pub_year ORDER BY 1,2</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>WITH b AS (SELECT agency_ic ic, fiscal_year fy, SUM(award_amount)/1e6 musd FROM research.nih_award_projects WHERE fiscal_year BETWEEN 2010 AND 2025 AND agency_ic NOT IN ('OD') GROUP BY agency_ic, fiscal_year HAVING COUNT(*)&gt;0), g AS (SELECT ic, fy, musd, musd/LAG(musd) OVER (PARTITION BY ic ORDER BY fy)-1 AS yoy FROM b), v AS (SELECT ic, STDDEV_SAMP(yoy) vol, AVG(musd) avg_musd, COUNT(yoy) k FROM g WHERE fy&gt;=2013 GROUP BY ic), o AS (SELECT a.agency_ic ic, p.pub_year py, COUNT(DISTINCT p.pmid) pubs FROM research.nih_publications p JOIN (SELECT DISTINCT appl_id, agency_ic FROM research.nih_award_projects) a ON a.appl_id=p.appl_id WHERE p.record_status='valid' AND p.pub_year BETWEEN 2022 AND 2025 GROUP BY a.agency_ic, p.pub_year) SELECT g.ic, g.fy, g.musd, g.yoy, v.vol, LN(v.avg_musd) lsize, o.pubs, o.pubs/g.musd ppm FROM g JOIN v ON v.ic=g.ic JOIN o ON o.ic=g.ic AND o.py=g.fy WHERE g.fy BETWEEN 2022 AND 2025 AND g.ic&lt;&gt;'NCATS'</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>WITH b AS (SELECT agency_ic ic, fiscal_year fy, SUM(award_amount)/1e6 musd FROM research.nih_award_projects WHERE fiscal_year BETWEEN 2010 AND 2025 AND agency_ic NOT IN ('OD') GROUP BY agency_ic, fiscal_year), g AS (SELECT ic, fy, musd, musd/LAG(musd) OVER (PARTITION BY ic ORDER BY fy)-1 AS yoy FROM b), v AS (SELECT ic, STDDEV_SAMP(yoy) vol, AVG(musd) avg_musd, COUNT(yoy) k FROM g WHERE fy&gt;=2013 GROUP BY ic), o AS (SELECT a.agency_ic ic, p.pub_year py, COUNT(DISTINCT p.pmid) pubs FROM research.nih_publications p JOIN (SELECT DISTINCT appl_id, agency_ic FROM research.nih_award_projects) a ON a.appl_id=p.appl_id WHERE p.record_status='valid' AND p.pub_year BETWEEN 2022 AND 2025 GROUP BY a.agency_ic, p.pub_year) SELECT g.ic, g.fy, g.musd, g.yoy, v.vol, LN(v.avg_musd) lsize, o.pubs, o.pubs/g.musd ppm, LN(o.pubs/g.musd) lppm FROM g JOIN v ON v.ic=g.ic JOIN o ON o.ic=g.ic AND o.py=g.fy WHERE g.fy BETWEEN 2022 AND 2025</code></pre></details>
-<details class="sqltoggle"><summary>query — 23 rows — 4182 ms</summary><pre><code>WITH ic_panel AS (WITH b AS (SELECT agency_ic ic, fiscal_year fy, SUM(award_amount)/1e6 musd FROM research.nih_award_projects WHERE fiscal_year BETWEEN 2010 AND 2025 AND agency_ic NOT IN ('OD') GROUP BY agency_ic, fiscal_year), g AS (SELECT ic, fy, musd, musd/LAG(musd) OVER (PARTITION BY ic ORDER BY fy)-1 AS yoy FROM b), v AS (SELECT ic, STDDEV_SAMP(yoy) vol, AVG(musd) avg_musd, COUNT(yoy) k FROM g WHERE fy&gt;=2013 GROUP BY ic), o AS (SELECT a.agency_ic ic, p.pub_year py, COUNT(DISTINCT p.pmid) pubs FROM research.nih_publications p JOIN (SELECT DISTINCT appl_id, agency_ic FROM research.nih_award_projects) a ON a.appl_id=p.appl_id WHERE p.record_status='valid' AND p.pub_year BETWEEN 2022 AND 2025 GROUP BY a.agency_ic, p.pub_year) SELECT g.ic, g.fy, g.musd, g.yoy, v.vol, LN(v.avg_musd) lsize, o.pubs, o.pubs/g.musd ppm, LN(o.pubs/g.musd) lppm FROM g JOIN v ON v.ic=g.ic JOIN o ON o.ic=g.ic AND o.py=g.fy WHERE g.fy BETWEEN 2022 AND 2025) SELECT ic, AVG(vol) vol, AVG(ppm) ppm, AVG(lsize) lsize, COUNT(*) n FROM ic_panel GROUP BY ic ORDER BY vol DESC</code></pre></details>
-<details class="sqltoggle"><summary>robust_regression — 4119 ms</summary><pre><code>WITH ic_panel AS (WITH b AS (SELECT agency_ic ic, fiscal_year fy, SUM(award_amount)/1e6 musd FROM research.nih_award_projects WHERE fiscal_year BETWEEN 2010 AND 2025 AND agency_ic NOT IN ('OD') GROUP BY agency_ic, fiscal_year), g AS (SELECT ic, fy, musd, musd/LAG(musd) OVER (PARTITION BY ic ORDER BY fy)-1 AS yoy FROM b), v AS (SELECT ic, STDDEV_SAMP(yoy) vol, AVG(musd) avg_musd, COUNT(yoy) k FROM g WHERE fy&gt;=2013 GROUP BY ic), o AS (SELECT a.agency_ic ic, p.pub_year py, COUNT(DISTINCT p.pmid) pubs FROM research.nih_publications p JOIN (SELECT DISTINCT appl_id, agency_ic FROM research.nih_award_projects) a ON a.appl_id=p.appl_id WHERE p.record_status='valid' AND p.pub_year BETWEEN 2022 AND 2025 GROUP BY a.agency_ic, p.pub_year) SELECT g.ic, g.fy, g.musd, g.yoy, v.vol, LN(v.avg_musd) lsize, o.pubs, o.pubs/g.musd ppm, LN(o.pubs/g.musd) lppm FROM g JOIN v ON v.ic=g.ic JOIN o ON o.ic=g.ic AND o.py=g.fy WHERE g.fy BETWEEN 2022 AND 2025) SELECT lppm, vol, lsize, ic FROM ic_panel</code></pre></details>
-<details class="sqltoggle"><summary>panel_fixed_effects — 20152 ms</summary><pre><code>WITH ic_panel AS (WITH b AS (SELECT agency_ic ic, fiscal_year fy, SUM(award_amount)/1e6 musd FROM research.nih_award_projects WHERE fiscal_year BETWEEN 2010 AND 2025 AND agency_ic NOT IN ('OD') GROUP BY agency_ic, fiscal_year), g AS (SELECT ic, fy, musd, musd/LAG(musd) OVER (PARTITION BY ic ORDER BY fy)-1 AS yoy FROM b), v AS (SELECT ic, STDDEV_SAMP(yoy) vol, AVG(musd) avg_musd, COUNT(yoy) k FROM g WHERE fy&gt;=2013 GROUP BY ic), o AS (SELECT a.agency_ic ic, p.pub_year py, COUNT(DISTINCT p.pmid) pubs FROM research.nih_publications p JOIN (SELECT DISTINCT appl_id, agency_ic FROM research.nih_award_projects) a ON a.appl_id=p.appl_id WHERE p.record_status='valid' AND p.pub_year BETWEEN 2022 AND 2025 GROUP BY a.agency_ic, p.pub_year) SELECT g.ic, g.fy, g.musd, g.yoy, v.vol, LN(v.avg_musd) lsize, o.pubs, o.pubs/g.musd ppm, LN(o.pubs/g.musd) lppm FROM g JOIN v ON v.ic=g.ic JOIN o ON o.ic=g.ic AND o.py=g.fy WHERE g.fy BETWEEN 2022 AND 2025) SELECT lppm, ABS(yoy) absyoy, ic, fy FROM ic_panel</code></pre></details>
+<p>17 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 2 rows — 4576 ms</summary><pre><code>SELECT * FROM research.nsf_publications FETCH FIRST 2 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 367 ms</summary><pre><code>SELECT fiscal_year, COUNT(*) n, COUNT(DISTINCT doi) d FROM research.nsf_publications GROUP BY fiscal_year ORDER BY 1</code></pre></details>
+<details class="sqltoggle"><summary>query — 5 rows — 3315 ms</summary><pre><code>SELECT fiscal_year, COUNT(*) n, COUNT(DISTINCT pmid) p, COUNT(DISTINCT appl_id) a FROM research.nih_publications GROUP BY fiscal_year ORDER BY 1</code></pre></details>
+<details class="sqltoggle"><summary>query — 406 rows — 3307 ms</summary><pre><code>SELECT agency_ic, fiscal_year, COUNT(*) n, SUM(award_amount)/1e6 amt_m FROM research.nih_award_projects WHERE fiscal_year BETWEEN 2010 AND 2026 GROUP BY agency_ic, fiscal_year ORDER BY agency_ic, fiscal_year</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>SELECT a.agency_ic, a.fiscal_year, SUM(a.award_amount)/1e6 AS amt_m, COUNT(DISTINCT a.appl_id) AS n_awards, COUNT(DISTINCT p.pmid) AS pubs, COUNT(DISTINCT CASE WHEN p.pub_year = a.fiscal_year THEN p.pmid END) AS pubs_same_year FROM research.nih_award_projects a LEFT JOIN research.nih_publications p ON p.appl_id = a.appl_id AND p.fiscal_year = a.fiscal_year AND p.record_status = 'valid' WHERE a.fiscal_year BETWEEN 2022 AND 2025 GROUP BY a.agency_ic, a.fiscal_year</code></pre></details>
+<details class="sqltoggle"><summary>query — 96 rows — 1130 ms</summary><pre><code>WITH ic_fy AS (SELECT a.agency_ic, a.fiscal_year, SUM(a.award_amount)/1e6 AS amt_m, COUNT(DISTINCT a.appl_id) AS n_awards, COUNT(DISTINCT p.pmid) AS pubs, COUNT(DISTINCT CASE WHEN p.pub_year = a.fiscal_year THEN p.pmid END) AS pubs_same_year FROM research.nih_award_projects a LEFT JOIN research.nih_publications p ON p.appl_id = a.appl_id AND p.fiscal_year = a.fiscal_year AND p.record_status = 'valid' WHERE a.fiscal_year BETWEEN 2022 AND 2025 GROUP BY a.agency_ic, a.fiscal_year) SELECT * FROM ic_fy ORDER BY agency_ic, fiscal_year</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>SELECT agency_ic, fiscal_year, SUM(award_amount)/1e6 AS amt_m, COUNT(*) AS n_awards FROM research.nih_award_projects WHERE fiscal_year BETWEEN 2010 AND 2025 AND agency_ic &lt;&gt; 'OD' AND agency_ic &lt;&gt; 'NCATS' GROUP BY agency_ic, fiscal_year</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT a.agency_ic, a.fiscal_year, COUNT(DISTINCT p.pmid) AS pubs, COUNT(DISTINCT CASE WHEN p.pub_year = a.fiscal_year THEN p.pmid END) AS pubs_same_year FROM research.nih_award_projects a JOIN research.nih_publications p ON p.appl_id = a.appl_id AND p.fiscal_year = a.fiscal_year AND p.record_status = 'valid' WHERE a.fiscal_year BETWEEN 2022 AND 2025 GROUP BY a.agency_ic, a.fiscal_year</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>WITH g AS (SELECT agency_ic, fiscal_year, amt_m, n_awards, LN(amt_m) - LN(LAG(amt_m) OVER (PARTITION BY agency_ic ORDER BY fiscal_year)) AS dlog FROM fund), v AS (SELECT agency_ic, STDDEV_SAMP(dlog) AS vol_all, STDDEV_SAMP(CASE WHEN fiscal_year &lt;= 2021 THEN dlog END) AS vol_pre FROM g GROUP BY agency_ic) SELECT g.agency_ic, g.fiscal_year, g.amt_m, g.n_awards, g.dlog, v.vol_all, v.vol_pre, o.pubs, o.pubs_same_year, o.pubs*1000.0/g.amt_m AS pubs_per_b, o.pubs_same_year*1000.0/g.amt_m AS sy_per_b, o.pubs*1.0/g.n_awards AS pubs_per_award FROM g JOIN v ON v.agency_ic = g.agency_ic JOIN outp o ON o.agency_ic = g.agency_ic AND o.fiscal_year = g.fiscal_year</code></pre></details>
+<details class="sqltoggle"><summary>query — 22 rows — 4393 ms</summary><pre><code>WITH panel AS (WITH fund AS (SELECT agency_ic, fiscal_year, SUM(award_amount)/1e6 AS amt_m, COUNT(*) AS n_awards FROM research.nih_award_projects WHERE fiscal_year BETWEEN 2010 AND 2025 AND agency_ic &lt;&gt; 'OD' AND agency_ic &lt;&gt; 'NCATS' GROUP BY agency_ic, fiscal_year), outp AS (SELECT a.agency_ic, a.fiscal_year, COUNT(DISTINCT p.pmid) AS pubs, COUNT(DISTINCT CASE WHEN p.pub_year = a.fiscal_year THEN p.pmid END) AS pubs_same_year FROM research.nih_award_projects a JOIN research.nih_publications p ON p.appl_id = a.appl_id AND p.fiscal_year = a.fiscal_year AND p.record_status = 'valid' WHERE a.fiscal_year BETWEEN 2022 AND 2025 GROUP BY a.agency_ic, a.fiscal_year), g AS (SELECT agency_ic, fiscal_year, amt_m, n_awards, LN(amt_m) - LN(LAG(amt_m) OVER (PARTITION BY agency_ic ORDER BY fiscal_year)) AS dlog FROM fund), v AS (SELECT agency_ic, STDDEV_SAMP(dlog) AS vol_all, STDDEV_SAMP(CASE WHEN fiscal_year &lt;= 2021 THEN dlog END) AS vol_pre FROM g GROUP BY agency_ic) SELECT g.agency_ic, g.fiscal_year, g.amt_m, g.n_awards, g.dlog, v.vol_all, v.vol_pre, o.pubs, o.pubs_same_year, o.pubs*1000.0/g.amt_m AS pubs_per_b, o.pubs_same_year*1000.0/g.amt_m AS sy_per_b, o.pubs*1.0/g.n_awards AS pubs_per_award FROM g JOIN v ON v.agency_ic = g.agency_ic JOIN outp o ON o.agency_ic = g.agency_ic AND o.fiscal_year = g.fiscal_year) SELECT agency_ic, ROUND(MAX(vol_pre),3) vol_pre, ROUND(MAX(vol_all),3) vol_all, ROUND(AVG(pubs_per_b),1) pubs_per_b, ROUND(AVG(sy_per_b),1) sy_per_b, ROUND(AVG(pubs_per_award),2) ppa, ROUND(AVG(amt_m)) avg_amt FROM panel GROUP BY agency_ic ORDER BY 2</code></pre></details>
+<details class="sqltoggle"><summary>ols_regression — 3417 ms</summary><pre><code>WITH panel AS (WITH fund AS (SELECT agency_ic, fiscal_year, SUM(award_amount)/1e6 AS amt_m, COUNT(*) AS n_awards FROM research.nih_award_projects WHERE fiscal_year BETWEEN 2010 AND 2025 AND agency_ic &lt;&gt; 'OD' AND agency_ic &lt;&gt; 'NCATS' GROUP BY agency_ic, fiscal_year), outp AS (SELECT a.agency_ic, a.fiscal_year, COUNT(DISTINCT p.pmid) AS pubs, COUNT(DISTINCT CASE WHEN p.pub_year = a.fiscal_year THEN p.pmid END) AS pubs_same_year FROM research.nih_award_projects a JOIN research.nih_publications p ON p.appl_id = a.appl_id AND p.fiscal_year = a.fiscal_year AND p.record_status = 'valid' WHERE a.fiscal_year BETWEEN 2022 AND 2025 GROUP BY a.agency_ic, a.fiscal_year), g AS (SELECT agency_ic, fiscal_year, amt_m, n_awards, LN(amt_m) - LN(LAG(amt_m) OVER (PARTITION BY agency_ic ORDER BY fiscal_year)) AS dlog FROM fund), v AS (SELECT agency_ic, STDDEV_SAMP(dlog) AS vol_all, STDDEV_SAMP(CASE WHEN fiscal_year &lt;= 2021 THEN dlog END) AS vol_pre FROM g GROUP BY agency_ic) SELECT g.agency_ic, g.fiscal_year, g.amt_m, g.n_awards, g.dlog, v.vol_all, v.vol_pre, o.pubs, o.pubs_same_year, o.pubs*1000.0/g.amt_m AS pubs_per_b, o.pubs_same_year*1000.0/g.amt_m AS sy_per_b, o.pubs*1.0/g.n_awards AS pubs_per_award FROM g JOIN v ON v.agency_ic = g.agency_ic JOIN outp o ON o.agency_ic = g.agency_ic AND o.fiscal_year = g.fiscal_year) SELECT LN(pubs_per_award) AS y, vol_pre AS x, LN(amt_m) AS size FROM panel WHERE fiscal_year = 2024</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT agency_ic, fiscal_year, dlog AS dfund, LN(pubs) - LN(LAG(pubs) OVER (PARTITION BY agency_ic ORDER BY fiscal_year)) AS dpubs, LN(pubs_same_year) - LN(LAG(pubs_same_year) OVER (PARTITION BY agency_ic ORDER BY fiscal_year)) AS dsy, LAG(dlog) OVER (PARTITION BY agency_ic ORDER BY fiscal_year) AS dfund_lag, ABS(dlog) AS absd FROM panel</code></pre></details>
+<details class="sqltoggle"><summary>panel_fixed_effects — 19190 ms</summary><pre><code>WITH p2 AS (WITH panel AS (WITH fund AS (SELECT agency_ic, fiscal_year, SUM(award_amount)/1e6 AS amt_m, COUNT(*) AS n_awards FROM research.nih_award_projects WHERE fiscal_year BETWEEN 2010 AND 2025 AND agency_ic &lt;&gt; 'OD' AND agency_ic &lt;&gt; 'NCATS' GROUP BY agency_ic, fiscal_year), outp AS (SELECT a.agency_ic, a.fiscal_year, COUNT(DISTINCT p.pmid) AS pubs, COUNT(DISTINCT CASE WHEN p.pub_year = a.fiscal_year THEN p.pmid END) AS pubs_same_year FROM research.nih_award_projects a JOIN research.nih_publications p ON p.appl_id = a.appl_id AND p.fiscal_year = a.fiscal_year AND p.record_status = 'valid' WHERE a.fiscal_year BETWEEN 2022 AND 2025 GROUP BY a.agency_ic, a.fiscal_year), g AS (SELECT agency_ic, fiscal_year, amt_m, n_awards, LN(amt_m) - LN(LAG(amt_m) OVER (PARTITION BY agency_ic ORDER BY fiscal_year)) AS dlog FROM fund), v AS (SELECT agency_ic, STDDEV_SAMP(dlog) AS vol_all, STDDEV_SAMP(CASE WHEN fiscal_year &lt;= 2021 THEN dlog END) AS vol_pre FROM g GROUP BY agency_ic) SELECT g.agency_ic, g.fiscal_year, g.amt_m, g.n_awards, g.dlog, v.vol_all, v.vol_pre, o.pubs, o.pubs_same_year, o.pubs*1000.0/g.amt_m AS pubs_per_b, o.pubs_same_year*1000.0/g.amt_m AS sy_per_b, o.pubs*1.0/g.n_awards AS pubs_per_award FROM g JOIN v ON v.agency_ic = g.agency_ic JOIN outp o ON o.agency_ic = g.agency_ic AND o.fiscal_year = g.fiscal_year) SELECT agency_ic, fiscal_year, dlog AS dfund, LN(pubs) - LN(LAG(pubs) OVER (PARTITION BY agency_ic ORDER BY fiscal_year)) AS dpubs, LN(pubs_same_year) - LN(LAG(pubs_same_year) OVER (PARTITION BY agency_ic ORDER BY fiscal_year)) AS dsy, LAG(dlog) OVER (PARTITION BY agency_ic ORDER BY fiscal_year) AS dfund_lag, ABS(dlog) AS absd FROM panel) SELECT agency_ic, fiscal_year, dpubs, dfund, dfund_lag FROM p2 WHERE fiscal_year &gt;= 2024</code></pre></details>
+<details class="sqltoggle"><summary>ols_regression — 18753 ms</summary><pre><code>WITH p2 AS (WITH panel AS (WITH fund AS (SELECT agency_ic, fiscal_year, SUM(award_amount)/1e6 AS amt_m, COUNT(*) AS n_awards FROM research.nih_award_projects WHERE fiscal_year BETWEEN 2010 AND 2025 AND agency_ic &lt;&gt; 'OD' AND agency_ic &lt;&gt; 'NCATS' GROUP BY agency_ic, fiscal_year), outp AS (SELECT a.agency_ic, a.fiscal_year, COUNT(DISTINCT p.pmid) AS pubs, COUNT(DISTINCT CASE WHEN p.pub_year = a.fiscal_year THEN p.pmid END) AS pubs_same_year FROM research.nih_award_projects a JOIN research.nih_publications p ON p.appl_id = a.appl_id AND p.fiscal_year = a.fiscal_year AND p.record_status = 'valid' WHERE a.fiscal_year BETWEEN 2022 AND 2025 GROUP BY a.agency_ic, a.fiscal_year), g AS (SELECT agency_ic, fiscal_year, amt_m, n_awards, LN(amt_m) - LN(LAG(amt_m) OVER (PARTITION BY agency_ic ORDER BY fiscal_year)) AS dlog FROM fund), v AS (SELECT agency_ic, STDDEV_SAMP(dlog) AS vol_all, STDDEV_SAMP(CASE WHEN fiscal_year &lt;= 2021 THEN dlog END) AS vol_pre FROM g GROUP BY agency_ic) SELECT g.agency_ic, g.fiscal_year, g.amt_m, g.n_awards, g.dlog, v.vol_all, v.vol_pre, o.pubs, o.pubs_same_year, o.pubs*1000.0/g.amt_m AS pubs_per_b, o.pubs_same_year*1000.0/g.amt_m AS sy_per_b, o.pubs*1.0/g.n_awards AS pubs_per_award FROM g JOIN v ON v.agency_ic = g.agency_ic JOIN outp o ON o.agency_ic = g.agency_ic AND o.fiscal_year = g.fiscal_year) SELECT agency_ic, fiscal_year, dlog AS dfund, LN(pubs) - LN(LAG(pubs) OVER (PARTITION BY agency_ic ORDER BY fiscal_year)) AS dpubs, LN(pubs_same_year) - LN(LAG(pubs_same_year) OVER (PARTITION BY agency_ic ORDER BY fiscal_year)) AS dsy, LAG(dlog) OVER (PARTITION BY agency_ic ORDER BY fiscal_year) AS dfund_lag, ABS(dlog) AS absd FROM panel) SELECT dpubs, dfund FROM p2 WHERE fiscal_year &gt;= 2023</code></pre></details>
+<details class="sqltoggle"><summary>ols_regression — 18217 ms</summary><pre><code>WITH p2 AS (WITH panel AS (WITH fund AS (SELECT agency_ic, fiscal_year, SUM(award_amount)/1e6 AS amt_m, COUNT(*) AS n_awards FROM research.nih_award_projects WHERE fiscal_year BETWEEN 2010 AND 2025 AND agency_ic &lt;&gt; 'OD' AND agency_ic &lt;&gt; 'NCATS' GROUP BY agency_ic, fiscal_year), outp AS (SELECT a.agency_ic, a.fiscal_year, COUNT(DISTINCT p.pmid) AS pubs, COUNT(DISTINCT CASE WHEN p.pub_year = a.fiscal_year THEN p.pmid END) AS pubs_same_year FROM research.nih_award_projects a JOIN research.nih_publications p ON p.appl_id = a.appl_id AND p.fiscal_year = a.fiscal_year AND p.record_status = 'valid' WHERE a.fiscal_year BETWEEN 2022 AND 2025 GROUP BY a.agency_ic, a.fiscal_year), g AS (SELECT agency_ic, fiscal_year, amt_m, n_awards, LN(amt_m) - LN(LAG(amt_m) OVER (PARTITION BY agency_ic ORDER BY fiscal_year)) AS dlog FROM fund), v AS (SELECT agency_ic, STDDEV_SAMP(dlog) AS vol_all, STDDEV_SAMP(CASE WHEN fiscal_year &lt;= 2021 THEN dlog END) AS vol_pre FROM g GROUP BY agency_ic) SELECT g.agency_ic, g.fiscal_year, g.amt_m, g.n_awards, g.dlog, v.vol_all, v.vol_pre, o.pubs, o.pubs_same_year, o.pubs*1000.0/g.amt_m AS pubs_per_b, o.pubs_same_year*1000.0/g.amt_m AS sy_per_b, o.pubs*1.0/g.n_awards AS pubs_per_award FROM g JOIN v ON v.agency_ic = g.agency_ic JOIN outp o ON o.agency_ic = g.agency_ic AND o.fiscal_year = g.fiscal_year) SELECT agency_ic, fiscal_year, dlog AS dfund, LN(pubs) - LN(LAG(pubs) OVER (PARTITION BY agency_ic ORDER BY fiscal_year)) AS dpubs, LN(pubs_same_year) - LN(LAG(pubs_same_year) OVER (PARTITION BY agency_ic ORDER BY fiscal_year)) AS dsy, LAG(dlog) OVER (PARTITION BY agency_ic ORDER BY fiscal_year) AS dfund_lag, ABS(dlog) AS absd FROM panel) SELECT dsy, dfund FROM p2 WHERE fiscal_year &gt;= 2023</code></pre></details>
+<details class="sqltoggle"><summary>sensitivity_analysis — 4150 ms</summary><pre><code>WITH panel AS (WITH fund AS (SELECT agency_ic, fiscal_year, SUM(award_amount)/1e6 AS amt_m, COUNT(*) AS n_awards FROM research.nih_award_projects WHERE fiscal_year BETWEEN 2010 AND 2025 AND agency_ic &lt;&gt; 'OD' AND agency_ic &lt;&gt; 'NCATS' GROUP BY agency_ic, fiscal_year), outp AS (SELECT a.agency_ic, a.fiscal_year, COUNT(DISTINCT p.pmid) AS pubs, COUNT(DISTINCT CASE WHEN p.pub_year = a.fiscal_year THEN p.pmid END) AS pubs_same_year FROM research.nih_award_projects a JOIN research.nih_publications p ON p.appl_id = a.appl_id AND p.fiscal_year = a.fiscal_year AND p.record_status = 'valid' WHERE a.fiscal_year BETWEEN 2022 AND 2025 GROUP BY a.agency_ic, a.fiscal_year), g AS (SELECT agency_ic, fiscal_year, amt_m, n_awards, LN(amt_m) - LN(LAG(amt_m) OVER (PARTITION BY agency_ic ORDER BY fiscal_year)) AS dlog FROM fund), v AS (SELECT agency_ic, STDDEV_SAMP(dlog) AS vol_all, STDDEV_SAMP(CASE WHEN fiscal_year &lt;= 2021 THEN dlog END) AS vol_pre FROM g GROUP BY agency_ic) SELECT g.agency_ic, g.fiscal_year, g.amt_m, g.n_awards, g.dlog, v.vol_all, v.vol_pre, o.pubs, o.pubs_same_year, o.pubs*1000.0/g.amt_m AS pubs_per_b, o.pubs_same_year*1000.0/g.amt_m AS sy_per_b, o.pubs*1.0/g.n_awards AS pubs_per_award FROM g JOIN v ON v.agency_ic = g.agency_ic JOIN outp o ON o.agency_ic = g.agency_ic AND o.fiscal_year = g.fiscal_year) SELECT agency_ic, LN(pubs_per_award) AS y, vol_pre AS x FROM panel WHERE fiscal_year = 2024</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1867 ms</summary><pre><code>WITH panel AS (WITH fund AS (SELECT agency_ic, fiscal_year, SUM(award_amount)/1e6 AS amt_m, COUNT(*) AS n_awards FROM research.nih_award_projects WHERE fiscal_year BETWEEN 2010 AND 2025 AND agency_ic &lt;&gt; 'OD' AND agency_ic &lt;&gt; 'NCATS' GROUP BY agency_ic, fiscal_year), outp AS (SELECT a.agency_ic, a.fiscal_year, COUNT(DISTINCT p.pmid) AS pubs, COUNT(DISTINCT CASE WHEN p.pub_year = a.fiscal_year THEN p.pmid END) AS pubs_same_year FROM research.nih_award_projects a JOIN research.nih_publications p ON p.appl_id = a.appl_id AND p.fiscal_year = a.fiscal_year AND p.record_status = 'valid' WHERE a.fiscal_year BETWEEN 2022 AND 2025 GROUP BY a.agency_ic, a.fiscal_year), g AS (SELECT agency_ic, fiscal_year, amt_m, n_awards, LN(amt_m) - LN(LAG(amt_m) OVER (PARTITION BY agency_ic ORDER BY fiscal_year)) AS dlog FROM fund), v AS (SELECT agency_ic, STDDEV_SAMP(dlog) AS vol_all, STDDEV_SAMP(CASE WHEN fiscal_year &lt;= 2021 THEN dlog END) AS vol_pre FROM g GROUP BY agency_ic) SELECT g.agency_ic, g.fiscal_year, g.amt_m, g.n_awards, g.dlog, v.vol_all, v.vol_pre, o.pubs, o.pubs_same_year, o.pubs*1000.0/g.amt_m AS pubs_per_b, o.pubs_same_year*1000.0/g.amt_m AS sy_per_b, o.pubs*1.0/g.n_awards AS pubs_per_award FROM g JOIN v ON v.agency_ic = g.agency_ic JOIN outp o ON o.agency_ic = g.agency_ic AND o.fiscal_year = g.fiscal_year) SELECT corr(LN(pubs_per_award), vol_pre) r_ppa, corr(LN(pubs_per_b), vol_pre) r_pb, corr(LN(sy_per_b), vol_pre) r_sy, COUNT(*) n FROM panel WHERE fiscal_year BETWEEN 2022 AND 2025</code></pre></details>
 
-</section>
-<section class="sources">
-<h2>Sources</h2>
-<ol>
-<li><a href="https://reporter.nih.gov/">research.nih_award_projects</a> <span class="note">— warehouse table, FY2010-2026</span></li>
-<li><a href="https://reporter.nih.gov/">research.nih_publications</a> <span class="note">— warehouse table, FY2022-2026</span></li>
-</ol>
 </section>
 <footer>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
