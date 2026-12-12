@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Card delinquency has not returned to pre-pandemic levels; subprime-specific data is not in the corpus, so all-borrower figures are a proxy</title>
+<title>Subprime card delinquency fell to about 9% in 2021, then climbed to roughly 16%, well above its 13.4% pre-pandemic level, and has plateaued since 2024</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -107,21 +107,6 @@ figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:
 #s2-t1-s2:checked ~ table label[for="s2-t1-s2"]{color:var(--link)}
 #s2-t1-s2:checked ~ table label[for="s2-t1-s2"] .srtcue{opacity:1}
 #s2-t1-s2:checked ~ .srtreset{display:inline-block}
-#s2-t1-s3:checked ~ table tbody.s0{display:none}
-#s2-t1-s3:checked ~ table tbody.s3{display:table-row-group}
-#s2-t1-s3:checked ~ table label[for="s2-t1-s3"]{color:var(--link)}
-#s2-t1-s3:checked ~ table label[for="s2-t1-s3"] .srtcue{opacity:1}
-#s2-t1-s3:checked ~ .srtreset{display:inline-block}
-#s2-t1-s4:checked ~ table tbody.s0{display:none}
-#s2-t1-s4:checked ~ table tbody.s4{display:table-row-group}
-#s2-t1-s4:checked ~ table label[for="s2-t1-s4"]{color:var(--link)}
-#s2-t1-s4:checked ~ table label[for="s2-t1-s4"] .srtcue{opacity:1}
-#s2-t1-s4:checked ~ .srtreset{display:inline-block}
-#s2-t1-s5:checked ~ table tbody.s0{display:none}
-#s2-t1-s5:checked ~ table tbody.s5{display:table-row-group}
-#s2-t1-s5:checked ~ table label[for="s2-t1-s5"]{color:var(--link)}
-#s2-t1-s5:checked ~ table label[for="s2-t1-s5"] .srtcue{opacity:1}
-#s2-t1-s5:checked ~ .srtreset{display:inline-block}
 }
 </style>
 </head>
@@ -134,8 +119,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Card delinquency has not returned to pre-pandemic levels; subprime-specific data is not in the corpus, so all-borrower figures are a proxy</h1>
-<p class="subtitle">NY Fed/Equifax household debt (econ.household_debt_credit) through 2026Q3; Fed bank card delinquency (FRED DRCCLACBS) through 2026Q2</p>
+<h1>Subprime card delinquency fell to about 9% in 2021, then climbed to roughly 16%, well above its 13.4% pre-pandemic level, and has plateaued since 2024</h1>
 </header>
 <figure class="board">
 <!--
@@ -183,169 +167,82 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     }
   </style>
   <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Credit card delinquency vs 2019 baseline</text>
-  <text class="dash-subtitle" x="20" y="66" fill="#6b7280" style="font-size:13px">NY Fed/Equifax % of card balance 90+ days delinquent; Fed bank card delinquency rate</text>
-  <rect class="panel-edge" x="20" y="82" width="412" height="312" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="82" width="412" height="312" viewBox="0 0 412 312" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="312" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Card balance 90+ days delinquent (%)</text>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Subprime card delinquency (30+ days, % of balances)</text>
+  <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Subprime 30+ day delinquency</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="42" y1="234.32" x2="390" y2="234.32" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-0" class="tick" x="34" y="238.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="42" y1="208.85" x2="390" y2="208.85" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-1" class="tick" x="34" y="212.85" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2</text>
-      <line class="grid" x1="42" y1="183.37" x2="390" y2="183.37" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-2" class="tick" x="34" y="187.37" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">4</text>
-      <line class="grid" x1="42" y1="157.90" x2="390" y2="157.90" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-3" class="tick" x="34" y="161.90" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">6</text>
-      <line class="grid" x1="42" y1="132.42" x2="390" y2="132.42" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-4" class="tick" x="34" y="136.42" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">8</text>
-      <line class="grid" x1="42" y1="106.95" x2="390" y2="106.95" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-5" class="tick" x="34" y="110.95" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
-      <line class="grid" x1="42" y1="81.47" x2="390" y2="81.47" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-6" class="tick" x="34" y="85.47" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">12</text>
-      <line class="grid" x1="42" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-7" class="tick" x="34" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">14</text>
+      <line class="grid" x1="60" y1="252.32" x2="390" y2="252.32" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-0" class="tick" x="52" y="256.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="60" y1="203.24" x2="390" y2="203.24" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-1" class="tick" x="52" y="207.24" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">5</text>
+      <line class="grid" x1="60" y1="154.16" x2="390" y2="154.16" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-2" class="tick" x="52" y="158.16" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
+      <line class="grid" x1="60" y1="105.08" x2="390" y2="105.08" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-3" class="tick" x="52" y="109.08" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">15</text>
+      <line class="grid" x1="60" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-4" class="tick" x="52" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="42" y1="56" x2="42" y2="234.32" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="42" y1="234.32" x2="390" y2="234.32" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="60" y1="56" x2="60" y2="252.32" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="60" y1="252.32" x2="390" y2="252.32" stroke="#9ca3af" stroke-width="1"/>
     </g>
+    <text id="p1-y-axis-title" class="axis-title" x="14" y="154.16" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 154.16)">%</text>
     <g id="p1-x-axis-labels">
-      <text id="p1-xtick-2019q4" class="tick" x="63.75" y="248.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 63.75 248.32)">2019Q4</text>
-      <text id="p1-xtick-2020q4" class="tick" x="107.25" y="248.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 107.25 248.32)">2020Q4</text>
-      <text id="p1-xtick-2021q4" class="tick" x="150.75" y="248.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 150.75 248.32)">2021Q4</text>
-      <text id="p1-xtick-2022q4" class="tick" x="194.25" y="248.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 194.25 248.32)">2022Q4</text>
-      <text id="p1-xtick-2023q4" class="tick" x="237.75" y="248.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 237.75 248.32)">2023Q4</text>
-      <text id="p1-xtick-2024q4" class="tick" x="281.25" y="248.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 281.25 248.32)">2024Q4</text>
-      <text id="p1-xtick-2025q4" class="tick" x="324.75" y="248.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 324.75 248.32)">2025Q4</text>
-      <text id="p1-xtick-2026q3" class="tick" x="368.25" y="248.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 368.25 248.32)">2026Q3</text>
+      <text id="p1-xtick-2019" class="tick" x="80.63" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 80.63 266.32)">2019</text>
+      <text id="p1-xtick-2020q4" class="tick" x="121.88" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 121.88 266.32)">2020Q4</text>
+      <text id="p1-xtick-2021q2" class="tick" x="163.13" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 163.13 266.32)">2021Q2</text>
+      <text id="p1-xtick-2021q4" class="tick" x="204.38" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 204.38 266.32)">2021Q4</text>
+      <text id="p1-xtick-2022q4" class="tick" x="245.63" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 245.63 266.32)">2022Q4</text>
+      <text id="p1-xtick-2023q4" class="tick" x="286.88" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 286.88 266.32)">2023Q4</text>
+      <text id="p1-xtick-2024q3" class="tick" x="328.13" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 328.13 266.32)">2024Q3</text>
+      <text id="p1-xtick-2025q3" class="tick" x="369.38" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 369.38 266.32)">2025Q3</text>
     </g>
-    <g id="p1-series-of-balance-90" class="series">
-      <path id="p1-line-of-balance-90" class="line" d="M 63.75 127.84 L 107.25 115.10 L 150.75 128.35 L 194.25 136.63 L 237.75 110.26 L 281.25 89.75 L 324.75 72.56 L 368.25 70.01" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="p1-series-subprime" class="series">
+      <path id="p1-line-subprime" class="line" d="M 80.63 120.88 L 121.88 156.42 L 163.13 165.15 L 204.38 154.55 L 245.63 123.83 L 286.88 94.09 L 328.13 89.28 L 369.38 92.52" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <g class="hover">
-        <title>2019Q4 — % of balance 90+: 8.36</title>
-        <circle id="p1-mark-of-balance-90-2019q4" class="point" cx="63.75" cy="127.84" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="63.75" cy="127.84" r="8" fill="#000" fill-opacity="0"/>
+        <title>2019 — Subprime: 13.39</title>
+        <circle id="p1-mark-subprime-2019" class="point" cx="80.63" cy="120.88" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="80.63" cy="120.88" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2020Q4 — % of balance 90+: 9.36</title>
-        <circle id="p1-mark-of-balance-90-2020q4" class="point" cx="107.25" cy="115.10" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="107.25" cy="115.10" r="8" fill="#000" fill-opacity="0"/>
+        <title>2020Q4 — Subprime: 9.77</title>
+        <circle id="p1-mark-subprime-2020q4" class="point" cx="121.88" cy="156.42" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="121.88" cy="156.42" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2021Q4 — % of balance 90+: 8.32</title>
-        <circle id="p1-mark-of-balance-90-2021q4" class="point" cx="150.75" cy="128.35" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="150.75" cy="128.35" r="8" fill="#000" fill-opacity="0"/>
+        <title>2021Q2 — Subprime: 8.88</title>
+        <circle id="p1-mark-subprime-2021q2" class="point" cx="163.13" cy="165.15" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="163.13" cy="165.15" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2022Q4 — % of balance 90+: 7.67</title>
-        <circle id="p1-mark-of-balance-90-2022q4" class="point" cx="194.25" cy="136.63" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="194.25" cy="136.63" r="8" fill="#000" fill-opacity="0"/>
+        <title>2021Q4 — Subprime: 9.96</title>
+        <circle id="p1-mark-subprime-2021q4" class="point" cx="204.38" cy="154.55" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="204.38" cy="154.55" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2023Q4 — % of balance 90+: 9.74</title>
-        <circle id="p1-mark-of-balance-90-2023q4" class="point" cx="237.75" cy="110.26" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="237.75" cy="110.26" r="8" fill="#000" fill-opacity="0"/>
+        <title>2022Q4 — Subprime: 13.09</title>
+        <circle id="p1-mark-subprime-2022q4" class="point" cx="245.63" cy="123.83" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="245.63" cy="123.83" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2024Q4 — % of balance 90+: 11.35</title>
-        <circle id="p1-mark-of-balance-90-2024q4" class="point" cx="281.25" cy="89.75" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="281.25" cy="89.75" r="8" fill="#000" fill-opacity="0"/>
+        <title>2023Q4 — Subprime: 16.12</title>
+        <circle id="p1-mark-subprime-2023q4" class="point" cx="286.88" cy="94.09" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="286.88" cy="94.09" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2025Q4 — % of balance 90+: 12.7</title>
-        <circle id="p1-mark-of-balance-90-2025q4" class="point" cx="324.75" cy="72.56" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="324.75" cy="72.56" r="8" fill="#000" fill-opacity="0"/>
+        <title>2024Q3 — Subprime: 16.61</title>
+        <circle id="p1-mark-subprime-2024q3" class="point" cx="328.13" cy="89.28" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="328.13" cy="89.28" r="8" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2026Q3 — % of balance 90+: 12.9</title>
-        <circle id="p1-mark-of-balance-90-2026q3" class="point" cx="368.25" cy="70.01" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="368.25" cy="70.01" r="8" fill="#000" fill-opacity="0"/>
+        <title>2025Q3 — Subprime: 16.28</title>
+        <circle id="p1-mark-subprime-2025q3" class="point" cx="369.38" cy="92.52" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="369.38" cy="92.52" r="8" fill="#000" fill-opacity="0"/>
       </g>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
-  </svg>
-  <rect class="panel-edge" x="448" y="82" width="412" height="312" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="448" y="82" width="412" height="312" viewBox="0 0 412 312" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="312" class="chart-bg" fill="#ffffff"/>
-    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Bank card delinquency rate (%, FRB)</text>
-    <g id="p2-gridlines">
-      <line class="grid" x1="45" y1="234.32" x2="390" y2="234.32" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-0" class="tick" x="37" y="238.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.0</text>
-      <line class="grid" x1="45" y1="208.85" x2="390" y2="208.85" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-1" class="tick" x="37" y="212.85" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.5</text>
-      <line class="grid" x1="45" y1="183.37" x2="390" y2="183.37" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-2" class="tick" x="37" y="187.37" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.0</text>
-      <line class="grid" x1="45" y1="157.90" x2="390" y2="157.90" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-3" class="tick" x="37" y="161.90" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.5</text>
-      <line class="grid" x1="45" y1="132.42" x2="390" y2="132.42" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-4" class="tick" x="37" y="136.42" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2.0</text>
-      <line class="grid" x1="45" y1="106.95" x2="390" y2="106.95" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-5" class="tick" x="37" y="110.95" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2.5</text>
-      <line class="grid" x1="45" y1="81.47" x2="390" y2="81.47" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-6" class="tick" x="37" y="85.47" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">3.0</text>
-      <line class="grid" x1="45" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-7" class="tick" x="37" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">3.5</text>
-    </g>
-    <g id="p2-axes">
-      <line class="axis" x1="45" y1="56" x2="45" y2="234.32" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="45" y1="234.32" x2="390" y2="234.32" stroke="#9ca3af" stroke-width="1"/>
-    </g>
-    <g id="p2-x-axis-labels">
-      <text id="p2-xtick-2019q4" class="tick" x="66.56" y="248.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 66.56 248.32)">2019Q4</text>
-      <text id="p2-xtick-2020q4" class="tick" x="109.69" y="248.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 109.69 248.32)">2020Q4</text>
-      <text id="p2-xtick-2021q4" class="tick" x="152.81" y="248.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 152.81 248.32)">2021Q4</text>
-      <text id="p2-xtick-2022q4" class="tick" x="195.94" y="248.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 195.94 248.32)">2022Q4</text>
-      <text id="p2-xtick-2023q4" class="tick" x="239.06" y="248.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 239.06 248.32)">2023Q4</text>
-      <text id="p2-xtick-2024q4" class="tick" x="282.19" y="248.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 282.19 248.32)">2024Q4</text>
-      <text id="p2-xtick-2025q4" class="tick" x="325.31" y="248.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 325.31 248.32)">2025Q4</text>
-      <text id="p2-xtick-2026q2" class="tick" x="368.44" y="248.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 368.44 248.32)">2026Q2</text>
-    </g>
-    <g id="p2-series-drcclacbs" class="series">
-      <path id="p2-line-drcclacbs" class="line" d="M 66.56 101.34 L 109.69 127.33 L 152.81 154.33 L 195.94 119.18 L 239.06 76.38 L 282.19 77.40 L 325.31 84.02 L 368.44 89.12" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-      <g class="hover">
-        <title>2019Q4 — DRCCLACBS: 2.61</title>
-        <circle id="p2-mark-drcclacbs-2019q4" class="point" cx="66.56" cy="101.34" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="66.56" cy="101.34" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2020Q4 — DRCCLACBS: 2.1</title>
-        <circle id="p2-mark-drcclacbs-2020q4" class="point" cx="109.69" cy="127.33" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="109.69" cy="127.33" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2021Q4 — DRCCLACBS: 1.57</title>
-        <circle id="p2-mark-drcclacbs-2021q4" class="point" cx="152.81" cy="154.33" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="152.81" cy="154.33" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2022Q4 — DRCCLACBS: 2.26</title>
-        <circle id="p2-mark-drcclacbs-2022q4" class="point" cx="195.94" cy="119.18" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="195.94" cy="119.18" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2023Q4 — DRCCLACBS: 3.1</title>
-        <circle id="p2-mark-drcclacbs-2023q4" class="point" cx="239.06" cy="76.38" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="239.06" cy="76.38" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2024Q4 — DRCCLACBS: 3.08</title>
-        <circle id="p2-mark-drcclacbs-2024q4" class="point" cx="282.19" cy="77.40" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="282.19" cy="77.40" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2025Q4 — DRCCLACBS: 2.95</title>
-        <circle id="p2-mark-drcclacbs-2025q4" class="point" cx="325.31" cy="84.02" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="325.31" cy="84.02" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2026Q2 — DRCCLACBS: 2.85</title>
-        <circle id="p2-mark-drcclacbs-2026q2" class="point" cx="368.44" cy="89.12" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="368.44" cy="89.12" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-    </g>
-    <g id="p2-annotations"><!-- panel annotations --></g>
   </svg>
   <g id="brand">
   <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
@@ -360,42 +257,39 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:63742/a/8bb87c1607542c407bc2b756b22cd588.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:52161/a/bcfc77c3619c129c2679fca1aa25bddc.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Answer</h2>
-<p>I could not find a subprime-only series: the warehouse has no credit-score breakdown, and the New York Fed's by-score data and TransUnion's page were not retrievable. For card borrowers overall, delinquency fell to a trough in 2021-22, surged through 2023-24, and has plateaued since, still well above 2019 on most measures. Subprime borrowers, who drive card delinquency, are therefore very likely still above pre-pandemic levels, but that is an inference, not a measurement.</p>
+<p>No, it is not back to pre-pandemic levels. It is well above them. Subprime credit card balances 30+ days past due (Equifax score below 620) averaged 13.39% in 2019. The rate fell to 8.88% in 2021Q2 on stimulus, forbearance and low spending. It then rose every quarter to 16.12% by 2023Q4 and has stayed at 16.1-16.6% since. The latest reading, 2025Q3, is 16.28%, about 2.9 points above 2019 (+22%). The all-borrower series suggest no improvement through 2026Q3.</p>
 </section>
 <section>
-<h2>What the data show (all card borrowers)</h2>
-<input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s5"><table><tr><th><label class="srth" for="s2-t1-s1">Measure<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s2">2019 avg<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">Trough<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">Peak<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s5">Latest<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>% of card balance 90+ days delinquent (NY Fed)</td><td>8.3</td><td>7.59 (2022Q3)</td><td>13.12 (2026Q1)</td><td>12.9 (2026Q3)</td></tr><tr><td>Flow into 90+ delinquency, % of balance</td><td>5.2</td><td>3.04 (2022Q1)</td><td>7.18 (2024Q2/Q4)</td><td>6.87 (2026Q3)</td></tr><tr><td>Flow into 30+ delinquency, %</td><td>6.8</td><td>4.10 (2021Q4)</td><td>9.05 (2024Q2)</td><td>8.39 (2026Q3)</td></tr><tr><td>Bank card delinquency rate, FRB (%)</td><td>2.59</td><td>1.53 (2021Q3)</td><td>3.22 (2024Q2)</td><td>2.85 (2026Q2)</td></tr></tbody><tbody class="srt s1"><tr><td>% of card balance 90+ days delinquent (NY Fed)</td><td>8.3</td><td>7.59 (2022Q3)</td><td>13.12 (2026Q1)</td><td>12.9 (2026Q3)</td></tr><tr><td>Flow into 90+ delinquency, % of balance</td><td>5.2</td><td>3.04 (2022Q1)</td><td>7.18 (2024Q2/Q4)</td><td>6.87 (2026Q3)</td></tr><tr><td>Flow into 30+ delinquency, %</td><td>6.8</td><td>4.10 (2021Q4)</td><td>9.05 (2024Q2)</td><td>8.39 (2026Q3)</td></tr><tr><td>Bank card delinquency rate, FRB (%)</td><td>2.59</td><td>1.53 (2021Q3)</td><td>3.22 (2024Q2)</td><td>2.85 (2026Q2)</td></tr></tbody><tbody class="srt s2"><tr><td>% of card balance 90+ days delinquent (NY Fed)</td><td>8.3</td><td>7.59 (2022Q3)</td><td>13.12 (2026Q1)</td><td>12.9 (2026Q3)</td></tr><tr><td>Flow into 30+ delinquency, %</td><td>6.8</td><td>4.10 (2021Q4)</td><td>9.05 (2024Q2)</td><td>8.39 (2026Q3)</td></tr><tr><td>Flow into 90+ delinquency, % of balance</td><td>5.2</td><td>3.04 (2022Q1)</td><td>7.18 (2024Q2/Q4)</td><td>6.87 (2026Q3)</td></tr><tr><td>Bank card delinquency rate, FRB (%)</td><td>2.59</td><td>1.53 (2021Q3)</td><td>3.22 (2024Q2)</td><td>2.85 (2026Q2)</td></tr></tbody><tbody class="srt s3"><tr><td>% of card balance 90+ days delinquent (NY Fed)</td><td>8.3</td><td>7.59 (2022Q3)</td><td>13.12 (2026Q1)</td><td>12.9 (2026Q3)</td></tr><tr><td>Flow into 30+ delinquency, %</td><td>6.8</td><td>4.10 (2021Q4)</td><td>9.05 (2024Q2)</td><td>8.39 (2026Q3)</td></tr><tr><td>Flow into 90+ delinquency, % of balance</td><td>5.2</td><td>3.04 (2022Q1)</td><td>7.18 (2024Q2/Q4)</td><td>6.87 (2026Q3)</td></tr><tr><td>Bank card delinquency rate, FRB (%)</td><td>2.59</td><td>1.53 (2021Q3)</td><td>3.22 (2024Q2)</td><td>2.85 (2026Q2)</td></tr></tbody><tbody class="srt s4"><tr><td>% of card balance 90+ days delinquent (NY Fed)</td><td>8.3</td><td>7.59 (2022Q3)</td><td>13.12 (2026Q1)</td><td>12.9 (2026Q3)</td></tr><tr><td>Flow into 30+ delinquency, %</td><td>6.8</td><td>4.10 (2021Q4)</td><td>9.05 (2024Q2)</td><td>8.39 (2026Q3)</td></tr><tr><td>Flow into 90+ delinquency, % of balance</td><td>5.2</td><td>3.04 (2022Q1)</td><td>7.18 (2024Q2/Q4)</td><td>6.87 (2026Q3)</td></tr><tr><td>Bank card delinquency rate, FRB (%)</td><td>2.59</td><td>1.53 (2021Q3)</td><td>3.22 (2024Q2)</td><td>2.85 (2026Q2)</td></tr></tbody><tbody class="srt s5"><tr><td>% of card balance 90+ days delinquent (NY Fed)</td><td>8.3</td><td>7.59 (2022Q3)</td><td>13.12 (2026Q1)</td><td>12.9 (2026Q3)</td></tr><tr><td>Flow into 30+ delinquency, %</td><td>6.8</td><td>4.10 (2021Q4)</td><td>9.05 (2024Q2)</td><td>8.39 (2026Q3)</td></tr><tr><td>Flow into 90+ delinquency, % of balance</td><td>5.2</td><td>3.04 (2022Q1)</td><td>7.18 (2024Q2/Q4)</td><td>6.87 (2026Q3)</td></tr><tr><td>Bank card delinquency rate, FRB (%)</td><td>2.59</td><td>1.53 (2021Q3)</td><td>3.22 (2024Q2)</td><td>2.85 (2026Q2)</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>The stock of seriously delinquent balances is about 55% above 2019 and has not fallen. New-delinquency flows peaked in 2024 and are easing slowly (90+ flow 33% above 2019; 30+ flow 23% above). The bank-reported rate, which covers a prime-heavier book, is only about 10% above 2019 and has fallen for eight quarters, so it is nearly back.</p>
-</section>
-<section>
-<h2>Subprime evidence outside the warehouse</h2>
-<ul><li>The New York Fed's Liberty Street Economics (Nov 2026) finds card delinquency above pre-pandemic for every neighborhood-income group, with the steepest rise among the lowest-income quartile; it gives no subprime figures.</li><li>Origination scores: median 699 in 2017-19, 688 in 2020-22, and higher since 2023, so newer vintages are stronger than pandemic-era ones.</li><li>Search results report mixed signals: Philadelphia Fed large-bank data above pre-pandemic as of Q4 2025, while some bank-card trackers show early delinquency back below pre-pandemic in 2026. I did not open those primary sources.</li></ul>
+<h2>Evidence</h2>
+<input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><table><tr><th><label class="srth" for="s2-t1-s1">Period<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s2">Subprime 30+ day rate (%)<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>2019 avg</td><td>13.39</td></tr><tr><td>2020Q1 (pre-shock)</td><td>13.62</td></tr><tr><td>2021Q2 (trough)</td><td>8.88</td></tr><tr><td>2022Q4</td><td>13.09 (back to 2019 level)</td></tr><tr><td>2023Q4</td><td>16.12</td></tr><tr><td>2024Q3 (peak)</td><td>16.61</td></tr><tr><td>2025Q3 (latest)</td><td>16.28</td></tr></tbody><tbody class="srt s1"><tr><td>2025Q3 (latest)</td><td>16.28</td></tr><tr><td>2024Q3 (peak)</td><td>16.61</td></tr><tr><td>2023Q4</td><td>16.12</td></tr><tr><td>2022Q4</td><td>13.09 (back to 2019 level)</td></tr><tr><td>2021Q2 (trough)</td><td>8.88</td></tr><tr><td>2019 avg</td><td>13.39</td></tr><tr><td>2020Q1 (pre-shock)</td><td>13.62</td></tr></tbody><tbody class="srt s2"><tr><td>2024Q3 (peak)</td><td>16.61</td></tr><tr><td>2025Q3 (latest)</td><td>16.28</td></tr><tr><td>2023Q4</td><td>16.12</td></tr><tr><td>2020Q1 (pre-shock)</td><td>13.62</td></tr><tr><td>2019 avg</td><td>13.39</td></tr><tr><td>2022Q4</td><td>13.09 (back to 2019 level)</td></tr><tr><td>2021Q2 (trough)</td><td>8.88</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>Subprime delinquency regained its 2019 level around late 2022 and kept rising for another year. Near-prime moved from 4.2% in 2019 to 5.7-6.2%, and prime from 0.8-0.9% to 1.3%, so the deterioration is not confined to subprime.</p><p>Subprime-specific data stop at 2025Q3 (Fed FEDS Note, Nov 2025). For later quarters, use all-borrower series, which are defined differently and are not spliced here. NY Fed all-lender card balances 90+ days delinquent were 8.3% in 2019 and 12.9% in 2026Q3 (peak 13.1% in 2026Q1). Flow into 90+ delinquency was 5.2% in 2019 and 6.87% in 2026Q3 (about 7.1% at its late-2025 and early-2026 high). Commercial-bank card delinquency (Fed DRCCLACBS) was 2.6% in 2019, peaked at 3.23% in 2024Q2 and was 2.83% in 2026Q3. That is still above 2019 but easing slowly.</p>
 </section>
 <section>
 <h2>Caveats</h2>
-<p>Subprime-specific rates (e.g., VantageScore, Fitch, TransUnion, NY Fed by score) are the right measure and would likely show higher levels and a larger gap. The balance-based percent is also affected by charge-offs and balance growth, so it is not a pure borrower-level rate.</p>
+<p>The 30+ day measure excludes severely derogatory balances, and scores are lagged one year. Part of the rise partly reflects cohorts originated in 2021-22 and a larger share of balances. The 90+ stock measure is not subprime-specific. The all-borrower series cannot confirm whether subprime specifically eased in 2026, only that overall card stress is flat-to-slightly-easing.</p>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Subprime-specific series</strong>: No credit-score breakdown in the corpus (the word subprime matches nothing); NY Fed's by-score sheets are not loaded. NY Fed Liberty Street piece gives only qualitative by-income findings; TransUnion page returned 403. Used all-borrower and low-income-neighborhood evidence as a proxy.</li></ul>
+<ul><li><strong>Subprime data after 2025Q3</strong>: Not in the corpus; used all-borrower series as non-spliced context.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>2 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 93 rows — 4131 ms</summary><pre><code>SELECT period, metric, value FROM econ.household_debt_credit WHERE loan_type='credit_card' AND metric IN ('pct_balance_90plus_delinquent','flow_into_early_delinquency_30plus','flow_into_serious_delinquency_90plus') AND (period LIKE '2019%' OR period LIKE '2020%' OR period LIKE '2021%' OR period LIKE '2022%' OR period LIKE '2023%' OR period LIKE '2024%' OR period LIKE '2025%' OR period LIKE '2026%') ORDER BY metric, period</code></pre></details>
-<details class="sqltoggle"><summary>query — 68 rows — 6798 ms</summary><pre><code>SELECT &quot;date&quot;, series, &quot;value&quot; FROM econ.fred_indicators WHERE series IN ('DRCCLACBS','CORCCACBS') AND &quot;date&quot; &gt;= '2018-01-01' ORDER BY series, &quot;date&quot;</code></pre></details>
+<p>4 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 1 rows — 6420 ms</summary><pre><code>SELECT series, MIN(&quot;date&quot;) mn, MAX(&quot;date&quot;) mx, COUNT(*) n FROM econ.fred_indicators WHERE series IN ('DRCCLACBS','DRCCLT100S','DRCCLT100N','DRCCLACBN') GROUP BY series</code></pre></details>
+<details class="sqltoggle"><summary>query — 129 rows — 1862 ms</summary><pre><code>SELECT &quot;year&quot;, quarter, score_band, pct_balance_30plus_delinquent FROM econ.card_delinquency_by_score WHERE &quot;year&quot;&gt;=2015 ORDER BY &quot;year&quot;, quarter, score_band</code></pre></details>
+<details class="sqltoggle"><summary>query — 47 rows — 3204 ms</summary><pre><code>SELECT &quot;date&quot;, value FROM econ.fred_indicators WHERE series='DRCCLACBS' AND &quot;date&quot;&gt;='2015-01-01' ORDER BY &quot;date&quot;</code></pre></details>
+<details class="sqltoggle"><summary>query — 26 rows — 1217 ms</summary><pre><code>SELECT &quot;year&quot;, quarter, metric, value FROM econ.household_debt_credit WHERE loan_type='credit_card' AND metric IN ('flow_into_serious_delinquency_90plus','pct_balance_90plus_delinquent') AND (&quot;year&quot; IN (2019,2025,2026) OR (&quot;year&quot;=2023 AND quarter=4) OR (&quot;year&quot;=2024 AND quarter=4)) ORDER BY metric,&quot;year&quot;,quarter</code></pre></details>
 
 </section>
 <section class="sources">
 <h2>Sources</h2>
 <ol>
-<li><a href="https://www.newyorkfed.org/microeconomics/hhdc">econ.household_debt_credit (NY Fed CCP/Equifax)</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT period, metric, value FROM econ.household_debt_credit WHERE loan_type='credit_card' AND metric IN ('pct_balance_90plus_delinquent','flow_into_early_delinquency_30plus','flow_into_serious_delinquency_90plus')</code></pre></details></li>
-<li><a href="https://fred.stlouisfed.org/series/DRCCLACBS">econ.fred_indicators DRCCLACBS, CORCCACBS</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT &quot;date&quot;, series, &quot;value&quot; FROM econ.fred_indicators WHERE series IN ('DRCCLACBS','CORCCACBS') AND &quot;date&quot; &gt;= '2018-01-01'</code></pre></details></li>
-<li><a href="https://libertystreeteconomics.newyorkfed.org/2026/11/a-look-at-the-wider-divide-in-credit-card-delinquency-by-income/">NY Fed Liberty Street: wider divide in card delinquency by income</a></li>
-<li><a href="https://www.transunion.com/blog/q1-2026-consumer-credit-industry-insights-k-shaped-credit-market-reshaping-lending">TransUnion Q1 2026 (search snippet only; fetch 403)</a></li>
+<li><a href="https://www.federalreserve.gov/econres/notes/feds-notes/">econ.card_delinquency_by_score (Fed FEDS Note, Nov 2025; NY Fed CCP/Equifax)</a></li>
+<li><a href="https://www.newyorkfed.org/microeconomics/hhdc">econ.household_debt_credit (NY Fed)</a></li>
+<li><a href="https://fred.stlouisfed.org/series/DRCCLACBS">FRED DRCCLACBS</a></li>
 </ol>
 </section>
 <footer>
