@@ -114,6 +114,10 @@ def validate(doc, where):
         seen.add(s["id"])
         for field in ("speaker", "office", "quote", "context", "topic"):
             _require(isinstance(s.get(field), str) and s[field].strip(), w, field + " is required")
+        try:
+            office_group(s["office"])
+        except ValueError as e:
+            _require(False, w, str(e))
         rb = s.get("reported_by")
         _require(isinstance(rb, dict) and isinstance(rb.get("outlet"), str) and _is_url(rb.get("url")),
                  w, "reported_by needs outlet and url")
@@ -448,6 +452,45 @@ def _speaker_key(name):
     return (name.split()[-1].lower(), name.lower())
 
 
+# The "by person" view groups speakers by office, in this order. Each office string is matched
+# against the patterns in turn; the first match decides its group. An office that matches none
+# fails validation, so a new kind of office gets a deliberate place instead of a silent one.
+OFFICE_GROUPS = [
+    ("Former presidents and vice presidents", r"^Former (President|Vice President)\b"),
+    ("President", r"^President of the United States$"),
+    ("Vice President", r"^Vice President of the United States$"),
+    ("Congressional leadership",
+     r"\bSpeaker of the\b|\b(Senate|House) (Majority|Minority|Democratic|Republican) (Leader|Whip)\b"),
+    ("Senate", r"^U\.S\. Senator\b"),
+    ("House", r"^(U\.S\. Representative|Resident Commissioner|Delegate)\b"),
+    # Deputies, under and assistant secretaries are below cabinet rank and out of scope.
+    ("Cabinet", r"^(?!.*\b(Deputy|Under|Assistant)\b).*(\bSecretary\b|\bAttorney General\b)"),
+    ("Supreme Court", r"\bJustice of the (U\.S\. )?Supreme Court\b|^Chief Justice of the United States$"),
+    ("Governors", r"^Governor of\b"),
+]
+# Display order of the groups; matching order above differs so that, for example, a senator who
+# is also majority leader lands in leadership and a former president never matches "President".
+OFFICE_ORDER = ["President", "Vice President", "Cabinet", "Supreme Court",
+                "Congressional leadership", "Senate", "House", "Governors",
+                "Former presidents and vice presidents"]
+
+
+def office_group(office):
+    for group, pattern in OFFICE_GROUPS:
+        if re.search(pattern, office, re.IGNORECASE):
+            return group
+    raise ValueError("office %r matches no group in OFFICE_GROUPS" % office)
+
+
+def _people_order(stmts):
+    """Speakers by office group, then most statements that day, then surname."""
+    count, group = {}, {}
+    for s in stmts:
+        count[s["speaker"]] = count.get(s["speaker"], 0) + 1
+        group.setdefault(s["speaker"], office_group(s["office"]))
+    return sorted(count, key=lambda n: (OFFICE_ORDER.index(group[n]), -count[n]) + _speaker_key(n))
+
+
 def _speaker_label(s):
     return html.escape(s["speaker"]) + (" (%s)" % html.escape(s["party"]) if s.get("party") else "")
 
@@ -478,18 +521,28 @@ def _views_html(day):
                 % (title, '<p class="office">%s</p>' % office if office else "",
                    _plural(len(items), "statement"), extra, statements_summary(items), body))
 
-    speakers = sorted({s["speaker"] for s in stmts}, key=_speaker_key)
     by_speaker = []
-    for name in speakers:
+    current = None
+    for name in _people_order(stmts):
         items = [s for s in stmts if s["speaker"] == name]
+        group = office_group(items[0]["office"])
+        if group != current:
+            if current is not None:
+                by_speaker.append("</section>")
+            people = {s["speaker"] for s in stmts if office_group(s["office"]) == group}
+            by_speaker.append('<section class="ogroup"><h2 class="ghead">%s <span>%s</span></h2>'
+                              % (html.escape(group), "1 person" if len(people) == 1 else "%d people" % len(people)))
+            current = group
         body = "".join(sub(html.escape(t), [s for s in items if topic[s["id"]] == t], True)
                        for t in topic_order(items))
         by_speaker.append(top(_speaker_label(items[0]), html.escape(items[0]["office"]),
                               " &middot; " + _plural(len(topic_order(items)), "topic"), items, body))
+    if current is not None:
+        by_speaker.append("</section>")
     by_topic = []
     for t in topic_order(stmts):
         items = [s for s in stmts if topic[s["id"]] == t]
-        names = sorted({s["speaker"] for s in items}, key=_speaker_key)
+        names = _people_order(items)
         body = ""
         for name in names:
             mine = [s for s in items if s["speaker"] == name]
@@ -554,6 +607,10 @@ def render_day(day, back_banner):
   details.person[open] > summary {{ border-bottom: 1px solid var(--border); margin-bottom: 1.2rem; }}
   details.person[open] {{ padding-bottom: 1.5rem; }}
   details.person .office {{ border: 0; padding: 0; margin: 0; }}
+  .ogroup {{ margin: 0 0 2rem; }}
+  .ghead {{ font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: 0.08em;
+            text-transform: uppercase; color: var(--amber); margin: 0 0 0.4rem; }}
+  .ghead span {{ color: var(--text-dim); letter-spacing: 0; text-transform: none; margin-left: 0.6rem; }}
   .ptally {{ color: var(--text); font-size: 12px; margin-top: 0.2rem; }}
   .controls {{ display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
                gap: 0.6rem 1.5rem; margin: 0 0 0.8rem; font-size: 12px; color: var(--text-dim); }}
