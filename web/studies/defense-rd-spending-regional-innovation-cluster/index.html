@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>States with the most defense R&amp;D were already patent-heavy; afterward they grew no faster</title>
+<title>Counties with the most defense R&amp;D money were already far ahead on patents, and show little extra patent growth afterward</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -96,6 +96,38 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);font-si
 figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:1px solid var(--rule)}
 .dl{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;text-decoration:none;color:var(--muted);letter-spacing:.03em}
 .dl:hover{color:var(--link)}
+@media screen{
+#s2-t1-s1:checked ~ table tbody.s0{display:none}
+#s2-t1-s1:checked ~ table tbody.s1{display:table-row-group}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"]{color:var(--link)}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"] .srtcue{opacity:1}
+#s2-t1-s1:checked ~ .srtreset{display:inline-block}
+#s2-t1-s2:checked ~ table tbody.s0{display:none}
+#s2-t1-s2:checked ~ table tbody.s2{display:table-row-group}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"]{color:var(--link)}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"] .srtcue{opacity:1}
+#s2-t1-s2:checked ~ .srtreset{display:inline-block}
+#s2-t1-s3:checked ~ table tbody.s0{display:none}
+#s2-t1-s3:checked ~ table tbody.s3{display:table-row-group}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"]{color:var(--link)}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"] .srtcue{opacity:1}
+#s2-t1-s3:checked ~ .srtreset{display:inline-block}
+#s2-t1-s4:checked ~ table tbody.s0{display:none}
+#s2-t1-s4:checked ~ table tbody.s4{display:table-row-group}
+#s2-t1-s4:checked ~ table label[for="s2-t1-s4"]{color:var(--link)}
+#s2-t1-s4:checked ~ table label[for="s2-t1-s4"] .srtcue{opacity:1}
+#s2-t1-s4:checked ~ .srtreset{display:inline-block}
+#s2-t1-s5:checked ~ table tbody.s0{display:none}
+#s2-t1-s5:checked ~ table tbody.s5{display:table-row-group}
+#s2-t1-s5:checked ~ table label[for="s2-t1-s5"]{color:var(--link)}
+#s2-t1-s5:checked ~ table label[for="s2-t1-s5"] .srtcue{opacity:1}
+#s2-t1-s5:checked ~ .srtreset{display:inline-block}
+#s2-t1-s6:checked ~ table tbody.s0{display:none}
+#s2-t1-s6:checked ~ table tbody.s6{display:table-row-group}
+#s2-t1-s6:checked ~ table label[for="s2-t1-s6"]{color:var(--link)}
+#s2-t1-s6:checked ~ table label[for="s2-t1-s6"] .srtcue{opacity:1}
+#s2-t1-s6:checked ~ .srtreset{display:inline-block}
+}
 </style>
 </head>
 <body>
@@ -107,8 +139,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>States with the most defense R&amp;D were already patent-heavy; afterward they grew no faster</h1>
-<p class="subtitle">NSF Federal Funds state table (DoD R&amp;D, FY2019) vs USPTO patents by state (PatentsView), 50 states</p>
+<h1>Counties with the most defense R&amp;D money were already far ahead on patents, and show little extra patent growth afterward</h1>
+<p class="subtitle">DoD R&amp;D contract obligations FY2010-12 (USAspending, place of performance, county) vs inventor-county patent filings 2003-07 and 2013-17 (PatentsView)</p>
 </header>
 <figure class="board">
 <!--
@@ -128,7 +160,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 572" width="880" height="572" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 446" width="880" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -155,80 +187,138 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="572" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Defense R&amp;D vs patents, 50 states</text>
-  <g id="p1-stat">
-  <rect class="panel-edge" x="20" y="64" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="36" y="100" fill="#6b7280">corr(DoD R&amp;D, 2012 patents)</text>
-  <text class="stat-value" x="36" y="130" fill="#1f2328">0.64</text>
-  </g>
-  <text class="caption" x="24" y="185" fill="#6b7280">already ahead</text>
-  <g id="p2-stat">
-  <rect class="panel-edge" x="448" y="64" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="464" y="100" fill="#6b7280">DoD effect on 2019-22 patent growth</text>
-  <text class="stat-value" x="464" y="130" fill="#1f2328">-0.028</text>
-  </g>
-  <text class="caption" x="452" y="185" fill="#6b7280">p=0.33, n=50</text>
-  <rect class="panel-edge" x="20" y="220" width="412" height="300" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="220" width="412" height="300" viewBox="0 0 412 300" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="300" class="chart-bg" fill="#ffffff"/>
-    <text id="p3-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="13" style="font-size:13px" font-weight="600" text-anchor="middle">Correlation of log DoD R&amp;D with patent outcomes</text>
-    <g id="p3-gridlines">
-      <line class="grid" x1="147" y1="56" x2="147" y2="246" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-value-tick-0" class="tick" x="147" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-0.4</text>
-      <line class="grid" x1="182" y1="56" x2="182" y2="246" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-value-tick-1" class="tick" x="182" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-0.2</text>
-      <line class="grid" x1="217" y1="56" x2="217" y2="246" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-value-tick-2" class="tick" x="217" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.0</text>
-      <line class="grid" x1="252" y1="56" x2="252" y2="246" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-value-tick-3" class="tick" x="252" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.2</text>
-      <line class="grid" x1="287" y1="56" x2="287" y2="246" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-value-tick-4" class="tick" x="287" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.4</text>
-      <line class="grid" x1="322" y1="56" x2="322" y2="246" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-value-tick-5" class="tick" x="322" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.6</text>
-      <line class="grid" x1="357" y1="56" x2="357" y2="246" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-value-tick-6" class="tick" x="357" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.8</text>
+  <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Patent growth by DoD R&amp;D funding group</text>
+  <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Patents filed 2013-17 / 2003-07, pooled</text>
+    <g id="p1-gridlines">
+      <line class="grid" x1="70" y1="276" x2="390" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-0" class="tick" x="62" y="280" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.00</text>
+      <line class="grid" x1="70" y1="248.50" x2="390" y2="248.50" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-1" class="tick" x="62" y="252.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.20</text>
+      <line class="grid" x1="70" y1="221" x2="390" y2="221" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-2" class="tick" x="62" y="225" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.40</text>
+      <line class="grid" x1="70" y1="193.50" x2="390" y2="193.50" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-3" class="tick" x="62" y="197.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.60</text>
+      <line class="grid" x1="70" y1="166" x2="390" y2="166" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-4" class="tick" x="62" y="170" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.80</text>
+      <line class="grid" x1="70" y1="138.50" x2="390" y2="138.50" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-5" class="tick" x="62" y="142.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.00</text>
+      <line class="grid" x1="70" y1="111.00" x2="390" y2="111.00" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-6" class="tick" x="62" y="115.00" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.20</text>
+      <line class="grid" x1="70" y1="83.50" x2="390" y2="83.50" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-7" class="tick" x="62" y="87.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.40</text>
+      <line class="grid" x1="70" y1="56.00" x2="390" y2="56.00" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-8" class="tick" x="62" y="60.00" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.60</text>
     </g>
-    <g id="p3-axes">
-      <line class="axis" x1="217" y1="56" x2="217" y2="246" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="147" y1="246" x2="357" y2="246" stroke="#9ca3af" stroke-width="1"/>
+    <g id="p1-axes">
+      <line class="axis" x1="70" y1="56" x2="70" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="70" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <g id="p3-category-axis-labels">
-      <text id="p3-xtick-2012-level" class="tick" x="98" y="83.75" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2012 level</text>
-      <text id="p3-xtick-2022-level" class="tick" x="98" y="131.25" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2022 level</text>
-      <text id="p3-xtick-growth-2012-19" class="tick" x="98" y="178.75" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Growth 2012-19</text>
-      <text id="p3-xtick-growth-2019-22" class="tick" x="98" y="226.25" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Growth 2019-22</text>
+    <text id="p1-y-axis-title" class="axis-title" x="14" y="166" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 166)">post/pre ratio</text>
+    <g id="p1-x-axis-labels">
+      <text id="p1-xtick-none" class="tick" x="102" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">none</text>
+      <text id="p1-xtick-1m" class="tick" x="166" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">&lt;$1M</text>
+      <text id="p1-xtick-1-20m" class="tick" x="230" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">$1-20M</text>
+      <text id="p1-xtick-20-200m" class="tick" x="294" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">$20-200M</text>
+      <text id="p1-xtick-200m" class="tick" x="358" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">&gt;$200M</text>
     </g>
-    <g id="p3-series-r" class="series">
+    <g id="p1-series-ratio" class="series">
       <g class="hover">
-        <title>2012 level — r: 0.64</title>
-        <rect id="p3-mark-r-2012-level" class="bar" x="217" y="64.55" width="112" height="29.40" fill="#2563eb"/>
-        <rect class="hit" x="147" y="64.55" width="210" height="29.40" fill="#000" fill-opacity="0"/>
+        <title>none — ratio: 1.26</title>
+        <rect id="p1-mark-ratio-none" class="bar" x="81.52" y="102.75" width="39.96" height="173.25" fill="#2563eb"/>
+        <rect class="hit" x="81.52" y="56" width="39.96" height="220" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p3-value-r-2012-level" class="value-label" x="333" y="83.75" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">0.64</text>
       <g class="hover">
-        <title>2022 level — r: 0.65</title>
-        <rect id="p3-mark-r-2022-level" class="bar" x="217" y="112.05" width="113.75" height="29.40" fill="#2563eb"/>
-        <rect class="hit" x="147" y="112.05" width="210" height="29.40" fill="#000" fill-opacity="0"/>
+        <title>&lt;$1M — ratio: 1.35</title>
+        <rect id="p1-mark-ratio-1m" class="bar" x="145.52" y="90.38" width="39.96" height="185.63" fill="#2563eb"/>
+        <rect class="hit" x="145.52" y="56" width="39.96" height="220" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p3-value-r-2022-level" class="value-label" x="334.75" y="131.25" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">0.65</text>
       <g class="hover">
-        <title>Growth 2012-19 — r: 0.27</title>
-        <rect id="p3-mark-r-growth-2012-19" class="bar" x="217" y="159.55" width="47.25" height="29.40" fill="#2563eb"/>
-        <rect class="hit" x="147" y="159.55" width="210" height="29.40" fill="#000" fill-opacity="0"/>
+        <title>$1-20M — ratio: 1.30</title>
+        <rect id="p1-mark-ratio-1-20m" class="bar" x="209.52" y="97.25" width="39.96" height="178.75" fill="#2563eb"/>
+        <rect class="hit" x="209.52" y="56" width="39.96" height="220" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p3-value-r-growth-2012-19" class="value-label" x="268.25" y="178.75" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">0.27</text>
       <g class="hover">
-        <title>Growth 2019-22 — r: -0.25</title>
-        <rect id="p3-mark-r-growth-2019-22" class="bar" x="173.25" y="207.05" width="43.75" height="29.40" fill="#2563eb"/>
-        <rect class="hit" x="147" y="207.05" width="210" height="29.40" fill="#000" fill-opacity="0"/>
+        <title>$20-200M — ratio: 1.48</title>
+        <rect id="p1-mark-ratio-20-200m" class="bar" x="273.52" y="72.50" width="39.96" height="203.50" fill="#2563eb"/>
+        <rect class="hit" x="273.52" y="56" width="39.96" height="220" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p3-value-r-growth-2019-22" class="value-label" x="169.25" y="226.25" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="end">-0.25</text>
+      <g class="hover">
+        <title>&gt;$200M — ratio: 1.45</title>
+        <rect id="p1-mark-ratio-200m" class="bar" x="337.52" y="76.63" width="39.96" height="199.37" fill="#2563eb"/>
+        <rect class="hit" x="337.52" y="56" width="39.96" height="220" fill="#000" fill-opacity="0"/>
+      </g>
     </g>
-    <g id="p3-annotations"><!-- panel annotations --></g>
+    <g id="p1-annotations"><!-- panel annotations --></g>
+  </svg>
+  <rect class="panel-edge" x="448" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="448" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
+    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="14" style="font-size:14px" font-weight="600" text-anchor="middle">Median county patents 2003-07 (starting level)</text>
+    <g id="p2-gridlines">
+      <line class="grid" x1="77" y1="242.96" x2="390" y2="242.96" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-0" class="tick" x="69" y="246.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="77" y1="216.25" x2="390" y2="216.25" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-1" class="tick" x="69" y="220.25" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">200</text>
+      <line class="grid" x1="77" y1="189.54" x2="390" y2="189.54" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-2" class="tick" x="69" y="193.54" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">400</text>
+      <line class="grid" x1="77" y1="162.83" x2="390" y2="162.83" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-3" class="tick" x="69" y="166.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">600</text>
+      <line class="grid" x1="77" y1="136.13" x2="390" y2="136.13" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-4" class="tick" x="69" y="140.13" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">800</text>
+      <line class="grid" x1="77" y1="109.42" x2="390" y2="109.42" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-5" class="tick" x="69" y="113.42" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1,000</text>
+      <line class="grid" x1="77" y1="82.71" x2="390" y2="82.71" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-6" class="tick" x="69" y="86.71" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1,200</text>
+      <line class="grid" x1="77" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-7" class="tick" x="69" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1,400</text>
+    </g>
+    <g id="p2-axes">
+      <line class="axis" x1="77" y1="56" x2="77" y2="242.96" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="77" y1="242.96" x2="390" y2="242.96" stroke="#9ca3af" stroke-width="1"/>
+    </g>
+    <text id="p2-y-axis-title" class="axis-title" x="14" y="149.48" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 149.48)">patents</text>
+    <g id="p2-x-axis-labels">
+      <text id="p2-xtick-none" class="tick" x="108.30" y="256.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 108.30 256.96)">none</text>
+      <text id="p2-xtick-1m" class="tick" x="170.90" y="256.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 170.90 256.96)">&lt;$1M</text>
+      <text id="p2-xtick-1-20m" class="tick" x="233.50" y="256.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 233.50 256.96)">$1-20M</text>
+      <text id="p2-xtick-20-200m" class="tick" x="296.10" y="256.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 296.10 256.96)">$20-200M</text>
+      <text id="p2-xtick-200m" class="tick" x="358.70" y="256.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 358.70 256.96)">&gt;$200M</text>
+    </g>
+    <g id="p2-series-median-pre" class="series">
+      <g class="hover">
+        <title>none — median pre: 16</title>
+        <rect id="p2-mark-median-pre-none" class="bar" x="88.27" y="240.82" width="39.06" height="2.14" fill="#2563eb"/>
+        <rect class="hit" x="88.27" y="56" width="39.06" height="186.96" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>&lt;$1M — median pre: 35.5</title>
+        <rect id="p2-mark-median-pre-1m" class="bar" x="150.87" y="238.22" width="39.06" height="4.74" fill="#2563eb"/>
+        <rect class="hit" x="150.87" y="56" width="39.06" height="186.96" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>$1-20M — median pre: 147</title>
+        <rect id="p2-mark-median-pre-1-20m" class="bar" x="213.47" y="223.33" width="39.06" height="19.63" fill="#2563eb"/>
+        <rect class="hit" x="213.47" y="56" width="39.06" height="186.96" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>$20-200M — median pre: 516.5</title>
+        <rect id="p2-mark-median-pre-20-200m" class="bar" x="276.07" y="173.99" width="39.06" height="68.97" fill="#2563eb"/>
+        <rect class="hit" x="276.07" y="56" width="39.06" height="186.96" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>&gt;$200M — median pre: 1,220</title>
+        <rect id="p2-mark-median-pre-200m" class="bar" x="338.67" y="80.04" width="39.06" height="162.92" fill="#2563eb"/>
+        <rect class="hit" x="338.67" y="56" width="39.06" height="186.96" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p2-annotations"><!-- panel annotations --></g>
   </svg>
   <g id="brand">
-  <svg x="20" y="531" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -237,43 +327,41 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="546" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:64975/a/da080ed51b842c7b0b6bf0141bd2a4b1.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:61005/a/ffa8f1a5f2a9f94b3ba9f11ea505e683.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
-<h2>Summary</h2>
-<p><strong>Mostly already ahead.</strong> Across 50 states, DoD R&D obligations (FY2019, log) correlate r = 0.64 with patent grants in 2012, before the funding year measured, and 0.65 with 2022 grants. Growth after 2019 shows no benefit: controlling for 2012 patent level, the DoD coefficient on 2019-22 patent growth is -0.028 (SE 0.028, p = 0.33, n = 50), and it stays insignificant dropping any one state. Honest limit: this is a descriptive state-level comparison, not a causal test.</p>
+<h2>Answer</h2>
+<p>Mostly already ahead. Counties that received the most defense R&D contract money in FY2010-12 had far more patents beforehand (median 1,220 filings in 2003-07 for the top group versus 16 for unfunded counties). Afterward, their patent growth was only modestly higher: pooled 2013-17 over 2003-07 ratios were 1.45-1.48 for the top two groups against 1.26-1.35 for unfunded and small-funded counties. Median county ratios: 1.35 versus 1.11 for unfunded. The funding does not look like it created the lead. A clean causal estimate was not completed (see limits).</p>
 </section>
 <section>
-<h2>What was computed</h2>
-<ul><li>Input: research.nsf_federal_rd_by_state, DoD row, FY2019 (current dollars).</li><li>Output: patent grants by state, patents.patent_activity_by_county rolled to state (years 2012, 2019, 2022). 2024 grants are visibly truncated (e.g. NY 17,112 in 2019 vs 8,764 in 2024), so I stopped at 2022.</li><li>Pre-period level: corr(log DoD, log patents 2012) = 0.64.</li><li>Growth 2012-19: log DoD coefficient +0.083 (p = 0.012) controlling for 2012 level. High-DoD states grew faster before and through the year measured, which fits momentum or reverse causation as much as a DoD effect.</li><li>Growth 2019-22: coefficient -0.028 (p = 0.33); leave-one-state-out range -0.035 to -0.012, no sign flip, none significant.</li></ul>
+<h2>Method and exclusions</h2>
+<p>Funding: sum of federal_action_obligation, funding agency 097 (DoD), product/service codes starting with A (R&D), by place-of-performance county, FY2010+2011+2012 (fiscal.usaspending_contracts). Outcome: patents by first inventor's US county, by application filing year, 2003-07 (before) and 2013-17 (after). Excluded: contract rows with a missing place-of-performance county (pop_county_fips null); I could not run the unfiltered total within the time limit, so the share of dollars dropped is unknown, and counties with fewer than 5 patents in 2003-07 were left out as too noisy for ratios. Counties in the table: 1,885, including 1,118 with no DoD R&D funding.</p><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s5"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s6"><table><tr><th><label class="srth" for="s2-t1-s1">DoD R&D group<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s2">Counties<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">Patents 03-07<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">Patents 13-17<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s5">Pooled ratio<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s6">Median county ratio<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>None</td><td>1118</td><td>41,912</td><td>52,653</td><td>1.26</td><td>1.11</td></tr><tr><td>&lt;$1M</td><td>256</td><td>24,863</td><td>33,565</td><td>1.35</td><td>1.23</td></tr><tr><td>$1-20M</td><td>313</td><td>117,131</td><td>152,377</td><td>1.30</td><td>1.27</td></tr><tr><td>$20-200M</td><td>128</td><td>144,669</td><td>214,392</td><td>1.48</td><td>1.32</td></tr><tr><td>&gt;$200M</td><td>70</td><td>238,589</td><td>347,118</td><td>1.45</td><td>1.35</td></tr></tbody><tbody class="srt s1"><tr><td>$1-20M</td><td>313</td><td>117,131</td><td>152,377</td><td>1.30</td><td>1.27</td></tr><tr><td>$20-200M</td><td>128</td><td>144,669</td><td>214,392</td><td>1.48</td><td>1.32</td></tr><tr><td>&gt;$200M</td><td>70</td><td>238,589</td><td>347,118</td><td>1.45</td><td>1.35</td></tr><tr><td>&lt;$1M</td><td>256</td><td>24,863</td><td>33,565</td><td>1.35</td><td>1.23</td></tr><tr><td>None</td><td>1118</td><td>41,912</td><td>52,653</td><td>1.26</td><td>1.11</td></tr></tbody><tbody class="srt s2"><tr><td>None</td><td>1118</td><td>41,912</td><td>52,653</td><td>1.26</td><td>1.11</td></tr><tr><td>$1-20M</td><td>313</td><td>117,131</td><td>152,377</td><td>1.30</td><td>1.27</td></tr><tr><td>&lt;$1M</td><td>256</td><td>24,863</td><td>33,565</td><td>1.35</td><td>1.23</td></tr><tr><td>$20-200M</td><td>128</td><td>144,669</td><td>214,392</td><td>1.48</td><td>1.32</td></tr><tr><td>&gt;$200M</td><td>70</td><td>238,589</td><td>347,118</td><td>1.45</td><td>1.35</td></tr></tbody><tbody class="srt s3"><tr><td>&gt;$200M</td><td>70</td><td>238,589</td><td>347,118</td><td>1.45</td><td>1.35</td></tr><tr><td>$20-200M</td><td>128</td><td>144,669</td><td>214,392</td><td>1.48</td><td>1.32</td></tr><tr><td>$1-20M</td><td>313</td><td>117,131</td><td>152,377</td><td>1.30</td><td>1.27</td></tr><tr><td>None</td><td>1118</td><td>41,912</td><td>52,653</td><td>1.26</td><td>1.11</td></tr><tr><td>&lt;$1M</td><td>256</td><td>24,863</td><td>33,565</td><td>1.35</td><td>1.23</td></tr></tbody><tbody class="srt s4"><tr><td>&gt;$200M</td><td>70</td><td>238,589</td><td>347,118</td><td>1.45</td><td>1.35</td></tr><tr><td>$20-200M</td><td>128</td><td>144,669</td><td>214,392</td><td>1.48</td><td>1.32</td></tr><tr><td>$1-20M</td><td>313</td><td>117,131</td><td>152,377</td><td>1.30</td><td>1.27</td></tr><tr><td>None</td><td>1118</td><td>41,912</td><td>52,653</td><td>1.26</td><td>1.11</td></tr><tr><td>&lt;$1M</td><td>256</td><td>24,863</td><td>33,565</td><td>1.35</td><td>1.23</td></tr></tbody><tbody class="srt s5"><tr><td>$20-200M</td><td>128</td><td>144,669</td><td>214,392</td><td>1.48</td><td>1.32</td></tr><tr><td>&gt;$200M</td><td>70</td><td>238,589</td><td>347,118</td><td>1.45</td><td>1.35</td></tr><tr><td>&lt;$1M</td><td>256</td><td>24,863</td><td>33,565</td><td>1.35</td><td>1.23</td></tr><tr><td>$1-20M</td><td>313</td><td>117,131</td><td>152,377</td><td>1.30</td><td>1.27</td></tr><tr><td>None</td><td>1118</td><td>41,912</td><td>52,653</td><td>1.26</td><td>1.11</td></tr></tbody><tbody class="srt s6"><tr><td>&gt;$200M</td><td>70</td><td>238,589</td><td>347,118</td><td>1.45</td><td>1.35</td></tr><tr><td>$20-200M</td><td>128</td><td>144,669</td><td>214,392</td><td>1.48</td><td>1.32</td></tr><tr><td>$1-20M</td><td>313</td><td>117,131</td><td>152,377</td><td>1.30</td><td>1.27</td></tr><tr><td>&lt;$1M</td><td>256</td><td>24,863</td><td>33,565</td><td>1.35</td><td>1.23</td></tr><tr><td>None</td><td>1118</td><td>41,912</td><td>52,653</td><td>1.26</td><td>1.11</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label>
 </section>
 <section>
-<h2>Units excluded</h2>
-<p>Excluded: the District of Columbia (FIPS 11) and the territories (American Samoa 60, Guam 66, N. Mariana 69, Puerto Rico 72, Virgin Islands 78), leaving 50 states, because DC is a city-state outlier and territories are not states. Also dropped by the state_fips IS NOT NULL filter: the federal table's non-state rows (All locations, Outlying areas, Other areas, Offices abroad, Undistributed DoD) and patent rows with no state. With DC included (n = 51), corr(log DoD, log 2012 patents) is 0.63 versus 0.64 without it, and corr with 2019-22 growth is -0.27 versus -0.25. The exclusions change nothing material.</p>
+<h2>Reverse check</h2>
+<p>Among 765 funded counties, regressing log funding on log prior patents and later patent growth: prior patents coefficient 0.65 (p near 0); later growth coefficient 0.14 (SE 0.12, p=0.22). Funding tracks where innovation already was; growth adds nothing detectable once starting level is held fixed. R2 0.34.</p>
 </section>
 <section>
-<h2>Caveats</h2>
-<ul><li>DoD state data starts FY2019, so earlier DoD exposure is assumed to resemble 2019 (allocations are persistent but this is an assumption).</li><li>Patents are assigned to the primary assignee's location (corporate ownership), not where inventors live; defense work is often patent-light or classified, so patents under-measure defense innovation.</li><li>Three post years, 50 units, and no instrument or pre-trend design: cannot separate funding effects from selection. I did not review published studies in this run.</li><li>Dollars are where performers sit, which can differ from where work is done.</li></ul>
-</section>
-<section>
-<h2>What This Report Does Not Answer</h2>
-<ul><li><strong>True pre-funding DoD data</strong>: State x agency DoD R&amp;D exists only FY2019-2024, so FY2019 DoD is used as a persistent-exposure proxy for earlier years.</li><li><strong>Inventor-based patents</strong>: Inventor-location query timed out; used assignee-location view (patents.patent_activity_by_county), which is corporate-ownership based.</li></ul>
+<h2>Limits</h2>
+<ul><li>The forward regression (growth on funding controlling for starting level), the leave-top-hubs-out rerun and a longer funding window timed out in the engine and were not completed. The ratio table is the evidence on the forward direction, and it is descriptive, not causal.</li><li>Funded counties differ in other ways (defense firms and labs cluster in big metros). Small-count mean reversion is a risk.</li><li>Patents are one innovation measure, credited to the first inventor only. Place of performance can differ from where research happens.</li><li>Window: funding FY2010-12 precedes 2013-17 filings, which are mostly granted by 2025.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>9 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 6 rows — 1366 ms</summary><pre><code>SELECT year, SUM(CASE WHEN funding_agency='Department of Defense' THEN obligations_usd_thousand END) dod, SUM(obligations_usd_thousand) tot FROM research.nsf_federal_rd_by_state WHERE state_fips IS NOT NULL GROUP BY year ORDER BY year</code></pre></details>
-<details class="sqltoggle"><summary>query — 5 rows — 7990 ms</summary><pre><code>SELECT state_fips, SUM(patent_count) pats FROM patents.patent_activity_by_county WHERE grant_year=2012 GROUP BY state_fips ORDER BY pats DESC FETCH FIRST 5 ROWS ONLY</code></pre></details>
-<details class="sqltoggle"><summary>query — 265 rows — 6427 ms</summary><pre><code>SELECT state_fips, grant_year, SUM(patent_count) pats FROM patents.patent_activity_by_county WHERE grant_year IN (2012,2015,2018,2019,2024) AND state_fips IS NOT NULL GROUP BY state_fips, grant_year ORDER BY state_fips, grant_year</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>WITH p AS (SELECT state_fips, grant_year, SUM(patent_count) pats FROM patents.patent_activity_by_county WHERE grant_year IN (2012,2015,2019,2022) AND state_fips IS NOT NULL AND state_fips NOT IN ('60','66','69','72','78','11') GROUP BY state_fips, grant_year), w AS (SELECT state_fips, SUM(CASE WHEN grant_year=2012 THEN pats END) p12, SUM(CASE WHEN grant_year=2015 THEN pats END) p15, SUM(CASE WHEN grant_year=2019 THEN pats END) p19, SUM(CASE WHEN grant_year=2022 THEN pats END) p22 FROM p GROUP BY state_fips), d AS (SELECT state_fips, SUM(CASE WHEN &quot;year&quot;=2019 AND funding_agency='Department of Defense' THEN obligations_usd_thousand END) dod19, SUM(CASE WHEN &quot;year&quot;=2019 THEN obligations_usd_thousand END) tot19 FROM research.nsf_federal_rd_by_state WHERE state_fips IS NOT NULL GROUP BY state_fips) SELECT w.state_fips, LN(d.dod19) ldod, LN(d.dod19/d.tot19) dshare, LN(w.p12) lp12, LN(w.p15) lp15, LN(w.p19) lp19, LN(w.p22) lp22, LN(w.p19)-LN(w.p12) g12_19, LN(w.p22)-LN(w.p19) g19_22 FROM w JOIN d ON d.state_fips=w.state_fips WHERE d.dod19&gt;0 AND w.p12&gt;0 AND w.p22&gt;0</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 3775 ms</summary><pre><code>WITH panel AS (WITH p AS (SELECT state_fips, grant_year, SUM(patent_count) pats FROM patents.patent_activity_by_county WHERE grant_year IN (2012,2015,2019,2022) AND state_fips IS NOT NULL AND state_fips NOT IN ('60','66','69','72','78','11') GROUP BY state_fips, grant_year), w AS (SELECT state_fips, SUM(CASE WHEN grant_year=2012 THEN pats END) p12, SUM(CASE WHEN grant_year=2015 THEN pats END) p15, SUM(CASE WHEN grant_year=2019 THEN pats END) p19, SUM(CASE WHEN grant_year=2022 THEN pats END) p22 FROM p GROUP BY state_fips), d AS (SELECT state_fips, SUM(CASE WHEN &quot;year&quot;=2019 AND funding_agency='Department of Defense' THEN obligations_usd_thousand END) dod19, SUM(CASE WHEN &quot;year&quot;=2019 THEN obligations_usd_thousand END) tot19 FROM research.nsf_federal_rd_by_state WHERE state_fips IS NOT NULL GROUP BY state_fips) SELECT w.state_fips, LN(d.dod19) ldod, LN(d.dod19/d.tot19) dshare, LN(w.p12) lp12, LN(w.p15) lp15, LN(w.p19) lp19, LN(w.p22) lp22, LN(w.p19)-LN(w.p12) g12_19, LN(w.p22)-LN(w.p19) g19_22 FROM w JOIN d ON d.state_fips=w.state_fips WHERE d.dod19&gt;0 AND w.p12&gt;0 AND w.p22&gt;0) SELECT COUNT(*) n, corr(ldod,lp12) r_pre_level, corr(ldod,lp22) r_post_level, corr(ldod,g12_19) r_g_pre, corr(ldod,g19_22) r_g_post, corr(lp12,g19_22) r_base_growth FROM panel</code></pre></details>
-<details class="sqltoggle"><summary>ols_regression — 7384 ms</summary><pre><code>WITH panel AS (WITH p AS (SELECT state_fips, grant_year, SUM(patent_count) pats FROM patents.patent_activity_by_county WHERE grant_year IN (2012,2015,2019,2022) AND state_fips IS NOT NULL AND state_fips NOT IN ('60','66','69','72','78','11') GROUP BY state_fips, grant_year), w AS (SELECT state_fips, SUM(CASE WHEN grant_year=2012 THEN pats END) p12, SUM(CASE WHEN grant_year=2015 THEN pats END) p15, SUM(CASE WHEN grant_year=2019 THEN pats END) p19, SUM(CASE WHEN grant_year=2022 THEN pats END) p22 FROM p GROUP BY state_fips), d AS (SELECT state_fips, SUM(CASE WHEN &quot;year&quot;=2019 AND funding_agency='Department of Defense' THEN obligations_usd_thousand END) dod19, SUM(CASE WHEN &quot;year&quot;=2019 THEN obligations_usd_thousand END) tot19 FROM research.nsf_federal_rd_by_state WHERE state_fips IS NOT NULL GROUP BY state_fips) SELECT w.state_fips, LN(d.dod19) ldod, LN(d.dod19/d.tot19) dshare, LN(w.p12) lp12, LN(w.p15) lp15, LN(w.p19) lp19, LN(w.p22) lp22, LN(w.p19)-LN(w.p12) g12_19, LN(w.p22)-LN(w.p19) g19_22 FROM w JOIN d ON d.state_fips=w.state_fips WHERE d.dod19&gt;0 AND w.p12&gt;0 AND w.p22&gt;0) SELECT g19_22, ldod, lp12 FROM panel</code></pre></details>
-<details class="sqltoggle"><summary>sensitivity_analysis — 7460 ms</summary><pre><code>WITH panel AS (WITH p AS (SELECT state_fips, grant_year, SUM(patent_count) pats FROM patents.patent_activity_by_county WHERE grant_year IN (2012,2015,2019,2022) AND state_fips IS NOT NULL AND state_fips NOT IN ('60','66','69','72','78','11') GROUP BY state_fips, grant_year), w AS (SELECT state_fips, SUM(CASE WHEN grant_year=2012 THEN pats END) p12, SUM(CASE WHEN grant_year=2015 THEN pats END) p15, SUM(CASE WHEN grant_year=2019 THEN pats END) p19, SUM(CASE WHEN grant_year=2022 THEN pats END) p22 FROM p GROUP BY state_fips), d AS (SELECT state_fips, SUM(CASE WHEN &quot;year&quot;=2019 AND funding_agency='Department of Defense' THEN obligations_usd_thousand END) dod19, SUM(CASE WHEN &quot;year&quot;=2019 THEN obligations_usd_thousand END) tot19 FROM research.nsf_federal_rd_by_state WHERE state_fips IS NOT NULL GROUP BY state_fips) SELECT w.state_fips, LN(d.dod19) ldod, LN(d.dod19/d.tot19) dshare, LN(w.p12) lp12, LN(w.p15) lp15, LN(w.p19) lp19, LN(w.p22) lp22, LN(w.p19)-LN(w.p12) g12_19, LN(w.p22)-LN(w.p19) g19_22 FROM w JOIN d ON d.state_fips=w.state_fips WHERE d.dod19&gt;0 AND w.p12&gt;0 AND w.p22&gt;0) SELECT state_fips, g19_22, ldod, lp12 FROM panel</code></pre></details>
-<details class="sqltoggle"><summary>ols_regression — 7282 ms</summary><pre><code>WITH panel AS (WITH p AS (SELECT state_fips, grant_year, SUM(patent_count) pats FROM patents.patent_activity_by_county WHERE grant_year IN (2012,2015,2019,2022) AND state_fips IS NOT NULL AND state_fips NOT IN ('60','66','69','72','78','11') GROUP BY state_fips, grant_year), w AS (SELECT state_fips, SUM(CASE WHEN grant_year=2012 THEN pats END) p12, SUM(CASE WHEN grant_year=2015 THEN pats END) p15, SUM(CASE WHEN grant_year=2019 THEN pats END) p19, SUM(CASE WHEN grant_year=2022 THEN pats END) p22 FROM p GROUP BY state_fips), d AS (SELECT state_fips, SUM(CASE WHEN &quot;year&quot;=2019 AND funding_agency='Department of Defense' THEN obligations_usd_thousand END) dod19, SUM(CASE WHEN &quot;year&quot;=2019 THEN obligations_usd_thousand END) tot19 FROM research.nsf_federal_rd_by_state WHERE state_fips IS NOT NULL GROUP BY state_fips) SELECT w.state_fips, LN(d.dod19) ldod, LN(d.dod19/d.tot19) dshare, LN(w.p12) lp12, LN(w.p15) lp15, LN(w.p19) lp19, LN(w.p22) lp22, LN(w.p19)-LN(w.p12) g12_19, LN(w.p22)-LN(w.p19) g19_22 FROM w JOIN d ON d.state_fips=w.state_fips WHERE d.dod19&gt;0 AND w.p12&gt;0 AND w.p22&gt;0) SELECT g12_19, ldod, lp12 FROM panel</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 3750 ms</summary><pre><code>WITH p AS (SELECT state_fips, grant_year, SUM(patent_count) pats FROM patents.patent_activity_by_county WHERE grant_year IN (2012,2019,2022) AND state_fips IS NOT NULL AND state_fips NOT IN ('60','66','69','72','78') GROUP BY state_fips, grant_year), w AS (SELECT state_fips, SUM(CASE WHEN grant_year=2012 THEN pats END) p12, SUM(CASE WHEN grant_year=2019 THEN pats END) p19, SUM(CASE WHEN grant_year=2022 THEN pats END) p22 FROM p GROUP BY state_fips), d AS (SELECT state_fips, SUM(CASE WHEN &quot;year&quot;=2019 AND funding_agency='Department of Defense' THEN obligations_usd_thousand END) dod19 FROM research.nsf_federal_rd_by_state WHERE state_fips IS NOT NULL GROUP BY state_fips) SELECT COUNT(*) n, corr(LN(d.dod19),LN(w.p12)) r_pre, corr(LN(d.dod19),LN(w.p22)-LN(w.p19)) r_g FROM w JOIN d ON d.state_fips=w.state_fips WHERE d.dod19&gt;0 AND w.p12&gt;0 AND w.p22&gt;0 AND w.p19&gt;0</code></pre></details>
+<p>11 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 28 rows — 98 ms</summary><pre><code>SELECT table_name FROM information_schema.tables WHERE table_schema IN ('fiscal','research') AND (table_name LIKE '%county%' OR table_name LIKE '%rd%' OR table_name LIKE '%nsf%' OR table_name LIKE '%state%')</code></pre></details>
+<details class="sqltoggle"><summary>query — 5 rows — 22424 ms</summary><pre><code>SELECT pop_county_fips, SUM(federal_action_obligation) AS obl FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2010 AND funding_agency_code = '097' AND product_or_service_code LIKE 'A%' GROUP BY pop_county_fips ORDER BY obl DESC FETCH FIRST 5 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS obl FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2010 AND funding_agency_code = '097' AND product_or_service_code LIKE 'A%' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS obl FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2011 AND funding_agency_code = '097' AND product_or_service_code LIKE 'A%' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS obl FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2012 AND funding_agency_code = '097' AND product_or_service_code LIKE 'A%' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips</code></pre></details>
+<details class="sqltoggle"><summary>query — 5 rows — 5561 ms</summary><pre><code>SELECT l.county_fips AS fips, SUM(CASE WHEN SUBSTRING(a.filing_date,1,4) BETWEEN '2003' AND '2007' THEN 1 ELSE 0 END) AS pre, SUM(CASE WHEN SUBSTRING(a.filing_date,1,4) BETWEEN '2013' AND '2017' THEN 1 ELSE 0 END) AS post FROM patents.patent_inventors i JOIN patents.patent_applications a ON a.patent_id = i.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE i.inventor_sequence = 0 AND l.country_code = 'US' AND SUBSTRING(a.filing_date,1,4) IN ('2003','2004','2005','2006','2007','2013','2014','2015','2016','2017') GROUP BY l.county_fips ORDER BY post DESC FETCH FIRST 5 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT l.state_fips || l.county_fips AS fips, SUM(CASE WHEN SUBSTRING(a.filing_date,1,4) BETWEEN '2003' AND '2007' THEN 1 ELSE 0 END) AS pre, SUM(CASE WHEN SUBSTRING(a.filing_date,1,4) BETWEEN '2013' AND '2017' THEN 1 ELSE 0 END) AS post FROM patents.patent_inventors i JOIN patents.patent_applications a ON a.patent_id = i.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE i.inventor_sequence = 0 AND l.country_code = 'US' AND SUBSTRING(a.filing_date,1,4) IN ('2003','2004','2005','2006','2007','2013','2014','2015','2016','2017') GROUP BY l.state_fips || l.county_fips</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT fips, SUM(obl) AS obl FROM (SELECT * FROM fund_a UNION ALL SELECT * FROM fund_b UNION ALL SELECT * FROM fund_c) GROUP BY fips</code></pre></details>
+<details class="sqltoggle"><summary>query — 5 rows — 37609 ms</summary><pre><code>WITH pat AS (SELECT l.state_fips || l.county_fips AS fips, SUM(CASE WHEN SUBSTRING(a.filing_date,1,4) BETWEEN '2003' AND '2007' THEN 1 ELSE 0 END) AS pre, SUM(CASE WHEN SUBSTRING(a.filing_date,1,4) BETWEEN '2013' AND '2017' THEN 1 ELSE 0 END) AS post FROM patents.patent_inventors i JOIN patents.patent_applications a ON a.patent_id = i.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE i.inventor_sequence = 0 AND l.country_code = 'US' AND SUBSTRING(a.filing_date,1,4) IN ('2003','2004','2005','2006','2007','2013','2014','2015','2016','2017') GROUP BY l.state_fips || l.county_fips), fund AS (WITH fund_a AS (SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS obl FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2010 AND funding_agency_code = '097' AND product_or_service_code LIKE 'A%' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips), fund_b AS (SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS obl FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2011 AND funding_agency_code = '097' AND product_or_service_code LIKE 'A%' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips), fund_c AS (SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS obl FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2012 AND funding_agency_code = '097' AND product_or_service_code LIKE 'A%' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips) SELECT fips, SUM(obl) AS obl FROM (SELECT * FROM fund_a UNION ALL SELECT * FROM fund_b UNION ALL SELECT * FROM fund_c) GROUP BY fips), p AS (SELECT pat.fips, pat.pre, pat.post, COALESCE(fund.obl,0) AS obl FROM pat LEFT JOIN fund ON fund.fips = pat.fips WHERE pat.pre &gt;= 5), g AS (SELECT *, CASE WHEN obl &lt;= 0 THEN 'none' WHEN obl &lt; 1e6 THEN 'a &lt;1M' WHEN obl &lt; 2e7 THEN 'b 1-20M' WHEN obl &lt; 2e8 THEN 'c 20-200M' ELSE 'd &gt;200M' END AS grp FROM p) SELECT grp, COUNT(*) AS n, SUM(pre) AS pre, SUM(post) AS post, SUM(post)*1.0/SUM(pre) AS pooled_ratio, median(post*1.0/pre) AS med_ratio, AVG(post*1.0/pre) AS mean_ratio, median(pre) AS med_pre FROM g GROUP BY grp ORDER BY grp</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT pat.fips, ln(pat.post*1.0/pat.pre) AS lg, ln(pat.pre) AS lpre, ln(1+COALESCE(fund.obl,0)/1e6) AS lfund, CASE WHEN COALESCE(fund.obl,0)&gt;0 THEN 1 ELSE 0 END AS funded, COALESCE(fund.obl,0) AS obl FROM pat LEFT JOIN fund ON fund.fips = pat.fips WHERE pat.pre &gt;= 5 AND pat.post &gt;= 1</code></pre></details>
+<details class="sqltoggle"><summary>ols_regression — 28453 ms</summary><pre><code>WITH panel AS (WITH pat AS (SELECT l.state_fips || l.county_fips AS fips, SUM(CASE WHEN SUBSTRING(a.filing_date,1,4) BETWEEN '2003' AND '2007' THEN 1 ELSE 0 END) AS pre, SUM(CASE WHEN SUBSTRING(a.filing_date,1,4) BETWEEN '2013' AND '2017' THEN 1 ELSE 0 END) AS post FROM patents.patent_inventors i JOIN patents.patent_applications a ON a.patent_id = i.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE i.inventor_sequence = 0 AND l.country_code = 'US' AND SUBSTRING(a.filing_date,1,4) IN ('2003','2004','2005','2006','2007','2013','2014','2015','2016','2017') GROUP BY l.state_fips || l.county_fips), fund AS (WITH fund_a AS (SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS obl FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2010 AND funding_agency_code = '097' AND product_or_service_code LIKE 'A%' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips), fund_b AS (SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS obl FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2011 AND funding_agency_code = '097' AND product_or_service_code LIKE 'A%' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips), fund_c AS (SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS obl FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2012 AND funding_agency_code = '097' AND product_or_service_code LIKE 'A%' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips) SELECT fips, SUM(obl) AS obl FROM (SELECT * FROM fund_a UNION ALL SELECT * FROM fund_b UNION ALL SELECT * FROM fund_c) GROUP BY fips) SELECT pat.fips, ln(pat.post*1.0/pat.pre) AS lg, ln(pat.pre) AS lpre, ln(1+COALESCE(fund.obl,0)/1e6) AS lfund, CASE WHEN COALESCE(fund.obl,0)&gt;0 THEN 1 ELSE 0 END AS funded, COALESCE(fund.obl,0) AS obl FROM pat LEFT JOIN fund ON fund.fips = pat.fips WHERE pat.pre &gt;= 5 AND pat.post &gt;= 1) SELECT lfund, lpre, lg FROM panel WHERE funded = 1</code></pre></details>
 
 </section>
 <footer>

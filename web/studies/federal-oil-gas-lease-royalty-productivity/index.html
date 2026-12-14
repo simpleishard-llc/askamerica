@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>A leased federal oil and gas acre returned about $338 in royalties in FY2025 (median state: $19; New Mexico alone: $1,370)</title>
+<title>Federal onshore oil and gas leasing returned about $339 in royalties per leased acre in FY2025, but the typical state returned about $19 and New Mexico about $1,370</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -96,28 +96,6 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);font-si
 figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:1px solid var(--rule)}
 .dl{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;text-decoration:none;color:var(--muted);letter-spacing:.03em}
 .dl:hover{color:var(--link)}
-@media screen{
-#s3-t1-s1:checked ~ table tbody.s0{display:none}
-#s3-t1-s1:checked ~ table tbody.s1{display:table-row-group}
-#s3-t1-s1:checked ~ table label[for="s3-t1-s1"]{color:var(--link)}
-#s3-t1-s1:checked ~ table label[for="s3-t1-s1"] .srtcue{opacity:1}
-#s3-t1-s1:checked ~ .srtreset{display:inline-block}
-#s3-t1-s2:checked ~ table tbody.s0{display:none}
-#s3-t1-s2:checked ~ table tbody.s2{display:table-row-group}
-#s3-t1-s2:checked ~ table label[for="s3-t1-s2"]{color:var(--link)}
-#s3-t1-s2:checked ~ table label[for="s3-t1-s2"] .srtcue{opacity:1}
-#s3-t1-s2:checked ~ .srtreset{display:inline-block}
-#s3-t1-s3:checked ~ table tbody.s0{display:none}
-#s3-t1-s3:checked ~ table tbody.s3{display:table-row-group}
-#s3-t1-s3:checked ~ table label[for="s3-t1-s3"]{color:var(--link)}
-#s3-t1-s3:checked ~ table label[for="s3-t1-s3"] .srtcue{opacity:1}
-#s3-t1-s3:checked ~ .srtreset{display:inline-block}
-#s3-t1-s4:checked ~ table tbody.s0{display:none}
-#s3-t1-s4:checked ~ table tbody.s4{display:table-row-group}
-#s3-t1-s4:checked ~ table label[for="s3-t1-s4"]{color:var(--link)}
-#s3-t1-s4:checked ~ table label[for="s3-t1-s4"] .srtcue{opacity:1}
-#s3-t1-s4:checked ~ .srtreset{display:inline-block}
-}
 </style>
 </head>
 <body>
@@ -129,8 +107,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>A leased federal oil and gas acre returned about $338 in royalties in FY2025 (median state: $19; New Mexico alone: $1,370)</h1>
-<p class="subtitle">ONRR federal onshore oil and gas royalties / BLM leased acres, FY2025, 31 leased states</p>
+<h1>Federal onshore oil and gas leasing returned about $339 in royalties per leased acre in FY2025, but the typical state returned about $19 and New Mexico about $1,370</h1>
+<p class="subtitle">ONRR royalties (Federal, Onshore, Oil &amp; Gas) over BLM acreage in effect, FY2025, 31 leased states</p>
 </header>
 <figure class="board">
 <!--
@@ -150,7 +128,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 446" width="880" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 732" width="880" height="732" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -177,219 +155,201 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Federal onshore oil and gas royalty per leased acre</text>
-  <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">FY2025 $ per leased acre, by state (top 12)</text>
-    <g id="p1-gridlines">
-      <line class="grid" x1="87" y1="56" x2="87" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-0" class="tick" x="87" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
-      <line class="grid" x1="124.43" y1="56" x2="124.43" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-1" class="tick" x="124.43" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">200</text>
-      <line class="grid" x1="161.86" y1="56" x2="161.86" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-2" class="tick" x="161.86" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">400</text>
-      <line class="grid" x1="199.29" y1="56" x2="199.29" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-3" class="tick" x="199.29" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">600</text>
-      <line class="grid" x1="236.71" y1="56" x2="236.71" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-4" class="tick" x="236.71" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">800</text>
-      <line class="grid" x1="274.14" y1="56" x2="274.14" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-5" class="tick" x="274.14" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1,000</text>
-      <line class="grid" x1="311.57" y1="56" x2="311.57" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-6" class="tick" x="311.57" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1,200</text>
-      <line class="grid" x1="349" y1="56" x2="349" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-7" class="tick" x="349" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1,400</text>
-    </g>
-    <g id="p1-axes">
-      <line class="axis" x1="87" y1="56" x2="87" y2="276" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="87" y1="276" x2="349" y2="276" stroke="#9ca3af" stroke-width="1"/>
-    </g>
-    <g id="p1-category-axis-labels">
-      <text id="p1-xtick-new-mexico" class="tick" x="79" y="69.17" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">New Mexico</text>
-      <text id="p1-xtick-california" class="tick" x="79" y="87.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">California</text>
-      <text id="p1-xtick-north-dakota" class="tick" x="79" y="105.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">North Dakota</text>
-      <text id="p1-xtick-louisiana" class="tick" x="79" y="124.17" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Louisiana</text>
-      <text id="p1-xtick-wyoming" class="tick" x="79" y="142.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Wyoming</text>
-      <text id="p1-xtick-colorado" class="tick" x="79" y="160.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Colorado</text>
-      <text id="p1-xtick-oklahoma" class="tick" x="79" y="179.17" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Oklahoma</text>
-      <text id="p1-xtick-texas" class="tick" x="79" y="197.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Texas</text>
-      <text id="p1-xtick-utah" class="tick" x="79" y="215.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Utah</text>
-      <text id="p1-xtick-alaska" class="tick" x="79" y="234.17" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Alaska</text>
-      <text id="p1-xtick-montana" class="tick" x="79" y="252.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Montana</text>
-      <text id="p1-xtick-nevada" class="tick" x="79" y="270.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Nevada</text>
-    </g>
-    <g id="p1-series-leased-acre" class="series">
-      <g class="hover">
-        <title>New Mexico — $/leased acre: 1,370</title>
-        <rect id="p1-mark-leased-acre-new-mexico" class="bar" x="87" y="59.30" width="256.39" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="87" y="56.67" width="262" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-leased-acre-new-mexico" class="value-label" x="347.39" y="69.17" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">1,370</text>
-      <g class="hover">
-        <title>California — $/leased acre: 591</title>
-        <rect id="p1-mark-leased-acre-california" class="bar" x="87" y="77.63" width="110.60" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="87" y="75.00" width="262" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-leased-acre-california" class="value-label" x="201.60" y="87.50" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">591</text>
-      <g class="hover">
-        <title>North Dakota — $/leased acre: 512</title>
-        <rect id="p1-mark-leased-acre-north-dakota" class="bar" x="87" y="95.97" width="95.82" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="87" y="93.33" width="262" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-leased-acre-north-dakota" class="value-label" x="186.82" y="105.83" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">512</text>
-      <g class="hover">
-        <title>Louisiana — $/leased acre: 155</title>
-        <rect id="p1-mark-leased-acre-louisiana" class="bar" x="87" y="114.30" width="29.01" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="87" y="111.67" width="262" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-leased-acre-louisiana" class="value-label" x="120.01" y="124.17" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">155</text>
-      <g class="hover">
-        <title>Wyoming — $/leased acre: 113</title>
-        <rect id="p1-mark-leased-acre-wyoming" class="bar" x="87" y="132.63" width="21.15" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="87" y="130" width="262" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-leased-acre-wyoming" class="value-label" x="112.15" y="142.50" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">113</text>
-      <g class="hover">
-        <title>Colorado — $/leased acre: 92</title>
-        <rect id="p1-mark-leased-acre-colorado" class="bar" x="87" y="150.97" width="17.22" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="87" y="148.33" width="262" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-leased-acre-colorado" class="value-label" x="108.22" y="160.83" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">92</text>
-      <g class="hover">
-        <title>Oklahoma — $/leased acre: 73</title>
-        <rect id="p1-mark-leased-acre-oklahoma" class="bar" x="87" y="169.30" width="13.66" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="87" y="166.67" width="262" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-leased-acre-oklahoma" class="value-label" x="104.66" y="179.17" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">73</text>
-      <g class="hover">
-        <title>Texas — $/leased acre: 70</title>
-        <rect id="p1-mark-leased-acre-texas" class="bar" x="87" y="187.63" width="13.10" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="87" y="185" width="262" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-leased-acre-texas" class="value-label" x="104.10" y="197.50" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">70</text>
-      <g class="hover">
-        <title>Utah — $/leased acre: 59</title>
-        <rect id="p1-mark-leased-acre-utah" class="bar" x="87" y="205.97" width="11.04" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="87" y="203.33" width="262" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-leased-acre-utah" class="value-label" x="102.04" y="215.83" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">59</text>
-      <g class="hover">
-        <title>Alaska — $/leased acre: 23</title>
-        <rect id="p1-mark-leased-acre-alaska" class="bar" x="87" y="224.30" width="4.30" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="87" y="221.67" width="262" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-leased-acre-alaska" class="value-label" x="95.30" y="234.17" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">23</text>
-      <g class="hover">
-        <title>Montana — $/leased acre: 13</title>
-        <rect id="p1-mark-leased-acre-montana" class="bar" x="87" y="242.63" width="2.43" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="87" y="240" width="262" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-leased-acre-montana" class="value-label" x="93.43" y="252.50" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">13</text>
-      <g class="hover">
-        <title>Nevada — $/leased acre: 2.3</title>
-        <rect id="p1-mark-leased-acre-nevada" class="bar" x="87" y="260.97" width="0.43" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="87" y="258.33" width="262" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-leased-acre-nevada" class="value-label" x="91.43" y="270.83" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">2.3</text>
-    </g>
-    <g id="p1-annotations"><!-- panel annotations --></g>
-  </svg>
-  <rect class="panel-edge" x="448" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="448" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">National $ per leased acre, FY2015-2025</text>
+  <rect class="dash-bg" x="0" y="0" width="880" height="732" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Royalty per leased acre, FY2025</text>
+  <g id="p1-stat">
+  <rect class="panel-edge" x="20" y="144" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="36" y="180" fill="#6b7280">National royalty per leased acre</text>
+  <text class="stat-value" x="36" y="210" fill="#1f2328">$339</text>
+  </g>
+  <text class="caption" x="24" y="345" fill="#6b7280">$7.226B / 21.39M acres</text>
+  <rect class="panel-edge" x="448" y="64" width="412" height="300" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="448" y="64" width="412" height="300" viewBox="0 0 412 300" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="300" class="chart-bg" fill="#ffffff"/>
+    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Royalty per leased acre by state, top 10 ($)</text>
     <g id="p2-gridlines">
-      <line class="grid" x1="49" y1="263.84" x2="390" y2="263.84" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-0" class="tick" x="41" y="267.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="49" y1="211.88" x2="390" y2="211.88" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-1" class="tick" x="41" y="215.88" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">100</text>
-      <line class="grid" x1="49" y1="159.92" x2="390" y2="159.92" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-2" class="tick" x="41" y="163.92" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">200</text>
-      <line class="grid" x1="49" y1="107.96" x2="390" y2="107.96" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-3" class="tick" x="41" y="111.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">300</text>
-      <line class="grid" x1="49" y1="56.00" x2="390" y2="56.00" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-4" class="tick" x="41" y="60.00" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">400</text>
+      <line class="grid" x1="33" y1="56" x2="33" y2="246" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-0" class="tick" x="33" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
+      <line class="grid" x1="84" y1="56" x2="84" y2="246" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-1" class="tick" x="84" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">200</text>
+      <line class="grid" x1="135" y1="56" x2="135" y2="246" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-2" class="tick" x="135" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">400</text>
+      <line class="grid" x1="186" y1="56" x2="186" y2="246" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-3" class="tick" x="186" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">600</text>
+      <line class="grid" x1="237" y1="56" x2="237" y2="246" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-4" class="tick" x="237" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">800</text>
+      <line class="grid" x1="288" y1="56" x2="288" y2="246" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-5" class="tick" x="288" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1,000</text>
+      <line class="grid" x1="339" y1="56" x2="339" y2="246" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-6" class="tick" x="339" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1,200</text>
+      <line class="grid" x1="390" y1="56" x2="390" y2="246" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-7" class="tick" x="390" y="262" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1,400</text>
     </g>
     <g id="p2-axes">
-      <line class="axis" x1="49" y1="56" x2="49" y2="263.84" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="49" y1="263.84" x2="390" y2="263.84" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="33" y1="56" x2="33" y2="246" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="33" y1="246" x2="390" y2="246" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <g id="p2-x-axis-labels">
-      <text id="p2-xtick-2015" class="tick" x="64.50" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 64.50 277.84)">2015</text>
-      <text id="p2-xtick-2016" class="tick" x="95.50" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 95.50 277.84)">2016</text>
-      <text id="p2-xtick-2017" class="tick" x="126.50" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 126.50 277.84)">2017</text>
-      <text id="p2-xtick-2018" class="tick" x="157.50" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 157.50 277.84)">2018</text>
-      <text id="p2-xtick-2019" class="tick" x="188.50" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 188.50 277.84)">2019</text>
-      <text id="p2-xtick-2020" class="tick" x="219.50" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 219.50 277.84)">2020</text>
-      <text id="p2-xtick-2021" class="tick" x="250.50" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 250.50 277.84)">2021</text>
-      <text id="p2-xtick-2022" class="tick" x="281.50" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 281.50 277.84)">2022</text>
-      <text id="p2-xtick-2023" class="tick" x="312.50" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 312.50 277.84)">2023</text>
-      <text id="p2-xtick-2024" class="tick" x="343.50" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 343.50 277.84)">2024</text>
-      <text id="p2-xtick-2025" class="tick" x="374.50" y="277.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 374.50 277.84)">2025</text>
+    <g id="p2-category-axis-labels">
+      <text id="p2-xtick-nm" class="tick" x="25" y="69.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NM</text>
+      <text id="p2-xtick-ca" class="tick" x="25" y="88.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">CA</text>
+      <text id="p2-xtick-nd" class="tick" x="25" y="107.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">ND</text>
+      <text id="p2-xtick-la" class="tick" x="25" y="126.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">LA</text>
+      <text id="p2-xtick-wy" class="tick" x="25" y="145.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">WY</text>
+      <text id="p2-xtick-co" class="tick" x="25" y="164.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">CO</text>
+      <text id="p2-xtick-ok" class="tick" x="25" y="183.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">OK</text>
+      <text id="p2-xtick-ut" class="tick" x="25" y="202.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">UT</text>
+      <text id="p2-xtick-ak" class="tick" x="25" y="221.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">AK</text>
+      <text id="p2-xtick-mt" class="tick" x="25" y="240.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">MT</text>
     </g>
     <g id="p2-series-leased-acre" class="series">
-      <path id="p2-line-leased-acre" class="line" d="M 64.50 224.87 L 95.50 235.26 L 126.50 225.91 L 157.50 215.00 L 188.50 204.61 L 219.50 218.63 L 250.50 185.38 L 281.50 84.58 L 312.50 75.23 L 343.50 92.37 L 374.50 88.22" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <g class="hover">
-        <title>2015 — $/leased acre: 75</title>
-        <circle id="p2-mark-leased-acre-2015" class="point" cx="64.50" cy="224.87" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="64.50" cy="224.87" r="8" fill="#000" fill-opacity="0"/>
+        <title>NM — $/leased acre: 1,370</title>
+        <rect id="p2-mark-leased-acre-nm" class="bar" x="33" y="59.42" width="349.35" height="11.16" fill="#2563eb"/>
+        <rect class="hit" x="33" y="57" width="357" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2016 — $/leased acre: 55</title>
-        <circle id="p2-mark-leased-acre-2016" class="point" cx="95.50" cy="235.26" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="95.50" cy="235.26" r="8" fill="#000" fill-opacity="0"/>
+        <title>CA — $/leased acre: 591</title>
+        <rect id="p2-mark-leased-acre-ca" class="bar" x="33" y="78.42" width="150.71" height="11.16" fill="#2563eb"/>
+        <rect class="hit" x="33" y="76" width="357" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2017 — $/leased acre: 73</title>
-        <circle id="p2-mark-leased-acre-2017" class="point" cx="126.50" cy="225.91" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="126.50" cy="225.91" r="8" fill="#000" fill-opacity="0"/>
+        <title>ND — $/leased acre: 511</title>
+        <rect id="p2-mark-leased-acre-nd" class="bar" x="33" y="97.42" width="130.31" height="11.16" fill="#2563eb"/>
+        <rect class="hit" x="33" y="95" width="357" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2018 — $/leased acre: 94</title>
-        <circle id="p2-mark-leased-acre-2018" class="point" cx="157.50" cy="215.00" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="157.50" cy="215.00" r="8" fill="#000" fill-opacity="0"/>
+        <title>LA — $/leased acre: 155</title>
+        <rect id="p2-mark-leased-acre-la" class="bar" x="33" y="116.42" width="39.53" height="11.16" fill="#2563eb"/>
+        <rect class="hit" x="33" y="114" width="357" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2019 — $/leased acre: 114</title>
-        <circle id="p2-mark-leased-acre-2019" class="point" cx="188.50" cy="204.61" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="188.50" cy="204.61" r="8" fill="#000" fill-opacity="0"/>
+        <title>WY — $/leased acre: 113</title>
+        <rect id="p2-mark-leased-acre-wy" class="bar" x="33" y="135.42" width="28.81" height="11.16" fill="#2563eb"/>
+        <rect class="hit" x="33" y="133" width="357" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2020 — $/leased acre: 87</title>
-        <circle id="p2-mark-leased-acre-2020" class="point" cx="219.50" cy="218.63" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="219.50" cy="218.63" r="8" fill="#000" fill-opacity="0"/>
+        <title>CO — $/leased acre: 92</title>
+        <rect id="p2-mark-leased-acre-co" class="bar" x="33" y="154.42" width="23.46" height="11.16" fill="#2563eb"/>
+        <rect class="hit" x="33" y="152" width="357" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2021 — $/leased acre: 151</title>
-        <circle id="p2-mark-leased-acre-2021" class="point" cx="250.50" cy="185.38" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="250.50" cy="185.38" r="8" fill="#000" fill-opacity="0"/>
+        <title>OK — $/leased acre: 73</title>
+        <rect id="p2-mark-leased-acre-ok" class="bar" x="33" y="173.42" width="18.62" height="11.16" fill="#2563eb"/>
+        <rect class="hit" x="33" y="171" width="357" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2022 — $/leased acre: 345</title>
-        <circle id="p2-mark-leased-acre-2022" class="point" cx="281.50" cy="84.58" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="281.50" cy="84.58" r="8" fill="#000" fill-opacity="0"/>
+        <title>UT — $/leased acre: 59</title>
+        <rect id="p2-mark-leased-acre-ut" class="bar" x="33" y="192.42" width="15.05" height="11.16" fill="#2563eb"/>
+        <rect class="hit" x="33" y="190" width="357" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2023 — $/leased acre: 363</title>
-        <circle id="p2-mark-leased-acre-2023" class="point" cx="312.50" cy="75.23" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="312.50" cy="75.23" r="8" fill="#000" fill-opacity="0"/>
+        <title>AK — $/leased acre: 23</title>
+        <rect id="p2-mark-leased-acre-ak" class="bar" x="33" y="211.42" width="5.87" height="11.16" fill="#2563eb"/>
+        <rect class="hit" x="33" y="209" width="357" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2024 — $/leased acre: 330</title>
-        <circle id="p2-mark-leased-acre-2024" class="point" cx="343.50" cy="92.37" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="343.50" cy="92.37" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2025 — $/leased acre: 338</title>
-        <circle id="p2-mark-leased-acre-2025" class="point" cx="374.50" cy="88.22" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="374.50" cy="88.22" r="8" fill="#000" fill-opacity="0"/>
+        <title>MT — $/leased acre: 13</title>
+        <rect id="p2-mark-leased-acre-mt" class="bar" x="33" y="230.42" width="3.31" height="11.16" fill="#2563eb"/>
+        <rect class="hit" x="33" y="228" width="357" height="16" fill="#000" fill-opacity="0"/>
       </g>
     </g>
     <g id="p2-annotations"><!-- panel annotations --></g>
   </svg>
+  <rect class="panel-edge" x="20" y="380" width="412" height="300" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="380" width="412" height="300" viewBox="0 0 412 300" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="300" class="chart-bg" fill="#ffffff"/>
+    <text id="p3-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="13" style="font-size:13px" font-weight="600" text-anchor="middle">National royalty per leased acre, FY2015-2025 ($)</text>
+    <g id="p3-gridlines">
+      <line class="grid" x1="49" y1="233.84" x2="390" y2="233.84" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-0" class="tick" x="41" y="237.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="49" y1="189.38" x2="390" y2="189.38" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-1" class="tick" x="41" y="193.38" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">100</text>
+      <line class="grid" x1="49" y1="144.92" x2="390" y2="144.92" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-2" class="tick" x="41" y="148.92" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">200</text>
+      <line class="grid" x1="49" y1="100.46" x2="390" y2="100.46" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-3" class="tick" x="41" y="104.46" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">300</text>
+      <line class="grid" x1="49" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-4" class="tick" x="41" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">400</text>
+    </g>
+    <g id="p3-axes">
+      <line class="axis" x1="49" y1="56" x2="49" y2="233.84" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="49" y1="233.84" x2="390" y2="233.84" stroke="#9ca3af" stroke-width="1"/>
+    </g>
+    <g id="p3-x-axis-labels">
+      <text id="p3-xtick-2015" class="tick" x="64.50" y="247.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 64.50 247.84)">2015</text>
+      <text id="p3-xtick-2016" class="tick" x="95.50" y="247.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 95.50 247.84)">2016</text>
+      <text id="p3-xtick-2017" class="tick" x="126.50" y="247.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 126.50 247.84)">2017</text>
+      <text id="p3-xtick-2018" class="tick" x="157.50" y="247.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 157.50 247.84)">2018</text>
+      <text id="p3-xtick-2019" class="tick" x="188.50" y="247.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 188.50 247.84)">2019</text>
+      <text id="p3-xtick-2020" class="tick" x="219.50" y="247.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 219.50 247.84)">2020</text>
+      <text id="p3-xtick-2021" class="tick" x="250.50" y="247.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 250.50 247.84)">2021</text>
+      <text id="p3-xtick-2022" class="tick" x="281.50" y="247.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 281.50 247.84)">2022</text>
+      <text id="p3-xtick-2023" class="tick" x="312.50" y="247.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 312.50 247.84)">2023</text>
+      <text id="p3-xtick-2024" class="tick" x="343.50" y="247.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 343.50 247.84)">2024</text>
+      <text id="p3-xtick-2025" class="tick" x="374.50" y="247.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 374.50 247.84)">2025</text>
+    </g>
+    <g id="p3-series-acre" class="series">
+      <path id="p3-line-acre" class="line" d="M 64.50 200.50 L 95.50 209.39 L 126.50 201.38 L 157.50 191.60 L 188.50 183.16 L 219.50 194.72 L 250.50 166.26 L 281.50 79.56 L 312.50 71.12 L 343.50 85.79 L 374.50 83.12" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <g class="hover">
+        <title>2015 — $/acre: 75</title>
+        <circle id="p3-mark-acre-2015" class="point" cx="64.50" cy="200.50" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="64.50" cy="200.50" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2016 — $/acre: 55</title>
+        <circle id="p3-mark-acre-2016" class="point" cx="95.50" cy="209.39" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="95.50" cy="209.39" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2017 — $/acre: 73</title>
+        <circle id="p3-mark-acre-2017" class="point" cx="126.50" cy="201.38" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="126.50" cy="201.38" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2018 — $/acre: 95</title>
+        <circle id="p3-mark-acre-2018" class="point" cx="157.50" cy="191.60" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="157.50" cy="191.60" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2019 — $/acre: 114</title>
+        <circle id="p3-mark-acre-2019" class="point" cx="188.50" cy="183.16" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="188.50" cy="183.16" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2020 — $/acre: 88</title>
+        <circle id="p3-mark-acre-2020" class="point" cx="219.50" cy="194.72" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="219.50" cy="194.72" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2021 — $/acre: 152</title>
+        <circle id="p3-mark-acre-2021" class="point" cx="250.50" cy="166.26" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="250.50" cy="166.26" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2022 — $/acre: 347</title>
+        <circle id="p3-mark-acre-2022" class="point" cx="281.50" cy="79.56" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="281.50" cy="79.56" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2023 — $/acre: 366</title>
+        <circle id="p3-mark-acre-2023" class="point" cx="312.50" cy="71.12" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="312.50" cy="71.12" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2024 — $/acre: 333</title>
+        <circle id="p3-mark-acre-2024" class="point" cx="343.50" cy="85.79" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="343.50" cy="85.79" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2025 — $/acre: 339</title>
+        <circle id="p3-mark-acre-2025" class="point" cx="374.50" cy="83.12" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="374.50" cy="83.12" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p3-annotations"><!-- panel annotations --></g>
+  </svg>
   <g id="brand">
-  <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="691" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -398,44 +358,41 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="706" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:57376/a/217e4ff16ce9df338c4e704b9f0fcf36.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:65534/a/dea343c622ca41829ef2512ff8333aeb.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Summary</h2>
-<p>In FY2025 federal onshore oil and gas leases paid <strong>$7.23 billion in royalties on 21.4 million leased acres: $338 per leased acre</strong> ($585 per producing acre, on 12.3 million producing acres). The average hides enormous spread. The median state returned only <strong>$18.5 per leased acre</strong> (interquartile range $1.7 to $67). New Mexico returned $1,370 and supplies 78% of the national royalty total; without it the national figure is <strong>$92 per leased acre</strong> ($186 per producing acre). Four of 31 leased states paid nothing (Arizona, Maryland, Oregon, Tennessee). Over time the national figure ranged from $55 (FY2016) to $363 (FY2023).</p>
+<p>In FY2025 federal onshore oil and gas leases returned <strong>$7.23 billion</strong> in royalties on 21.39 million leased acres: <strong>about $339 per leased acre</strong> ($585 per producing acre, 12.35M producing). The spread is huge: across the 31 states with leased acres, the <strong>median is about $19 per leased acre</strong> (interquartile range about $2 to $67; 90th percentile about $155). Four leased states paid $0 (Arizona, Maryland, Tennessee, Oregon) and 13 paid under $10. New Mexico alone paid $5.64B (78% of the total, about $1,370 per leased acre); without New Mexico the national figure is about $92 per leased acre ($186 per producing acre).</p>
 </section>
 <section>
-<h2>Method</h2>
-<p>Royalties: lands.onrr_revenues, land_class Federal, Onshore, Oil &amp; Gas, revenue_type Royalties, summed by state. Acres: lands.blm_oil_gas_acreage (leased = acreage in effect, producing = producing leases). The join is driven from the acreage table so zero-royalty states stay in. Offshore royalties are excluded. All onshore royalty states matched an acreage row (none dropped).</p>
+<h2>Method and checks</h2>
+<p>Royalties: lands.onrr_revenues, land_class Federal, Onshore, revenue_type Royalties, Oil &amp; Gas, FY2025, by state. Acres: lands.blm_oil_gas_acreage (acreage in effect and producing), driven from the acreage side so zero-royalty states stay in. Total reconciles to the CRS FY2025 onshore oil and gas disbursement figure of $7.324B within about 1.3% (disbursements include other revenue types and timing, so this is a loose check).</p><p>Why states differ: yield per producing acre varies far more than the producing share of leased acres. In log terms across the 27 states with positive royalties and producing acres, yield accounts for essentially all of the variance (about 106%) and the producing share about 14%; shares sum above 100% because the two are negatively correlated (-0.26). Alaska has 2.58M leased acres but only 53k producing ($23 per leased acre); Wyoming has 6.7M leased, 57% producing ($113); New Mexico is 92% producing and extremely productive per producing acre ($1,483).</p><p>Over time the national figure moved from $55 per leased acre (FY2016) to $339 (FY2025), tracking prices and Permian output.</p>
 </section>
 <section>
-<h2>Cross-state variation (all 31 leased states)</h2>
-<input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s0" checked><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s1"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s2"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s3"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s4"><table><tr><th><label class="srth" for="s3-t1-s1">State<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s3-t1-s2">Royalty $M<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s3">$/leased acre<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s4">$/producing acre<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>New Mexico</td><td>5,637</td><td>1,370</td><td>1,483</td></tr><tr><td>North Dakota</td><td>331</td><td>512</td><td>562</td></tr><tr><td>California</td><td>63</td><td>591</td><td>801</td></tr><tr><td>Louisiana</td><td>21</td><td>155</td><td>374</td></tr><tr><td>Wyoming</td><td>751</td><td>113</td><td>197</td></tr><tr><td>Colorado</td><td>186</td><td>92</td><td>126</td></tr><tr><td>Oklahoma</td><td>11.6</td><td>73</td><td>78</td></tr><tr><td>Texas</td><td>19</td><td>70</td><td>108</td></tr><tr><td>Utah</td><td>119</td><td>59</td><td>115</td></tr><tr><td>Alaska</td><td>58</td><td>23</td><td>1,094</td></tr><tr><td>Montana</td><td>18</td><td>13</td><td>29</td></tr><tr><td>Nevada</td><td>1.2</td><td>2.3</td><td>41</td></tr><tr><td>Kentucky / W. Virginia / Idaho / New York</td><td>&lt;0.1 each</td><td>0.1 to 1.5</td><td>0.2 to 1.5</td></tr><tr><td>Arizona, Maryland, Oregon, Tennessee</td><td>0</td><td>0</td><td>n/a (0 for Tennessee)</td></tr></tbody><tbody class="srt s1"><tr><td>Alaska</td><td>58</td><td>23</td><td>1,094</td></tr><tr><td>Arizona, Maryland, Oregon, Tennessee</td><td>0</td><td>0</td><td>n/a (0 for Tennessee)</td></tr><tr><td>California</td><td>63</td><td>591</td><td>801</td></tr><tr><td>Colorado</td><td>186</td><td>92</td><td>126</td></tr><tr><td>Kentucky / W. Virginia / Idaho / New York</td><td>&lt;0.1 each</td><td>0.1 to 1.5</td><td>0.2 to 1.5</td></tr><tr><td>Louisiana</td><td>21</td><td>155</td><td>374</td></tr><tr><td>Montana</td><td>18</td><td>13</td><td>29</td></tr><tr><td>Nevada</td><td>1.2</td><td>2.3</td><td>41</td></tr><tr><td>New Mexico</td><td>5,637</td><td>1,370</td><td>1,483</td></tr><tr><td>North Dakota</td><td>331</td><td>512</td><td>562</td></tr><tr><td>Oklahoma</td><td>11.6</td><td>73</td><td>78</td></tr><tr><td>Texas</td><td>19</td><td>70</td><td>108</td></tr><tr><td>Utah</td><td>119</td><td>59</td><td>115</td></tr><tr><td>Wyoming</td><td>751</td><td>113</td><td>197</td></tr></tbody><tbody class="srt s2"><tr><td>New Mexico</td><td>5,637</td><td>1,370</td><td>1,483</td></tr><tr><td>Wyoming</td><td>751</td><td>113</td><td>197</td></tr><tr><td>North Dakota</td><td>331</td><td>512</td><td>562</td></tr><tr><td>Colorado</td><td>186</td><td>92</td><td>126</td></tr><tr><td>Utah</td><td>119</td><td>59</td><td>115</td></tr><tr><td>California</td><td>63</td><td>591</td><td>801</td></tr><tr><td>Alaska</td><td>58</td><td>23</td><td>1,094</td></tr><tr><td>Louisiana</td><td>21</td><td>155</td><td>374</td></tr><tr><td>Texas</td><td>19</td><td>70</td><td>108</td></tr><tr><td>Montana</td><td>18</td><td>13</td><td>29</td></tr><tr><td>Oklahoma</td><td>11.6</td><td>73</td><td>78</td></tr><tr><td>Nevada</td><td>1.2</td><td>2.3</td><td>41</td></tr><tr><td>Kentucky / W. Virginia / Idaho / New York</td><td>&lt;0.1 each</td><td>0.1 to 1.5</td><td>0.2 to 1.5</td></tr><tr><td>Arizona, Maryland, Oregon, Tennessee</td><td>0</td><td>0</td><td>n/a (0 for Tennessee)</td></tr></tbody><tbody class="srt s3"><tr><td>New Mexico</td><td>5,637</td><td>1,370</td><td>1,483</td></tr><tr><td>California</td><td>63</td><td>591</td><td>801</td></tr><tr><td>North Dakota</td><td>331</td><td>512</td><td>562</td></tr><tr><td>Louisiana</td><td>21</td><td>155</td><td>374</td></tr><tr><td>Wyoming</td><td>751</td><td>113</td><td>197</td></tr><tr><td>Colorado</td><td>186</td><td>92</td><td>126</td></tr><tr><td>Oklahoma</td><td>11.6</td><td>73</td><td>78</td></tr><tr><td>Texas</td><td>19</td><td>70</td><td>108</td></tr><tr><td>Utah</td><td>119</td><td>59</td><td>115</td></tr><tr><td>Alaska</td><td>58</td><td>23</td><td>1,094</td></tr><tr><td>Montana</td><td>18</td><td>13</td><td>29</td></tr><tr><td>Nevada</td><td>1.2</td><td>2.3</td><td>41</td></tr><tr><td>Arizona, Maryland, Oregon, Tennessee</td><td>0</td><td>0</td><td>n/a (0 for Tennessee)</td></tr><tr><td>Kentucky / W. Virginia / Idaho / New York</td><td>&lt;0.1 each</td><td>0.1 to 1.5</td><td>0.2 to 1.5</td></tr></tbody><tbody class="srt s4"><tr><td>New Mexico</td><td>5,637</td><td>1,370</td><td>1,483</td></tr><tr><td>Alaska</td><td>58</td><td>23</td><td>1,094</td></tr><tr><td>California</td><td>63</td><td>591</td><td>801</td></tr><tr><td>North Dakota</td><td>331</td><td>512</td><td>562</td></tr><tr><td>Louisiana</td><td>21</td><td>155</td><td>374</td></tr><tr><td>Wyoming</td><td>751</td><td>113</td><td>197</td></tr><tr><td>Colorado</td><td>186</td><td>92</td><td>126</td></tr><tr><td>Utah</td><td>119</td><td>59</td><td>115</td></tr><tr><td>Texas</td><td>19</td><td>70</td><td>108</td></tr><tr><td>Oklahoma</td><td>11.6</td><td>73</td><td>78</td></tr><tr><td>Nevada</td><td>1.2</td><td>2.3</td><td>41</td></tr><tr><td>Montana</td><td>18</td><td>13</td><td>29</td></tr><tr><td>Arizona, Maryland, Oregon, Tennessee</td><td>0</td><td>0</td><td>n/a (0 for Tennessee)</td></tr><tr><td>Kentucky / W. Virginia / Idaho / New York</td><td>&lt;0.1 each</td><td>0.1 to 1.5</td><td>0.2 to 1.5</td></tr></tbody></table><label class="srtreset" for="s3-t1-s0">reset order</label><p>Other states (AR, KS, MS, OH, SD, MI, AL, NE, IL, VA, PA) fall between $1.5 and $65 per leased acre. Alaska shows the leased-versus-producing gap: 2.6 million leased acres, only 53,000 producing.</p>
-</section>
-<section>
-<h2>Why states differ</h2>
-<p>Royalty per leased acre = royalty per producing acre x producing share of leased acres. Across the 27 states with royalty and producing acres, log yield per producing acre explains about <strong>87%</strong> of the variance in log royalty per leased acre (slope 0.91); the producing share explains about <strong>1%</strong> (slope 0.04). So differences are mostly about how productive producing acreage is (Permian oil and gas versus marginal gas or stripper fields), not about how much leased land sits idle, though idle acreage matters in Alaska, Nevada, Oregon and Wyoming.</p>
-</section>
-<section>
-<h2>Reconciliation and caveats</h2>
-<p>CRS (R46537) reports $7.517 billion of FY2025 onshore federal oil and gas revenues; that figure includes bonuses and rents, while my $7.226 billion is royalties only, 3.9% lower, which is consistent in direction. I did not open the CRS document itself (a search summary only), so treat the match as approximate. Acreage is a fiscal-year-end snapshot while royalties are for the year, and per-acre figures do not net out the state-level 50% federal share. Variance shares are descriptive on 27 states, with no leave-one-out test run. Royalty per acre also swings with prices: the national figure was $87 in FY2020 and $345 in FY2022.</p>
-</section>
-<section>
-<h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Leave-one-out sensitivity of the decomposition</strong>: Descriptive log-variance shares only; not run through sensitivity_analysis.</li></ul>
+<h2>Exclusions</h2>
+<p>The only unit excluded from any statistic is New Mexico, in the 'without New Mexico' figures ($92 and $186 per acre, versus $339 and $585 with it). The variance decomposition omits the four zero-royalty states (Arizona, Maryland, Tennessee, Oregon), since logs of zero are undefined. A stray Idaho predicate in my query removed nothing: Idaho stays in every figure.</p><h3>Caveats</h3><p>Leased acreage is a year-end snapshot while royalties are fiscal-year flows. Offshore, tribal and coal are out of scope. With 31 states and one dominant state, state statistics are fragile. A few small states report producing acres above leased acres (BLM quirk).</p>
 </section>
 <section>
 <h2>Every query behind this report</h2>
 <p>5 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 80 rows — 3373 ms</summary><pre><code>SELECT DISTINCT land_class, land_category, revenue_type, mineral_lease_type, commodity FROM lands.onrr_revenues WHERE fiscal_year='2025' FETCH FIRST 80 ROWS ONLY</code></pre></details>
-<details class="sqltoggle"><summary>query — 31 rows — 2714 ms</summary><pre><code>SELECT a.state, a.leased_acres, a.producing_acres, COALESCE(r.roy,0) AS roy, COALESCE(r.roy,0)/a.leased_acres AS per_leased, CASE WHEN a.producing_acres&gt;0 THEN COALESCE(r.roy,0)/a.producing_acres END AS per_prod FROM lands.blm_oil_gas_acreage a LEFT JOIN (SELECT state_name, SUM(revenue) roy FROM lands.onrr_revenues WHERE fiscal_year=2025 AND land_class='Federal' AND land_category='Onshore' AND mineral_lease_type='Oil &amp; Gas' AND revenue_type='Royalties' GROUP BY state_name) r ON r.state_name=a.state WHERE a.fiscal_year=2025 AND a.leased_acres&gt;0 ORDER BY roy DESC</code></pre></details>
-<details class="sqltoggle"><summary>query — 1936 ms</summary><pre><code>SELECT state_name, SUM(revenue) roy FROM lands.onrr_revenues WHERE fiscal_year=2025 AND land_class='Federal' AND land_category='Onshore' AND mineral_lease_type='Oil &amp; Gas' AND revenue_type='Royalties' AND state_name NOT IN (SELECT state FROM lands.blm_oil_gas_acreage WHERE fiscal_year=2025) GROUP BY state_name</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 5076 ms</summary><pre><code>WITH s AS (SELECT a.state, a.leased_acres l, a.producing_acres p, COALESCE(r.roy,0) roy FROM lands.blm_oil_gas_acreage a LEFT JOIN (SELECT state_name, SUM(revenue) roy FROM lands.onrr_revenues WHERE fiscal_year=2025 AND land_class='Federal' AND land_category='Onshore' AND mineral_lease_type='Oil &amp; Gas' AND revenue_type='Royalties' GROUP BY state_name) r ON r.state_name=a.state WHERE a.fiscal_year=2025 AND a.leased_acres&gt;0) SELECT count(*) n, sum(roy) tot, sum(l) L, sum(p) P, sum(roy)/sum(l) nat_l, sum(roy)/sum(p) nat_p, median(roy/l) med, quantile_cont(roy/l,0.25) q1, quantile_cont(roy/l,0.75) q3, (sum(roy)-max(roy))/(sum(l)-(SELECT l FROM s WHERE state='New Mexico')) exnm_l, (SELECT sum(roy)/sum(l) FROM s WHERE state&lt;&gt;'New Mexico') exnm, (SELECT sum(roy)/sum(p) FROM s WHERE state&lt;&gt;'New Mexico') exnm_p, (SELECT regr_slope(ln(roy/l), ln(roy/p)) FROM s WHERE roy&gt;0 AND p&gt;0) slope_prod, (SELECT regr_slope(ln(p/l), ln(roy/l)) FROM s WHERE roy&gt;0 AND p&gt;0) slope_share, (SELECT regr_r2(ln(roy/l), ln(roy/p)) FROM s WHERE roy&gt;0 AND p&gt;0) r2_yield, (SELECT regr_r2(ln(roy/l), ln(p/l)) FROM s WHERE roy&gt;0 AND p&gt;0) r2_share, (SELECT count(*) FROM s WHERE roy=0) zeros FROM s</code></pre></details>
-<details class="sqltoggle"><summary>query — 11 rows — 1278 ms</summary><pre><code>SELECT a.fiscal_year, sum(r.roy) tot, sum(a.leased_acres) l, sum(r.roy)/sum(a.leased_acres) per_leased, sum(r.roy)/sum(a.producing_acres) per_prod FROM lands.blm_oil_gas_acreage a LEFT JOIN (SELECT fiscal_year, state_name, SUM(revenue) roy FROM lands.onrr_revenues WHERE land_class='Federal' AND land_category='Onshore' AND mineral_lease_type='Oil &amp; Gas' AND revenue_type='Royalties' GROUP BY fiscal_year, state_name) r ON r.state_name=a.state AND r.fiscal_year=a.fiscal_year WHERE a.fiscal_year&gt;=2015 GROUP BY a.fiscal_year ORDER BY a.fiscal_year</code></pre></details>
+<details class="sqltoggle"><summary>query — 31 rows — 1350 ms</summary><pre><code>SELECT a.state, a.leased_acres, a.producing_acres, COALESCE(r.roy,0) AS roy FROM lands.blm_oil_gas_acreage a LEFT JOIN (SELECT state_name, SUM(revenue) roy FROM lands.onrr_revenues WHERE fiscal_year=2025 AND land_class='Federal' AND land_category='Onshore' AND revenue_type='Royalties' AND mineral_lease_type='Oil &amp; Gas' GROUP BY state_name) r ON r.state_name=a.state WHERE a.fiscal_year=2025 AND a.leased_acres&gt;0 ORDER BY roy DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 64 rows — 466 ms</summary><pre><code>SELECT DISTINCT land_class, land_category, revenue_type, mineral_lease_type FROM lands.onrr_revenues WHERE fiscal_year=2025</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 733 ms</summary><pre><code>SELECT SUM(revenue) t FROM lands.onrr_revenues WHERE fiscal_year=2025 AND land_class='Federal' AND land_category='Onshore' AND revenue_type='Royalties' AND mineral_lease_type='Oil &amp; Gas'</code></pre></details>
+<details class="sqltoggle"><summary>query — 11 rows — 1326 ms</summary><pre><code>SELECT r.fiscal_year, SUM(r.revenue)/SUM(a.leased_acres) per_leased, SUM(r.revenue) roy FROM (SELECT fiscal_year,state_name,SUM(revenue) revenue FROM lands.onrr_revenues WHERE fiscal_year&gt;=2015 AND land_class='Federal' AND land_category='Onshore' AND revenue_type='Royalties' AND mineral_lease_type='Oil &amp; Gas' GROUP BY fiscal_year,state_name) r JOIN lands.blm_oil_gas_acreage a ON a.state=r.state_name AND a.fiscal_year=r.fiscal_year GROUP BY r.fiscal_year ORDER BY 1</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 18167 ms</summary><pre><code>WITH s AS (SELECT a.state, a.leased_acres l, a.producing_acres p, COALESCE(r.roy,0) roy FROM lands.blm_oil_gas_acreage a LEFT JOIN (SELECT state_name, SUM(revenue) roy FROM lands.onrr_revenues WHERE fiscal_year=2025 AND land_class='Federal' AND land_category='Onshore' AND revenue_type='Royalties' AND mineral_lease_type='Oil &amp; Gas' GROUP BY state_name) r ON r.state_name=a.state WHERE a.fiscal_year=2025 AND a.leased_acres&gt;0), t AS (SELECT * FROM s WHERE roy&gt;0 AND p&gt;0 AND state&lt;&gt;'Idaho' OR (roy&gt;0 AND p&gt;0)) SELECT (SELECT count(*) FROM s) n_states, (SELECT sum(roy) FROM s) roy, (SELECT sum(l) FROM s) l, (SELECT sum(p) FROM s) p, (SELECT sum(roy)/sum(l) FROM s WHERE state&lt;&gt;'New Mexico') exNM_leased, (SELECT sum(roy)/sum(p) FROM s WHERE state&lt;&gt;'New Mexico') exNM_prod, (SELECT median(roy/l) FROM s) med, (SELECT quantile_cont(roy/l,0.25) FROM s) q1, (SELECT quantile_cont(roy/l,0.75) FROM s) q3, (SELECT quantile_cont(roy/l,0.9) FROM s) q9, (SELECT count(*) FROM s WHERE roy=0) zeros, (SELECT count(*) FROM s WHERE roy/l&lt;100) lt100, (SELECT count(*) FROM s WHERE roy/l&lt;10) lt10, (SELECT count(*) FROM t) npos, (SELECT var_pop(ln(roy/p))/var_pop(ln(roy/l)) FROM t) share_yield, (SELECT var_pop(ln(p/l))/var_pop(ln(roy/l)) FROM t) share_prod, (SELECT corr(ln(roy/p),ln(p/l)) FROM t) c</code></pre></details>
 
+</section>
+<section class="sources">
+<h2>Sources</h2>
+<ol>
+<li><a href="https://revenuedata.onrr.gov">lands.onrr_revenues (ONRR)</a></li>
+<li><a href="https://www.blm.gov/programs/energy-and-minerals/oil-and-gas/oil-and-gas-statistics">lands.blm_oil_gas_acreage (BLM)</a></li>
+<li><a href="https://www.everycrsreport.com/reports/R46537.html">CRS R46537</a></li>
+<li><a href="https://www.doi.gov/pressreleases/interior-announces-1461-billion-fiscal-year-2025-energy-revenue">Interior FY2025 energy revenue</a></li>
+</ol>
 </section>
 <footer>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
