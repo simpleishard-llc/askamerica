@@ -65,6 +65,10 @@ LEGEND = [
 # Kinds that carry a result. A premised prediction is an opinion or prediction that rests on a
 # stated factual premise; its result rates the premise, never the opinion built on it.
 CHECKED_KINDS = ("factual", "premised_prediction")
+# From this date a speaker's opinions and predictions on one topic are one entry, and so are
+# their promises on one topic; every other wording goes in that entry's also_said.
+CONDENSED_KINDS = ("opinion_or_prediction", "promise")
+CONDENSE_UNCHECKED_FROM = "2026-12-16"
 SLUG_PREFIX = "said-and-checked-"
 SAID_ARCHIVE_SLUG = "said-and-checked-archive"
 # Postal codes for speaker_state and about_states: the 50 states and DC.
@@ -174,6 +178,16 @@ def validate(doc, where):
                          "an askamerica evidence entry carries the sql that was run")
             else:
                 _require("sql" not in ev, w, "only an askamerica evidence entry carries sql")
+    if doc["date"] >= CONDENSE_UNCHECKED_FROM:
+        first = {}
+        for s in stmts:
+            if s["kind"] not in CONDENSED_KINDS:
+                continue
+            key = (s["speaker"], s["topic"], s["kind"])
+            _require(key not in first, "%s statement %r" % (where, s["id"]),
+                     "%s already has a %s on %r (statement %r); condense into its also_said"
+                     % (s["speaker"], s["kind"], s["topic"], first.get(key)))
+            first[key] = s["id"]
     # A counter-statement link is shown on both statements, so it must be recorded on both.
     by_id = {s["id"]: s for s in stmts}
     for s in stmts:
