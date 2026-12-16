@@ -96,38 +96,6 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);font-si
 figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:1px solid var(--rule)}
 .dl{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;text-decoration:none;color:var(--muted);letter-spacing:.03em}
 .dl:hover{color:var(--link)}
-@media screen{
-#s2-t1-s1:checked ~ table tbody.s0{display:none}
-#s2-t1-s1:checked ~ table tbody.s1{display:table-row-group}
-#s2-t1-s1:checked ~ table label[for="s2-t1-s1"]{color:var(--link)}
-#s2-t1-s1:checked ~ table label[for="s2-t1-s1"] .srtcue{opacity:1}
-#s2-t1-s1:checked ~ .srtreset{display:inline-block}
-#s2-t1-s2:checked ~ table tbody.s0{display:none}
-#s2-t1-s2:checked ~ table tbody.s2{display:table-row-group}
-#s2-t1-s2:checked ~ table label[for="s2-t1-s2"]{color:var(--link)}
-#s2-t1-s2:checked ~ table label[for="s2-t1-s2"] .srtcue{opacity:1}
-#s2-t1-s2:checked ~ .srtreset{display:inline-block}
-#s2-t1-s3:checked ~ table tbody.s0{display:none}
-#s2-t1-s3:checked ~ table tbody.s3{display:table-row-group}
-#s2-t1-s3:checked ~ table label[for="s2-t1-s3"]{color:var(--link)}
-#s2-t1-s3:checked ~ table label[for="s2-t1-s3"] .srtcue{opacity:1}
-#s2-t1-s3:checked ~ .srtreset{display:inline-block}
-#s2-t1-s4:checked ~ table tbody.s0{display:none}
-#s2-t1-s4:checked ~ table tbody.s4{display:table-row-group}
-#s2-t1-s4:checked ~ table label[for="s2-t1-s4"]{color:var(--link)}
-#s2-t1-s4:checked ~ table label[for="s2-t1-s4"] .srtcue{opacity:1}
-#s2-t1-s4:checked ~ .srtreset{display:inline-block}
-#s2-t1-s5:checked ~ table tbody.s0{display:none}
-#s2-t1-s5:checked ~ table tbody.s5{display:table-row-group}
-#s2-t1-s5:checked ~ table label[for="s2-t1-s5"]{color:var(--link)}
-#s2-t1-s5:checked ~ table label[for="s2-t1-s5"] .srtcue{opacity:1}
-#s2-t1-s5:checked ~ .srtreset{display:inline-block}
-#s2-t1-s6:checked ~ table tbody.s0{display:none}
-#s2-t1-s6:checked ~ table tbody.s6{display:table-row-group}
-#s2-t1-s6:checked ~ table label[for="s2-t1-s6"]{color:var(--link)}
-#s2-t1-s6:checked ~ table label[for="s2-t1-s6"] .srtcue{opacity:1}
-#s2-t1-s6:checked ~ .srtreset{display:inline-block}
-}
 </style>
 </head>
 <body>
@@ -140,7 +108,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 <main>
 <header>
 <h1>Counties with the most defense R&amp;D money were already far ahead on patents, and show little extra patent growth afterward</h1>
-<p class="subtitle">DoD R&amp;D contract obligations FY2010-12 (USAspending, place of performance, county) vs inventor-county patent filings 2003-07 and 2013-17 (PatentsView)</p>
+<p class="subtitle">DoD R&amp;D contracts FY2008-12 by county (USAspending) vs patents per 100k residents by inventor county, filing years 1998-2002, 2003-07, 2013-17; counties of 50,000+ (n=1,036)</p>
 </header>
 <figure class="board">
 <!--
@@ -188,132 +156,223 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     }
   </style>
   <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Patent growth by DoD R&amp;D funding group</text>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Defense R&amp;D funding vs county patenting</text>
   <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
   <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
     <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Patents filed 2013-17 / 2003-07, pooled</text>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="9" style="font-size:9px" font-weight="600" text-anchor="middle">Patents per 100k residents by DoD R&amp;D funding per resident (FY2008-12)</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="70" y1="276" x2="390" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-0" class="tick" x="62" y="280" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.00</text>
-      <line class="grid" x1="70" y1="248.50" x2="390" y2="248.50" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-1" class="tick" x="62" y="252.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.20</text>
-      <line class="grid" x1="70" y1="221" x2="390" y2="221" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-2" class="tick" x="62" y="225" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.40</text>
-      <line class="grid" x1="70" y1="193.50" x2="390" y2="193.50" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-3" class="tick" x="62" y="197.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.60</text>
-      <line class="grid" x1="70" y1="166" x2="390" y2="166" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-4" class="tick" x="62" y="170" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.80</text>
-      <line class="grid" x1="70" y1="138.50" x2="390" y2="138.50" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-5" class="tick" x="62" y="142.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.00</text>
-      <line class="grid" x1="70" y1="111.00" x2="390" y2="111.00" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-6" class="tick" x="62" y="115.00" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.20</text>
-      <line class="grid" x1="70" y1="83.50" x2="390" y2="83.50" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-7" class="tick" x="62" y="87.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.40</text>
-      <line class="grid" x1="70" y1="56.00" x2="390" y2="56.00" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-8" class="tick" x="62" y="60.00" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.60</text>
+      <line class="grid" x1="67" y1="215.36" x2="390" y2="215.36" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-0" class="tick" x="59" y="219.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="67" y1="192.59" x2="390" y2="192.59" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-1" class="tick" x="59" y="196.59" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">100</text>
+      <line class="grid" x1="67" y1="169.83" x2="390" y2="169.83" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-2" class="tick" x="59" y="173.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">200</text>
+      <line class="grid" x1="67" y1="147.06" x2="390" y2="147.06" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-3" class="tick" x="59" y="151.06" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">300</text>
+      <line class="grid" x1="67" y1="124.30" x2="390" y2="124.30" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-4" class="tick" x="59" y="128.30" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">400</text>
+      <line class="grid" x1="67" y1="101.53" x2="390" y2="101.53" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-5" class="tick" x="59" y="105.53" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">500</text>
+      <line class="grid" x1="67" y1="78.77" x2="390" y2="78.77" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-6" class="tick" x="59" y="82.77" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">600</text>
+      <line class="grid" x1="67" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-7" class="tick" x="59" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">700</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="70" y1="56" x2="70" y2="276" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="70" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="67" y1="56" x2="67" y2="215.36" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="67" y1="215.36" x2="390" y2="215.36" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <text id="p1-y-axis-title" class="axis-title" x="14" y="166" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 166)">post/pre ratio</text>
+    <text id="p1-y-axis-title" class="axis-title" x="14" y="135.68" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 135.68)">patents per 100k</text>
     <g id="p1-x-axis-labels">
-      <text id="p1-xtick-none" class="tick" x="102" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">none</text>
-      <text id="p1-xtick-1m" class="tick" x="166" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">&lt;$1M</text>
-      <text id="p1-xtick-1-20m" class="tick" x="230" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">$1-20M</text>
-      <text id="p1-xtick-20-200m" class="tick" x="294" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">$20-200M</text>
-      <text id="p1-xtick-200m" class="tick" x="358" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">&gt;$200M</text>
+      <text id="p1-xtick-none" class="tick" x="99.30" y="229.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 99.30 229.36)">None</text>
+      <text id="p1-xtick-10" class="tick" x="163.90" y="229.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 163.90 229.36)">&lt;$10</text>
+      <text id="p1-xtick-10-100" class="tick" x="228.50" y="229.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 228.50 229.36)">$10-100</text>
+      <text id="p1-xtick-100-1000" class="tick" x="293.10" y="229.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 293.10 229.36)">$100-1000</text>
+      <text id="p1-xtick-1000" class="tick" x="357.70" y="229.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 357.70 229.36)">$1000+</text>
     </g>
-    <g id="p1-series-ratio" class="series">
+    <g id="p1-series-1998-02" class="series">
       <g class="hover">
-        <title>none — ratio: 1.26</title>
-        <rect id="p1-mark-ratio-none" class="bar" x="81.52" y="102.75" width="39.96" height="173.25" fill="#2563eb"/>
-        <rect class="hit" x="81.52" y="56" width="39.96" height="220" fill="#000" fill-opacity="0"/>
+        <title>None — 1998-02: 92.6</title>
+        <rect id="p1-mark-1998-02-none" class="bar" x="78.63" y="194.28" width="12.78" height="21.08" fill="#2563eb"/>
+        <rect class="hit" x="77.02" y="56" width="16" height="159.36" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>&lt;$1M — ratio: 1.35</title>
-        <rect id="p1-mark-ratio-1m" class="bar" x="145.52" y="90.38" width="39.96" height="185.63" fill="#2563eb"/>
-        <rect class="hit" x="145.52" y="56" width="39.96" height="220" fill="#000" fill-opacity="0"/>
+        <title>&lt;$10 — 1998-02: 152.6</title>
+        <rect id="p1-mark-1998-02-10" class="bar" x="143.23" y="180.62" width="12.78" height="34.74" fill="#2563eb"/>
+        <rect class="hit" x="141.62" y="56" width="16" height="159.36" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>$1-20M — ratio: 1.30</title>
-        <rect id="p1-mark-ratio-1-20m" class="bar" x="209.52" y="97.25" width="39.96" height="178.75" fill="#2563eb"/>
-        <rect class="hit" x="209.52" y="56" width="39.96" height="220" fill="#000" fill-opacity="0"/>
+        <title>$10-100 — 1998-02: 284.1</title>
+        <rect id="p1-mark-1998-02-10-100" class="bar" x="207.83" y="150.68" width="12.78" height="64.68" fill="#2563eb"/>
+        <rect class="hit" x="206.22" y="56" width="16" height="159.36" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>$20-200M — ratio: 1.48</title>
-        <rect id="p1-mark-ratio-20-200m" class="bar" x="273.52" y="72.50" width="39.96" height="203.50" fill="#2563eb"/>
-        <rect class="hit" x="273.52" y="56" width="39.96" height="220" fill="#000" fill-opacity="0"/>
+        <title>$100-1000 — 1998-02: 369.6</title>
+        <rect id="p1-mark-1998-02-100-1000" class="bar" x="272.43" y="131.22" width="12.78" height="84.14" fill="#2563eb"/>
+        <rect class="hit" x="270.82" y="56" width="16" height="159.36" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>&gt;$200M — ratio: 1.45</title>
-        <rect id="p1-mark-ratio-200m" class="bar" x="337.52" y="76.63" width="39.96" height="199.37" fill="#2563eb"/>
-        <rect class="hit" x="337.52" y="56" width="39.96" height="220" fill="#000" fill-opacity="0"/>
+        <title>$1000+ — 1998-02: 398.3</title>
+        <rect id="p1-mark-1998-02-1000" class="bar" x="337.03" y="124.68" width="12.78" height="90.68" fill="#2563eb"/>
+        <rect class="hit" x="335.42" y="56" width="16" height="159.36" fill="#000" fill-opacity="0"/>
       </g>
+    </g>
+    <g id="p1-series-2003-07" class="series">
+      <g class="hover">
+        <title>None — 2003-07: 95.3</title>
+        <rect id="p1-mark-2003-07-none" class="bar" x="92.41" y="193.66" width="12.78" height="21.70" fill="#ea580c"/>
+        <rect class="hit" x="90.80" y="56" width="16" height="159.36" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>&lt;$10 — 2003-07: 160.8</title>
+        <rect id="p1-mark-2003-07-10" class="bar" x="157.01" y="178.75" width="12.78" height="36.61" fill="#ea580c"/>
+        <rect class="hit" x="155.40" y="56" width="16" height="159.36" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>$10-100 — 2003-07: 293.7</title>
+        <rect id="p1-mark-2003-07-10-100" class="bar" x="221.61" y="148.50" width="12.78" height="66.86" fill="#ea580c"/>
+        <rect class="hit" x="220.00" y="56" width="16" height="159.36" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>$100-1000 — 2003-07: 393.9</title>
+        <rect id="p1-mark-2003-07-100-1000" class="bar" x="286.21" y="125.69" width="12.78" height="89.67" fill="#ea580c"/>
+        <rect class="hit" x="284.60" y="56" width="16" height="159.36" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>$1000+ — 2003-07: 424.8</title>
+        <rect id="p1-mark-2003-07-1000" class="bar" x="350.81" y="118.65" width="12.78" height="96.71" fill="#ea580c"/>
+        <rect class="hit" x="349.20" y="56" width="16" height="159.36" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p1-series-2013-17" class="series">
+      <g class="hover">
+        <title>None — 2013-17: 134.1</title>
+        <rect id="p1-mark-2013-17-none" class="bar" x="106.19" y="184.83" width="12.78" height="30.53" fill="#059669"/>
+        <rect class="hit" x="104.58" y="56" width="16" height="159.36" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>&lt;$10 — 2013-17: 222.9</title>
+        <rect id="p1-mark-2013-17-10" class="bar" x="170.79" y="164.62" width="12.78" height="50.74" fill="#059669"/>
+        <rect class="hit" x="169.18" y="56" width="16" height="159.36" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>$10-100 — 2013-17: 419.1</title>
+        <rect id="p1-mark-2013-17-10-100" class="bar" x="235.39" y="119.95" width="12.78" height="95.41" fill="#059669"/>
+        <rect class="hit" x="233.78" y="56" width="16" height="159.36" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>$100-1000 — 2013-17: 563.8</title>
+        <rect id="p1-mark-2013-17-100-1000" class="bar" x="299.99" y="87.01" width="12.78" height="128.35" fill="#059669"/>
+        <rect class="hit" x="298.38" y="56" width="16" height="159.36" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>$1000+ — 2013-17: 642.5</title>
+        <rect id="p1-mark-2013-17-1000" class="bar" x="364.59" y="69.09" width="12.78" height="146.27" fill="#059669"/>
+        <rect class="hit" x="362.98" y="56" width="16" height="159.36" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p1-legend">
+      <rect id="p1-legend-swatch-1998-02" x="94" y="296" width="11" height="11" fill="#2563eb"/>
+      <text id="p1-legend-label-1998-02" class="legend-label" x="110" y="305" fill="#1f2328" font-size="11" style="font-size:11px">1998-02</text>
+      <rect id="p1-legend-swatch-2003-07" x="174" y="296" width="11" height="11" fill="#ea580c"/>
+      <text id="p1-legend-label-2003-07" class="legend-label" x="190" y="305" fill="#1f2328" font-size="11" style="font-size:11px">2003-07</text>
+      <rect id="p1-legend-swatch-2013-17" x="254" y="296" width="11" height="11" fill="#059669"/>
+      <text id="p1-legend-label-2013-17" class="legend-label" x="270" y="305" fill="#1f2328" font-size="11" style="font-size:11px">2013-17</text>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
   </svg>
   <rect class="panel-edge" x="448" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
   <svg x="448" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
     <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="14" style="font-size:14px" font-weight="600" text-anchor="middle">Median county patents 2003-07 (starting level)</text>
+    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Patent-rate growth, percent</text>
     <g id="p2-gridlines">
-      <line class="grid" x1="77" y1="242.96" x2="390" y2="242.96" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-0" class="tick" x="69" y="246.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="77" y1="216.25" x2="390" y2="216.25" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-1" class="tick" x="69" y="220.25" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">200</text>
-      <line class="grid" x1="77" y1="189.54" x2="390" y2="189.54" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-2" class="tick" x="69" y="193.54" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">400</text>
-      <line class="grid" x1="77" y1="162.83" x2="390" y2="162.83" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-3" class="tick" x="69" y="166.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">600</text>
-      <line class="grid" x1="77" y1="136.13" x2="390" y2="136.13" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-4" class="tick" x="69" y="140.13" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">800</text>
-      <line class="grid" x1="77" y1="109.42" x2="390" y2="109.42" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-5" class="tick" x="69" y="113.42" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1,000</text>
-      <line class="grid" x1="77" y1="82.71" x2="390" y2="82.71" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-6" class="tick" x="69" y="86.71" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1,200</text>
-      <line class="grid" x1="77" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-7" class="tick" x="69" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1,400</text>
+      <line class="grid" x1="60" y1="195.36" x2="390" y2="195.36" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-0" class="tick" x="52" y="199.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="60" y1="172.13" x2="390" y2="172.13" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-1" class="tick" x="52" y="176.13" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
+      <line class="grid" x1="60" y1="148.91" x2="390" y2="148.91" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-2" class="tick" x="52" y="152.91" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20</text>
+      <line class="grid" x1="60" y1="125.68" x2="390" y2="125.68" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-3" class="tick" x="52" y="129.68" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">30</text>
+      <line class="grid" x1="60" y1="102.45" x2="390" y2="102.45" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-4" class="tick" x="52" y="106.45" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">40</text>
+      <line class="grid" x1="60" y1="79.23" x2="390" y2="79.23" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-5" class="tick" x="52" y="83.23" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">50</text>
+      <line class="grid" x1="60" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-ytick-6" class="tick" x="52" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">60</text>
     </g>
     <g id="p2-axes">
-      <line class="axis" x1="77" y1="56" x2="77" y2="242.96" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="77" y1="242.96" x2="390" y2="242.96" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="60" y1="56" x2="60" y2="195.36" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="60" y1="195.36" x2="390" y2="195.36" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <text id="p2-y-axis-title" class="axis-title" x="14" y="149.48" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 149.48)">patents</text>
+    <text id="p2-y-axis-title" class="axis-title" x="14" y="125.68" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 125.68)">% growth</text>
     <g id="p2-x-axis-labels">
-      <text id="p2-xtick-none" class="tick" x="108.30" y="256.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 108.30 256.96)">none</text>
-      <text id="p2-xtick-1m" class="tick" x="170.90" y="256.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 170.90 256.96)">&lt;$1M</text>
-      <text id="p2-xtick-1-20m" class="tick" x="233.50" y="256.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 233.50 256.96)">$1-20M</text>
-      <text id="p2-xtick-20-200m" class="tick" x="296.10" y="256.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 296.10 256.96)">$20-200M</text>
-      <text id="p2-xtick-200m" class="tick" x="358.70" y="256.96" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 358.70 256.96)">&gt;$200M</text>
+      <text id="p2-xtick-none" class="tick" x="93" y="209.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 93 209.36)">None</text>
+      <text id="p2-xtick-10" class="tick" x="159" y="209.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 159 209.36)">&lt;$10</text>
+      <text id="p2-xtick-10-100" class="tick" x="225" y="209.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 225 209.36)">$10-100</text>
+      <text id="p2-xtick-100-1000" class="tick" x="291" y="209.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 291 209.36)">$100-1000</text>
+      <text id="p2-xtick-1000" class="tick" x="357" y="209.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 357 209.36)">$1000+</text>
     </g>
-    <g id="p2-series-median-pre" class="series">
+    <g id="p2-series-before-money-2003-07-vs-1998-02" class="series">
       <g class="hover">
-        <title>none — median pre: 16</title>
-        <rect id="p2-mark-median-pre-none" class="bar" x="88.27" y="240.82" width="39.06" height="2.14" fill="#2563eb"/>
-        <rect class="hit" x="88.27" y="56" width="39.06" height="186.96" fill="#000" fill-opacity="0"/>
+        <title>None — Before money (2003-07 vs 1998-02): 3</title>
+        <rect id="p2-mark-before-money-2003-07-vs-1998-02-none" class="bar" x="71.88" y="188.39" width="20.12" height="6.97" fill="#2563eb"/>
+        <rect class="hit" x="71.88" y="56" width="20.12" height="139.36" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>&lt;$1M — median pre: 35.5</title>
-        <rect id="p2-mark-median-pre-1m" class="bar" x="150.87" y="238.22" width="39.06" height="4.74" fill="#2563eb"/>
-        <rect class="hit" x="150.87" y="56" width="39.06" height="186.96" fill="#000" fill-opacity="0"/>
+        <title>&lt;$10 — Before money (2003-07 vs 1998-02): 5</title>
+        <rect id="p2-mark-before-money-2003-07-vs-1998-02-10" class="bar" x="137.88" y="183.75" width="20.12" height="11.61" fill="#2563eb"/>
+        <rect class="hit" x="137.88" y="56" width="20.12" height="139.36" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>$1-20M — median pre: 147</title>
-        <rect id="p2-mark-median-pre-1-20m" class="bar" x="213.47" y="223.33" width="39.06" height="19.63" fill="#2563eb"/>
-        <rect class="hit" x="213.47" y="56" width="39.06" height="186.96" fill="#000" fill-opacity="0"/>
+        <title>$10-100 — Before money (2003-07 vs 1998-02): 3</title>
+        <rect id="p2-mark-before-money-2003-07-vs-1998-02-10-100" class="bar" x="203.88" y="188.39" width="20.12" height="6.97" fill="#2563eb"/>
+        <rect class="hit" x="203.88" y="56" width="20.12" height="139.36" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>$20-200M — median pre: 516.5</title>
-        <rect id="p2-mark-median-pre-20-200m" class="bar" x="276.07" y="173.99" width="39.06" height="68.97" fill="#2563eb"/>
-        <rect class="hit" x="276.07" y="56" width="39.06" height="186.96" fill="#000" fill-opacity="0"/>
+        <title>$100-1000 — Before money (2003-07 vs 1998-02): 7</title>
+        <rect id="p2-mark-before-money-2003-07-vs-1998-02-100-1000" class="bar" x="269.88" y="179.10" width="20.12" height="16.26" fill="#2563eb"/>
+        <rect class="hit" x="269.88" y="56" width="20.12" height="139.36" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>&gt;$200M — median pre: 1,220</title>
-        <rect id="p2-mark-median-pre-200m" class="bar" x="338.67" y="80.04" width="39.06" height="162.92" fill="#2563eb"/>
-        <rect class="hit" x="338.67" y="56" width="39.06" height="186.96" fill="#000" fill-opacity="0"/>
+        <title>$1000+ — Before money (2003-07 vs 1998-02): 7</title>
+        <rect id="p2-mark-before-money-2003-07-vs-1998-02-1000" class="bar" x="335.88" y="179.10" width="20.12" height="16.26" fill="#2563eb"/>
+        <rect class="hit" x="335.88" y="56" width="20.12" height="139.36" fill="#000" fill-opacity="0"/>
       </g>
+    </g>
+    <g id="p2-series-after-money-2013-17-vs-2003-07" class="series">
+      <g class="hover">
+        <title>None — After money (2013-17 vs 2003-07): 41</title>
+        <rect id="p2-mark-after-money-2013-17-vs-2003-07-none" class="bar" x="93" y="100.13" width="20.12" height="95.23" fill="#ea580c"/>
+        <rect class="hit" x="93" y="56" width="20.12" height="139.36" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>&lt;$10 — After money (2013-17 vs 2003-07): 39</title>
+        <rect id="p2-mark-after-money-2013-17-vs-2003-07-10" class="bar" x="159" y="104.78" width="20.12" height="90.58" fill="#ea580c"/>
+        <rect class="hit" x="159" y="56" width="20.12" height="139.36" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>$10-100 — After money (2013-17 vs 2003-07): 43</title>
+        <rect id="p2-mark-after-money-2013-17-vs-2003-07-10-100" class="bar" x="225" y="95.49" width="20.12" height="99.87" fill="#ea580c"/>
+        <rect class="hit" x="225" y="56" width="20.12" height="139.36" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>$100-1000 — After money (2013-17 vs 2003-07): 43</title>
+        <rect id="p2-mark-after-money-2013-17-vs-2003-07-100-1000" class="bar" x="291" y="95.49" width="20.12" height="99.87" fill="#ea580c"/>
+        <rect class="hit" x="291" y="56" width="20.12" height="139.36" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>$1000+ — After money (2013-17 vs 2003-07): 51</title>
+        <rect id="p2-mark-after-money-2013-17-vs-2003-07-1000" class="bar" x="357" y="76.90" width="20.12" height="118.46" fill="#ea580c"/>
+        <rect class="hit" x="357" y="56" width="20.12" height="139.36" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p2-legend">
+      <rect id="p2-legend-swatch-before-money-2003-07-vs-1998-02" x="99" y="276" width="11" height="11" fill="#2563eb"/>
+      <text id="p2-legend-label-before-money-2003-07-vs-1998-02" class="legend-label" x="115" y="285" fill="#1f2328" font-size="11" style="font-size:11px">Before money (2003-07 vs 1998-02)</text>
+      <rect id="p2-legend-swatch-after-money-2013-17-vs-2003-07" x="102.50" y="296" width="11" height="11" fill="#ea580c"/>
+      <text id="p2-legend-label-after-money-2013-17-vs-2003-07" class="legend-label" x="118.50" y="305" fill="#1f2328" font-size="11" style="font-size:11px">After money (2013-17 vs 2003-07)</text>
     </g>
     <g id="p2-annotations"><!-- panel annotations --></g>
   </svg>
@@ -330,39 +389,67 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:61005/a/ffa8f1a5f2a9f94b3ba9f11ea505e683.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:55247/a/df6442a52ab2113c19ccfedf0a505feb.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Answer</h2>
-<p>Mostly already ahead. Counties that received the most defense R&D contract money in FY2010-12 had far more patents beforehand (median 1,220 filings in 2003-07 for the top group versus 16 for unfunded counties). Afterward, their patent growth was only modestly higher: pooled 2013-17 over 2003-07 ratios were 1.45-1.48 for the top two groups against 1.26-1.35 for unfunded and small-funded counties. Median county ratios: 1.35 versus 1.11 for unfunded. The funding does not look like it created the lead. A clean causal estimate was not completed (see limits).</p>
+<p>Mostly already ahead. Among 1,036 US counties with 50,000+ residents, counties that received the most DoD R&D contract money in FY2008-12 already had far more patents per resident before the money: about 425 per 100,000 (filings 2003-07) in the $1,000+/resident group versus 95 in counties with no DoD R&D (correlation of log funding with the earlier patent rate 0.38). Afterward the gap in patent growth is small: 2013-17 vs 2003-07 growth was +41% for unfunded counties and +43% for the middle groups, and +51% for the top group (66 counties). A regression of log patent growth on log funding gives a slope of 0.010 (correlation 0.065). Once the starting patent rate is held fixed it falls to about 0.007 (t about 1.3, not significant). The same funding measure 'predicts' growth in the earlier 1998-02 to 2003-07 window, before the money, with slope 0.005 (t about 1.1), so the forward effect cannot be told apart from a pre-existing trend.</p>
 </section>
 <section>
-<h2>Method and exclusions</h2>
-<p>Funding: sum of federal_action_obligation, funding agency 097 (DoD), product/service codes starting with A (R&D), by place-of-performance county, FY2010+2011+2012 (fiscal.usaspending_contracts). Outcome: patents by first inventor's US county, by application filing year, 2003-07 (before) and 2013-17 (after). Excluded: contract rows with a missing place-of-performance county (pop_county_fips null); I could not run the unfiltered total within the time limit, so the share of dollars dropped is unknown, and counties with fewer than 5 patents in 2003-07 were left out as too noisy for ratios. Counties in the table: 1,885, including 1,118 with no DoD R&D funding.</p><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s5"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s6"><table><tr><th><label class="srth" for="s2-t1-s1">DoD R&D group<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s2">Counties<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">Patents 03-07<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">Patents 13-17<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s5">Pooled ratio<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s6">Median county ratio<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>None</td><td>1118</td><td>41,912</td><td>52,653</td><td>1.26</td><td>1.11</td></tr><tr><td>&lt;$1M</td><td>256</td><td>24,863</td><td>33,565</td><td>1.35</td><td>1.23</td></tr><tr><td>$1-20M</td><td>313</td><td>117,131</td><td>152,377</td><td>1.30</td><td>1.27</td></tr><tr><td>$20-200M</td><td>128</td><td>144,669</td><td>214,392</td><td>1.48</td><td>1.32</td></tr><tr><td>&gt;$200M</td><td>70</td><td>238,589</td><td>347,118</td><td>1.45</td><td>1.35</td></tr></tbody><tbody class="srt s1"><tr><td>$1-20M</td><td>313</td><td>117,131</td><td>152,377</td><td>1.30</td><td>1.27</td></tr><tr><td>$20-200M</td><td>128</td><td>144,669</td><td>214,392</td><td>1.48</td><td>1.32</td></tr><tr><td>&gt;$200M</td><td>70</td><td>238,589</td><td>347,118</td><td>1.45</td><td>1.35</td></tr><tr><td>&lt;$1M</td><td>256</td><td>24,863</td><td>33,565</td><td>1.35</td><td>1.23</td></tr><tr><td>None</td><td>1118</td><td>41,912</td><td>52,653</td><td>1.26</td><td>1.11</td></tr></tbody><tbody class="srt s2"><tr><td>None</td><td>1118</td><td>41,912</td><td>52,653</td><td>1.26</td><td>1.11</td></tr><tr><td>$1-20M</td><td>313</td><td>117,131</td><td>152,377</td><td>1.30</td><td>1.27</td></tr><tr><td>&lt;$1M</td><td>256</td><td>24,863</td><td>33,565</td><td>1.35</td><td>1.23</td></tr><tr><td>$20-200M</td><td>128</td><td>144,669</td><td>214,392</td><td>1.48</td><td>1.32</td></tr><tr><td>&gt;$200M</td><td>70</td><td>238,589</td><td>347,118</td><td>1.45</td><td>1.35</td></tr></tbody><tbody class="srt s3"><tr><td>&gt;$200M</td><td>70</td><td>238,589</td><td>347,118</td><td>1.45</td><td>1.35</td></tr><tr><td>$20-200M</td><td>128</td><td>144,669</td><td>214,392</td><td>1.48</td><td>1.32</td></tr><tr><td>$1-20M</td><td>313</td><td>117,131</td><td>152,377</td><td>1.30</td><td>1.27</td></tr><tr><td>None</td><td>1118</td><td>41,912</td><td>52,653</td><td>1.26</td><td>1.11</td></tr><tr><td>&lt;$1M</td><td>256</td><td>24,863</td><td>33,565</td><td>1.35</td><td>1.23</td></tr></tbody><tbody class="srt s4"><tr><td>&gt;$200M</td><td>70</td><td>238,589</td><td>347,118</td><td>1.45</td><td>1.35</td></tr><tr><td>$20-200M</td><td>128</td><td>144,669</td><td>214,392</td><td>1.48</td><td>1.32</td></tr><tr><td>$1-20M</td><td>313</td><td>117,131</td><td>152,377</td><td>1.30</td><td>1.27</td></tr><tr><td>None</td><td>1118</td><td>41,912</td><td>52,653</td><td>1.26</td><td>1.11</td></tr><tr><td>&lt;$1M</td><td>256</td><td>24,863</td><td>33,565</td><td>1.35</td><td>1.23</td></tr></tbody><tbody class="srt s5"><tr><td>$20-200M</td><td>128</td><td>144,669</td><td>214,392</td><td>1.48</td><td>1.32</td></tr><tr><td>&gt;$200M</td><td>70</td><td>238,589</td><td>347,118</td><td>1.45</td><td>1.35</td></tr><tr><td>&lt;$1M</td><td>256</td><td>24,863</td><td>33,565</td><td>1.35</td><td>1.23</td></tr><tr><td>$1-20M</td><td>313</td><td>117,131</td><td>152,377</td><td>1.30</td><td>1.27</td></tr><tr><td>None</td><td>1118</td><td>41,912</td><td>52,653</td><td>1.26</td><td>1.11</td></tr></tbody><tbody class="srt s6"><tr><td>&gt;$200M</td><td>70</td><td>238,589</td><td>347,118</td><td>1.45</td><td>1.35</td></tr><tr><td>$20-200M</td><td>128</td><td>144,669</td><td>214,392</td><td>1.48</td><td>1.32</td></tr><tr><td>$1-20M</td><td>313</td><td>117,131</td><td>152,377</td><td>1.30</td><td>1.27</td></tr><tr><td>&lt;$1M</td><td>256</td><td>24,863</td><td>33,565</td><td>1.35</td><td>1.23</td></tr><tr><td>None</td><td>1118</td><td>41,912</td><td>52,653</td><td>1.26</td><td>1.11</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label>
+<h2>What was done</h2>
+<ul><li>Funding: DoD (funding agency 097) contracts with product code starting 'A' (R&D), summed FY2008-12 by place-of-performance county, per resident (2010 ACS population). 1,001 of 3,273 counties had any; the rest form the zero group. Negative net funding set to zero in logs.</li><li>Outcome: distinct utility patents by filing year with an inventor in the county, per 100,000 residents, for 1998-02, 2003-07 and 2013-17. Filing-year basis; 2013-17 filings granted by 2025 are counted.</li><li>Reverse check: correlation of pre-period growth with later funding is 0.015, near zero. Funding did not follow patent momentum.</li></ul>
 </section>
 <section>
-<h2>Reverse check</h2>
-<p>Among 765 funded counties, regressing log funding on log prior patents and later patent growth: prior patents coefficient 0.65 (p near 0); later growth coefficient 0.14 (SE 0.12, p=0.22). Funding tracks where innovation already was; growth adds nothing detectable once starting level is held fixed. R2 0.34.</p>
+<h2>Exclusions and what they changed</h2>
+<p>Excluded from the funding sums: contract rows with no place-of-performance county (pop_county_fips IS NOT NULL filter), because they cannot be assigned to a county; their size was not measured because the unfiltered query exceeded its time bound. Excluded from patent counts: inventor locations with no county (l.county_fips IS NOT NULL filter) or outside the US (country_code = 'US'); these are mostly foreign inventors and were not quantified. Excluded from the regressions: the 2,237 counties under 50,000 residents. Dropping the 66 counties above $1,000/resident (the hubs) leaves n=970: forward slope 0.0095 (correlation 0.051) versus 0.010 (0.065) with them, and placebo slope about 0 versus 0.002. The small forward association is not driven only by hubs, but it is weak either way.</p>
 </section>
 <section>
-<h2>Limits</h2>
-<ul><li>The forward regression (growth on funding controlling for starting level), the leave-top-hubs-out rerun and a longer funding window timed out in the engine and were not completed. The ratio table is the evidence on the forward direction, and it is descriptive, not causal.</li><li>Funded counties differ in other ways (defense firms and labs cluster in big metros). Small-count mean reversion is a risk.</li><li>Patents are one innovation measure, credited to the first inventor only. Place of performance can differ from where research happens.</li><li>Window: funding FY2010-12 precedes 2013-17 filings, which are mostly granted by 2025.</li></ul>
+<h2>Caveats</h2>
+<ul><li>Place of performance for contracts is where work happens, often a prime contractor's site; DoD R&D grants and the NSF 'by state' table are not county-resolved here.</li><li>Population is fixed at 2010 for all windows (county PEP only starts 2019), so rates in 1998-2002 are approximate.</li><li>Baseline-controlled slopes were derived from the correlation matrix because the in-engine OLS timed out; they are approximate. No leave-one-out run and no funding-persistence test.</li><li>County-level association, not a causal effect. Defense hubs (Santa Clara, Middlesex MA, Tarrant TX, Fairfax VA, St. Louis city) have other drivers of patenting.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>11 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 28 rows — 98 ms</summary><pre><code>SELECT table_name FROM information_schema.tables WHERE table_schema IN ('fiscal','research') AND (table_name LIKE '%county%' OR table_name LIKE '%rd%' OR table_name LIKE '%nsf%' OR table_name LIKE '%state%')</code></pre></details>
-<details class="sqltoggle"><summary>query — 5 rows — 22424 ms</summary><pre><code>SELECT pop_county_fips, SUM(federal_action_obligation) AS obl FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2010 AND funding_agency_code = '097' AND product_or_service_code LIKE 'A%' GROUP BY pop_county_fips ORDER BY obl DESC FETCH FIRST 5 ROWS ONLY</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS obl FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2010 AND funding_agency_code = '097' AND product_or_service_code LIKE 'A%' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS obl FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2011 AND funding_agency_code = '097' AND product_or_service_code LIKE 'A%' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS obl FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2012 AND funding_agency_code = '097' AND product_or_service_code LIKE 'A%' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips</code></pre></details>
-<details class="sqltoggle"><summary>query — 5 rows — 5561 ms</summary><pre><code>SELECT l.county_fips AS fips, SUM(CASE WHEN SUBSTRING(a.filing_date,1,4) BETWEEN '2003' AND '2007' THEN 1 ELSE 0 END) AS pre, SUM(CASE WHEN SUBSTRING(a.filing_date,1,4) BETWEEN '2013' AND '2017' THEN 1 ELSE 0 END) AS post FROM patents.patent_inventors i JOIN patents.patent_applications a ON a.patent_id = i.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE i.inventor_sequence = 0 AND l.country_code = 'US' AND SUBSTRING(a.filing_date,1,4) IN ('2003','2004','2005','2006','2007','2013','2014','2015','2016','2017') GROUP BY l.county_fips ORDER BY post DESC FETCH FIRST 5 ROWS ONLY</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT l.state_fips || l.county_fips AS fips, SUM(CASE WHEN SUBSTRING(a.filing_date,1,4) BETWEEN '2003' AND '2007' THEN 1 ELSE 0 END) AS pre, SUM(CASE WHEN SUBSTRING(a.filing_date,1,4) BETWEEN '2013' AND '2017' THEN 1 ELSE 0 END) AS post FROM patents.patent_inventors i JOIN patents.patent_applications a ON a.patent_id = i.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE i.inventor_sequence = 0 AND l.country_code = 'US' AND SUBSTRING(a.filing_date,1,4) IN ('2003','2004','2005','2006','2007','2013','2014','2015','2016','2017') GROUP BY l.state_fips || l.county_fips</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT fips, SUM(obl) AS obl FROM (SELECT * FROM fund_a UNION ALL SELECT * FROM fund_b UNION ALL SELECT * FROM fund_c) GROUP BY fips</code></pre></details>
-<details class="sqltoggle"><summary>query — 5 rows — 37609 ms</summary><pre><code>WITH pat AS (SELECT l.state_fips || l.county_fips AS fips, SUM(CASE WHEN SUBSTRING(a.filing_date,1,4) BETWEEN '2003' AND '2007' THEN 1 ELSE 0 END) AS pre, SUM(CASE WHEN SUBSTRING(a.filing_date,1,4) BETWEEN '2013' AND '2017' THEN 1 ELSE 0 END) AS post FROM patents.patent_inventors i JOIN patents.patent_applications a ON a.patent_id = i.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE i.inventor_sequence = 0 AND l.country_code = 'US' AND SUBSTRING(a.filing_date,1,4) IN ('2003','2004','2005','2006','2007','2013','2014','2015','2016','2017') GROUP BY l.state_fips || l.county_fips), fund AS (WITH fund_a AS (SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS obl FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2010 AND funding_agency_code = '097' AND product_or_service_code LIKE 'A%' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips), fund_b AS (SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS obl FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2011 AND funding_agency_code = '097' AND product_or_service_code LIKE 'A%' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips), fund_c AS (SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS obl FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2012 AND funding_agency_code = '097' AND product_or_service_code LIKE 'A%' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips) SELECT fips, SUM(obl) AS obl FROM (SELECT * FROM fund_a UNION ALL SELECT * FROM fund_b UNION ALL SELECT * FROM fund_c) GROUP BY fips), p AS (SELECT pat.fips, pat.pre, pat.post, COALESCE(fund.obl,0) AS obl FROM pat LEFT JOIN fund ON fund.fips = pat.fips WHERE pat.pre &gt;= 5), g AS (SELECT *, CASE WHEN obl &lt;= 0 THEN 'none' WHEN obl &lt; 1e6 THEN 'a &lt;1M' WHEN obl &lt; 2e7 THEN 'b 1-20M' WHEN obl &lt; 2e8 THEN 'c 20-200M' ELSE 'd &gt;200M' END AS grp FROM p) SELECT grp, COUNT(*) AS n, SUM(pre) AS pre, SUM(post) AS post, SUM(post)*1.0/SUM(pre) AS pooled_ratio, median(post*1.0/pre) AS med_ratio, AVG(post*1.0/pre) AS mean_ratio, median(pre) AS med_pre FROM g GROUP BY grp ORDER BY grp</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT pat.fips, ln(pat.post*1.0/pat.pre) AS lg, ln(pat.pre) AS lpre, ln(1+COALESCE(fund.obl,0)/1e6) AS lfund, CASE WHEN COALESCE(fund.obl,0)&gt;0 THEN 1 ELSE 0 END AS funded, COALESCE(fund.obl,0) AS obl FROM pat LEFT JOIN fund ON fund.fips = pat.fips WHERE pat.pre &gt;= 5 AND pat.post &gt;= 1</code></pre></details>
-<details class="sqltoggle"><summary>ols_regression — 28453 ms</summary><pre><code>WITH panel AS (WITH pat AS (SELECT l.state_fips || l.county_fips AS fips, SUM(CASE WHEN SUBSTRING(a.filing_date,1,4) BETWEEN '2003' AND '2007' THEN 1 ELSE 0 END) AS pre, SUM(CASE WHEN SUBSTRING(a.filing_date,1,4) BETWEEN '2013' AND '2017' THEN 1 ELSE 0 END) AS post FROM patents.patent_inventors i JOIN patents.patent_applications a ON a.patent_id = i.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE i.inventor_sequence = 0 AND l.country_code = 'US' AND SUBSTRING(a.filing_date,1,4) IN ('2003','2004','2005','2006','2007','2013','2014','2015','2016','2017') GROUP BY l.state_fips || l.county_fips), fund AS (WITH fund_a AS (SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS obl FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2010 AND funding_agency_code = '097' AND product_or_service_code LIKE 'A%' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips), fund_b AS (SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS obl FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2011 AND funding_agency_code = '097' AND product_or_service_code LIKE 'A%' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips), fund_c AS (SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS obl FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2012 AND funding_agency_code = '097' AND product_or_service_code LIKE 'A%' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips) SELECT fips, SUM(obl) AS obl FROM (SELECT * FROM fund_a UNION ALL SELECT * FROM fund_b UNION ALL SELECT * FROM fund_c) GROUP BY fips) SELECT pat.fips, ln(pat.post*1.0/pat.pre) AS lg, ln(pat.pre) AS lpre, ln(1+COALESCE(fund.obl,0)/1e6) AS lfund, CASE WHEN COALESCE(fund.obl,0)&gt;0 THEN 1 ELSE 0 END AS funded, COALESCE(fund.obl,0) AS obl FROM pat LEFT JOIN fund ON fund.fips = pat.fips WHERE pat.pre &gt;= 5 AND pat.post &gt;= 1) SELECT lfund, lpre, lg FROM panel WHERE funded = 1</code></pre></details>
+<p>15 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 5 rows — 9126 ms</summary><pre><code>SELECT pop_county_fips, SUM(federal_action_obligation) AS dod_rd FROM fiscal.usaspending_contracts WHERE &quot;year&quot; = 2008 AND funding_agency_code = '097' AND SUBSTRING(product_or_service_code,1,1) = 'A' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips ORDER BY dod_rd DESC FETCH FIRST 5 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 20 rows — 655 ms</summary><pre><code>SELECT substr(a.filing_date,1,4) AS fy, COUNT(DISTINCT a.patent_id) AS n FROM patents.patent_applications a WHERE substr(a.filing_date,1,4) BETWEEN '1998' AND '2017' GROUP BY substr(a.filing_date,1,4) ORDER BY fy</code></pre></details>
+<details class="sqltoggle"><summary>query — 5 rows — 31361 ms</summary><pre><code>SELECT pop_county_fips, SUM(federal_action_obligation) AS dod_rd FROM fiscal.usaspending_contracts WHERE &quot;year&quot; IN (2008,2009,2010,2011,2012) AND funding_agency_code = '097' AND SUBSTRING(product_or_service_code,1,1) = 'A' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips ORDER BY dod_rd DESC FETCH FIRST 5 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS dod_rd FROM fiscal.usaspending_contracts WHERE &quot;year&quot; IN (2008,2009,2010,2011,2012) AND funding_agency_code = '097' AND SUBSTRING(product_or_service_code,1,1) = 'A' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips</code></pre></details>
+<details class="sqltoggle"><summary>query — 5 rows — 5630 ms</summary><pre><code>SELECT l.state_fips || l.county_fips AS fips, COUNT(DISTINCT a.patent_id) AS pat FROM patents.patent_applications a JOIN patents.patent_inventors i ON i.patent_id = a.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE substr(a.filing_date,1,4) BETWEEN '2003' AND '2007' AND l.country_code = 'US' AND l.county_fips IS NOT NULL GROUP BY l.state_fips || l.county_fips ORDER BY pat DESC FETCH FIRST 5 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT l.state_fips || l.county_fips AS fips, COUNT(DISTINCT a.patent_id) AS pat FROM patents.patent_applications a JOIN patents.patent_inventors i ON i.patent_id = a.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE substr(a.filing_date,1,4) BETWEEN '1998' AND '2002' AND l.country_code = 'US' AND l.county_fips IS NOT NULL GROUP BY l.state_fips || l.county_fips</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT l.state_fips || l.county_fips AS fips, COUNT(DISTINCT a.patent_id) AS pat FROM patents.patent_applications a JOIN patents.patent_inventors i ON i.patent_id = a.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE substr(a.filing_date,1,4) BETWEEN '2003' AND '2007' AND l.country_code = 'US' AND l.county_fips IS NOT NULL GROUP BY l.state_fips || l.county_fips</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT l.state_fips || l.county_fips AS fips, COUNT(DISTINCT a.patent_id) AS pat FROM patents.patent_applications a JOIN patents.patent_inventors i ON i.patent_id = a.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE substr(a.filing_date,1,4) BETWEEN '2013' AND '2017' AND l.country_code = 'US' AND l.county_fips IS NOT NULL GROUP BY l.state_fips || l.county_fips</code></pre></details>
+<details class="sqltoggle"><summary>query — 2 rows — 1403 ms</summary><pre><code>SELECT year, COUNT(*) n, SUM(total_population) pop FROM census.acs_population WHERE year IN (2009,2010) AND geography ILIKE '%county%' GROUP BY year</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT c.county_fips AS fips, c.state AS st, c.total_population AS pop, COALESCE(f.dod_rd,0)/c.total_population AS fund_pc, CASE WHEN COALESCE(f.dod_rd,0)&gt;0 THEN 1 ELSE 0 END AS funded, COALESCE(a.pat,0)*100000.0/c.total_population AS r98, COALESCE(b.pat,0)*100000.0/c.total_population AS r03, COALESCE(d.pat,0)*100000.0/c.total_population AS r13, COALESCE(d.pat,0)*100000.0/c.total_population - COALESCE(b.pat,0)*100000.0/c.total_population AS g_fwd, COALESCE(b.pat,0)*100000.0/c.total_population - COALESCE(a.pat,0)*100000.0/c.total_population AS g_pre FROM census.acs_population c LEFT JOIN fund f ON f.fips=c.county_fips LEFT JOIN p98 a ON a.fips=c.county_fips LEFT JOIN p03 b ON b.fips=c.county_fips LEFT JOIN p13 d ON d.fips=c.county_fips WHERE c.year=2010 AND c.total_population&gt;0</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 19676 ms</summary><pre><code>WITH panel AS (WITH fund AS (SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS dod_rd FROM fiscal.usaspending_contracts WHERE &quot;year&quot; IN (2008,2009,2010,2011,2012) AND funding_agency_code = '097' AND SUBSTRING(product_or_service_code,1,1) = 'A' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips), p98 AS (SELECT l.state_fips || l.county_fips AS fips, COUNT(DISTINCT a.patent_id) AS pat FROM patents.patent_applications a JOIN patents.patent_inventors i ON i.patent_id = a.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE substr(a.filing_date,1,4) BETWEEN '1998' AND '2002' AND l.country_code = 'US' AND l.county_fips IS NOT NULL GROUP BY l.state_fips || l.county_fips), p03 AS (SELECT l.state_fips || l.county_fips AS fips, COUNT(DISTINCT a.patent_id) AS pat FROM patents.patent_applications a JOIN patents.patent_inventors i ON i.patent_id = a.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE substr(a.filing_date,1,4) BETWEEN '2003' AND '2007' AND l.country_code = 'US' AND l.county_fips IS NOT NULL GROUP BY l.state_fips || l.county_fips), p13 AS (SELECT l.state_fips || l.county_fips AS fips, COUNT(DISTINCT a.patent_id) AS pat FROM patents.patent_applications a JOIN patents.patent_inventors i ON i.patent_id = a.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE substr(a.filing_date,1,4) BETWEEN '2013' AND '2017' AND l.country_code = 'US' AND l.county_fips IS NOT NULL GROUP BY l.state_fips || l.county_fips) SELECT c.county_fips AS fips, c.state AS st, c.total_population AS pop, COALESCE(f.dod_rd,0)/c.total_population AS fund_pc, CASE WHEN COALESCE(f.dod_rd,0)&gt;0 THEN 1 ELSE 0 END AS funded, COALESCE(a.pat,0)*100000.0/c.total_population AS r98, COALESCE(b.pat,0)*100000.0/c.total_population AS r03, COALESCE(d.pat,0)*100000.0/c.total_population AS r13, COALESCE(d.pat,0)*100000.0/c.total_population - COALESCE(b.pat,0)*100000.0/c.total_population AS g_fwd, COALESCE(b.pat,0)*100000.0/c.total_population - COALESCE(a.pat,0)*100000.0/c.total_population AS g_pre FROM census.acs_population c LEFT JOIN fund f ON f.fips=c.county_fips LEFT JOIN p98 a ON a.fips=c.county_fips LEFT JOIN p03 b ON b.fips=c.county_fips LEFT JOIN p13 d ON d.fips=c.county_fips WHERE c.year=2010 AND c.total_population&gt;0) SELECT COUNT(*) n, SUM(funded) nfunded, SUM(fund_pc*pop)/1e9 total_bn, AVG(r03) r03, AVG(r13) r13, corr(fund_pc, r03) c_level, corr(fund_pc,g_fwd) c_fwd, corr(fund_pc,g_pre) c_pre FROM panel</code></pre></details>
+<details class="sqltoggle"><summary>query — 5 rows — 18453 ms</summary><pre><code>WITH panel AS (WITH fund AS (SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS dod_rd FROM fiscal.usaspending_contracts WHERE &quot;year&quot; IN (2008,2009,2010,2011,2012) AND funding_agency_code = '097' AND SUBSTRING(product_or_service_code,1,1) = 'A' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips), p98 AS (SELECT l.state_fips || l.county_fips AS fips, COUNT(DISTINCT a.patent_id) AS pat FROM patents.patent_applications a JOIN patents.patent_inventors i ON i.patent_id = a.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE substr(a.filing_date,1,4) BETWEEN '1998' AND '2002' AND l.country_code = 'US' AND l.county_fips IS NOT NULL GROUP BY l.state_fips || l.county_fips), p03 AS (SELECT l.state_fips || l.county_fips AS fips, COUNT(DISTINCT a.patent_id) AS pat FROM patents.patent_applications a JOIN patents.patent_inventors i ON i.patent_id = a.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE substr(a.filing_date,1,4) BETWEEN '2003' AND '2007' AND l.country_code = 'US' AND l.county_fips IS NOT NULL GROUP BY l.state_fips || l.county_fips), p13 AS (SELECT l.state_fips || l.county_fips AS fips, COUNT(DISTINCT a.patent_id) AS pat FROM patents.patent_applications a JOIN patents.patent_inventors i ON i.patent_id = a.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE substr(a.filing_date,1,4) BETWEEN '2013' AND '2017' AND l.country_code = 'US' AND l.county_fips IS NOT NULL GROUP BY l.state_fips || l.county_fips) SELECT c.county_fips AS fips, c.state AS st, c.total_population AS pop, COALESCE(f.dod_rd,0)/c.total_population AS fund_pc, CASE WHEN COALESCE(f.dod_rd,0)&gt;0 THEN 1 ELSE 0 END AS funded, COALESCE(a.pat,0)*100000.0/c.total_population AS r98, COALESCE(b.pat,0)*100000.0/c.total_population AS r03, COALESCE(d.pat,0)*100000.0/c.total_population AS r13, COALESCE(d.pat,0)*100000.0/c.total_population - COALESCE(b.pat,0)*100000.0/c.total_population AS g_fwd, COALESCE(b.pat,0)*100000.0/c.total_population - COALESCE(a.pat,0)*100000.0/c.total_population AS g_pre FROM census.acs_population c LEFT JOIN fund f ON f.fips=c.county_fips LEFT JOIN p98 a ON a.fips=c.county_fips LEFT JOIN p03 b ON b.fips=c.county_fips LEFT JOIN p13 d ON d.fips=c.county_fips WHERE c.year=2010 AND c.total_population&gt;0) SELECT CASE WHEN fund_pc=0 THEN '0 none' WHEN fund_pc&lt;10 THEN '1 &lt;$10' WHEN fund_pc&lt;100 THEN '2 $10-100' WHEN fund_pc&lt;1000 THEN '3 $100-1000' ELSE '4 $1000+' END AS grp, COUNT(*) n, AVG(fund_pc) fpc, AVG(r98) r98, AVG(r03) r03, AVG(r13) r13, AVG(g_pre) g_pre, AVG(g_fwd) g_fwd FROM panel WHERE pop&gt;=50000 GROUP BY CASE WHEN fund_pc=0 THEN '0 none' WHEN fund_pc&lt;10 THEN '1 &lt;$10' WHEN fund_pc&lt;100 THEN '2 $10-100' WHEN fund_pc&lt;1000 THEN '3 $100-1000' ELSE '4 $1000+' END ORDER BY grp</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 21159 ms</summary><pre><code>WITH panel AS (WITH fund AS (SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS dod_rd FROM fiscal.usaspending_contracts WHERE &quot;year&quot; IN (2008,2009,2010,2011,2012) AND funding_agency_code = '097' AND SUBSTRING(product_or_service_code,1,1) = 'A' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips), p98 AS (SELECT l.state_fips || l.county_fips AS fips, COUNT(DISTINCT a.patent_id) AS pat FROM patents.patent_applications a JOIN patents.patent_inventors i ON i.patent_id = a.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE substr(a.filing_date,1,4) BETWEEN '1998' AND '2002' AND l.country_code = 'US' AND l.county_fips IS NOT NULL GROUP BY l.state_fips || l.county_fips), p03 AS (SELECT l.state_fips || l.county_fips AS fips, COUNT(DISTINCT a.patent_id) AS pat FROM patents.patent_applications a JOIN patents.patent_inventors i ON i.patent_id = a.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE substr(a.filing_date,1,4) BETWEEN '2003' AND '2007' AND l.country_code = 'US' AND l.county_fips IS NOT NULL GROUP BY l.state_fips || l.county_fips), p13 AS (SELECT l.state_fips || l.county_fips AS fips, COUNT(DISTINCT a.patent_id) AS pat FROM patents.patent_applications a JOIN patents.patent_inventors i ON i.patent_id = a.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE substr(a.filing_date,1,4) BETWEEN '2013' AND '2017' AND l.country_code = 'US' AND l.county_fips IS NOT NULL GROUP BY l.state_fips || l.county_fips) SELECT c.county_fips AS fips, c.state AS st, c.total_population AS pop, COALESCE(f.dod_rd,0)/c.total_population AS fund_pc, CASE WHEN COALESCE(f.dod_rd,0)&gt;0 THEN 1 ELSE 0 END AS funded, COALESCE(a.pat,0)*100000.0/c.total_population AS r98, COALESCE(b.pat,0)*100000.0/c.total_population AS r03, COALESCE(d.pat,0)*100000.0/c.total_population AS r13, COALESCE(d.pat,0)*100000.0/c.total_population - COALESCE(b.pat,0)*100000.0/c.total_population AS g_fwd, COALESCE(b.pat,0)*100000.0/c.total_population - COALESCE(a.pat,0)*100000.0/c.total_population AS g_pre FROM census.acs_population c LEFT JOIN fund f ON f.fips=c.county_fips LEFT JOIN p98 a ON a.fips=c.county_fips LEFT JOIN p03 b ON b.fips=c.county_fips LEFT JOIN p13 d ON d.fips=c.county_fips WHERE c.year=2010 AND c.total_population&gt;0) SELECT 
+COUNT(*) n,
+corr(LN(1+GREATEST(fund_pc,0)), r03) c_level_r03,
+corr(LN(1+GREATEST(fund_pc,0)), r98) c_level_r98,
+regr_slope(LN((r13+1)/(r03+1)), LN(1+GREATEST(fund_pc,0))) b_fwd_log,
+regr_slope(LN((r03+1)/(r98+1)), LN(1+GREATEST(fund_pc,0))) b_pre_log,
+corr(LN((r13+1)/(r03+1)), LN(1+GREATEST(fund_pc,0))) c_fwd_log,
+corr(LN((r03+1)/(r98+1)), LN(1+GREATEST(fund_pc,0))) c_pre_log,
+regr_slope(LN((r13+1)/(r03+1)), LN(1+r03)) b_conv
+FROM panel WHERE pop&gt;=50000</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 26067 ms</summary><pre><code>WITH panel AS (WITH fund AS (SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS dod_rd FROM fiscal.usaspending_contracts WHERE &quot;year&quot; IN (2008,2009,2010,2011,2012) AND funding_agency_code = '097' AND SUBSTRING(product_or_service_code,1,1) = 'A' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips), p98 AS (SELECT l.state_fips || l.county_fips AS fips, COUNT(DISTINCT a.patent_id) AS pat FROM patents.patent_applications a JOIN patents.patent_inventors i ON i.patent_id = a.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE substr(a.filing_date,1,4) BETWEEN '1998' AND '2002' AND l.country_code = 'US' AND l.county_fips IS NOT NULL GROUP BY l.state_fips || l.county_fips), p03 AS (SELECT l.state_fips || l.county_fips AS fips, COUNT(DISTINCT a.patent_id) AS pat FROM patents.patent_applications a JOIN patents.patent_inventors i ON i.patent_id = a.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE substr(a.filing_date,1,4) BETWEEN '2003' AND '2007' AND l.country_code = 'US' AND l.county_fips IS NOT NULL GROUP BY l.state_fips || l.county_fips), p13 AS (SELECT l.state_fips || l.county_fips AS fips, COUNT(DISTINCT a.patent_id) AS pat FROM patents.patent_applications a JOIN patents.patent_inventors i ON i.patent_id = a.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE substr(a.filing_date,1,4) BETWEEN '2013' AND '2017' AND l.country_code = 'US' AND l.county_fips IS NOT NULL GROUP BY l.state_fips || l.county_fips) SELECT c.county_fips AS fips, c.state AS st, c.total_population AS pop, COALESCE(f.dod_rd,0)/c.total_population AS fund_pc, CASE WHEN COALESCE(f.dod_rd,0)&gt;0 THEN 1 ELSE 0 END AS funded, COALESCE(a.pat,0)*100000.0/c.total_population AS r98, COALESCE(b.pat,0)*100000.0/c.total_population AS r03, COALESCE(d.pat,0)*100000.0/c.total_population AS r13, COALESCE(d.pat,0)*100000.0/c.total_population - COALESCE(b.pat,0)*100000.0/c.total_population AS g_fwd, COALESCE(b.pat,0)*100000.0/c.total_population - COALESCE(a.pat,0)*100000.0/c.total_population AS g_pre FROM census.acs_population c LEFT JOIN fund f ON f.fips=c.county_fips LEFT JOIN p98 a ON a.fips=c.county_fips LEFT JOIN p03 b ON b.fips=c.county_fips LEFT JOIN p13 d ON d.fips=c.county_fips WHERE c.year=2010 AND c.total_population&gt;0) SELECT 
+COUNT(*) n,
+regr_slope(LN((r13+1)/(r03+1)), LN(1+GREATEST(fund_pc,0))) b_fwd_log,
+regr_slope(LN((r03+1)/(r98+1)), LN(1+GREATEST(fund_pc,0))) b_pre_log,
+corr(LN((r13+1)/(r03+1)), LN(1+GREATEST(fund_pc,0))) c_fwd_log,
+corr(LN((r03+1)/(r98+1)), LN(1+GREATEST(fund_pc,0))) c_pre_log,
+corr(LN(1+GREATEST(fund_pc,0)), r03) c_level_r03
+FROM panel WHERE pop&gt;=50000 AND fund_pc&lt;1000</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 22313 ms</summary><pre><code>WITH panel AS (WITH fund AS (SELECT pop_county_fips AS fips, SUM(federal_action_obligation) AS dod_rd FROM fiscal.usaspending_contracts WHERE &quot;year&quot; IN (2008,2009,2010,2011,2012) AND funding_agency_code = '097' AND SUBSTRING(product_or_service_code,1,1) = 'A' AND pop_county_fips IS NOT NULL GROUP BY pop_county_fips), p98 AS (SELECT l.state_fips || l.county_fips AS fips, COUNT(DISTINCT a.patent_id) AS pat FROM patents.patent_applications a JOIN patents.patent_inventors i ON i.patent_id = a.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE substr(a.filing_date,1,4) BETWEEN '1998' AND '2002' AND l.country_code = 'US' AND l.county_fips IS NOT NULL GROUP BY l.state_fips || l.county_fips), p03 AS (SELECT l.state_fips || l.county_fips AS fips, COUNT(DISTINCT a.patent_id) AS pat FROM patents.patent_applications a JOIN patents.patent_inventors i ON i.patent_id = a.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE substr(a.filing_date,1,4) BETWEEN '2003' AND '2007' AND l.country_code = 'US' AND l.county_fips IS NOT NULL GROUP BY l.state_fips || l.county_fips), p13 AS (SELECT l.state_fips || l.county_fips AS fips, COUNT(DISTINCT a.patent_id) AS pat FROM patents.patent_applications a JOIN patents.patent_inventors i ON i.patent_id = a.patent_id JOIN patents.patent_locations l ON l.location_id = i.location_id WHERE substr(a.filing_date,1,4) BETWEEN '2013' AND '2017' AND l.country_code = 'US' AND l.county_fips IS NOT NULL GROUP BY l.state_fips || l.county_fips) SELECT c.county_fips AS fips, c.state AS st, c.total_population AS pop, COALESCE(f.dod_rd,0)/c.total_population AS fund_pc, CASE WHEN COALESCE(f.dod_rd,0)&gt;0 THEN 1 ELSE 0 END AS funded, COALESCE(a.pat,0)*100000.0/c.total_population AS r98, COALESCE(b.pat,0)*100000.0/c.total_population AS r03, COALESCE(d.pat,0)*100000.0/c.total_population AS r13, COALESCE(d.pat,0)*100000.0/c.total_population - COALESCE(b.pat,0)*100000.0/c.total_population AS g_fwd, COALESCE(b.pat,0)*100000.0/c.total_population - COALESCE(a.pat,0)*100000.0/c.total_population AS g_pre FROM census.acs_population c LEFT JOIN fund f ON f.fips=c.county_fips LEFT JOIN p98 a ON a.fips=c.county_fips LEFT JOIN p03 b ON b.fips=c.county_fips LEFT JOIN p13 d ON d.fips=c.county_fips WHERE c.year=2010 AND c.total_population&gt;0) SELECT corr(LN((r13+1)/(r03+1)), LN(1+GREATEST(fund_pc,0))) c_gf, corr(LN((r13+1)/(r03+1)), LN(1+r03)) c_gb, corr(LN(1+GREATEST(fund_pc,0)), LN(1+r03)) c_fb, corr(LN((r03+1)/(r98+1)), LN(1+GREATEST(fund_pc,0))) c_pf, corr(LN((r03+1)/(r98+1)), LN(1+r98)) c_pb, corr(LN(1+GREATEST(fund_pc,0)), LN(1+r98)) c_fb98, stddev_samp(LN((r13+1)/(r03+1))) s_g, stddev_samp(LN((r03+1)/(r98+1))) s_p, stddev_samp(LN(1+GREATEST(fund_pc,0))) s_f, stddev_samp(LN(1+r03)) s_b, stddev_samp(LN(1+r98)) s_b98, COUNT(*) n FROM panel WHERE pop&gt;=50000</code></pre></details>
 
+</section>
+<section class="sources">
+<h2>Sources</h2>
+<ol>
+<li><a href="https://files.usaspending.gov/award_data_archive">fiscal.usaspending_contracts (USAspending)</a></li>
+<li><a href="https://patentsview.org/download/data-download-tables">patents.patent_applications / patent_inventors / patent_locations (PatentsView)</a></li>
+<li><a href="https://data.census.gov">census.acs_population 2010 (Census ACS)</a></li>
+</ol>
 </section>
 <footer>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>

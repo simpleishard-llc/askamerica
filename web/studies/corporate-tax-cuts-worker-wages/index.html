@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>After the 2017 corporate tax cut, ordinary workers' real pay kept rising at about 1%/yr, but it did not visibly break upward because of the cut</title>
+<title>Ordinary workers' real pay rose modestly after the 2017 corporate tax cut, but there is no visible break at 2018 and no sign it was caused by the cut</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -107,11 +107,6 @@ figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:
 #s2-t1-s2:checked ~ table label[for="s2-t1-s2"]{color:var(--link)}
 #s2-t1-s2:checked ~ table label[for="s2-t1-s2"] .srtcue{opacity:1}
 #s2-t1-s2:checked ~ .srtreset{display:inline-block}
-#s2-t1-s3:checked ~ table tbody.s0{display:none}
-#s2-t1-s3:checked ~ table tbody.s3{display:table-row-group}
-#s2-t1-s3:checked ~ table label[for="s2-t1-s3"]{color:var(--link)}
-#s2-t1-s3:checked ~ table label[for="s2-t1-s3"] .srtcue{opacity:1}
-#s2-t1-s3:checked ~ .srtreset{display:inline-block}
 }
 </style>
 </head>
@@ -124,7 +119,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>After the 2017 corporate tax cut, ordinary workers' real pay kept rising at about 1%/yr, but it did not visibly break upward because of the cut</h1>
+<h1>Ordinary workers' real pay rose modestly after the 2017 corporate tax cut, but there is no visible break at 2018 and no sign it was caused by the cut</h1>
+<p class="subtitle">BLS CES average hourly earnings (production/nonsupervisory and all private employees) deflated by CPI-U, annual averages, 2009-2026 YTD</p>
 </header>
 <figure class="board">
 <!--
@@ -172,72 +168,234 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     }
   </style>
   <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Real pay growth, production/nonsupervisory workers</text>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Real hourly pay, production/nonsupervisory workers</text>
   <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
   <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
     <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Real pay growth %/yr by window</text>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="9" style="font-size:9px" font-weight="600" text-anchor="middle">Real avg hourly earnings (2009 CPI-deflated index units, $ per hour/CPI*1…</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="45" y1="276" x2="390" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-0" class="tick" x="37" y="280" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.0</text>
-      <line class="grid" x1="45" y1="221" x2="390" y2="221" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-1" class="tick" x="37" y="225" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.5</text>
-      <line class="grid" x1="45" y1="166" x2="390" y2="166" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-2" class="tick" x="37" y="170" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.0</text>
-      <line class="grid" x1="45" y1="111" x2="390" y2="111" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-3" class="tick" x="37" y="115" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1.5</text>
-      <line class="grid" x1="45" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-4" class="tick" x="37" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2.0</text>
+      <line class="grid" x1="60" y1="239.84" x2="390" y2="239.84" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-0" class="tick" x="52" y="243.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="60" y1="203.07" x2="390" y2="203.07" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-1" class="tick" x="52" y="207.07" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2</text>
+      <line class="grid" x1="60" y1="166.30" x2="390" y2="166.30" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-2" class="tick" x="52" y="170.30" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">4</text>
+      <line class="grid" x1="60" y1="129.54" x2="390" y2="129.54" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-3" class="tick" x="52" y="133.54" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">6</text>
+      <line class="grid" x1="60" y1="92.77" x2="390" y2="92.77" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-4" class="tick" x="52" y="96.77" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">8</text>
+      <line class="grid" x1="60" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-ytick-5" class="tick" x="52" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="45" y1="56" x2="45" y2="276" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="45" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="60" y1="56" x2="60" y2="239.84" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="60" y1="239.84" x2="390" y2="239.84" stroke="#9ca3af" stroke-width="1"/>
     </g>
+    <text id="p1-y-axis-title" class="axis-title" x="14" y="147.92" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 147.92)">Real $/hr index</text>
     <g id="p1-x-axis-labels">
-      <text id="p1-xtick-2012-17" class="tick" x="73.75" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2012-17</text>
-      <text id="p1-xtick-2014-17" class="tick" x="131.25" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2014-17</text>
-      <text id="p1-xtick-2015-17" class="tick" x="188.75" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2015-17</text>
-      <text id="p1-xtick-2017-19" class="tick" x="246.25" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2017-19</text>
-      <text id="p1-xtick-2017-20" class="tick" x="303.75" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2017-20</text>
-      <text id="p1-xtick-2017-25" class="tick" x="361.25" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2017-25</text>
+      <text id="p1-xtick-2009" class="tick" x="69.71" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 69.71 253.84)">2009</text>
+      <text id="p1-xtick-2010" class="tick" x="89.12" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 89.12 253.84)">2010</text>
+      <text id="p1-xtick-2011" class="tick" x="108.53" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 108.53 253.84)">2011</text>
+      <text id="p1-xtick-2012" class="tick" x="127.94" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 127.94 253.84)">2012</text>
+      <text id="p1-xtick-2013" class="tick" x="147.35" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 147.35 253.84)">2013</text>
+      <text id="p1-xtick-2014" class="tick" x="166.76" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 166.76 253.84)">2014</text>
+      <text id="p1-xtick-2015" class="tick" x="186.18" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 186.18 253.84)">2015</text>
+      <text id="p1-xtick-2016" class="tick" x="205.59" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 205.59 253.84)">2016</text>
+      <text id="p1-xtick-2017" class="tick" x="225" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 225 253.84)">2017</text>
+      <text id="p1-xtick-2018" class="tick" x="244.41" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 244.41 253.84)">2018</text>
+      <text id="p1-xtick-2019" class="tick" x="263.82" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 263.82 253.84)">2019</text>
+      <text id="p1-xtick-2020" class="tick" x="283.24" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 283.24 253.84)">2020</text>
+      <text id="p1-xtick-2021" class="tick" x="302.65" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 302.65 253.84)">2021</text>
+      <text id="p1-xtick-2022" class="tick" x="322.06" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 322.06 253.84)">2022</text>
+      <text id="p1-xtick-2023" class="tick" x="341.47" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 341.47 253.84)">2023</text>
+      <text id="p1-xtick-2024" class="tick" x="360.88" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 360.88 253.84)">2024</text>
+      <text id="p1-xtick-2025" class="tick" x="380.29" y="253.84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 380.29 253.84)">2025</text>
     </g>
-    <g id="p1-series-real-yr" class="series">
+    <g id="p1-series-production-nonsupervisory" class="series">
+      <path id="p1-line-production-nonsupervisory" class="line" d="M 69.71 80.45 L 89.12 79.16 L 108.53 81.00 L 127.94 81.92 L 147.35 81.00 L 166.76 79.90 L 186.18 76.77 L 205.59 74.94 L 225 74.57 L 244.41 73.65 L 263.82 70.89 L 283.24 64.46 L 302.65 64.09 L 322.06 66.66 L 341.47 65.38 L 360.88 63.35 L 380.29 60.96" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <g class="hover">
-        <title>2012-17 — Real %/yr: 0.92</title>
-        <rect id="p1-mark-real-yr-2012-17" class="bar" x="55.35" y="174.80" width="35.80" height="101.20" fill="#2563eb"/>
-        <rect class="hit" x="55.35" y="56" width="35.80" height="220" fill="#000" fill-opacity="0"/>
+        <title>2009 — Production/nonsupervisory: 8.67</title>
+        <circle id="p1-mark-production-nonsupervisory-2009" class="point" cx="69.71" cy="80.45" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="69.71" cy="80.45" r="8" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-real-yr-2012-17" class="value-label" x="73.25" y="170.80" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">0.92</text>
       <g class="hover">
-        <title>2014-17 — Real %/yr: 1.11</title>
-        <rect id="p1-mark-real-yr-2014-17" class="bar" x="112.85" y="153.90" width="35.80" height="122.10" fill="#2563eb"/>
-        <rect class="hit" x="112.85" y="56" width="35.80" height="220" fill="#000" fill-opacity="0"/>
+        <title>2010 — Production/nonsupervisory: 8.74</title>
+        <circle id="p1-mark-production-nonsupervisory-2010" class="point" cx="89.12" cy="79.16" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="89.12" cy="79.16" r="8" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-real-yr-2014-17" class="value-label" x="130.75" y="149.90" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">1.11</text>
       <g class="hover">
-        <title>2015-17 — Real %/yr: 0.68</title>
-        <rect id="p1-mark-real-yr-2015-17" class="bar" x="170.35" y="201.20" width="35.80" height="74.80" fill="#2563eb"/>
-        <rect class="hit" x="170.35" y="56" width="35.80" height="220" fill="#000" fill-opacity="0"/>
+        <title>2011 — Production/nonsupervisory: 8.64</title>
+        <circle id="p1-mark-production-nonsupervisory-2011" class="point" cx="108.53" cy="81.00" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="108.53" cy="81.00" r="8" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-real-yr-2015-17" class="value-label" x="188.25" y="197.20" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">0.68</text>
       <g class="hover">
-        <title>2017-19 — Real %/yr: 1.11</title>
-        <rect id="p1-mark-real-yr-2017-19" class="bar" x="227.85" y="153.90" width="35.80" height="122.10" fill="#2563eb"/>
-        <rect class="hit" x="227.85" y="56" width="35.80" height="220" fill="#000" fill-opacity="0"/>
+        <title>2012 — Production/nonsupervisory: 8.59</title>
+        <circle id="p1-mark-production-nonsupervisory-2012" class="point" cx="127.94" cy="81.92" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="127.94" cy="81.92" r="8" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-real-yr-2017-19" class="value-label" x="245.75" y="149.90" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">1.11</text>
       <g class="hover">
-        <title>2017-20 — Real %/yr: 1.98</title>
-        <rect id="p1-mark-real-yr-2017-20" class="bar" x="285.35" y="58.20" width="35.80" height="217.80" fill="#2563eb"/>
-        <rect class="hit" x="285.35" y="56" width="35.80" height="220" fill="#000" fill-opacity="0"/>
+        <title>2013 — Production/nonsupervisory: 8.64</title>
+        <circle id="p1-mark-production-nonsupervisory-2013" class="point" cx="147.35" cy="81.00" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="147.35" cy="81.00" r="8" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-real-yr-2017-20" class="value-label" x="303.25" y="54.20" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">1.98</text>
       <g class="hover">
-        <title>2017-25 — Real %/yr: 0.99</title>
-        <rect id="p1-mark-real-yr-2017-25" class="bar" x="342.85" y="167.10" width="35.80" height="108.90" fill="#2563eb"/>
-        <rect class="hit" x="342.85" y="56" width="35.80" height="220" fill="#000" fill-opacity="0"/>
+        <title>2014 — Production/nonsupervisory: 8.7</title>
+        <circle id="p1-mark-production-nonsupervisory-2014" class="point" cx="166.76" cy="79.90" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="166.76" cy="79.90" r="8" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-real-yr-2017-25" class="value-label" x="360.75" y="163.10" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">0.99</text>
+      <g class="hover">
+        <title>2015 — Production/nonsupervisory: 8.87</title>
+        <circle id="p1-mark-production-nonsupervisory-2015" class="point" cx="186.18" cy="76.77" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="186.18" cy="76.77" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2016 — Production/nonsupervisory: 8.97</title>
+        <circle id="p1-mark-production-nonsupervisory-2016" class="point" cx="205.59" cy="74.94" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="205.59" cy="74.94" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2017 — Production/nonsupervisory: 8.99</title>
+        <circle id="p1-mark-production-nonsupervisory-2017" class="point" cx="225" cy="74.57" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="225" cy="74.57" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2018 — Production/nonsupervisory: 9.04</title>
+        <circle id="p1-mark-production-nonsupervisory-2018" class="point" cx="244.41" cy="73.65" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="244.41" cy="73.65" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2019 — Production/nonsupervisory: 9.19</title>
+        <circle id="p1-mark-production-nonsupervisory-2019" class="point" cx="263.82" cy="70.89" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="263.82" cy="70.89" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2020 — Production/nonsupervisory: 9.54</title>
+        <circle id="p1-mark-production-nonsupervisory-2020" class="point" cx="283.24" cy="64.46" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="283.24" cy="64.46" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2021 — Production/nonsupervisory: 9.56</title>
+        <circle id="p1-mark-production-nonsupervisory-2021" class="point" cx="302.65" cy="64.09" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="302.65" cy="64.09" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2022 — Production/nonsupervisory: 9.42</title>
+        <circle id="p1-mark-production-nonsupervisory-2022" class="point" cx="322.06" cy="66.66" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="322.06" cy="66.66" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2023 — Production/nonsupervisory: 9.49</title>
+        <circle id="p1-mark-production-nonsupervisory-2023" class="point" cx="341.47" cy="65.38" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="341.47" cy="65.38" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2024 — Production/nonsupervisory: 9.6</title>
+        <circle id="p1-mark-production-nonsupervisory-2024" class="point" cx="360.88" cy="63.35" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="360.88" cy="63.35" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2025 — Production/nonsupervisory: 9.73</title>
+        <circle id="p1-mark-production-nonsupervisory-2025" class="point" cx="380.29" cy="60.96" r="3" fill="#2563eb"/>
+        <circle class="hit" cx="380.29" cy="60.96" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p1-series-all-employees-scaled-2" class="series">
+      <path id="p1-line-all-employees-scaled-2" class="line" d="M 69.71 86.70 L 89.12 86.33 L 108.53 88.36 L 127.94 88.72 L 147.35 87.44 L 166.76 86.70 L 186.18 82.66 L 205.59 80.08 L 225 79.35 L 244.41 78.24 L 263.82 75.30 L 283.24 68.13 L 302.65 68.87 L 322.06 74.02 L 341.47 73.28 L 360.88 71.07 L 380.29 68.50" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <g class="hover">
+        <title>2009 — All employees (scaled -2): 8.33</title>
+        <circle id="p1-mark-all-employees-scaled-2-2009" class="point" cx="69.71" cy="86.70" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="69.71" cy="86.70" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2010 — All employees (scaled -2): 8.35</title>
+        <circle id="p1-mark-all-employees-scaled-2-2010" class="point" cx="89.12" cy="86.33" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="89.12" cy="86.33" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2011 — All employees (scaled -2): 8.24</title>
+        <circle id="p1-mark-all-employees-scaled-2-2011" class="point" cx="108.53" cy="88.36" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="108.53" cy="88.36" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2012 — All employees (scaled -2): 8.22</title>
+        <circle id="p1-mark-all-employees-scaled-2-2012" class="point" cx="127.94" cy="88.72" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="127.94" cy="88.72" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2013 — All employees (scaled -2): 8.29</title>
+        <circle id="p1-mark-all-employees-scaled-2-2013" class="point" cx="147.35" cy="87.44" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="147.35" cy="87.44" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2014 — All employees (scaled -2): 8.33</title>
+        <circle id="p1-mark-all-employees-scaled-2-2014" class="point" cx="166.76" cy="86.70" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="166.76" cy="86.70" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2015 — All employees (scaled -2): 8.55</title>
+        <circle id="p1-mark-all-employees-scaled-2-2015" class="point" cx="186.18" cy="82.66" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="186.18" cy="82.66" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2016 — All employees (scaled -2): 8.69</title>
+        <circle id="p1-mark-all-employees-scaled-2-2016" class="point" cx="205.59" cy="80.08" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="205.59" cy="80.08" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2017 — All employees (scaled -2): 8.73</title>
+        <circle id="p1-mark-all-employees-scaled-2-2017" class="point" cx="225" cy="79.35" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="225" cy="79.35" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2018 — All employees (scaled -2): 8.79</title>
+        <circle id="p1-mark-all-employees-scaled-2-2018" class="point" cx="244.41" cy="78.24" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="244.41" cy="78.24" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2019 — All employees (scaled -2): 8.95</title>
+        <circle id="p1-mark-all-employees-scaled-2-2019" class="point" cx="263.82" cy="75.30" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="263.82" cy="75.30" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2020 — All employees (scaled -2): 9.34</title>
+        <circle id="p1-mark-all-employees-scaled-2-2020" class="point" cx="283.24" cy="68.13" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="283.24" cy="68.13" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2021 — All employees (scaled -2): 9.3</title>
+        <circle id="p1-mark-all-employees-scaled-2-2021" class="point" cx="302.65" cy="68.87" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="302.65" cy="68.87" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2022 — All employees (scaled -2): 9.02</title>
+        <circle id="p1-mark-all-employees-scaled-2-2022" class="point" cx="322.06" cy="74.02" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="322.06" cy="74.02" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2023 — All employees (scaled -2): 9.06</title>
+        <circle id="p1-mark-all-employees-scaled-2-2023" class="point" cx="341.47" cy="73.28" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="341.47" cy="73.28" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2024 — All employees (scaled -2): 9.18</title>
+        <circle id="p1-mark-all-employees-scaled-2-2024" class="point" cx="360.88" cy="71.07" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="360.88" cy="71.07" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2025 — All employees (scaled -2): 9.32</title>
+        <circle id="p1-mark-all-employees-scaled-2-2025" class="point" cx="380.29" cy="68.50" r="3" fill="#ea580c"/>
+        <circle class="hit" cx="380.29" cy="68.50" r="8" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p1-reference-lines">
+      <line id="p1-ref-tcja-effective-0" class="reference" x1="244.41" y1="56" x2="244.41" y2="239.84" stroke="#4b5563" stroke-width="1.50" stroke-dasharray="3 3"/>
+      <text id="p1-ref-tcja-effective-0-label" class="reference-label" x="240.41" y="67" fill="#4b5563" font-size="11" style="font-size:11px" font-weight="600" text-anchor="end">TCJA effective</text>
+    </g>
+    <g id="p1-legend">
+      <rect id="p1-legend-swatch-production-nonsupervisory" x="39.50" y="296" width="11" height="11" fill="#2563eb"/>
+      <text id="p1-legend-label-production-nonsupervisory" class="legend-label" x="55.50" y="305" fill="#1f2328" font-size="11" style="font-size:11px">Production/nonsupervisory</text>
+      <rect id="p1-legend-swatch-all-employees-scaled-2" x="221.50" y="296" width="11" height="11" fill="#ea580c"/>
+      <text id="p1-legend-label-all-employees-scaled-2" class="legend-label" x="237.50" y="305" fill="#1f2328" font-size="11" style="font-size:11px">All employees (scaled -2)</text>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
   </svg>
@@ -254,41 +412,38 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:63435/a/f1e6318cb3c8bd302f8d2f31fba439d4.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:61280/a/8a2835f8bb37efcdf8219dbc493250df.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
-<h2>Answer</h2>
-<p>Yes, pay went up in real terms, but not because we can say the tax cut did it. Real average hourly earnings of production/nonsupervisory workers (BLS CES, deflated by CPI-U) grew about 1.0%/yr from 2017 to 2025, and about 0.9-1.1%/yr in the years before. The best causal study of the 2017 corporate rate cut found no detectable change in median worker earnings; gains went to top earners and executives.</p>
+<h2>Summary</h2>
+<p>Yes, but modestly, and it is not clearly because of the tax cut. Real (inflation-adjusted) hourly pay of production/nonsupervisory workers rose from about 8.99 (index units) in 2017 to 9.19 in 2019, roughly +1.1% a year, versus +0.7% a year in the two years before (2015-17). Over the full post-period (2017 to 2025) it rose about 1.0% a year versus 0.45% a year over 2009-2017. That is about $0.20 to $0.25 per hour in real terms on the 2017 base by 2019; nowhere near the $4,000 a year the White House's Council of Economic Advisers predicted for the average household. Most of the gain came during the 2019-2020 tight labor market and the pandemic composition shift, and real pay was roughly flat from 2021 to 2025 (+1.8% in four years).</p>
 </section>
 <section>
-<h2>What the data show (computed from econ.wage_growth and econ.inflation_metrics, annual averages)&lt;/heading_note&gt;</h2>
-<input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><table><tr><th><label class="srth" for="s2-t1-s1">Window<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s2">Real prod/nonsup pay, %/yr<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">All-employee, %/yr<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>2012-2017 (5y before)</td><td>0.92</td><td>0.98</td></tr><tr><td>2014-2017 (3y before)</td><td>1.11</td><td>1.28</td></tr><tr><td>2015-2017 (2y before)</td><td>0.68</td><td>0.85</td></tr><tr><td>2017-2019 (2y after)</td><td>1.11</td><td>1.01</td></tr><tr><td>2017-2020 (3y after, pandemic composition effect)</td><td>1.98</td><td>1.86</td></tr><tr><td>2017-2025 (8y after)</td><td>0.99</td><td>0.67</td></tr></tbody><tbody class="srt s1"><tr><td>2012-2017 (5y before)</td><td>0.92</td><td>0.98</td></tr><tr><td>2014-2017 (3y before)</td><td>1.11</td><td>1.28</td></tr><tr><td>2015-2017 (2y before)</td><td>0.68</td><td>0.85</td></tr><tr><td>2017-2019 (2y after)</td><td>1.11</td><td>1.01</td></tr><tr><td>2017-2020 (3y after, pandemic composition effect)</td><td>1.98</td><td>1.86</td></tr><tr><td>2017-2025 (8y after)</td><td>0.99</td><td>0.67</td></tr></tbody><tbody class="srt s2"><tr><td>2017-2020 (3y after, pandemic composition effect)</td><td>1.98</td><td>1.86</td></tr><tr><td>2014-2017 (3y before)</td><td>1.11</td><td>1.28</td></tr><tr><td>2017-2019 (2y after)</td><td>1.11</td><td>1.01</td></tr><tr><td>2017-2025 (8y after)</td><td>0.99</td><td>0.67</td></tr><tr><td>2012-2017 (5y before)</td><td>0.92</td><td>0.98</td></tr><tr><td>2015-2017 (2y before)</td><td>0.68</td><td>0.85</td></tr></tbody><tbody class="srt s3"><tr><td>2017-2020 (3y after, pandemic composition effect)</td><td>1.98</td><td>1.86</td></tr><tr><td>2014-2017 (3y before)</td><td>1.11</td><td>1.28</td></tr><tr><td>2017-2019 (2y after)</td><td>1.11</td><td>1.01</td></tr><tr><td>2012-2017 (5y before)</td><td>0.92</td><td>0.98</td></tr><tr><td>2015-2017 (2y before)</td><td>0.68</td><td>0.85</td></tr><tr><td>2017-2025 (8y after)</td><td>0.99</td><td>0.67</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>Real hourly pay for these workers rose from $8.99 to $9.73 in 1982-84 dollars (2017 to 2025), about 8%. Like-for-like two-year windows (0.68 before, 1.11 after) look like acceleration; three-year windows (1.11 before, 1.98 after) too, but 2020 is distorted by pandemic layoffs of low-paid workers. The five-year pre-trend (0.92) versus eight-year post (0.99) shows essentially no change. The conclusion is window-dependent; the robust statement is that there is no clear break at the 2018 effective date, and real pay was already growing.</p>
+<h2>What the warehouse shows</h2>
+<input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><table><tr><th><label class="srth" for="s2-t1-s1">Window (same length)<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s2">Real production/nonsup. pay, per year<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>2015-2017 (pre, 2y)</td><td>+0.68%</td></tr><tr><td>2017-2019 (post, 2y)</td><td>+1.11%</td></tr><tr><td>2013-2017 (pre, 4y)</td><td>+1.0%</td></tr><tr><td>2017-2021 (post, 4y)</td><td>+1.55% (pandemic-distorted)</td></tr><tr><td>2009-2017 (pre, 8y)</td><td>+0.45%</td></tr><tr><td>2017-2025 (post, 8y)</td><td>+0.99%</td></tr></tbody><tbody class="srt s1"><tr><td>2009-2017 (pre, 8y)</td><td>+0.45%</td></tr><tr><td>2013-2017 (pre, 4y)</td><td>+1.0%</td></tr><tr><td>2015-2017 (pre, 2y)</td><td>+0.68%</td></tr><tr><td>2017-2019 (post, 2y)</td><td>+1.11%</td></tr><tr><td>2017-2021 (post, 4y)</td><td>+1.55% (pandemic-distorted)</td></tr><tr><td>2017-2025 (post, 8y)</td><td>+0.99%</td></tr></tbody><tbody class="srt s2"><tr><td>2017-2019 (post, 2y)</td><td>+1.11%</td></tr><tr><td>2013-2017 (pre, 4y)</td><td>+1.0%</td></tr><tr><td>2017-2025 (post, 8y)</td><td>+0.99%</td></tr><tr><td>2015-2017 (pre, 2y)</td><td>+0.68%</td></tr><tr><td>2009-2017 (pre, 8y)</td><td>+0.45%</td></tr><tr><td>2017-2021 (post, 4y)</td><td>+1.55% (pandemic-distorted)</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>The acceleration shows in some windows (2y, 8y), but the 2013-17 baseline is similar to 2017-19, so the answer is window-dependent: pay growth was already speeding up from 2014 as unemployment fell, before the law. Gains were also seen for all employees (+0.85%/yr 2015-17, +1.0%/yr 2017-19). Source: econ.wage_growth series CES0500000008 and CES0500000003, deflated by econ.inflation_metrics CUUR0000SA0; 2025 has 11 CPI months (October 2025 not published) and 2026 is partial.</p>
 </section>
 <section>
-<h2>Causality</h2>
-<p>A national series cannot isolate the tax cut from the tight labor market, the pandemic and the 2021-22 inflation. Firm-level evidence: <a href="https://eml.berkeley.edu/~saez/course/kennedyetal2023TCJA.pdf">Kennedy, Dobridge, Landefeld and Mortenson</a> compared similar C and S corporations and found no detectable median earnings change, with gains at the 95th percentile (+1.1%) and executives (+2.3%). I read only search summaries, not the full paper.</p>
-</section>
-<section>
-<h2>Caveats</h2>
-<p>Averages of CES hourly earnings include composition shifts; CPI-U deflator; I did not analyze any 2025 legislation; no leave-one-out tests since these are descriptive.</p>
+<h2>Did the cut cause it?</h2>
+<p>A national time series cannot separate the tax cut from the tight labor market, the pandemic and 2021-22 inflation. Firm-level evidence (Kennedy, Dobridge, Landefeld and Mortenson, using matched employer-employee tax records) found the 2018 cuts raised pay mainly for highly paid workers and executives, with effects below the 90th percentile statistically indistinguishable from zero. Pre-law CEA predictions of $4,000 per household were criticized as vague on timing; the White House later cited a +$4,992 real gain 2017-2019 as validation, a figure that credits a period of broad economic expansion to the law.</p><p>Caveats: national averages only; production/nonsupervisory pay is a proxy for ordinary workers; the data cannot show distribution by income; the 2025 tax law is too recent to evaluate.</p>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>2025 tax law changes</strong>: Too recent; I treated the 2017 TCJA as the tax cut and did not analyze later legislation.</li></ul>
+<ul><li><strong>Recent 2025 changes</strong>: Only the 2017 TCJA cut is analysed; the 2025 law is too recent to evaluate</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>2 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 15 rows — 3675 ms</summary><pre><code>SELECT w.&quot;year&quot; AS yr, AVG(CASE WHEN w.series='CES0500000008' THEN w.&quot;value&quot; END) AS prod_nom, AVG(CASE WHEN w.series='CES0500000003' THEN w.&quot;value&quot; END) AS all_nom, (SELECT AVG(i.&quot;value&quot;) FROM econ.inflation_metrics i WHERE i.series='CUUR0000SA0' AND i.&quot;year&quot;=w.&quot;year&quot;) AS cpi, COUNT(*)/3 AS n FROM econ.wage_growth w WHERE w.&quot;year&quot; BETWEEN 2012 AND 2026 GROUP BY w.&quot;year&quot; ORDER BY yr</code></pre></details>
-<details class="sqltoggle"><summary>query — 12 rows — 12156 ms</summary><pre><code>WITH t AS (SELECT w.&quot;year&quot; AS yr, AVG(CASE WHEN w.series='CES0500000008' THEN w.&quot;value&quot; END)/(SELECT AVG(i.&quot;value&quot;) FROM econ.inflation_metrics i WHERE i.series='CUUR0000SA0' AND i.&quot;year&quot;=w.&quot;year&quot;)*100 AS rp, AVG(CASE WHEN w.series='CES0500000003' THEN w.&quot;value&quot; END)/(SELECT AVG(i.&quot;value&quot;) FROM econ.inflation_metrics i WHERE i.series='CUUR0000SA0' AND i.&quot;year&quot;=w.&quot;year&quot;)*100 AS ra FROM econ.wage_growth w WHERE w.&quot;year&quot; BETWEEN 2012 AND 2025 GROUP BY w.&quot;year&quot;) SELECT a.yr AS y0, b.yr AS y1, 100*(power(b.rp/a.rp,1.0/(b.yr-a.yr))-1) AS prod_cagr, 100*(power(b.ra/a.ra,1.0/(b.yr-a.yr))-1) AS all_cagr, a.rp AS rp0, b.rp AS rp1 FROM t a JOIN t b ON (a.yr,b.yr) IN ((2015,2017),(2014,2017),(2013,2017),(2012,2017),(2017,2019),(2017,2020),(2017,2025),(2019,2025),(2017,2024),(2015,2019),(2016,2018),(2018,2020)) ORDER BY a.yr,b.yr</code></pre></details>
+<p>1 warehouse call ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 18 rows — 3465 ms</summary><pre><code>WITH w AS (SELECT &quot;year&quot; y, avg(value) v, count(*) n FROM econ.wage_growth WHERE series='CES0500000008' GROUP BY &quot;year&quot;), a AS (SELECT &quot;year&quot; y, avg(value) v FROM econ.wage_growth WHERE series='CES0500000003' GROUP BY &quot;year&quot;), c AS (SELECT &quot;year&quot; y, avg(value) cpi, count(value) m FROM econ.inflation_metrics WHERE series='CUUR0000SA0' AND &quot;year&quot;&gt;=2009 GROUP BY &quot;year&quot;) SELECT w.y, w.n, w.v prod_nom, a.v all_nom, c.cpi, c.m, w.v/c.cpi*100 prod_real, a.v/c.cpi*100 all_real FROM w JOIN a ON w.y=a.y JOIN c ON w.y=c.y ORDER BY 1</code></pre></details>
 
 </section>
 <section class="sources">
 <h2>Sources</h2>
 <ol>
-<li><a href="https://www.bls.gov/ces/">econ.wage_growth (BLS CES) and econ.inflation_metrics (CUUR0000SA0)</a></li>
-<li><a href="https://eml.berkeley.edu/~saez/course/kennedyetal2023TCJA.pdf">Kennedy et al. TCJA paper</a></li>
-<li><a href="https://www.aeaweb.org/research/chart/corporate-tax-growth-earnings">AEA research highlight</a></li>
+<li><a href="https://www.bls.gov/ces/">econ.wage_growth (BLS CES)</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT &quot;year&quot;, avg(value) FROM econ.wage_growth WHERE series='CES0500000008' GROUP BY &quot;year&quot;</code></pre></details></li>
+<li><a href="https://www.bls.gov/cpi/">econ.inflation_metrics (BLS CPI-U)</a></li>
+<li><a href="https://eml.berkeley.edu/~saez/course/kennedyetal2023TCJA.pdf">Kennedy et al., Firm-level effects of TCJA</a></li>
+<li><a href="https://www.aeaweb.org/research/chart/corporate-tax-growth-earnings">AEA research highlight on corporate taxes and earnings</a></li>
+<li><a href="https://www.npr.org/2017/10/24/559634802/why-you-shouldnt-count-on-the-promised-4-000-raise-from-gop-tax-plan">NPR on the $4,000 claim</a></li>
 </ol>
 </section>
 <footer>

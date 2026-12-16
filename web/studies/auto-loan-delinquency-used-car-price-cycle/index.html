@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Auto-loan delinquency tracks used-car prices loosely and mostly in reverse; lenders are exposed through 2021-23 loans made at peak prices, not through a new price slide</title>
+<title>Auto-loan delinquency only loosely tracks used-car price swings (r about -0.45, weaker once controlled), but delinquency is at a series high with collateral prices 16% off their peak</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -107,8 +107,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Auto-loan delinquency tracks used-car prices loosely and mostly in reverse; lenders are exposed through 2021-23 loans made at peak prices, not through a new price slide</h1>
-<p class="subtitle">NY Fed Consumer Credit Panel (auto loans) vs BLS CPI used cars and trucks (SA), quarterly 2010Q1-2026Q3, n=63-67; Manheim/Edmunds figures from web search</p>
+<h1>Auto-loan delinquency only loosely tracks used-car price swings (r about -0.45, weaker once controlled), but delinquency is at a series high with collateral prices 16% off their peak</h1>
+<p class="subtitle">NY Fed CCP/Equifax 90+ day auto delinquency (% of balance), BLS CPI used cars &amp; trucks (SA), BLS unemployment; quarterly 2003Q1-2026Q3, n=91 year-over-year pairs</p>
 </header>
 <figure class="board">
 <!--
@@ -156,174 +156,85 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     }
   </style>
   <rect class="dash-bg" x="0" y="0" width="880" height="570" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Used-car prices vs auto delinquency</text>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Auto delinquency vs used-car prices</text>
   <g id="p1-stat">
   <rect class="panel-edge" x="20" y="64" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="36" y="100" fill="#6b7280">Same-quarter corr (flow change vs used CPI y/y)</text>
-  <text class="stat-value" x="36" y="130" fill="#1f2328">-0.50</text>
-  <text class="stat-delta" x="36" y="150" fill="#6b7280">n=63</text>
+  <text class="stat-label" x="36" y="100" fill="#6b7280">90+ day auto delinquency 2026Q3</text>
+  <text class="stat-value" x="36" y="130" fill="#1f2328">5.66%</text>
+  <text class="stat-delta" x="36" y="150" fill="#059669">series high</text>
   </g>
   <g id="p2-stat">
   <rect class="panel-edge" x="448" y="64" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="464" y="100" fill="#6b7280">Used CPI Nov 2026 vs Feb 2022 peak</text>
-  <text class="stat-value" x="464" y="130" fill="#1f2328">-18%</text>
-  <text class="stat-delta" x="464" y="150" fill="#dc2626">still +26% vs 2019</text>
+  <text class="stat-label" x="464" y="100" fill="#6b7280">Used-car CPI vs 2022Q1 peak</text>
+  <text class="stat-value" x="464" y="130" fill="#1f2328">-16%</text>
+  <text class="stat-delta" x="464" y="150" fill="#dc2626">180.3 vs 215.5</text>
   </g>
-  <rect class="panel-edge" x="20" y="188" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="188" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p3-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Auto balance 90+ days delinquent (%)</text>
+  <rect class="panel-edge" x="20" y="188" width="840" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="188" width="840" height="330" viewBox="0 0 840 330" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="840" height="330" class="chart-bg" fill="#ffffff"/>
+    <text id="p3-chart-title" class="title" x="420" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Correlation of YoY changes (delinquency vs used-car price)</text>
     <g id="p3-gridlines">
-      <line class="grid" x1="35" y1="252.32" x2="390" y2="252.32" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-0" class="tick" x="27" y="256.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="35" y1="219.60" x2="390" y2="219.60" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-1" class="tick" x="27" y="223.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">1</text>
-      <line class="grid" x1="35" y1="186.88" x2="390" y2="186.88" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-2" class="tick" x="27" y="190.88" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2</text>
-      <line class="grid" x1="35" y1="154.16" x2="390" y2="154.16" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-3" class="tick" x="27" y="158.16" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">3</text>
-      <line class="grid" x1="35" y1="121.44" x2="390" y2="121.44" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-4" class="tick" x="27" y="125.44" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">4</text>
-      <line class="grid" x1="35" y1="88.72" x2="390" y2="88.72" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-5" class="tick" x="27" y="92.72" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">5</text>
-      <line class="grid" x1="35" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-6" class="tick" x="27" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">6</text>
+      <line class="grid" x1="51" y1="276" x2="818" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-0" class="tick" x="43" y="280" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.5</text>
+      <line class="grid" x1="51" y1="244.57" x2="818" y2="244.57" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-1" class="tick" x="43" y="248.57" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.4</text>
+      <line class="grid" x1="51" y1="213.14" x2="818" y2="213.14" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-2" class="tick" x="43" y="217.14" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.3</text>
+      <line class="grid" x1="51" y1="181.71" x2="818" y2="181.71" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-3" class="tick" x="43" y="185.71" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.2</text>
+      <line class="grid" x1="51" y1="150.29" x2="818" y2="150.29" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-4" class="tick" x="43" y="154.29" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-0.1</text>
+      <line class="grid" x1="51" y1="118.86" x2="818" y2="118.86" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-5" class="tick" x="43" y="122.86" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.0</text>
+      <line class="grid" x1="51" y1="87.43" x2="818" y2="87.43" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-6" class="tick" x="43" y="91.43" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.1</text>
+      <line class="grid" x1="51" y1="56" x2="818" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-7" class="tick" x="43" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.2</text>
     </g>
     <g id="p3-axes">
-      <line class="axis" x1="35" y1="56" x2="35" y2="252.32" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="35" y1="252.32" x2="390" y2="252.32" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="51" y1="56" x2="51" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="51" y1="276" x2="818" y2="276" stroke="#9ca3af" stroke-width="1"/>
     </g>
     <g id="p3-x-axis-labels">
-      <text id="p3-xtick-2019q4" class="tick" x="57.19" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 57.19 266.32)">2019Q4</text>
-      <text id="p3-xtick-2020q4" class="tick" x="101.56" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 101.56 266.32)">2020Q4</text>
-      <text id="p3-xtick-2021q4" class="tick" x="145.94" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 145.94 266.32)">2021Q4</text>
-      <text id="p3-xtick-2022q4" class="tick" x="190.31" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 190.31 266.32)">2022Q4</text>
-      <text id="p3-xtick-2023q4" class="tick" x="234.69" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 234.69 266.32)">2023Q4</text>
-      <text id="p3-xtick-2024q4" class="tick" x="279.06" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 279.06 266.32)">2024Q4</text>
-      <text id="p3-xtick-2025q4" class="tick" x="323.44" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 323.44 266.32)">2025Q4</text>
-      <text id="p3-xtick-2026q3" class="tick" x="367.81" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 367.81 266.32)">2026Q3</text>
+      <text id="p3-xtick-all" class="tick" x="127.70" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">All</text>
+      <text id="p3-xtick-control-unemp" class="tick" x="281.10" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Control unemp.</text>
+      <text id="p3-xtick-excl-2008-10-2020-22" class="tick" x="434.50" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Excl. 2008-10 &amp; 2020-22</text>
+      <text id="p3-xtick-2003-07" class="tick" x="587.90" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2003-07</text>
+      <text id="p3-xtick-2010-20" class="tick" x="741.30" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2010-20</text>
     </g>
-    <g id="p3-series-90-delinquent" class="series">
-      <path id="p3-line-90-delinquent" class="line" d="M 57.19 90.68 L 101.56 96.25 L 145.94 122.09 L 190.31 130.27 L 234.69 115.88 L 279.06 94.28 L 323.44 81.85 L 367.81 67.12" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="p3-series-r" class="series">
       <g class="hover">
-        <title>2019Q4 — 90+ delinquent %: 4.94</title>
-        <circle id="p3-mark-90-delinquent-2019q4" class="point" cx="57.19" cy="90.68" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="57.19" cy="90.68" r="8" fill="#000" fill-opacity="0"/>
+        <title>All — r: -0.45</title>
+        <rect id="p3-mark-r-all" class="bar" x="78.61" y="118.86" width="97.18" height="141.43" fill="#2563eb"/>
+        <rect class="hit" x="78.61" y="56" width="97.18" height="220" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p3-value-r-all" class="value-label" x="127.20" y="274.29" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">-0.45</text>
       <g class="hover">
-        <title>2020Q4 — 90+ delinquent %: 4.77</title>
-        <circle id="p3-mark-90-delinquent-2020q4" class="point" cx="101.56" cy="96.25" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="101.56" cy="96.25" r="8" fill="#000" fill-opacity="0"/>
+        <title>Control unemp. — r: -0.32</title>
+        <rect id="p3-mark-r-control-unemp" class="bar" x="232.01" y="118.86" width="97.18" height="100.57" fill="#2563eb"/>
+        <rect class="hit" x="232.01" y="56" width="97.18" height="220" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p3-value-r-control-unemp" class="value-label" x="280.60" y="233.43" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">-0.32</text>
       <g class="hover">
-        <title>2021Q4 — 90+ delinquent %: 3.98</title>
-        <circle id="p3-mark-90-delinquent-2021q4" class="point" cx="145.94" cy="122.09" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="145.94" cy="122.09" r="8" fill="#000" fill-opacity="0"/>
+        <title>Excl. 2008-10 &amp; 2020-22 — r: -0.17</title>
+        <rect id="p3-mark-r-excl-2008-10-2020-22" class="bar" x="385.41" y="118.86" width="97.18" height="53.43" fill="#2563eb"/>
+        <rect class="hit" x="385.41" y="56" width="97.18" height="220" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p3-value-r-excl-2008-10-2020-22" class="value-label" x="434.00" y="186.29" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">-0.17</text>
       <g class="hover">
-        <title>2022Q4 — 90+ delinquent %: 3.73</title>
-        <circle id="p3-mark-90-delinquent-2022q4" class="point" cx="190.31" cy="130.27" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="190.31" cy="130.27" r="8" fill="#000" fill-opacity="0"/>
+        <title>2003-07 — r: -0.17</title>
+        <rect id="p3-mark-r-2003-07" class="bar" x="538.81" y="118.86" width="97.18" height="53.43" fill="#2563eb"/>
+        <rect class="hit" x="538.81" y="56" width="97.18" height="220" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p3-value-r-2003-07" class="value-label" x="587.40" y="186.29" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">-0.17</text>
       <g class="hover">
-        <title>2023Q4 — 90+ delinquent %: 4.17</title>
-        <circle id="p3-mark-90-delinquent-2023q4" class="point" cx="234.69" cy="115.88" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="234.69" cy="115.88" r="8" fill="#000" fill-opacity="0"/>
+        <title>2010-20 — r: 0.12</title>
+        <rect id="p3-mark-r-2010-20" class="bar" x="692.21" y="81.14" width="97.18" height="37.71" fill="#2563eb"/>
+        <rect class="hit" x="692.21" y="56" width="97.18" height="220" fill="#000" fill-opacity="0"/>
       </g>
-      <g class="hover">
-        <title>2024Q4 — 90+ delinquent %: 4.83</title>
-        <circle id="p3-mark-90-delinquent-2024q4" class="point" cx="279.06" cy="94.28" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="279.06" cy="94.28" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2025Q4 — 90+ delinquent %: 5.21</title>
-        <circle id="p3-mark-90-delinquent-2025q4" class="point" cx="323.44" cy="81.85" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="323.44" cy="81.85" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2026Q3 — 90+ delinquent %: 5.66</title>
-        <circle id="p3-mark-90-delinquent-2026q3" class="point" cx="367.81" cy="67.12" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="367.81" cy="67.12" r="8" fill="#000" fill-opacity="0"/>
-      </g>
+      <text id="p3-value-r-2010-20" class="value-label" x="740.80" y="77.14" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">0.12</text>
     </g>
     <g id="p3-annotations"><!-- panel annotations --></g>
-  </svg>
-  <rect class="panel-edge" x="448" y="188" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="448" y="188" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p4-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Used cars CPI, quarterly avg (SA)</text>
-    <g id="p4-gridlines">
-      <line class="grid" x1="49" y1="252.32" x2="390" y2="252.32" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-0" class="tick" x="41" y="256.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="49" y1="213.06" x2="390" y2="213.06" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-1" class="tick" x="41" y="217.06" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">50</text>
-      <line class="grid" x1="49" y1="173.79" x2="390" y2="173.79" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-2" class="tick" x="41" y="177.79" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">100</text>
-      <line class="grid" x1="49" y1="134.53" x2="390" y2="134.53" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-3" class="tick" x="41" y="138.53" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">150</text>
-      <line class="grid" x1="49" y1="95.26" x2="390" y2="95.26" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-4" class="tick" x="41" y="99.26" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">200</text>
-      <line class="grid" x1="49" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-5" class="tick" x="41" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">250</text>
-    </g>
-    <g id="p4-axes">
-      <line class="axis" x1="49" y1="56" x2="49" y2="252.32" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="49" y1="252.32" x2="390" y2="252.32" stroke="#9ca3af" stroke-width="1"/>
-    </g>
-    <g id="p4-x-axis-labels">
-      <text id="p4-xtick-2019q4" class="tick" x="70.31" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 70.31 266.32)">2019Q4</text>
-      <text id="p4-xtick-2020q4" class="tick" x="112.94" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 112.94 266.32)">2020Q4</text>
-      <text id="p4-xtick-2021q4" class="tick" x="155.56" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 155.56 266.32)">2021Q4</text>
-      <text id="p4-xtick-2022q4" class="tick" x="198.19" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 198.19 266.32)">2022Q4</text>
-      <text id="p4-xtick-2023q4" class="tick" x="240.81" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 240.81 266.32)">2023Q4</text>
-      <text id="p4-xtick-2024q4" class="tick" x="283.44" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 283.44 266.32)">2024Q4</text>
-      <text id="p4-xtick-2025q4" class="tick" x="326.06" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 326.06 266.32)">2025Q4</text>
-      <text id="p4-xtick-2026q3" class="tick" x="368.69" y="266.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 368.69 266.32)">2026Q3</text>
-    </g>
-    <g id="p4-series-used-cpi" class="series">
-      <path id="p4-line-used-cpi" class="line" d="M 70.31 142.54 L 112.94 130.60 L 155.56 92.04 L 198.19 97.70 L 240.81 103.90 L 283.44 111.13 L 326.06 106.49 L 368.69 110.11" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-      <g class="hover">
-        <title>2019Q4 — Used CPI: 139.8</title>
-        <circle id="p4-mark-used-cpi-2019q4" class="point" cx="70.31" cy="142.54" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="70.31" cy="142.54" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2020Q4 — Used CPI: 155</title>
-        <circle id="p4-mark-used-cpi-2020q4" class="point" cx="112.94" cy="130.60" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="112.94" cy="130.60" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2021Q4 — Used CPI: 204.1</title>
-        <circle id="p4-mark-used-cpi-2021q4" class="point" cx="155.56" cy="92.04" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="155.56" cy="92.04" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2022Q4 — Used CPI: 196.9</title>
-        <circle id="p4-mark-used-cpi-2022q4" class="point" cx="198.19" cy="97.70" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="198.19" cy="97.70" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2023Q4 — Used CPI: 189</title>
-        <circle id="p4-mark-used-cpi-2023q4" class="point" cx="240.81" cy="103.90" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="240.81" cy="103.90" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2024Q4 — Used CPI: 179.8</title>
-        <circle id="p4-mark-used-cpi-2024q4" class="point" cx="283.44" cy="111.13" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="283.44" cy="111.13" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2025Q4 — Used CPI: 185.7</title>
-        <circle id="p4-mark-used-cpi-2025q4" class="point" cx="326.06" cy="106.49" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="326.06" cy="106.49" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>2026Q3 — Used CPI: 181.1</title>
-        <circle id="p4-mark-used-cpi-2026q3" class="point" cx="368.69" cy="110.11" r="3" fill="#2563eb"/>
-        <circle class="hit" cx="368.69" cy="110.11" r="8" fill="#000" fill-opacity="0"/>
-      </g>
-    </g>
-    <g id="p4-annotations"><!-- panel annotations --></g>
   </svg>
   <g id="brand">
   <svg x="20" y="529" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
@@ -338,131 +249,85 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <text class="brand-mark" x="45" y="544" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:60395/a/f1c755b7a6f48027d810d8dcd41f3bfb.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:56371/a/ae13e23311f5b1c6780e962735f62569.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Answer</h2>
-<p><strong>Only loosely, and the sign depends on timing.</strong> Comparing year-over-year used-car CPI inflation with the year-over-year change in the share of auto balances newly 90+ days delinquent (2011-2026), the same-quarter correlation is -0.50 (n=63): falling used prices go with rising delinquency. Before 2020 it was stronger (-0.74 same quarter, -0.84 with prices leading by four quarters, n=32). After 2021 the lagged relationship flips: the 2021 price spike (+39% y/y at the peak) is followed 6-8 quarters later by rising delinquency (r=+0.54 at 6 quarters, n=24). Delinquency is driven mainly by affordability and credit conditions, with used prices acting on it in two opposite ways.</p><p><strong>Exposure:</strong> Used-car CPI was 177.1 in Nov 2026, 18% below its Feb 2022 peak (216.9) but still 26% above Dec 2019 (140.1). Quarterly prices have been flat near 180 for two years (y/y -1.9% in 2026Q3), so there is no new collateral slide in the CPI. The exposure is the stock of 2021-23 loans written at inflated prices, with delinquency already high: 90+ day share of auto balances 5.66% (2026Q3), the highest since 2010 in this series, up from 4.94% at end-2019, and new serious delinquency 3.02% against 2.36% in 2019.</p>
+<p><strong>Only loosely.</strong> Across 91 quarters (2003Q1-2026Q3), the year-over-year change in 90+ day auto delinquency vs. the year-over-year change in the CPI for used cars and trucks has r = -0.45 (falling prices go with rising delinquency). Controlling for the change in unemployment cuts it to partial r = -0.32 (p=0.002). With 2008-10 and 2020-22 excluded it falls to -0.17 (n=68, 23 quarters removed). Era splits: 2003-07 -0.17 (n=16); 2010-20 +0.12 (n=41). The relationship is real but weak and episode-driven.</p><p><strong>Exposure now: yes, meaningfully.</strong> 90+ day auto delinquency was 5.66% in 2026Q3, the highest in the series (prior high 5.27% in 2010Q4), up from 3.73% in 2022Q4. Used-car CPI (SA, quarterly avg) is 180.3 vs. a 215.5 peak in 2022Q1, about 16% lower; year-over-year about -2% in 2026Q3 after a brief +5% in 2025. Loans written near the 2021-22 price peak are most exposed to loss severity.</p>
+</section>
+<section>
+<h2>Exclusions and what they changed</h2>
+<p>Monthly CPI rows with period M13 (annual average) were dropped before averaging to quarters; they are not quarterly observations. The episode exclusion removed 2007Q4-2010Q3 and 2020Q1-2022Q3 (23 quarters): the correlation of YoY changes went from -0.45 (n=91) to -0.17 (n=68), meaning most of the headline link comes from those two shock periods.</p>
 </section>
 <section>
 <h2>Evidence</h2>
-<table><tr><th>Window (y/y change in 90+ day flow vs used CPI y/y)</th><th>Same quarter</th><th>Prices lead 4q</th><th>Prices lead 6q</th><th>n</th></tr><tr><td>2011-2026</td><td>-0.50</td><td>+0.03</td><td>+0.24</td><td>63</td></tr><tr><td>2011-2019</td><td>-0.74</td><td>-0.84</td><td>-0.47</td><td>32</td></tr><tr><td>2021-2026</td><td>-0.73</td><td>+0.35</td><td>+0.54</td><td>24</td></tr></table><p>Quarters overlap and are autocorrelated, so effective sample sizes are much smaller; these are descriptive correlations, not causal estimates, and I did not run leave-one-out or robust tests. The 2020-22 pandemic price spike dominates the full-sample figure. 2022Q4-2024 shows falling prices and rising delinquency together (flow +0.7pt y/y in 2023Q1 as prices fell 12%), consistent with the pre-2020 pattern.</p>
+<ul><li>Level correlation is +0.30 (+0.51 excl. episodes) because both drifted up in 2012-19 and moved together in 2021-22: a spurious link, so changes are the right test.</li><li>Lags (delinquency change vs. price change k quarters earlier): k=1 -0.49, k=2 -0.46, k=4 -0.31; delinquency leading prices by 2 quarters -0.26. Suggestive that prices lead, not a formal direction test.</li><li>Unemployment YoY change correlates +0.53 with delinquency change and -0.38 with price change: a common macro driver explains part of the link.</li><li>The 2022-23 price drop (about -12% YoY) was followed by only a modest delinquency rise; payment burden, loan size and rates matter as much as collateral.</li></ul>
 </section>
 <section>
-<h2>Exclusions disclosed</h2>
-<p>Rows excluded by my filters: the BLS annual-average row (period M13) was excluded from the CPI series; rows where used_yoy IS NULL (quarters lacking three CPI months or a year-ago quarter, e.g. 2026Q4 with only November loaded) were excluded; rows where dflow90_yoy IS NULL (no year-ago delinquency value) were excluded; and rows where u0 IS NULL or u8 IS NULL (no current or 8-quarter-lagged price change) were excluded from the lag table, which drops the earliest quarters (2010-2011) and gives n=63. These are incomplete rows, not outliers; I did not rerun the correlations without the filters because the excluded rows have no value to correlate.</p>
-</section>
-<section>
-<h2>Current exposure and caveats</h2>
-<ul><li>Retail CPI is a smoothed, quality-adjusted retail measure; lenders recover on wholesale auction prices. A web search found Cox Automotive reporting the Manheim index near 207 in Nov 2026, about +0.8% y/y (search summary, primary page not opened by me), i.e. stable wholesale values.</li><li>Edmunds (search summary, not verified at the primary page) reports 29.1% of financed trade-ins in Q3 2026 had negative equity, averaging $7,107, with 91% of such buyers on 72+ month loans. Deep negative equity raises loss severity on defaults even when prices are flat.</li><li>NY Fed data are all-lender balances, not subprime-only; subprime stress is higher (a Fitch figure of ~6.5% 60+ day subprime delinquency surfaced in search, undated, unverified).</li><li>No loan-level LTV or loss-severity data are in the warehouse, so exposure is inferred, not measured. A further 10% used-price fall would hit loans already underwater hardest; no such fall is visible in the CPI through Nov 2026.</li></ul>
+<h2>Caveats</h2>
+<p>Used-car CPI is a quality-adjusted basket, not auction (Manheim) values or borrower loan-to-value; the warehouse has no negative-equity or loss-severity series and I pulled no outside data. Delinquency is across all auto balances (not subprime only). Overlapping YoY changes are autocorrelated so p-values are optimistic. Causality is not identified.</p>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Manheim wholesale index and loan-level LTV</strong>: Manheim is not in the warehouse; BLS retail CPI used as proxy; Manheim and Edmunds negative-equity figures are web-search snippets, not primary documents I opened. No loan-level LTV data.</li></ul>
+<ul><li><strong>Lead/lag direction</strong>: Lag correlations only; no formal joint Granger test run in either direction</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>14 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 201 rows — 2121 ms</summary><pre><code>SELECT period, metric, value FROM econ.household_debt_credit WHERE loan_type='auto' AND metric IN ('pct_balance_90plus_delinquent','flow_into_serious_delinquency_90plus','flow_into_early_delinquency_30plus') AND period &gt;= '2010Q1' ORDER BY period, metric</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 3 ms</summary><pre><code>WITH u AS (SELECT year AS y, CAST(period AS VARCHAR) AS p, value AS cpi FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND period LIKE 'M%' AND period &lt;&gt; 'M13'),
-q AS (SELECT y, CAST((CAST(SUBSTR(p,2,2) AS INTEGER)+2)/3 AS INTEGER) AS qt, AVG(cpi) AS cpi, COUNT(*) AS n FROM u GROUP BY y, CAST((CAST(SUBSTR(p,2,2) AS INTEGER)+2)/3 AS INTEGER)),
-q2 AS (SELECT y, qt, cpi, y*4+qt AS idx FROM q WHERE n=3),
-d AS (SELECT period, CAST(SUBSTR(period,1,4) AS INTEGER) AS y, CAST(SUBSTR(period,6,1) AS INTEGER) AS qt, MAX(CASE WHEN metric='pct_balance_90plus_delinquent' THEN value END) AS dq90, MAX(CASE WHEN metric='flow_into_serious_delinquency_90plus' THEN value END) AS flow90, MAX(CASE WHEN metric='flow_into_early_delinquency_30plus' THEN value END) AS flow30 FROM econ.household_debt_credit WHERE loan_type='auto' GROUP BY period)
-SELECT d.period, d.y, d.qt, d.dq90, d.flow90, d.flow30, a.cpi, (a.cpi/b.cpi-1)*100 AS used_yoy, (a.cpi/c.cpi-1)*100 AS used_qoq, d.flow90 - e.flow90 AS dflow90_yoy, d.dq90-e.dq90 AS ddq90_yoy, d.flow30-e.flow30 AS dflow30_yoy
-FROM d JOIN q2 a ON a.y=d.y AND a.qt=d.qt
-LEFT JOIN q2 b ON b.idx=a.idx-4 LEFT JOIN q2 c ON c.idx=a.idx-1
-LEFT JOIN (SELECT y, qt, flow90, flow30, dq90, y*4+qt AS idx FROM d) e ON e.idx=d.y*4+d.qt-4</code></pre></details>
-<details class="sqltoggle"><summary>query — 5453 ms</summary><pre><code>WITH panel AS (WITH u AS (SELECT year AS y, CAST(period AS VARCHAR) AS p, value AS cpi FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND period LIKE 'M%' AND period &lt;&gt; 'M13'),
-q AS (SELECT y, CAST((CAST(SUBSTR(p,2,2) AS INTEGER)+2)/3 AS INTEGER) AS qt, AVG(cpi) AS cpi, COUNT(*) AS n FROM u GROUP BY y, CAST((CAST(SUBSTR(p,2,2) AS INTEGER)+2)/3 AS INTEGER)),
-q2 AS (SELECT y, qt, cpi, y*4+qt AS idx FROM q WHERE n=3),
-d AS (SELECT period, CAST(SUBSTR(period,1,4) AS INTEGER) AS y, CAST(SUBSTR(period,6,1) AS INTEGER) AS qt, MAX(CASE WHEN metric='pct_balance_90plus_delinquent' THEN value END) AS dq90, MAX(CASE WHEN metric='flow_into_serious_delinquency_90plus' THEN value END) AS flow90, MAX(CASE WHEN metric='flow_into_early_delinquency_30plus' THEN value END) AS flow30 FROM econ.household_debt_credit WHERE loan_type='auto' GROUP BY period)
-SELECT d.period, d.y, d.qt, d.dq90, d.flow90, d.flow30, a.cpi, (a.cpi/b.cpi-1)*100 AS used_yoy, (a.cpi/c.cpi-1)*100 AS used_qoq, d.flow90 - e.flow90 AS dflow90_yoy, d.dq90-e.dq90 AS ddq90_yoy, d.flow30-e.flow30 AS dflow30_yoy
-FROM d JOIN q2 a ON a.y=d.y AND a.qt=d.qt
-LEFT JOIN q2 b ON b.idx=a.idx-4 LEFT JOIN q2 c ON c.idx=a.idx-1
-LEFT JOIN (SELECT y, qt, flow90, flow30, dq90, y*4+qt AS idx FROM d) e ON e.idx=d.y*4+d.qt-4) SELECT period, dq90, flow90, cpi, used_yoy FROM panel WHERE y&gt;=2019 ORDER BY period</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 4959 ms</summary><pre><code>WITH panel AS (WITH u AS (SELECT year AS y, CAST(period AS VARCHAR) AS p, value AS cpi FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND period LIKE 'M%' AND period &lt;&gt; 'M13'),
-q AS (SELECT y, CAST((CAST(SUBSTR(p,2,2) AS INTEGER)+2)/3 AS INTEGER) AS qt, AVG(cpi) AS cpi, COUNT(*) AS n FROM u GROUP BY y, CAST((CAST(SUBSTR(p,2,2) AS INTEGER)+2)/3 AS INTEGER)),
-q2 AS (SELECT y, qt, cpi, y*4+qt AS idx FROM q WHERE n=3),
-d AS (SELECT period, CAST(SUBSTR(period,1,4) AS INTEGER) AS y, CAST(SUBSTR(period,6,1) AS INTEGER) AS qt, MAX(CASE WHEN metric='pct_balance_90plus_delinquent' THEN value END) AS dq90, MAX(CASE WHEN metric='flow_into_serious_delinquency_90plus' THEN value END) AS flow90, MAX(CASE WHEN metric='flow_into_early_delinquency_30plus' THEN value END) AS flow30 FROM econ.household_debt_credit WHERE loan_type='auto' GROUP BY period)
-SELECT d.period, d.y, d.qt, d.dq90, d.flow90, d.flow30, a.cpi, (a.cpi/b.cpi-1)*100 AS used_yoy, (a.cpi/c.cpi-1)*100 AS used_qoq, d.flow90 - e.flow90 AS dflow90_yoy, d.dq90-e.dq90 AS ddq90_yoy, d.flow30-e.flow30 AS dflow30_yoy
-FROM d JOIN q2 a ON a.y=d.y AND a.qt=d.qt
-LEFT JOIN q2 b ON b.idx=a.idx-4 LEFT JOIN q2 c ON c.idx=a.idx-1
-LEFT JOIN (SELECT y, qt, flow90, flow30, dq90, y*4+qt AS idx FROM d) e ON e.idx=d.y*4+d.qt-4) SELECT corr(flow90, used_yoy) AS c_level_yoy, corr(dflow90_yoy, used_yoy) AS c_d, corr(ddq90_yoy, used_yoy) AS c_d2, corr(dflow30_yoy, used_yoy) c_d30, count(*) n FROM panel WHERE used_yoy IS NOT NULL AND dflow90_yoy IS NOT NULL</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 4930 ms</summary><pre><code>WITH panel AS (WITH u AS (SELECT year AS y, CAST(period AS VARCHAR) AS p, value AS cpi FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND period LIKE 'M%' AND period &lt;&gt; 'M13'),
-q AS (SELECT y, CAST((CAST(SUBSTR(p,2,2) AS INTEGER)+2)/3 AS INTEGER) AS qt, AVG(cpi) AS cpi, COUNT(*) AS n FROM u GROUP BY y, CAST((CAST(SUBSTR(p,2,2) AS INTEGER)+2)/3 AS INTEGER)),
-q2 AS (SELECT y, qt, cpi, y*4+qt AS idx FROM q WHERE n=3),
-d AS (SELECT period, CAST(SUBSTR(period,1,4) AS INTEGER) AS y, CAST(SUBSTR(period,6,1) AS INTEGER) AS qt, MAX(CASE WHEN metric='pct_balance_90plus_delinquent' THEN value END) AS dq90, MAX(CASE WHEN metric='flow_into_serious_delinquency_90plus' THEN value END) AS flow90, MAX(CASE WHEN metric='flow_into_early_delinquency_30plus' THEN value END) AS flow30 FROM econ.household_debt_credit WHERE loan_type='auto' GROUP BY period)
-SELECT d.period, d.y, d.qt, d.dq90, d.flow90, d.flow30, a.cpi, (a.cpi/b.cpi-1)*100 AS used_yoy, (a.cpi/c.cpi-1)*100 AS used_qoq, d.flow90 - e.flow90 AS dflow90_yoy, d.dq90-e.dq90 AS ddq90_yoy, d.flow30-e.flow30 AS dflow30_yoy
-FROM d JOIN q2 a ON a.y=d.y AND a.qt=d.qt
-LEFT JOIN q2 b ON b.idx=a.idx-4 LEFT JOIN q2 c ON c.idx=a.idx-1
-LEFT JOIN (SELECT y, qt, flow90, flow30, dq90, y*4+qt AS idx FROM d) e ON e.idx=d.y*4+d.qt-4) SELECT corr(flow90, used_yoy) AS c_level_yoy, corr(dflow90_yoy, used_yoy) AS c_d, count(*) n FROM panel WHERE used_yoy IS NOT NULL AND dflow90_yoy IS NOT NULL AND y&gt;=2012 AND y&lt;=2019</code></pre></details>
-<details class="sqltoggle"><summary>query — 95 rows — 625 ms</summary><pre><code>SELECT &quot;year&quot;, period, value FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND &quot;year&quot;&gt;=2019 ORDER BY &quot;year&quot;, period</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>WITH u AS (SELECT &quot;year&quot; AS yy, CAST(SUBSTR(period,2,2) AS INTEGER) AS mm, value AS cpi FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND period &lt;&gt; 'M13'),
-q AS (SELECT yy, (mm+2)/3 AS qt, AVG(cpi) AS cpi, COUNT(*) AS n FROM u GROUP BY yy, (mm+2)/3),
-q2 AS (SELECT yy, qt, cpi, yy*4+qt AS idx FROM q WHERE n=3),
-d AS (SELECT period AS pp, CAST(SUBSTR(period,1,4) AS INTEGER) AS yy, CAST(SUBSTR(period,6,1) AS INTEGER) AS qt, MAX(CASE WHEN metric='pct_balance_90plus_delinquent' THEN value END) AS dq90, MAX(CASE WHEN metric='flow_into_serious_delinquency_90plus' THEN value END) AS flow90, MAX(CASE WHEN metric='flow_into_early_delinquency_30plus' THEN value END) AS flow30 FROM econ.household_debt_credit WHERE loan_type='auto' GROUP BY period),
-d2 AS (SELECT pp, yy, qt, dq90, flow90, flow30, yy*4+qt AS idx FROM d)
-SELECT d2.pp AS per, d2.yy AS yr, d2.dq90, d2.flow90, d2.flow30, a.cpi, (a.cpi/b.cpi-1)*100 AS used_yoy, d2.flow90-e.flow90 AS dflow90_yoy, d2.dq90-e.dq90 AS ddq90_yoy, d2.flow30-e.flow30 AS dflow30_yoy
-FROM d2 JOIN q2 a ON a.idx=d2.idx
-LEFT JOIN q2 b ON b.idx=a.idx-4
-LEFT JOIN d2 e ON e.idx=d2.idx-4</code></pre></details>
-<details class="sqltoggle"><summary>query — 2590 ms</summary><pre><code>WITH panel AS (WITH u AS (SELECT &quot;year&quot; AS yy, CAST(SUBSTR(period,2,2) AS INTEGER) AS mm, value AS cpi FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND period &lt;&gt; 'M13'),
-q AS (SELECT yy, (mm+2)/3 AS qt, AVG(cpi) AS cpi, COUNT(*) AS n FROM u GROUP BY yy, (mm+2)/3),
-q2 AS (SELECT yy, qt, cpi, yy*4+qt AS idx FROM q WHERE n=3),
-d AS (SELECT period AS pp, CAST(SUBSTR(period,1,4) AS INTEGER) AS yy, CAST(SUBSTR(period,6,1) AS INTEGER) AS qt, MAX(CASE WHEN metric='pct_balance_90plus_delinquent' THEN value END) AS dq90, MAX(CASE WHEN metric='flow_into_serious_delinquency_90plus' THEN value END) AS flow90, MAX(CASE WHEN metric='flow_into_early_delinquency_30plus' THEN value END) AS flow30 FROM econ.household_debt_credit WHERE loan_type='auto' GROUP BY period),
-d2 AS (SELECT pp, yy, qt, dq90, flow90, flow30, yy*4+qt AS idx FROM d)
-SELECT d2.pp AS per, d2.yy AS yr, d2.dq90, d2.flow90, d2.flow30, a.cpi, (a.cpi/b.cpi-1)*100 AS used_yoy, d2.flow90-e.flow90 AS dflow90_yoy, d2.dq90-e.dq90 AS ddq90_yoy, d2.flow30-e.flow30 AS dflow30_yoy
-FROM d2 JOIN q2 a ON a.idx=d2.idx
-LEFT JOIN q2 b ON b.idx=a.idx-4
-LEFT JOIN d2 e ON e.idx=d2.idx-4) SELECT per, dq90, flow90, round(cpi,1) cpi, round(used_yoy,1) used_yoy FROM panel WHERE yr&gt;=2020 ORDER BY per</code></pre></details>
-<details class="sqltoggle"><summary>query — 4 rows — 8135 ms</summary><pre><code>WITH panel AS (WITH u AS (SELECT &quot;year&quot; AS yy, CAST(SUBSTR(period,2,2) AS INTEGER) AS mm, value AS cpi FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND period &lt;&gt; 'M13'),
-q AS (SELECT yy, (mm+2)/3 AS qt, AVG(cpi) AS cpi, COUNT(*) AS n FROM u GROUP BY yy, (mm+2)/3),
-q2 AS (SELECT yy, qt, cpi, yy*4+qt AS idx FROM q WHERE n=3),
-d AS (SELECT period AS pp, CAST(SUBSTR(period,1,4) AS INTEGER) AS yy, CAST(SUBSTR(period,6,1) AS INTEGER) AS qt, MAX(CASE WHEN metric='pct_balance_90plus_delinquent' THEN value END) AS dq90, MAX(CASE WHEN metric='flow_into_serious_delinquency_90plus' THEN value END) AS flow90, MAX(CASE WHEN metric='flow_into_early_delinquency_30plus' THEN value END) AS flow30 FROM econ.household_debt_credit WHERE loan_type='auto' GROUP BY period),
-d2 AS (SELECT pp, yy, qt, dq90, flow90, flow30, yy*4+qt AS idx FROM d)
-SELECT d2.pp AS per, d2.yy AS yr, d2.dq90, d2.flow90, d2.flow30, a.cpi, (a.cpi/b.cpi-1)*100 AS used_yoy, d2.flow90-e.flow90 AS dflow90_yoy, d2.dq90-e.dq90 AS ddq90_yoy, d2.flow30-e.flow30 AS dflow30_yoy
-FROM d2 JOIN q2 a ON a.idx=d2.idx
-LEFT JOIN q2 b ON b.idx=a.idx-4
-LEFT JOIN d2 e ON e.idx=d2.idx-4) SELECT 'all' g, corr(flow90, used_yoy) c_lvl, corr(dflow90_yoy, used_yoy) c_chg, corr(ddq90_yoy, used_yoy) c_chg_dq, count(*) n FROM panel WHERE used_yoy IS NOT NULL AND dflow90_yoy IS NOT NULL
-UNION ALL SELECT 'pre2020', corr(flow90, used_yoy), corr(dflow90_yoy, used_yoy), corr(ddq90_yoy, used_yoy), count(*) FROM panel WHERE used_yoy IS NOT NULL AND dflow90_yoy IS NOT NULL AND yr&lt;=2019
-UNION ALL SELECT 'ex2020-22', corr(flow90, used_yoy), corr(dflow90_yoy, used_yoy), corr(ddq90_yoy, used_yoy), count(*) FROM panel WHERE used_yoy IS NOT NULL AND dflow90_yoy IS NOT NULL AND (yr&lt;2020 OR yr&gt;2022)
-UNION ALL SELECT 'since2022', corr(flow90, used_yoy), corr(dflow90_yoy, used_yoy), corr(ddq90_yoy, used_yoy), count(*) FROM panel WHERE used_yoy IS NOT NULL AND dflow90_yoy IS NOT NULL AND yr&gt;=2022</code></pre></details>
-<details class="sqltoggle"><summary>query — 100 rows — 843 ms</summary><pre><code>SELECT &quot;year&quot; AS yy, (CAST(SUBSTR(period,2,2) AS INTEGER)+2)/3 AS qt, round(AVG(value),3) AS cpi, COUNT(*) AS n FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND &quot;year&quot;&gt;=2009 AND period&lt;&gt;'M13' GROUP BY &quot;year&quot;, (CAST(SUBSTR(period,2,2) AS INTEGER)+2)/3 ORDER BY 1,2</code></pre></details>
-<details class="sqltoggle"><summary>query — 120 rows — 600 ms</summary><pre><code>SELECT &quot;year&quot;, period, value FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND &quot;year&quot; BETWEEN 2009 AND 2018 AND period&lt;&gt;'M13' ORDER BY &quot;year&quot;, period</code></pre></details>
-<details class="sqltoggle"><summary>query — 67 rows — 2732 ms</summary><pre><code>WITH c AS (SELECT &quot;year&quot; AS yy, CASE WHEN period IN ('M01','M02','M03') THEN 1 WHEN period IN ('M04','M05','M06') THEN 2 WHEN period IN ('M07','M08','M09') THEN 3 ELSE 4 END AS qt, value FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND &quot;year&quot;&gt;=2009 AND period&lt;&gt;'M13'),
-cq AS (SELECT yy*4+qt AS idx, AVG(value) AS cpi, COUNT(*) AS n FROM c GROUP BY yy*4+qt),
-f AS (SELECT CAST(SUBSTR(period,1,4) AS INTEGER)*4+CAST(SUBSTR(period,6,1) AS INTEGER) AS idx, period AS pp, value AS v FROM econ.household_debt_credit WHERE loan_type='auto' AND metric='flow_into_serious_delinquency_90plus'),
-g AS (SELECT CAST(SUBSTR(period,1,4) AS INTEGER)*4+CAST(SUBSTR(period,6,1) AS INTEGER) AS idx, value AS v FROM econ.household_debt_credit WHERE loan_type='auto' AND metric='pct_balance_90plus_delinquent')
-SELECT f.pp, (cq.cpi/c4.cpi-1)*100 AS used_yoy, f.v-f4.v AS d_flow90, g.v-g4.v AS d_dq90, f.v AS flow90, g.v AS dq90, cq.cpi
-FROM f JOIN cq ON cq.idx=f.idx JOIN cq c4 ON c4.idx=f.idx-4 JOIN f f4 ON f4.idx=f.idx-4 JOIN g ON g.idx=f.idx JOIN g g4 ON g4.idx=f.idx-4
-WHERE cq.n=3 AND c4.n=3 ORDER BY f.pp</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>WITH c AS (SELECT &quot;year&quot; AS yy, CASE WHEN period IN ('M01','M02','M03') THEN 1 WHEN period IN ('M04','M05','M06') THEN 2 WHEN period IN ('M07','M08','M09') THEN 3 ELSE 4 END AS qt, value FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND &quot;year&quot;&gt;=2008 AND period&lt;&gt;'M13'),
-cq AS (SELECT yy*4+qt AS idx, AVG(value) AS cpi, COUNT(*) AS n FROM c GROUP BY yy*4+qt),
-yo AS (SELECT a.idx, (a.cpi/b.cpi-1)*100 AS y FROM cq a JOIN cq b ON b.idx=a.idx-4 WHERE a.n=3 AND b.n=3),
-f AS (SELECT CAST(SUBSTR(period,1,4) AS INTEGER)*4+CAST(SUBSTR(period,6,1) AS INTEGER) AS idx, value AS v FROM econ.household_debt_credit WHERE loan_type='auto' AND metric='flow_into_serious_delinquency_90plus'),
-g AS (SELECT CAST(SUBSTR(period,1,4) AS INTEGER)*4+CAST(SUBSTR(period,6,1) AS INTEGER) AS idx, value AS v FROM econ.household_debt_credit WHERE loan_type='auto' AND metric='pct_balance_90plus_delinquent')
-SELECT f.idx/4 AS yr, f.idx AS qi, f.v-f4.v AS d_flow90, g.v-g4.v AS d_dq90, f.v AS flow90, g.v AS dq90, y0.y AS u0, y1.y AS u1, y2.y AS u2, y3.y AS u3, y4.y AS u4, y6.y AS u6, y8.y AS u8
-FROM f JOIN f f4 ON f4.idx=f.idx-4 JOIN g ON g.idx=f.idx JOIN g g4 ON g4.idx=f.idx-4
-LEFT JOIN yo y0 ON y0.idx=f.idx LEFT JOIN yo y1 ON y1.idx=f.idx-1 LEFT JOIN yo y2 ON y2.idx=f.idx-2 LEFT JOIN yo y3 ON y3.idx=f.idx-3 LEFT JOIN yo y4 ON y4.idx=f.idx-4 LEFT JOIN yo y6 ON y6.idx=f.idx-6 LEFT JOIN yo y8 ON y8.idx=f.idx-8</code></pre></details>
-<details class="sqltoggle"><summary>query — 3 rows — 21399 ms</summary><pre><code>WITH pn AS (WITH c AS (SELECT &quot;year&quot; AS yy, CASE WHEN period IN ('M01','M02','M03') THEN 1 WHEN period IN ('M04','M05','M06') THEN 2 WHEN period IN ('M07','M08','M09') THEN 3 ELSE 4 END AS qt, value FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND &quot;year&quot;&gt;=2008 AND period&lt;&gt;'M13'),
-cq AS (SELECT yy*4+qt AS idx, AVG(value) AS cpi, COUNT(*) AS n FROM c GROUP BY yy*4+qt),
-yo AS (SELECT a.idx, (a.cpi/b.cpi-1)*100 AS y FROM cq a JOIN cq b ON b.idx=a.idx-4 WHERE a.n=3 AND b.n=3),
-f AS (SELECT CAST(SUBSTR(period,1,4) AS INTEGER)*4+CAST(SUBSTR(period,6,1) AS INTEGER) AS idx, value AS v FROM econ.household_debt_credit WHERE loan_type='auto' AND metric='flow_into_serious_delinquency_90plus'),
-g AS (SELECT CAST(SUBSTR(period,1,4) AS INTEGER)*4+CAST(SUBSTR(period,6,1) AS INTEGER) AS idx, value AS v FROM econ.household_debt_credit WHERE loan_type='auto' AND metric='pct_balance_90plus_delinquent')
-SELECT f.idx/4 AS yr, f.idx AS qi, f.v-f4.v AS d_flow90, g.v-g4.v AS d_dq90, f.v AS flow90, g.v AS dq90, y0.y AS u0, y1.y AS u1, y2.y AS u2, y3.y AS u3, y4.y AS u4, y6.y AS u6, y8.y AS u8
-FROM f JOIN f f4 ON f4.idx=f.idx-4 JOIN g ON g.idx=f.idx JOIN g g4 ON g4.idx=f.idx-4
-LEFT JOIN yo y0 ON y0.idx=f.idx LEFT JOIN yo y1 ON y1.idx=f.idx-1 LEFT JOIN yo y2 ON y2.idx=f.idx-2 LEFT JOIN yo y3 ON y3.idx=f.idx-3 LEFT JOIN yo y4 ON y4.idx=f.idx-4 LEFT JOIN yo y6 ON y6.idx=f.idx-6 LEFT JOIN yo y8 ON y8.idx=f.idx-8) SELECT 'full' s, corr(d_flow90,u0) l0, corr(d_flow90,u2) l2, corr(d_flow90,u4) l4, corr(d_flow90,u6) l6, corr(d_flow90,u8) l8, corr(d_dq90,u0) q0, corr(d_dq90,u4) q4, corr(d_dq90,u6) q6, count(u0) n FROM pn WHERE u0 IS NOT NULL AND u8 IS NOT NULL
-UNION ALL SELECT 'pre2020', corr(d_flow90,u0), corr(d_flow90,u2), corr(d_flow90,u4), corr(d_flow90,u6), corr(d_flow90,u8), corr(d_dq90,u0), corr(d_dq90,u4), corr(d_dq90,u6), count(u0) FROM pn WHERE u0 IS NOT NULL AND u8 IS NOT NULL AND yr&lt;=2019
-UNION ALL SELECT 'post2021', corr(d_flow90,u0), corr(d_flow90,u2), corr(d_flow90,u4), corr(d_flow90,u6), corr(d_flow90,u8), corr(d_dq90,u0), corr(d_dq90,u4), corr(d_dq90,u6), count(u0) FROM pn WHERE u0 IS NOT NULL AND u8 IS NOT NULL AND yr&gt;=2021</code></pre></details>
+<p>10 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 95 rows — 5528 ms</summary><pre><code>SELECT period, value FROM econ.household_debt_credit WHERE metric='pct_balance_90plus_delinquent' AND loan_type='auto' ORDER BY period</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>WITH u AS (SELECT year, (CAST(substr(period,2,2) AS INT)+2)/3 AS qn, avg(value) AS cpi FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND period LIKE 'M%' AND period&lt;&gt;'M13' GROUP BY year, (CAST(substr(period,2,2) AS INT)+2)/3),
+n AS (SELECT CAST(substr(date,1,4) AS INT) AS year, (CAST(substr(date,6,2) AS INT)+2)/3 AS qn, avg(value) AS ur FROM econ.fred_indicators WHERE series='UNRATE' GROUP BY CAST(substr(date,1,4) AS INT), (CAST(substr(date,6,2) AS INT)+2)/3),
+d AS (SELECT CAST(substr(period,1,4) AS INT) AS year, CAST(substr(period,6,1) AS INT) AS qn, value AS dq FROM econ.household_debt_credit WHERE metric='pct_balance_90plus_delinquent' AND loan_type='auto'),
+j AS (SELECT d.year, d.qn, d.year*4+d.qn AS t, d.dq, u.cpi, n.ur FROM d JOIN u ON u.year=d.year AND u.qn=d.qn JOIN n ON n.year=d.year AND n.qn=d.qn)
+SELECT a.year, a.qn, a.t, a.dq, a.cpi, a.ur, 100.0*(a.cpi/b.cpi-1) AS cpi_yoy, a.dq-b.dq AS dq_yoy, a.ur-b.ur AS ur_yoy, 100.0*(a.cpi/c.cpi-1) AS cpi_1q, a.dq-c.dq AS dq_1q, a.ur-c.ur AS ur_1q, 100.0*(c.cpi/e.cpi-1) AS cpi_1q_lag1, a.dq-e.dq AS dummy FROM j a JOIN j b ON b.t=a.t-4 LEFT JOIN j c ON c.t=a.t-1 LEFT JOIN j e ON e.t=a.t-2</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 27599 ms</summary><pre><code>WITH q AS (WITH u AS (SELECT year, (CAST(substr(period,2,2) AS INT)+2)/3 AS qn, avg(value) AS cpi FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND period LIKE 'M%' AND period&lt;&gt;'M13' GROUP BY year, (CAST(substr(period,2,2) AS INT)+2)/3),
+n AS (SELECT CAST(substr(date,1,4) AS INT) AS year, (CAST(substr(date,6,2) AS INT)+2)/3 AS qn, avg(value) AS ur FROM econ.fred_indicators WHERE series='UNRATE' GROUP BY CAST(substr(date,1,4) AS INT), (CAST(substr(date,6,2) AS INT)+2)/3),
+d AS (SELECT CAST(substr(period,1,4) AS INT) AS year, CAST(substr(period,6,1) AS INT) AS qn, value AS dq FROM econ.household_debt_credit WHERE metric='pct_balance_90plus_delinquent' AND loan_type='auto'),
+j AS (SELECT d.year, d.qn, d.year*4+d.qn AS t, d.dq, u.cpi, n.ur FROM d JOIN u ON u.year=d.year AND u.qn=d.qn JOIN n ON n.year=d.year AND n.qn=d.qn)
+SELECT a.year, a.qn, a.t, a.dq, a.cpi, a.ur, 100.0*(a.cpi/b.cpi-1) AS cpi_yoy, a.dq-b.dq AS dq_yoy, a.ur-b.ur AS ur_yoy, 100.0*(a.cpi/c.cpi-1) AS cpi_1q, a.dq-c.dq AS dq_1q, a.ur-c.ur AS ur_1q, 100.0*(c.cpi/e.cpi-1) AS cpi_1q_lag1, a.dq-e.dq AS dummy FROM j a JOIN j b ON b.t=a.t-4 LEFT JOIN j c ON c.t=a.t-1 LEFT JOIN j e ON e.t=a.t-2) SELECT count(*) n, min(t) mn, max(t) mx, corr(dq,cpi) lvl, corr(dq_yoy,cpi_yoy) yoy, corr(dq,ur) dq_ur, corr(dq_yoy,ur_yoy) dqur_yoy, corr(cpi_yoy,ur_yoy) cpiur FROM q</code></pre></details>
+<details class="sqltoggle"><summary>query — 23 rows — 27332 ms</summary><pre><code>WITH q AS (WITH u AS (SELECT year, (CAST(substr(period,2,2) AS INT)+2)/3 AS qn, avg(value) AS cpi FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND period LIKE 'M%' AND period&lt;&gt;'M13' GROUP BY year, (CAST(substr(period,2,2) AS INT)+2)/3),
+n AS (SELECT CAST(substr(date,1,4) AS INT) AS year, (CAST(substr(date,6,2) AS INT)+2)/3 AS qn, avg(value) AS ur FROM econ.fred_indicators WHERE series='UNRATE' GROUP BY CAST(substr(date,1,4) AS INT), (CAST(substr(date,6,2) AS INT)+2)/3),
+d AS (SELECT CAST(substr(period,1,4) AS INT) AS year, CAST(substr(period,6,1) AS INT) AS qn, value AS dq FROM econ.household_debt_credit WHERE metric='pct_balance_90plus_delinquent' AND loan_type='auto'),
+j AS (SELECT d.year, d.qn, d.year*4+d.qn AS t, d.dq, u.cpi, n.ur FROM d JOIN u ON u.year=d.year AND u.qn=d.qn JOIN n ON n.year=d.year AND n.qn=d.qn)
+SELECT a.year, a.qn, a.t, a.dq, a.cpi, a.ur, 100.0*(a.cpi/b.cpi-1) AS cpi_yoy, a.dq-b.dq AS dq_yoy, a.ur-b.ur AS ur_yoy, 100.0*(a.cpi/c.cpi-1) AS cpi_1q, a.dq-c.dq AS dq_1q, a.ur-c.ur AS ur_1q, 100.0*(c.cpi/e.cpi-1) AS cpi_1q_lag1, a.dq-e.dq AS dummy FROM j a JOIN j b ON b.t=a.t-4 LEFT JOIN j c ON c.t=a.t-1 LEFT JOIN j e ON e.t=a.t-2) SELECT year, qn, round(dq,2) dq, round(cpi,1) cpi, round(cpi_yoy,1) cpi_yoy, round(ur,1) ur FROM q WHERE year&gt;=2021 ORDER BY year, qn</code></pre></details>
+<details class="sqltoggle"><summary>partial_correlation — 29032 ms</summary><pre><code>WITH q AS (WITH u AS (SELECT year, (CAST(substr(period,2,2) AS INT)+2)/3 AS qn, avg(value) AS cpi FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND period LIKE 'M%' AND period&lt;&gt;'M13' GROUP BY year, (CAST(substr(period,2,2) AS INT)+2)/3),
+n AS (SELECT CAST(substr(date,1,4) AS INT) AS year, (CAST(substr(date,6,2) AS INT)+2)/3 AS qn, avg(value) AS ur FROM econ.fred_indicators WHERE series='UNRATE' GROUP BY CAST(substr(date,1,4) AS INT), (CAST(substr(date,6,2) AS INT)+2)/3),
+d AS (SELECT CAST(substr(period,1,4) AS INT) AS year, CAST(substr(period,6,1) AS INT) AS qn, value AS dq FROM econ.household_debt_credit WHERE metric='pct_balance_90plus_delinquent' AND loan_type='auto'),
+j AS (SELECT d.year, d.qn, d.year*4+d.qn AS t, d.dq, u.cpi, n.ur FROM d JOIN u ON u.year=d.year AND u.qn=d.qn JOIN n ON n.year=d.year AND n.qn=d.qn)
+SELECT a.year, a.qn, a.t, a.dq, a.cpi, a.ur, 100.0*(a.cpi/b.cpi-1) AS cpi_yoy, a.dq-b.dq AS dq_yoy, a.ur-b.ur AS ur_yoy, 100.0*(a.cpi/c.cpi-1) AS cpi_1q, a.dq-c.dq AS dq_1q, a.ur-c.ur AS ur_1q, 100.0*(c.cpi/e.cpi-1) AS cpi_1q_lag1, a.dq-e.dq AS dummy FROM j a JOIN j b ON b.t=a.t-4 LEFT JOIN j c ON c.t=a.t-1 LEFT JOIN j e ON e.t=a.t-2) SELECT dq_yoy, cpi_yoy, ur_yoy FROM q</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 140207 ms</summary><pre><code>WITH q AS (WITH u AS (SELECT year, (CAST(substr(period,2,2) AS INT)+2)/3 AS qn, avg(value) AS cpi FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND period LIKE 'M%' AND period&lt;&gt;'M13' GROUP BY year, (CAST(substr(period,2,2) AS INT)+2)/3),
+n AS (SELECT CAST(substr(date,1,4) AS INT) AS year, (CAST(substr(date,6,2) AS INT)+2)/3 AS qn, avg(value) AS ur FROM econ.fred_indicators WHERE series='UNRATE' GROUP BY CAST(substr(date,1,4) AS INT), (CAST(substr(date,6,2) AS INT)+2)/3),
+d AS (SELECT CAST(substr(period,1,4) AS INT) AS year, CAST(substr(period,6,1) AS INT) AS qn, value AS dq FROM econ.household_debt_credit WHERE metric='pct_balance_90plus_delinquent' AND loan_type='auto'),
+j AS (SELECT d.year, d.qn, d.year*4+d.qn AS t, d.dq, u.cpi, n.ur FROM d JOIN u ON u.year=d.year AND u.qn=d.qn JOIN n ON n.year=d.year AND n.qn=d.qn)
+SELECT a.year, a.qn, a.t, a.dq, a.cpi, a.ur, 100.0*(a.cpi/b.cpi-1) AS cpi_yoy, a.dq-b.dq AS dq_yoy, a.ur-b.ur AS ur_yoy, 100.0*(a.cpi/c.cpi-1) AS cpi_1q, a.dq-c.dq AS dq_1q, a.ur-c.ur AS ur_1q, 100.0*(c.cpi/e.cpi-1) AS cpi_1q_lag1, a.dq-e.dq AS dummy FROM j a JOIN j b ON b.t=a.t-4 LEFT JOIN j c ON c.t=a.t-1 LEFT JOIN j e ON e.t=a.t-2) SELECT corr(a.dq_yoy,b.cpi_yoy) cpi_leads_k4, corr(a.dq_yoy,c.cpi_yoy) cpi_leads_k2, corr(a.dq_yoy,d.cpi_yoy) cpi_leads_k1, corr(a.dq_yoy,e.cpi_yoy) dq_leads_cpi_k2_rev, count(*) n FROM q a JOIN q b ON b.t=a.t-4 JOIN q c ON c.t=a.t-2 JOIN q d ON d.t=a.t-1 JOIN q e ON e.t=a.t+2</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 30052 ms</summary><pre><code>WITH q AS (WITH u AS (SELECT year, (CAST(substr(period,2,2) AS INT)+2)/3 AS qn, avg(value) AS cpi FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND period LIKE 'M%' AND period&lt;&gt;'M13' GROUP BY year, (CAST(substr(period,2,2) AS INT)+2)/3),
+n AS (SELECT CAST(substr(date,1,4) AS INT) AS year, (CAST(substr(date,6,2) AS INT)+2)/3 AS qn, avg(value) AS ur FROM econ.fred_indicators WHERE series='UNRATE' GROUP BY CAST(substr(date,1,4) AS INT), (CAST(substr(date,6,2) AS INT)+2)/3),
+d AS (SELECT CAST(substr(period,1,4) AS INT) AS year, CAST(substr(period,6,1) AS INT) AS qn, value AS dq FROM econ.household_debt_credit WHERE metric='pct_balance_90plus_delinquent' AND loan_type='auto'),
+j AS (SELECT d.year, d.qn, d.year*4+d.qn AS t, d.dq, u.cpi, n.ur FROM d JOIN u ON u.year=d.year AND u.qn=d.qn JOIN n ON n.year=d.year AND n.qn=d.qn)
+SELECT a.year, a.qn, a.t, a.dq, a.cpi, a.ur, 100.0*(a.cpi/b.cpi-1) AS cpi_yoy, a.dq-b.dq AS dq_yoy, a.ur-b.ur AS ur_yoy, 100.0*(a.cpi/c.cpi-1) AS cpi_1q, a.dq-c.dq AS dq_1q, a.ur-c.ur AS ur_1q, 100.0*(c.cpi/e.cpi-1) AS cpi_1q_lag1, a.dq-e.dq AS dummy FROM j a JOIN j b ON b.t=a.t-4 LEFT JOIN j c ON c.t=a.t-1 LEFT JOIN j e ON e.t=a.t-2) SELECT corr(dq_yoy,cpi_yoy) pre2008_9 , count(*) n FROM q WHERE t&lt;8033</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 27107 ms</summary><pre><code>WITH q AS (WITH u AS (SELECT year, (CAST(substr(period,2,2) AS INT)+2)/3 AS qn, avg(value) AS cpi FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND period LIKE 'M%' AND period&lt;&gt;'M13' GROUP BY year, (CAST(substr(period,2,2) AS INT)+2)/3),
+n AS (SELECT CAST(substr(date,1,4) AS INT) AS year, (CAST(substr(date,6,2) AS INT)+2)/3 AS qn, avg(value) AS ur FROM econ.fred_indicators WHERE series='UNRATE' GROUP BY CAST(substr(date,1,4) AS INT), (CAST(substr(date,6,2) AS INT)+2)/3),
+d AS (SELECT CAST(substr(period,1,4) AS INT) AS year, CAST(substr(period,6,1) AS INT) AS qn, value AS dq FROM econ.household_debt_credit WHERE metric='pct_balance_90plus_delinquent' AND loan_type='auto'),
+j AS (SELECT d.year, d.qn, d.year*4+d.qn AS t, d.dq, u.cpi, n.ur FROM d JOIN u ON u.year=d.year AND u.qn=d.qn JOIN n ON n.year=d.year AND n.qn=d.qn)
+SELECT a.year, a.qn, a.t, a.dq, a.cpi, a.ur, 100.0*(a.cpi/b.cpi-1) AS cpi_yoy, a.dq-b.dq AS dq_yoy, a.ur-b.ur AS ur_yoy, 100.0*(a.cpi/c.cpi-1) AS cpi_1q, a.dq-c.dq AS dq_1q, a.ur-c.ur AS ur_1q, 100.0*(c.cpi/e.cpi-1) AS cpi_1q_lag1, a.dq-e.dq AS dummy FROM j a JOIN j b ON b.t=a.t-4 LEFT JOIN j c ON c.t=a.t-1 LEFT JOIN j e ON e.t=a.t-2) SELECT corr(dq_yoy,cpi_yoy) post2010, count(*) n FROM q WHERE t&gt;=8040 AND t&lt;8081</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 29681 ms</summary><pre><code>WITH q AS (WITH u AS (SELECT year, (CAST(substr(period,2,2) AS INT)+2)/3 AS qn, avg(value) AS cpi FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND period LIKE 'M%' AND period&lt;&gt;'M13' GROUP BY year, (CAST(substr(period,2,2) AS INT)+2)/3),
+n AS (SELECT CAST(substr(date,1,4) AS INT) AS year, (CAST(substr(date,6,2) AS INT)+2)/3 AS qn, avg(value) AS ur FROM econ.fred_indicators WHERE series='UNRATE' GROUP BY CAST(substr(date,1,4) AS INT), (CAST(substr(date,6,2) AS INT)+2)/3),
+d AS (SELECT CAST(substr(period,1,4) AS INT) AS year, CAST(substr(period,6,1) AS INT) AS qn, value AS dq FROM econ.household_debt_credit WHERE metric='pct_balance_90plus_delinquent' AND loan_type='auto'),
+j AS (SELECT d.year, d.qn, d.year*4+d.qn AS t, d.dq, u.cpi, n.ur FROM d JOIN u ON u.year=d.year AND u.qn=d.qn JOIN n ON n.year=d.year AND n.qn=d.qn)
+SELECT a.year, a.qn, a.t, a.dq, a.cpi, a.ur, 100.0*(a.cpi/b.cpi-1) AS cpi_yoy, a.dq-b.dq AS dq_yoy, a.ur-b.ur AS ur_yoy, 100.0*(a.cpi/c.cpi-1) AS cpi_1q, a.dq-c.dq AS dq_1q, a.ur-c.ur AS ur_1q, 100.0*(c.cpi/e.cpi-1) AS cpi_1q_lag1, a.dq-e.dq AS dummy FROM j a JOIN j b ON b.t=a.t-4 LEFT JOIN j c ON c.t=a.t-1 LEFT JOIN j e ON e.t=a.t-2) SELECT corr(dq_yoy,cpi_yoy) ex_episodes, corr(dq,cpi) lvl_ex, count(*) n FROM q WHERE NOT (t BETWEEN 8032 AND 8043) AND NOT (t BETWEEN 8081 AND 8091)</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 27509 ms</summary><pre><code>WITH q AS (WITH u AS (SELECT year, (CAST(substr(period,2,2) AS INT)+2)/3 AS qn, avg(value) AS cpi FROM econ.new_vehicles_cpi WHERE series='CUSR0000SETA02' AND period LIKE 'M%' AND period&lt;&gt;'M13' GROUP BY year, (CAST(substr(period,2,2) AS INT)+2)/3),
+n AS (SELECT CAST(substr(date,1,4) AS INT) AS year, (CAST(substr(date,6,2) AS INT)+2)/3 AS qn, avg(value) AS ur FROM econ.fred_indicators WHERE series='UNRATE' GROUP BY CAST(substr(date,1,4) AS INT), (CAST(substr(date,6,2) AS INT)+2)/3),
+d AS (SELECT CAST(substr(period,1,4) AS INT) AS year, CAST(substr(period,6,1) AS INT) AS qn, value AS dq FROM econ.household_debt_credit WHERE metric='pct_balance_90plus_delinquent' AND loan_type='auto'),
+j AS (SELECT d.year, d.qn, d.year*4+d.qn AS t, d.dq, u.cpi, n.ur FROM d JOIN u ON u.year=d.year AND u.qn=d.qn JOIN n ON n.year=d.year AND n.qn=d.qn)
+SELECT a.year, a.qn, a.t, a.dq, a.cpi, a.ur, 100.0*(a.cpi/b.cpi-1) AS cpi_yoy, a.dq-b.dq AS dq_yoy, a.ur-b.ur AS ur_yoy, 100.0*(a.cpi/c.cpi-1) AS cpi_1q, a.dq-c.dq AS dq_1q, a.ur-c.ur AS ur_1q, 100.0*(c.cpi/e.cpi-1) AS cpi_1q_lag1, a.dq-e.dq AS dummy FROM j a JOIN j b ON b.t=a.t-4 LEFT JOIN j c ON c.t=a.t-1 LEFT JOIN j e ON e.t=a.t-2) SELECT max(cpi) peak, max(dq) maxdq, min(dq) mindq FROM q</code></pre></details>
 
 </section>
 <section class="sources">
 <h2>Sources</h2>
 <ol>
-<li>NY Fed Household Debt and Credit via econ.household_debt_credit <span class="note">— auto loan 90+ delinquency stock and flow, 2010Q1-2026Q3</span></li>
-<li>BLS CPI used cars and trucks SA (CUSR0000SETA02) via econ.new_vehicles_cpi <span class="note">— monthly to Nov 2026</span></li>
-<li><a href="https://www.coxautoinc.com/insights/manheim-used-vehicle-value-index-november-2026-trends/">Cox Automotive Manheim index November 2026</a> <span class="note">— seen in search summary only</span></li>
-<li><a href="https://www.autoremarketing.com/subprime/edmunds-spots-3-new-records-connected-to-negative-equity-in-q3">Edmunds negative equity Q3</a> <span class="note">— search summary only</span></li>
+<li><a href="https://www.newyorkfed.org/microeconomics/hhdc">econ.household_debt_credit (NY Fed CCP)</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT period, value FROM econ.household_debt_credit WHERE metric='pct_balance_90plus_delinquent' AND loan_type='auto' ORDER BY period</code></pre></details></li>
+<li><a href="https://www.bls.gov/cpi/">econ.new_vehicles_cpi CUSR0000SETA02 (BLS)</a></li>
+<li><a href="https://fred.stlouisfed.org/series/UNRATE">econ.fred_indicators UNRATE</a></li>
 </ol>
 </section>
 <footer>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Even in the coalest states an EV usually emits less than a 30 mpg car, but in West Virginia and Kentucky it loses to a hybrid and the margin is thin</title>
+<title>Electric cars cut CO2 in every state, but in the coal-heaviest ones the cut is thin: West Virginia breaks even with a 30 mpg car and 8 states lose to a 50 mpg hybrid</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -97,31 +97,46 @@ figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:
 .dl{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;text-decoration:none;color:var(--muted);letter-spacing:.03em}
 .dl:hover{color:var(--link)}
 @media screen{
-#s2-t1-s1:checked ~ table tbody.s0{display:none}
-#s2-t1-s1:checked ~ table tbody.s1{display:table-row-group}
-#s2-t1-s1:checked ~ table label[for="s2-t1-s1"]{color:var(--link)}
-#s2-t1-s1:checked ~ table label[for="s2-t1-s1"] .srtcue{opacity:1}
-#s2-t1-s1:checked ~ .srtreset{display:inline-block}
-#s2-t1-s2:checked ~ table tbody.s0{display:none}
-#s2-t1-s2:checked ~ table tbody.s2{display:table-row-group}
-#s2-t1-s2:checked ~ table label[for="s2-t1-s2"]{color:var(--link)}
-#s2-t1-s2:checked ~ table label[for="s2-t1-s2"] .srtcue{opacity:1}
-#s2-t1-s2:checked ~ .srtreset{display:inline-block}
-#s2-t1-s3:checked ~ table tbody.s0{display:none}
-#s2-t1-s3:checked ~ table tbody.s3{display:table-row-group}
-#s2-t1-s3:checked ~ table label[for="s2-t1-s3"]{color:var(--link)}
-#s2-t1-s3:checked ~ table label[for="s2-t1-s3"] .srtcue{opacity:1}
-#s2-t1-s3:checked ~ .srtreset{display:inline-block}
-#s2-t1-s4:checked ~ table tbody.s0{display:none}
-#s2-t1-s4:checked ~ table tbody.s4{display:table-row-group}
-#s2-t1-s4:checked ~ table label[for="s2-t1-s4"]{color:var(--link)}
-#s2-t1-s4:checked ~ table label[for="s2-t1-s4"] .srtcue{opacity:1}
-#s2-t1-s4:checked ~ .srtreset{display:inline-block}
-#s2-t1-s5:checked ~ table tbody.s0{display:none}
-#s2-t1-s5:checked ~ table tbody.s5{display:table-row-group}
-#s2-t1-s5:checked ~ table label[for="s2-t1-s5"]{color:var(--link)}
-#s2-t1-s5:checked ~ table label[for="s2-t1-s5"] .srtcue{opacity:1}
-#s2-t1-s5:checked ~ .srtreset{display:inline-block}
+#s3-t1-s1:checked ~ table tbody.s0{display:none}
+#s3-t1-s1:checked ~ table tbody.s1{display:table-row-group}
+#s3-t1-s1:checked ~ table label[for="s3-t1-s1"]{color:var(--link)}
+#s3-t1-s1:checked ~ table label[for="s3-t1-s1"] .srtcue{opacity:1}
+#s3-t1-s1:checked ~ .srtreset{display:inline-block}
+#s3-t1-s2:checked ~ table tbody.s0{display:none}
+#s3-t1-s2:checked ~ table tbody.s2{display:table-row-group}
+#s3-t1-s2:checked ~ table label[for="s3-t1-s2"]{color:var(--link)}
+#s3-t1-s2:checked ~ table label[for="s3-t1-s2"] .srtcue{opacity:1}
+#s3-t1-s2:checked ~ .srtreset{display:inline-block}
+#s3-t1-s3:checked ~ table tbody.s0{display:none}
+#s3-t1-s3:checked ~ table tbody.s3{display:table-row-group}
+#s3-t1-s3:checked ~ table label[for="s3-t1-s3"]{color:var(--link)}
+#s3-t1-s3:checked ~ table label[for="s3-t1-s3"] .srtcue{opacity:1}
+#s3-t1-s3:checked ~ .srtreset{display:inline-block}
+#s3-t1-s4:checked ~ table tbody.s0{display:none}
+#s3-t1-s4:checked ~ table tbody.s4{display:table-row-group}
+#s3-t1-s4:checked ~ table label[for="s3-t1-s4"]{color:var(--link)}
+#s3-t1-s4:checked ~ table label[for="s3-t1-s4"] .srtcue{opacity:1}
+#s3-t1-s4:checked ~ .srtreset{display:inline-block}
+#s3-t1-s5:checked ~ table tbody.s0{display:none}
+#s3-t1-s5:checked ~ table tbody.s5{display:table-row-group}
+#s3-t1-s5:checked ~ table label[for="s3-t1-s5"]{color:var(--link)}
+#s3-t1-s5:checked ~ table label[for="s3-t1-s5"] .srtcue{opacity:1}
+#s3-t1-s5:checked ~ .srtreset{display:inline-block}
+#s3-t1-s6:checked ~ table tbody.s0{display:none}
+#s3-t1-s6:checked ~ table tbody.s6{display:table-row-group}
+#s3-t1-s6:checked ~ table label[for="s3-t1-s6"]{color:var(--link)}
+#s3-t1-s6:checked ~ table label[for="s3-t1-s6"] .srtcue{opacity:1}
+#s3-t1-s6:checked ~ .srtreset{display:inline-block}
+#s3-t1-s7:checked ~ table tbody.s0{display:none}
+#s3-t1-s7:checked ~ table tbody.s7{display:table-row-group}
+#s3-t1-s7:checked ~ table label[for="s3-t1-s7"]{color:var(--link)}
+#s3-t1-s7:checked ~ table label[for="s3-t1-s7"] .srtcue{opacity:1}
+#s3-t1-s7:checked ~ .srtreset{display:inline-block}
+#s3-t1-s8:checked ~ table tbody.s0{display:none}
+#s3-t1-s8:checked ~ table tbody.s8{display:table-row-group}
+#s3-t1-s8:checked ~ table label[for="s3-t1-s8"]{color:var(--link)}
+#s3-t1-s8:checked ~ table label[for="s3-t1-s8"] .srtcue{opacity:1}
+#s3-t1-s8:checked ~ .srtreset{display:inline-block}
 }
 </style>
 </head>
@@ -134,8 +149,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Even in the coalest states an EV usually emits less than a 30 mpg car, but in West Virginia and Kentucky it loses to a hybrid and the margin is thin</h1>
-<p class="subtitle">EIA-923 state generation 2024 (energy.eia_electricity_generation), average (not marginal) grid emissions, tailpipe vs. grid only</p>
+<h1>Electric cars cut CO2 in every state, but in the coal-heaviest ones the cut is thin: West Virginia breaks even with a 30 mpg car and 8 states lose to a 50 mpg hybrid</h1>
+<p class="subtitle">EIA-923 state generation and fuel use, 2024, 50 states; tailpipe-only gasoline comparison; battery manufacturing excluded</p>
 </header>
 <figure class="board">
 <!--
@@ -155,7 +170,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 446" width="880" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 446" width="460" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -182,208 +197,182 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Grid CO2 intensity by state, 2024</text>
-  <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Grid kg CO2 per MWh (selected states)</text>
+  <rect class="dash-bg" x="0" y="0" width="460" height="446" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:13px">EV CO2 cut vs gasoline, 12 most carbon-intense stat…</text>
+  <text class="dash-subtitle" x="20" y="66" fill="#6b7280" style="font-size:9px">% lower g CO2/mile than a 30 mpg and a 50 mpg car; negative = EV emits more</text>
+  <rect class="panel-edge" x="20" y="82" width="420" height="312" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="82" width="420" height="312" viewBox="0 0 420 312" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="420" height="312" class="chart-bg" fill="#ffffff"/>
+    <text id="p1-chart-title" class="title" x="210" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">EV emissions cut vs gasoline car, by state</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="34" y1="56" x2="34" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-0" class="tick" x="34" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
-      <line class="grid" x1="99.20" y1="56" x2="99.20" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-1" class="tick" x="99.20" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">200</text>
-      <line class="grid" x1="164.40" y1="56" x2="164.40" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-2" class="tick" x="164.40" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">400</text>
-      <line class="grid" x1="229.60" y1="56" x2="229.60" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-3" class="tick" x="229.60" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">600</text>
-      <line class="grid" x1="294.80" y1="56" x2="294.80" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-4" class="tick" x="294.80" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">800</text>
-      <line class="grid" x1="360" y1="56" x2="360" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-5" class="tick" x="360" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1,000</text>
+      <line class="grid" x1="52" y1="56" x2="52" y2="220" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-0" class="tick" x="52" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-80%</text>
+      <line class="grid" x1="101.43" y1="56" x2="101.43" y2="220" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-1" class="tick" x="101.43" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-60%</text>
+      <line class="grid" x1="150.86" y1="56" x2="150.86" y2="220" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-2" class="tick" x="150.86" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-40%</text>
+      <line class="grid" x1="200.29" y1="56" x2="200.29" y2="220" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-3" class="tick" x="200.29" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">-20%</text>
+      <line class="grid" x1="249.71" y1="56" x2="249.71" y2="220" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-4" class="tick" x="249.71" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0%</text>
+      <line class="grid" x1="299.14" y1="56" x2="299.14" y2="220" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-5" class="tick" x="299.14" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">20%</text>
+      <line class="grid" x1="348.57" y1="56" x2="348.57" y2="220" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-6" class="tick" x="348.57" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">40%</text>
+      <line class="grid" x1="398" y1="56" x2="398" y2="220" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-7" class="tick" x="398" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">60%</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="34" y1="56" x2="34" y2="276" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="34" y1="276" x2="360" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="249.71" y1="56" x2="249.71" y2="220" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="52" y1="220" x2="398" y2="220" stroke="#9ca3af" stroke-width="1"/>
     </g>
+    <text id="p1-value-axis-title" class="axis-title" x="225" y="264" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">% cut</text>
+    <text id="p1-category-axis-title" class="axis-title" x="14" y="138" fill="#1f2328" font-size="10" style="font-size:10px" text-anchor="middle" transform="rotate(-90 14 138)">State (ordered by grid CO2 rate)</text>
     <g id="p1-category-axis-labels">
-      <text id="p1-xtick-wv" class="tick" x="26" y="69.17" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">WV</text>
-      <text id="p1-xtick-ky" class="tick" x="26" y="87.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">KY</text>
-      <text id="p1-xtick-wy" class="tick" x="26" y="105.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">WY</text>
-      <text id="p1-xtick-mo" class="tick" x="26" y="124.17" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">MO</text>
-      <text id="p1-xtick-in" class="tick" x="26" y="142.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">IN</text>
-      <text id="p1-xtick-nd" class="tick" x="26" y="160.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">ND</text>
-      <text id="p1-xtick-oh" class="tick" x="26" y="179.17" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">OH</text>
-      <text id="p1-xtick-fl" class="tick" x="26" y="197.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">FL</text>
-      <text id="p1-xtick-tx" class="tick" x="26" y="215.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">TX</text>
-      <text id="p1-xtick-pa" class="tick" x="26" y="234.17" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">PA</text>
-      <text id="p1-xtick-ny" class="tick" x="26" y="252.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NY</text>
-      <text id="p1-xtick-ca" class="tick" x="26" y="270.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">CA</text>
+      <text id="p1-xtick-wv" class="tick" x="44" y="66.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">WV</text>
+      <text id="p1-xtick-ky" class="tick" x="44" y="80.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">KY</text>
+      <text id="p1-xtick-wy" class="tick" x="44" y="94.17" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">WY</text>
+      <text id="p1-xtick-mo" class="tick" x="44" y="107.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">MO</text>
+      <text id="p1-xtick-in" class="tick" x="44" y="121.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">IN</text>
+      <text id="p1-xtick-ut" class="tick" x="44" y="135.17" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">UT</text>
+      <text id="p1-xtick-nd" class="tick" x="44" y="148.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">ND</text>
+      <text id="p1-xtick-hi" class="tick" x="44" y="162.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">HI</text>
+      <text id="p1-xtick-wi" class="tick" x="44" y="176.17" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">WI</text>
+      <text id="p1-xtick-ne" class="tick" x="44" y="189.83" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NE</text>
+      <text id="p1-xtick-oh" class="tick" x="44" y="203.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">OH</text>
+      <text id="p1-xtick-ak" class="tick" x="44" y="217.17" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">AK</text>
     </g>
-    <g id="p1-series-kg-co2-mwh" class="series">
+    <g id="p1-series-vs-30-mpg-car" class="series">
       <g class="hover">
-        <title>WV — kg CO2/MWh: 879</title>
-        <rect id="p1-mark-kg-co2-mwh-wv" class="bar" x="34" y="59.30" width="286.55" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="34" y="56.67" width="326" height="16" fill="#000" fill-opacity="0"/>
+        <title>WV — vs 30 mpg car: 0%</title>
+        <rect id="p1-mark-vs-30-mpg-car-wv" class="bar" x="249.71" y="58.46" width="0" height="3.37" fill="#2563eb"/>
+        <rect class="hit" x="52" y="52.15" width="346" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-kg-co2-mwh-wv" class="value-label" x="324.55" y="69.17" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">879</text>
       <g class="hover">
-        <title>KY — kg CO2/MWh: 793</title>
-        <rect id="p1-mark-kg-co2-mwh-ky" class="bar" x="34" y="77.63" width="258.52" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="34" y="75.00" width="326" height="16" fill="#000" fill-opacity="0"/>
+        <title>KY — vs 30 mpg car: 10%</title>
+        <rect id="p1-mark-vs-30-mpg-car-ky" class="bar" x="249.71" y="72.13" width="24.71" height="3.37" fill="#2563eb"/>
+        <rect class="hit" x="52" y="65.81" width="346" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-kg-co2-mwh-ky" class="value-label" x="296.52" y="87.50" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">793</text>
       <g class="hover">
-        <title>WY — kg CO2/MWh: 718</title>
-        <rect id="p1-mark-kg-co2-mwh-wy" class="bar" x="34" y="95.97" width="234.07" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="34" y="93.33" width="326" height="16" fill="#000" fill-opacity="0"/>
+        <title>WY — vs 30 mpg car: 18%</title>
+        <rect id="p1-mark-vs-30-mpg-car-wy" class="bar" x="249.71" y="85.79" width="44.49" height="3.37" fill="#2563eb"/>
+        <rect class="hit" x="52" y="79.48" width="346" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-kg-co2-mwh-wy" class="value-label" x="272.07" y="105.83" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">718</text>
       <g class="hover">
-        <title>MO — kg CO2/MWh: 640</title>
-        <rect id="p1-mark-kg-co2-mwh-mo" class="bar" x="34" y="114.30" width="208.64" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="34" y="111.67" width="326" height="16" fill="#000" fill-opacity="0"/>
+        <title>MO — vs 30 mpg car: 27%</title>
+        <rect id="p1-mark-vs-30-mpg-car-mo" class="bar" x="249.71" y="99.46" width="66.73" height="3.37" fill="#2563eb"/>
+        <rect class="hit" x="52" y="93.15" width="346" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-kg-co2-mwh-mo" class="value-label" x="246.64" y="124.17" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">640</text>
       <g class="hover">
-        <title>IN — kg CO2/MWh: 611</title>
-        <rect id="p1-mark-kg-co2-mwh-in" class="bar" x="34" y="132.63" width="199.19" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="34" y="130" width="326" height="16" fill="#000" fill-opacity="0"/>
+        <title>IN — vs 30 mpg car: 31%</title>
+        <rect id="p1-mark-vs-30-mpg-car-in" class="bar" x="249.71" y="113.13" width="76.61" height="3.37" fill="#2563eb"/>
+        <rect class="hit" x="52" y="106.81" width="346" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-kg-co2-mwh-in" class="value-label" x="237.19" y="142.50" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">611</text>
       <g class="hover">
-        <title>ND — kg CO2/MWh: 604</title>
-        <rect id="p1-mark-kg-co2-mwh-nd" class="bar" x="34" y="150.97" width="196.90" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="34" y="148.33" width="326" height="16" fill="#000" fill-opacity="0"/>
+        <title>UT — vs 30 mpg car: 31%</title>
+        <rect id="p1-mark-vs-30-mpg-car-ut" class="bar" x="249.71" y="126.79" width="76.61" height="3.37" fill="#2563eb"/>
+        <rect class="hit" x="52" y="120.48" width="346" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-kg-co2-mwh-nd" class="value-label" x="234.90" y="160.83" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">604</text>
       <g class="hover">
-        <title>OH — kg CO2/MWh: 446</title>
-        <rect id="p1-mark-kg-co2-mwh-oh" class="bar" x="34" y="169.30" width="145.40" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="34" y="166.67" width="326" height="16" fill="#000" fill-opacity="0"/>
+        <title>ND — vs 30 mpg car: 31%</title>
+        <rect id="p1-mark-vs-30-mpg-car-nd" class="bar" x="249.71" y="140.46" width="76.61" height="3.37" fill="#2563eb"/>
+        <rect class="hit" x="52" y="134.15" width="346" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-kg-co2-mwh-oh" class="value-label" x="183.40" y="179.17" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">446</text>
       <g class="hover">
-        <title>FL — kg CO2/MWh: 333</title>
-        <rect id="p1-mark-kg-co2-mwh-fl" class="bar" x="34" y="187.63" width="108.56" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="34" y="185" width="326" height="16" fill="#000" fill-opacity="0"/>
+        <title>HI — vs 30 mpg car: 35%</title>
+        <rect id="p1-mark-vs-30-mpg-car-hi" class="bar" x="249.71" y="154.13" width="86.50" height="3.37" fill="#2563eb"/>
+        <rect class="hit" x="52" y="147.81" width="346" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-kg-co2-mwh-fl" class="value-label" x="146.56" y="197.50" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">333</text>
       <g class="hover">
-        <title>TX — kg CO2/MWh: 332</title>
-        <rect id="p1-mark-kg-co2-mwh-tx" class="bar" x="34" y="205.97" width="108.23" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="34" y="203.33" width="326" height="16" fill="#000" fill-opacity="0"/>
+        <title>WI — vs 30 mpg car: 47%</title>
+        <rect id="p1-mark-vs-30-mpg-car-wi" class="bar" x="249.71" y="167.79" width="116.16" height="3.37" fill="#2563eb"/>
+        <rect class="hit" x="52" y="161.48" width="346" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-kg-co2-mwh-tx" class="value-label" x="146.23" y="215.83" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">332</text>
       <g class="hover">
-        <title>PA — kg CO2/MWh: 289</title>
-        <rect id="p1-mark-kg-co2-mwh-pa" class="bar" x="34" y="224.30" width="94.21" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="34" y="221.67" width="326" height="16" fill="#000" fill-opacity="0"/>
+        <title>NE — vs 30 mpg car: 47%</title>
+        <rect id="p1-mark-vs-30-mpg-car-ne" class="bar" x="249.71" y="181.46" width="116.16" height="3.37" fill="#2563eb"/>
+        <rect class="hit" x="52" y="175.15" width="346" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-kg-co2-mwh-pa" class="value-label" x="132.21" y="234.17" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">289</text>
       <g class="hover">
-        <title>NY — kg CO2/MWh: 212</title>
-        <rect id="p1-mark-kg-co2-mwh-ny" class="bar" x="34" y="242.63" width="69.11" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="34" y="240" width="326" height="16" fill="#000" fill-opacity="0"/>
+        <title>OH — vs 30 mpg car: 49%</title>
+        <rect id="p1-mark-vs-30-mpg-car-oh" class="bar" x="249.71" y="195.13" width="121.10" height="3.37" fill="#2563eb"/>
+        <rect class="hit" x="52" y="188.81" width="346" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-kg-co2-mwh-ny" class="value-label" x="107.11" y="252.50" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">212</text>
       <g class="hover">
-        <title>CA — kg CO2/MWh: 160</title>
-        <rect id="p1-mark-kg-co2-mwh-ca" class="bar" x="34" y="260.97" width="52.16" height="10.73" fill="#2563eb"/>
-        <rect class="hit" x="34" y="258.33" width="326" height="16" fill="#000" fill-opacity="0"/>
+        <title>AK — vs 30 mpg car: 51%</title>
+        <rect id="p1-mark-vs-30-mpg-car-ak" class="bar" x="249.71" y="208.79" width="126.04" height="3.37" fill="#2563eb"/>
+        <rect class="hit" x="52" y="202.48" width="346" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-kg-co2-mwh-ca" class="value-label" x="90.16" y="270.83" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">160</text>
+    </g>
+    <g id="p1-series-vs-50-mpg-hybrid" class="series">
+      <g class="hover">
+        <title>WV — vs 50 mpg hybrid: -67%</title>
+        <rect id="p1-mark-vs-50-mpg-hybrid-wv" class="bar" x="84.13" y="62.83" width="165.59" height="3.37" fill="#ea580c"/>
+        <rect class="hit" x="52" y="56.52" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>KY — vs 50 mpg hybrid: -50%</title>
+        <rect id="p1-mark-vs-50-mpg-hybrid-ky" class="bar" x="126.14" y="76.50" width="123.57" height="3.37" fill="#ea580c"/>
+        <rect class="hit" x="52" y="70.19" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>WY — vs 50 mpg hybrid: -36%</title>
+        <rect id="p1-mark-vs-50-mpg-hybrid-wy" class="bar" x="160.74" y="90.17" width="88.97" height="3.37" fill="#ea580c"/>
+        <rect class="hit" x="52" y="83.85" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>MO — vs 50 mpg hybrid: -21%</title>
+        <rect id="p1-mark-vs-50-mpg-hybrid-mo" class="bar" x="197.81" y="103.83" width="51.90" height="3.37" fill="#ea580c"/>
+        <rect class="hit" x="52" y="97.52" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>IN — vs 50 mpg hybrid: -16%</title>
+        <rect id="p1-mark-vs-50-mpg-hybrid-in" class="bar" x="210.17" y="117.50" width="39.54" height="3.37" fill="#ea580c"/>
+        <rect class="hit" x="52" y="111.19" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>UT — vs 50 mpg hybrid: -15%</title>
+        <rect id="p1-mark-vs-50-mpg-hybrid-ut" class="bar" x="212.64" y="131.17" width="37.07" height="3.37" fill="#ea580c"/>
+        <rect class="hit" x="52" y="124.85" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>ND — vs 50 mpg hybrid: -14%</title>
+        <rect id="p1-mark-vs-50-mpg-hybrid-nd" class="bar" x="215.11" y="144.83" width="34.60" height="3.37" fill="#ea580c"/>
+        <rect class="hit" x="52" y="138.52" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>HI — vs 50 mpg hybrid: -9%</title>
+        <rect id="p1-mark-vs-50-mpg-hybrid-hi" class="bar" x="227.47" y="158.50" width="22.24" height="3.37" fill="#ea580c"/>
+        <rect class="hit" x="52" y="152.19" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>WI — vs 50 mpg hybrid: 11%</title>
+        <rect id="p1-mark-vs-50-mpg-hybrid-wi" class="bar" x="249.71" y="172.17" width="27.19" height="3.37" fill="#ea580c"/>
+        <rect class="hit" x="52" y="165.85" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>NE — vs 50 mpg hybrid: 12%</title>
+        <rect id="p1-mark-vs-50-mpg-hybrid-ne" class="bar" x="249.71" y="185.83" width="29.66" height="3.37" fill="#ea580c"/>
+        <rect class="hit" x="52" y="179.52" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>OH — vs 50 mpg hybrid: 16%</title>
+        <rect id="p1-mark-vs-50-mpg-hybrid-oh" class="bar" x="249.71" y="199.50" width="39.54" height="3.37" fill="#ea580c"/>
+        <rect class="hit" x="52" y="193.19" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>AK — vs 50 mpg hybrid: 19%</title>
+        <rect id="p1-mark-vs-50-mpg-hybrid-ak" class="bar" x="249.71" y="213.17" width="46.96" height="3.37" fill="#ea580c"/>
+        <rect class="hit" x="52" y="206.85" width="346" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p1-legend">
+      <rect id="p1-legend-swatch-vs-30-mpg-car" x="101" y="278" width="11" height="11" fill="#2563eb"/>
+      <text id="p1-legend-label-vs-30-mpg-car" class="legend-label" x="117" y="287" fill="#1f2328" font-size="11" style="font-size:11px">vs 30 mpg car</text>
+      <rect id="p1-legend-swatch-vs-50-mpg-hybrid" x="209" y="278" width="11" height="11" fill="#ea580c"/>
+      <text id="p1-legend-label-vs-50-mpg-hybrid" class="legend-label" x="225" y="287" fill="#1f2328" font-size="11" style="font-size:11px">vs 50 mpg hybrid</text>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
-  </svg>
-  <rect class="panel-edge" x="448" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="448" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Break-even mpg (EV at 0.32 kWh/mi)</text>
-    <g id="p2-gridlines">
-      <line class="grid" x1="34" y1="56" x2="34" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-0" class="tick" x="34" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
-      <line class="grid" x1="115.50" y1="56" x2="115.50" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-1" class="tick" x="115.50" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">50</text>
-      <line class="grid" x1="197" y1="56" x2="197" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-2" class="tick" x="197" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">100</text>
-      <line class="grid" x1="278.50" y1="56" x2="278.50" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-3" class="tick" x="278.50" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">150</text>
-      <line class="grid" x1="360" y1="56" x2="360" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-4" class="tick" x="360" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">200</text>
-    </g>
-    <g id="p2-axes">
-      <line class="axis" x1="34" y1="56" x2="34" y2="276" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="34" y1="276" x2="360" y2="276" stroke="#9ca3af" stroke-width="1"/>
-    </g>
-    <g id="p2-category-axis-labels">
-      <text id="p2-xtick-wv" class="tick" x="26" y="72.22" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">WV</text>
-      <text id="p2-xtick-ky" class="tick" x="26" y="96.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">KY</text>
-      <text id="p2-xtick-wy" class="tick" x="26" y="121.11" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">WY</text>
-      <text id="p2-xtick-mo" class="tick" x="26" y="145.56" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">MO</text>
-      <text id="p2-xtick-in" class="tick" x="26" y="170" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">IN</text>
-      <text id="p2-xtick-nd" class="tick" x="26" y="194.44" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">ND</text>
-      <text id="p2-xtick-oh" class="tick" x="26" y="218.89" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">OH</text>
-      <text id="p2-xtick-tx" class="tick" x="26" y="243.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">TX</text>
-      <text id="p2-xtick-ca" class="tick" x="26" y="267.78" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">CA</text>
-    </g>
-    <g id="p2-series-mpg" class="series">
-      <g class="hover">
-        <title>WV — mpg: 30</title>
-        <rect id="p2-mark-mpg-wv" class="bar" x="34" y="60.40" width="48.90" height="14.64" fill="#2563eb"/>
-        <rect class="hit" x="34" y="59.72" width="326" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-mpg-wv" class="value-label" x="86.90" y="72.22" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">30</text>
-      <g class="hover">
-        <title>KY — mpg: 33</title>
-        <rect id="p2-mark-mpg-ky" class="bar" x="34" y="84.84" width="53.79" height="14.64" fill="#2563eb"/>
-        <rect class="hit" x="34" y="84.17" width="326" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-mpg-ky" class="value-label" x="91.79" y="96.67" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">33</text>
-      <g class="hover">
-        <title>WY — mpg: 37</title>
-        <rect id="p2-mark-mpg-wy" class="bar" x="34" y="109.29" width="60.31" height="14.64" fill="#2563eb"/>
-        <rect class="hit" x="34" y="108.61" width="326" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-mpg-wy" class="value-label" x="98.31" y="121.11" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">37</text>
-      <g class="hover">
-        <title>MO — mpg: 41</title>
-        <rect id="p2-mark-mpg-mo" class="bar" x="34" y="133.73" width="66.83" height="14.64" fill="#2563eb"/>
-        <rect class="hit" x="34" y="133.06" width="326" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-mpg-mo" class="value-label" x="104.83" y="145.56" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">41</text>
-      <g class="hover">
-        <title>IN — mpg: 43</title>
-        <rect id="p2-mark-mpg-in" class="bar" x="34" y="158.18" width="70.09" height="14.64" fill="#2563eb"/>
-        <rect class="hit" x="34" y="157.50" width="326" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-mpg-in" class="value-label" x="108.09" y="170" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">43</text>
-      <g class="hover">
-        <title>ND — mpg: 43</title>
-        <rect id="p2-mark-mpg-nd" class="bar" x="34" y="182.62" width="70.09" height="14.64" fill="#2563eb"/>
-        <rect class="hit" x="34" y="181.94" width="326" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-mpg-nd" class="value-label" x="108.09" y="194.44" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">43</text>
-      <g class="hover">
-        <title>OH — mpg: 58</title>
-        <rect id="p2-mark-mpg-oh" class="bar" x="34" y="207.07" width="94.54" height="14.64" fill="#2563eb"/>
-        <rect class="hit" x="34" y="206.39" width="326" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-mpg-oh" class="value-label" x="132.54" y="218.89" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">58</text>
-      <g class="hover">
-        <title>TX — mpg: 78</title>
-        <rect id="p2-mark-mpg-tx" class="bar" x="34" y="231.51" width="127.14" height="14.64" fill="#2563eb"/>
-        <rect class="hit" x="34" y="230.83" width="326" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-mpg-tx" class="value-label" x="165.14" y="243.33" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">78</text>
-      <g class="hover">
-        <title>CA — mpg: 160</title>
-        <rect id="p2-mark-mpg-ca" class="bar" x="34" y="255.96" width="260.80" height="14.64" fill="#2563eb"/>
-        <rect class="hit" x="34" y="255.28" width="326" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-mpg-ca" class="value-label" x="298.80" y="267.78" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">160</text>
-    </g>
-    <g id="p2-annotations"><!-- panel annotations --></g>
   </svg>
   <g id="brand">
   <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
@@ -398,40 +387,107 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:57358/a/ddead5c601862fd59334aa1d29907c1f.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:56910/a/865ad8416172fe1fa4b57b43ff23b9e4.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
-<h2>Summary</h2>
-<p>Mostly yes, but the margin depends heavily on the state. Using EIA-923 fuel burned (coal 95, gas 53.06, petroleum 73 kg CO2/MMBtu) over total generation, the 2024 grid rate runs from about 880 kg/MWh in West Virginia to about 160 in California. At 0.30-0.35 kWh/mile and 5% line loss, an EV emits less than a 30 mpg gasoline car in nearly every state. In West Virginia the cut is roughly 6% (0.30 kWh/mi) and it turns negative (about -9%) for a less efficient EV (0.35). Against a 45 mpg hybrid, an EV loses in West Virginia, Kentucky and Wyoming at typical efficiency.</p>
+<h2>Answer</h2>
+<p>Yes, on average and in nearly every state, but the margin depends heavily on coal. Using 2024 generation and fuel burn for all 50 states, an EV charged on the state's average grid emits less CO2 per mile than a 30 mpg gasoline car everywhere. The median cut is 64%, the range is about 0% (West Virginia) to 100% (Vermont). Against a 50 mpg hybrid the median cut is 40%, but 8 states lose: WV, KY, WY, MO, IN, UT, ND and HI. Against a 40 mpg car, 3 states lose: WV, KY and WY. In West Virginia the EV only matches a 30 mpg car. These figures are tailpipe-plus-grid CO2 only; battery manufacturing is not included.</p>
 </section>
 <section>
-<h2>Results</h2>
-<input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s5"><table><tr><th><label class="srth" for="s2-t1-s1">State<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s2">Coal share<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">Grid kg/MWh<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">EV cut vs 30 mpg (0.30 / 0.35 kWh/mi)<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s5">Break-even mpg (0.30 / 0.35)<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>WV</td><td>85%</td><td>879</td><td>+6% / -9%</td><td>32 / 27</td></tr><tr><td>KY</td><td>67%</td><td>793</td><td>+16% / +1%</td><td>36 / 30</td></tr><tr><td>WY</td><td>60%</td><td>718</td><td>+23% / +11%</td><td>39 / 34</td></tr><tr><td>MO</td><td>58%</td><td>640</td><td>+32% / +20%</td><td>44 / 38</td></tr><tr><td>IN</td><td>42%</td><td>611</td><td>+35% / +24%</td><td>46 / 40</td></tr><tr><td>ND</td><td>54%</td><td>604</td><td>+36% / +25%</td><td>47 / 40</td></tr><tr><td>OH</td><td>21%</td><td>446</td><td>+52% / +45%</td><td>63 / 54</td></tr><tr><td>TX</td><td>12%</td><td>332</td><td>+65% / +59%</td><td>85 / 73</td></tr><tr><td>CA</td><td>0%</td><td>160</td><td>+83% / +80%</td><td>176 / 151</td></tr></tbody><tbody class="srt s1"><tr><td>CA</td><td>0%</td><td>160</td><td>+83% / +80%</td><td>176 / 151</td></tr><tr><td>IN</td><td>42%</td><td>611</td><td>+35% / +24%</td><td>46 / 40</td></tr><tr><td>KY</td><td>67%</td><td>793</td><td>+16% / +1%</td><td>36 / 30</td></tr><tr><td>MO</td><td>58%</td><td>640</td><td>+32% / +20%</td><td>44 / 38</td></tr><tr><td>ND</td><td>54%</td><td>604</td><td>+36% / +25%</td><td>47 / 40</td></tr><tr><td>OH</td><td>21%</td><td>446</td><td>+52% / +45%</td><td>63 / 54</td></tr><tr><td>TX</td><td>12%</td><td>332</td><td>+65% / +59%</td><td>85 / 73</td></tr><tr><td>WV</td><td>85%</td><td>879</td><td>+6% / -9%</td><td>32 / 27</td></tr><tr><td>WY</td><td>60%</td><td>718</td><td>+23% / +11%</td><td>39 / 34</td></tr></tbody><tbody class="srt s2"><tr><td>WV</td><td>85%</td><td>879</td><td>+6% / -9%</td><td>32 / 27</td></tr><tr><td>KY</td><td>67%</td><td>793</td><td>+16% / +1%</td><td>36 / 30</td></tr><tr><td>WY</td><td>60%</td><td>718</td><td>+23% / +11%</td><td>39 / 34</td></tr><tr><td>MO</td><td>58%</td><td>640</td><td>+32% / +20%</td><td>44 / 38</td></tr><tr><td>ND</td><td>54%</td><td>604</td><td>+36% / +25%</td><td>47 / 40</td></tr><tr><td>IN</td><td>42%</td><td>611</td><td>+35% / +24%</td><td>46 / 40</td></tr><tr><td>OH</td><td>21%</td><td>446</td><td>+52% / +45%</td><td>63 / 54</td></tr><tr><td>TX</td><td>12%</td><td>332</td><td>+65% / +59%</td><td>85 / 73</td></tr><tr><td>CA</td><td>0%</td><td>160</td><td>+83% / +80%</td><td>176 / 151</td></tr></tbody><tbody class="srt s3"><tr><td>WV</td><td>85%</td><td>879</td><td>+6% / -9%</td><td>32 / 27</td></tr><tr><td>KY</td><td>67%</td><td>793</td><td>+16% / +1%</td><td>36 / 30</td></tr><tr><td>WY</td><td>60%</td><td>718</td><td>+23% / +11%</td><td>39 / 34</td></tr><tr><td>MO</td><td>58%</td><td>640</td><td>+32% / +20%</td><td>44 / 38</td></tr><tr><td>IN</td><td>42%</td><td>611</td><td>+35% / +24%</td><td>46 / 40</td></tr><tr><td>ND</td><td>54%</td><td>604</td><td>+36% / +25%</td><td>47 / 40</td></tr><tr><td>OH</td><td>21%</td><td>446</td><td>+52% / +45%</td><td>63 / 54</td></tr><tr><td>TX</td><td>12%</td><td>332</td><td>+65% / +59%</td><td>85 / 73</td></tr><tr><td>CA</td><td>0%</td><td>160</td><td>+83% / +80%</td><td>176 / 151</td></tr></tbody><tbody class="srt s4"><tr><td>CA</td><td>0%</td><td>160</td><td>+83% / +80%</td><td>176 / 151</td></tr><tr><td>TX</td><td>12%</td><td>332</td><td>+65% / +59%</td><td>85 / 73</td></tr><tr><td>OH</td><td>21%</td><td>446</td><td>+52% / +45%</td><td>63 / 54</td></tr><tr><td>ND</td><td>54%</td><td>604</td><td>+36% / +25%</td><td>47 / 40</td></tr><tr><td>IN</td><td>42%</td><td>611</td><td>+35% / +24%</td><td>46 / 40</td></tr><tr><td>MO</td><td>58%</td><td>640</td><td>+32% / +20%</td><td>44 / 38</td></tr><tr><td>WY</td><td>60%</td><td>718</td><td>+23% / +11%</td><td>39 / 34</td></tr><tr><td>KY</td><td>67%</td><td>793</td><td>+16% / +1%</td><td>36 / 30</td></tr><tr><td>WV</td><td>85%</td><td>879</td><td>+6% / -9%</td><td>32 / 27</td></tr></tbody><tbody class="srt s5"><tr><td>CA</td><td>0%</td><td>160</td><td>+83% / +80%</td><td>176 / 151</td></tr><tr><td>TX</td><td>12%</td><td>332</td><td>+65% / +59%</td><td>85 / 73</td></tr><tr><td>OH</td><td>21%</td><td>446</td><td>+52% / +45%</td><td>63 / 54</td></tr><tr><td>ND</td><td>54%</td><td>604</td><td>+36% / +25%</td><td>47 / 40</td></tr><tr><td>IN</td><td>42%</td><td>611</td><td>+35% / +24%</td><td>46 / 40</td></tr><tr><td>MO</td><td>58%</td><td>640</td><td>+32% / +20%</td><td>44 / 38</td></tr><tr><td>WY</td><td>60%</td><td>718</td><td>+23% / +11%</td><td>39 / 34</td></tr><tr><td>KY</td><td>67%</td><td>793</td><td>+16% / +1%</td><td>36 / 30</td></tr><tr><td>WV</td><td>85%</td><td>879</td><td>+6% / -9%</td><td>32 / 27</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>Gas-heavy states (TX, FL, LA, AL, PA, 290-340 kg/MWh) sit well inside the benefit zone: gas-fired power is about half as carbon-intense per kWh as coal. Cut shrinks steadily as coal share rises, but no correlation coefficient was computed. Other coal-heavy states (UT, MO, IN, ND) are at 600-640 kg/MWh, where a 40-45 mpg hybrid is roughly a tie.</p>
+<h2>Method</h2>
+<p>For each state I took EIA-923 annual generation (all sectors) and fuel burned for electricity: coal (including waste coal), natural gas and petroleum. CO2 = coal MMBtu x 95 kg + gas MMBtu x 53.06 kg + petroleum MMBtu x 73 kg (EPA emission factors per MMBtu), divided by total generation, with wind, solar, hydro and nuclear counted at zero. EV grams per mile = grid g/kWh x 0.32 kWh/mile / 0.95 (5% line loss). Gasoline = 8,887 g CO2 per gallon / mpg (about 296 g/mile at 30 mpg, 178 at 50 mpg). DC is excluded (n=50). 2024 is the latest full-year of EIA data that matches the eGRID vintage; 2025 is also complete in the warehouse.</p><p>Sanity check: West Virginia comes out at 1,938 lb/MWh, matching the roughly 1,900 lb/MWh published by eGRID for that state.</p>
 </section>
 <section>
-<h2>Caveats</h2>
-<ul><li>Average, not marginal, grid emissions. Charging at night in a coal state may draw on more coal than the average.</li><li>Tailpipe CO2 only (8,887 g/gal). Gasoline refining and delivery (roughly 20% more) and battery manufacturing (EV higher, usually repaid within 1-2 years of driving) are excluded and push in opposite directions.</li><li>Grids are getting cleaner each year; an EV bought now is charged on a cleaner grid over its life, while a gasoline car's rate is fixed. Also, EVs do not need to be charged in the state they are sold.</li><li>The 2024 year was chosen as the latest complete 12-month year (the table also holds partial 2025-26). Emission factors are EPA defaults. Hawaii and DC totals use fewer fuel codes. Calculations were done by hand arithmetic from the query output; I did not run a leave-one-out test.</li></ul>
+<h2>State results</h2>
+<input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s0" checked><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s1"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s2"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s3"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s4"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s5"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s6"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s7"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s8"><table><tr><th><label class="srth" for="s3-t1-s1">State<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s3-t1-s2">Coal share %<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s3">Gas share %<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s4">Grid lb CO2/MWh<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s5">EV g/mi<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s6">Cut vs 30 mpg %<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s7">Cut vs 50 mpg %<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s8">Break-even mpg<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>WV</td><td>85</td><td>8</td><td>1,938</td><td>296</td><td>0</td><td>-67</td><td>30</td></tr><tr><td>KY</td><td>67</td><td>26</td><td>1,748</td><td>267</td><td>10</td><td>-50</td><td>33</td></tr><tr><td>WY</td><td>60</td><td>14</td><td>1,583</td><td>242</td><td>18</td><td>-36</td><td>37</td></tr><tr><td>MO</td><td>58</td><td>14</td><td>1,412</td><td>216</td><td>27</td><td>-21</td><td>41</td></tr><tr><td>IN</td><td>42</td><td>43</td><td>1,347</td><td>206</td><td>31</td><td>-16</td><td>43</td></tr><tr><td>UT</td><td>45</td><td>33</td><td>1,340</td><td>205</td><td>31</td><td>-15</td><td>43</td></tr><tr><td>ND</td><td>54</td><td>6</td><td>1,332</td><td>203</td><td>31</td><td>-14</td><td>44</td></tr><tr><td>HI (oil)</td><td>0</td><td>0</td><td>1,267</td><td>194</td><td>35</td><td>-9</td><td>46</td></tr><tr><td>WI</td><td>32</td><td>40</td><td>1,032</td><td>158</td><td>47</td><td>11</td><td>56</td></tr><tr><td>OH</td><td>21</td><td>60</td><td>982</td><td>150</td><td>49</td><td>16</td><td>59</td></tr><tr><td>TX</td><td>12</td><td>52</td><td>733</td><td>112</td><td>62</td><td>37</td><td>79</td></tr><tr><td>FL (gas-heavy)</td><td>3</td><td>77</td><td>734</td><td>112</td><td>62</td><td>37</td><td>79</td></tr><tr><td>CA</td><td>0</td><td>41</td><td>352</td><td>54</td><td>82</td><td>70</td><td>165</td></tr><tr><td>WA</td><td>3</td><td>18</td><td>227</td><td>35</td><td>88</td><td>80</td><td>256</td></tr></tbody><tbody class="srt s1"><tr><td>CA</td><td>0</td><td>41</td><td>352</td><td>54</td><td>82</td><td>70</td><td>165</td></tr><tr><td>FL (gas-heavy)</td><td>3</td><td>77</td><td>734</td><td>112</td><td>62</td><td>37</td><td>79</td></tr><tr><td>HI (oil)</td><td>0</td><td>0</td><td>1,267</td><td>194</td><td>35</td><td>-9</td><td>46</td></tr><tr><td>IN</td><td>42</td><td>43</td><td>1,347</td><td>206</td><td>31</td><td>-16</td><td>43</td></tr><tr><td>KY</td><td>67</td><td>26</td><td>1,748</td><td>267</td><td>10</td><td>-50</td><td>33</td></tr><tr><td>MO</td><td>58</td><td>14</td><td>1,412</td><td>216</td><td>27</td><td>-21</td><td>41</td></tr><tr><td>ND</td><td>54</td><td>6</td><td>1,332</td><td>203</td><td>31</td><td>-14</td><td>44</td></tr><tr><td>OH</td><td>21</td><td>60</td><td>982</td><td>150</td><td>49</td><td>16</td><td>59</td></tr><tr><td>TX</td><td>12</td><td>52</td><td>733</td><td>112</td><td>62</td><td>37</td><td>79</td></tr><tr><td>UT</td><td>45</td><td>33</td><td>1,340</td><td>205</td><td>31</td><td>-15</td><td>43</td></tr><tr><td>WA</td><td>3</td><td>18</td><td>227</td><td>35</td><td>88</td><td>80</td><td>256</td></tr><tr><td>WI</td><td>32</td><td>40</td><td>1,032</td><td>158</td><td>47</td><td>11</td><td>56</td></tr><tr><td>WV</td><td>85</td><td>8</td><td>1,938</td><td>296</td><td>0</td><td>-67</td><td>30</td></tr><tr><td>WY</td><td>60</td><td>14</td><td>1,583</td><td>242</td><td>18</td><td>-36</td><td>37</td></tr></tbody><tbody class="srt s2"><tr><td>WV</td><td>85</td><td>8</td><td>1,938</td><td>296</td><td>0</td><td>-67</td><td>30</td></tr><tr><td>KY</td><td>67</td><td>26</td><td>1,748</td><td>267</td><td>10</td><td>-50</td><td>33</td></tr><tr><td>WY</td><td>60</td><td>14</td><td>1,583</td><td>242</td><td>18</td><td>-36</td><td>37</td></tr><tr><td>MO</td><td>58</td><td>14</td><td>1,412</td><td>216</td><td>27</td><td>-21</td><td>41</td></tr><tr><td>ND</td><td>54</td><td>6</td><td>1,332</td><td>203</td><td>31</td><td>-14</td><td>44</td></tr><tr><td>UT</td><td>45</td><td>33</td><td>1,340</td><td>205</td><td>31</td><td>-15</td><td>43</td></tr><tr><td>IN</td><td>42</td><td>43</td><td>1,347</td><td>206</td><td>31</td><td>-16</td><td>43</td></tr><tr><td>WI</td><td>32</td><td>40</td><td>1,032</td><td>158</td><td>47</td><td>11</td><td>56</td></tr><tr><td>OH</td><td>21</td><td>60</td><td>982</td><td>150</td><td>49</td><td>16</td><td>59</td></tr><tr><td>TX</td><td>12</td><td>52</td><td>733</td><td>112</td><td>62</td><td>37</td><td>79</td></tr><tr><td>FL (gas-heavy)</td><td>3</td><td>77</td><td>734</td><td>112</td><td>62</td><td>37</td><td>79</td></tr><tr><td>WA</td><td>3</td><td>18</td><td>227</td><td>35</td><td>88</td><td>80</td><td>256</td></tr><tr><td>HI (oil)</td><td>0</td><td>0</td><td>1,267</td><td>194</td><td>35</td><td>-9</td><td>46</td></tr><tr><td>CA</td><td>0</td><td>41</td><td>352</td><td>54</td><td>82</td><td>70</td><td>165</td></tr></tbody><tbody class="srt s3"><tr><td>FL (gas-heavy)</td><td>3</td><td>77</td><td>734</td><td>112</td><td>62</td><td>37</td><td>79</td></tr><tr><td>OH</td><td>21</td><td>60</td><td>982</td><td>150</td><td>49</td><td>16</td><td>59</td></tr><tr><td>TX</td><td>12</td><td>52</td><td>733</td><td>112</td><td>62</td><td>37</td><td>79</td></tr><tr><td>IN</td><td>42</td><td>43</td><td>1,347</td><td>206</td><td>31</td><td>-16</td><td>43</td></tr><tr><td>CA</td><td>0</td><td>41</td><td>352</td><td>54</td><td>82</td><td>70</td><td>165</td></tr><tr><td>WI</td><td>32</td><td>40</td><td>1,032</td><td>158</td><td>47</td><td>11</td><td>56</td></tr><tr><td>UT</td><td>45</td><td>33</td><td>1,340</td><td>205</td><td>31</td><td>-15</td><td>43</td></tr><tr><td>KY</td><td>67</td><td>26</td><td>1,748</td><td>267</td><td>10</td><td>-50</td><td>33</td></tr><tr><td>WA</td><td>3</td><td>18</td><td>227</td><td>35</td><td>88</td><td>80</td><td>256</td></tr><tr><td>WY</td><td>60</td><td>14</td><td>1,583</td><td>242</td><td>18</td><td>-36</td><td>37</td></tr><tr><td>MO</td><td>58</td><td>14</td><td>1,412</td><td>216</td><td>27</td><td>-21</td><td>41</td></tr><tr><td>WV</td><td>85</td><td>8</td><td>1,938</td><td>296</td><td>0</td><td>-67</td><td>30</td></tr><tr><td>ND</td><td>54</td><td>6</td><td>1,332</td><td>203</td><td>31</td><td>-14</td><td>44</td></tr><tr><td>HI (oil)</td><td>0</td><td>0</td><td>1,267</td><td>194</td><td>35</td><td>-9</td><td>46</td></tr></tbody><tbody class="srt s4"><tr><td>WV</td><td>85</td><td>8</td><td>1,938</td><td>296</td><td>0</td><td>-67</td><td>30</td></tr><tr><td>KY</td><td>67</td><td>26</td><td>1,748</td><td>267</td><td>10</td><td>-50</td><td>33</td></tr><tr><td>WY</td><td>60</td><td>14</td><td>1,583</td><td>242</td><td>18</td><td>-36</td><td>37</td></tr><tr><td>MO</td><td>58</td><td>14</td><td>1,412</td><td>216</td><td>27</td><td>-21</td><td>41</td></tr><tr><td>IN</td><td>42</td><td>43</td><td>1,347</td><td>206</td><td>31</td><td>-16</td><td>43</td></tr><tr><td>UT</td><td>45</td><td>33</td><td>1,340</td><td>205</td><td>31</td><td>-15</td><td>43</td></tr><tr><td>ND</td><td>54</td><td>6</td><td>1,332</td><td>203</td><td>31</td><td>-14</td><td>44</td></tr><tr><td>HI (oil)</td><td>0</td><td>0</td><td>1,267</td><td>194</td><td>35</td><td>-9</td><td>46</td></tr><tr><td>WI</td><td>32</td><td>40</td><td>1,032</td><td>158</td><td>47</td><td>11</td><td>56</td></tr><tr><td>OH</td><td>21</td><td>60</td><td>982</td><td>150</td><td>49</td><td>16</td><td>59</td></tr><tr><td>FL (gas-heavy)</td><td>3</td><td>77</td><td>734</td><td>112</td><td>62</td><td>37</td><td>79</td></tr><tr><td>TX</td><td>12</td><td>52</td><td>733</td><td>112</td><td>62</td><td>37</td><td>79</td></tr><tr><td>CA</td><td>0</td><td>41</td><td>352</td><td>54</td><td>82</td><td>70</td><td>165</td></tr><tr><td>WA</td><td>3</td><td>18</td><td>227</td><td>35</td><td>88</td><td>80</td><td>256</td></tr></tbody><tbody class="srt s5"><tr><td>WV</td><td>85</td><td>8</td><td>1,938</td><td>296</td><td>0</td><td>-67</td><td>30</td></tr><tr><td>KY</td><td>67</td><td>26</td><td>1,748</td><td>267</td><td>10</td><td>-50</td><td>33</td></tr><tr><td>WY</td><td>60</td><td>14</td><td>1,583</td><td>242</td><td>18</td><td>-36</td><td>37</td></tr><tr><td>MO</td><td>58</td><td>14</td><td>1,412</td><td>216</td><td>27</td><td>-21</td><td>41</td></tr><tr><td>IN</td><td>42</td><td>43</td><td>1,347</td><td>206</td><td>31</td><td>-16</td><td>43</td></tr><tr><td>UT</td><td>45</td><td>33</td><td>1,340</td><td>205</td><td>31</td><td>-15</td><td>43</td></tr><tr><td>ND</td><td>54</td><td>6</td><td>1,332</td><td>203</td><td>31</td><td>-14</td><td>44</td></tr><tr><td>HI (oil)</td><td>0</td><td>0</td><td>1,267</td><td>194</td><td>35</td><td>-9</td><td>46</td></tr><tr><td>WI</td><td>32</td><td>40</td><td>1,032</td><td>158</td><td>47</td><td>11</td><td>56</td></tr><tr><td>OH</td><td>21</td><td>60</td><td>982</td><td>150</td><td>49</td><td>16</td><td>59</td></tr><tr><td>TX</td><td>12</td><td>52</td><td>733</td><td>112</td><td>62</td><td>37</td><td>79</td></tr><tr><td>FL (gas-heavy)</td><td>3</td><td>77</td><td>734</td><td>112</td><td>62</td><td>37</td><td>79</td></tr><tr><td>CA</td><td>0</td><td>41</td><td>352</td><td>54</td><td>82</td><td>70</td><td>165</td></tr><tr><td>WA</td><td>3</td><td>18</td><td>227</td><td>35</td><td>88</td><td>80</td><td>256</td></tr></tbody><tbody class="srt s6"><tr><td>WA</td><td>3</td><td>18</td><td>227</td><td>35</td><td>88</td><td>80</td><td>256</td></tr><tr><td>CA</td><td>0</td><td>41</td><td>352</td><td>54</td><td>82</td><td>70</td><td>165</td></tr><tr><td>TX</td><td>12</td><td>52</td><td>733</td><td>112</td><td>62</td><td>37</td><td>79</td></tr><tr><td>FL (gas-heavy)</td><td>3</td><td>77</td><td>734</td><td>112</td><td>62</td><td>37</td><td>79</td></tr><tr><td>OH</td><td>21</td><td>60</td><td>982</td><td>150</td><td>49</td><td>16</td><td>59</td></tr><tr><td>WI</td><td>32</td><td>40</td><td>1,032</td><td>158</td><td>47</td><td>11</td><td>56</td></tr><tr><td>HI (oil)</td><td>0</td><td>0</td><td>1,267</td><td>194</td><td>35</td><td>-9</td><td>46</td></tr><tr><td>IN</td><td>42</td><td>43</td><td>1,347</td><td>206</td><td>31</td><td>-16</td><td>43</td></tr><tr><td>UT</td><td>45</td><td>33</td><td>1,340</td><td>205</td><td>31</td><td>-15</td><td>43</td></tr><tr><td>ND</td><td>54</td><td>6</td><td>1,332</td><td>203</td><td>31</td><td>-14</td><td>44</td></tr><tr><td>MO</td><td>58</td><td>14</td><td>1,412</td><td>216</td><td>27</td><td>-21</td><td>41</td></tr><tr><td>WY</td><td>60</td><td>14</td><td>1,583</td><td>242</td><td>18</td><td>-36</td><td>37</td></tr><tr><td>KY</td><td>67</td><td>26</td><td>1,748</td><td>267</td><td>10</td><td>-50</td><td>33</td></tr><tr><td>WV</td><td>85</td><td>8</td><td>1,938</td><td>296</td><td>0</td><td>-67</td><td>30</td></tr></tbody><tbody class="srt s7"><tr><td>WA</td><td>3</td><td>18</td><td>227</td><td>35</td><td>88</td><td>80</td><td>256</td></tr><tr><td>CA</td><td>0</td><td>41</td><td>352</td><td>54</td><td>82</td><td>70</td><td>165</td></tr><tr><td>TX</td><td>12</td><td>52</td><td>733</td><td>112</td><td>62</td><td>37</td><td>79</td></tr><tr><td>FL (gas-heavy)</td><td>3</td><td>77</td><td>734</td><td>112</td><td>62</td><td>37</td><td>79</td></tr><tr><td>OH</td><td>21</td><td>60</td><td>982</td><td>150</td><td>49</td><td>16</td><td>59</td></tr><tr><td>WI</td><td>32</td><td>40</td><td>1,032</td><td>158</td><td>47</td><td>11</td><td>56</td></tr><tr><td>HI (oil)</td><td>0</td><td>0</td><td>1,267</td><td>194</td><td>35</td><td>-9</td><td>46</td></tr><tr><td>ND</td><td>54</td><td>6</td><td>1,332</td><td>203</td><td>31</td><td>-14</td><td>44</td></tr><tr><td>UT</td><td>45</td><td>33</td><td>1,340</td><td>205</td><td>31</td><td>-15</td><td>43</td></tr><tr><td>IN</td><td>42</td><td>43</td><td>1,347</td><td>206</td><td>31</td><td>-16</td><td>43</td></tr><tr><td>MO</td><td>58</td><td>14</td><td>1,412</td><td>216</td><td>27</td><td>-21</td><td>41</td></tr><tr><td>WY</td><td>60</td><td>14</td><td>1,583</td><td>242</td><td>18</td><td>-36</td><td>37</td></tr><tr><td>KY</td><td>67</td><td>26</td><td>1,748</td><td>267</td><td>10</td><td>-50</td><td>33</td></tr><tr><td>WV</td><td>85</td><td>8</td><td>1,938</td><td>296</td><td>0</td><td>-67</td><td>30</td></tr></tbody><tbody class="srt s8"><tr><td>WA</td><td>3</td><td>18</td><td>227</td><td>35</td><td>88</td><td>80</td><td>256</td></tr><tr><td>CA</td><td>0</td><td>41</td><td>352</td><td>54</td><td>82</td><td>70</td><td>165</td></tr><tr><td>TX</td><td>12</td><td>52</td><td>733</td><td>112</td><td>62</td><td>37</td><td>79</td></tr><tr><td>FL (gas-heavy)</td><td>3</td><td>77</td><td>734</td><td>112</td><td>62</td><td>37</td><td>79</td></tr><tr><td>OH</td><td>21</td><td>60</td><td>982</td><td>150</td><td>49</td><td>16</td><td>59</td></tr><tr><td>WI</td><td>32</td><td>40</td><td>1,032</td><td>158</td><td>47</td><td>11</td><td>56</td></tr><tr><td>HI (oil)</td><td>0</td><td>0</td><td>1,267</td><td>194</td><td>35</td><td>-9</td><td>46</td></tr><tr><td>ND</td><td>54</td><td>6</td><td>1,332</td><td>203</td><td>31</td><td>-14</td><td>44</td></tr><tr><td>IN</td><td>42</td><td>43</td><td>1,347</td><td>206</td><td>31</td><td>-16</td><td>43</td></tr><tr><td>UT</td><td>45</td><td>33</td><td>1,340</td><td>205</td><td>31</td><td>-15</td><td>43</td></tr><tr><td>MO</td><td>58</td><td>14</td><td>1,412</td><td>216</td><td>27</td><td>-21</td><td>41</td></tr><tr><td>WY</td><td>60</td><td>14</td><td>1,583</td><td>242</td><td>18</td><td>-36</td><td>37</td></tr><tr><td>KY</td><td>67</td><td>26</td><td>1,748</td><td>267</td><td>10</td><td>-50</td><td>33</td></tr><tr><td>WV</td><td>85</td><td>8</td><td>1,938</td><td>296</td><td>0</td><td>-67</td><td>30</td></tr></tbody></table><label class="srtreset" for="s3-t1-s0">reset order</label><p>Selected rows; all 50 states were computed. The two high-gas states (FL, TX) land at about 730 lb/MWh, well under the coal states. Gas is a cleaner base than coal: roughly half the CO2 per MWh.</p>
+</section>
+<section>
+<h2>Coal versus gas</h2>
+<p>Across the 50 states, the grid CO2 rate correlates with coal share of generation at r = 0.85 and with gas share at r = -0.15 (n = 50; simple correlations, no controls). So the problem is coal specifically, not fossil fuel generally. Gas-heavy states such as Florida, Louisiana, Mississippi and Texas still show a 60%+ cut against a 30 mpg car.</p>
+</section>
+<section>
+<h2>Marginal case and limits</h2>
+<p>Average grid emissions understate what extra charging adds if the marginal plant is fossil. The warehouse's eGRID table carries nonbaseload generation but no nonbaseload CO2 rate, and I did not retrieve one externally, so I swept the marginal rate instead. An EV beats a 50 mpg hybrid only if the grid is cleaner than about 1,163 lb/MWh (a 40 mpg car: about 1,454; a 30 mpg car: about 1,939). At a marginal 1,100 lb/MWh the cut vs a 50 mpg hybrid is 5%; at 1,300 it is -12%; at 1,500 it is -29%, while the cut vs a 30 mpg car stays positive at 23% to 54% across 900 to 1,500. Gas-fired marginal plants sit near or below the break-even; coal at the margin (as in parts of MISO, PJM and the Southeast) would flip many states against a hybrid. So against an ordinary 30 mpg car the EV wins even on a dirty marginal grid, but against efficient hybrids the answer in coal states is no or marginal. Many EV owners charge at night on off-peak and the grid is also getting cleaner each year (coal is retiring), which favors EVs over the car's 12-15 year life; gasoline vehicles do not improve.</p><p>Caveats: 0.32 kWh/mile and 5% loss are assumptions; gasoline upstream refining emissions (which favor EVs) and battery manufacturing (which disfavors them, a few years of driving's worth) are both excluded; state boundaries do not match grid boundaries, since power is imported and exported across states; 'other gas' and waste coal use proxy factors.</p>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Battery manufacturing and gasoline upstream emissions</strong>: Excluded both sides; not in the warehouse. Including both roughly offsets or modestly favors EVs, but not quantified here.</li><li><strong>Correlation of cut with coal share across states</strong>: Shown by ordering (cut falls as coal share rises) but no coefficient computed; no Python tool was available.</li></ul>
+<ul><li><strong>Marginal (non-baseload) sensitivity using eGRID non-baseload rate by state</strong>: The warehouse table has no nonbaseload CO2 rate column; I swept an assumed marginal rate and give break-evens instead, so the count of states that flip is not reported per state.</li><li><strong>Full 50-state table in the report</strong>: All 50 were computed and summarized, but the report table shows 14 selected rows.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>1 warehouse call ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 51 rows — 1589 ms</summary><pre><code>WITH g AS (SELECT state_abbr, energy_source_code, SUM(generation_thousand_mwh) gen, SUM(fuel_consumed_for_eg_mmbtu) fuel FROM energy.eia_electricity_generation WHERE geo_level='state' AND sector_code='99' AND generation_year=2024 AND energy_source_code IN ('ALL','COW','NG','PET') GROUP BY state_abbr, energy_source_code)
-SELECT state_abbr,
- MAX(CASE WHEN energy_source_code='ALL' THEN gen END) total_mwh,
- MAX(CASE WHEN energy_source_code='COW' THEN gen END)/MAX(CASE WHEN energy_source_code='ALL' THEN gen END) coal_share,
- (COALESCE(MAX(CASE WHEN energy_source_code='COW' THEN fuel END),0)*95 + COALESCE(MAX(CASE WHEN energy_source_code='NG' THEN fuel END),0)*53.06 + COALESCE(MAX(CASE WHEN energy_source_code='PET' THEN fuel END),0)*73) / (MAX(CASE WHEN energy_source_code='ALL' THEN gen END)*1000) AS kg_per_mwh,
- COUNT(*) n
-FROM g GROUP BY state_abbr ORDER BY kg_per_mwh DESC</code></pre></details>
+<p>8 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 4 rows — 3633 ms</summary><pre><code>SELECT generation_year, COUNT(DISTINCT generation_month) m FROM energy.eia_electricity_generation WHERE geo_level='state' AND sector_code='99' AND energy_source_code='ALL' GROUP BY generation_year ORDER BY 1 DESC FETCH FIRST 4 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 45 rows — 2062 ms</summary><pre><code>SELECT energy_source_code, fuel_is_rollup, SUM(generation_thousand_mwh) g, SUM(fuel_consumed_for_eg_mmbtu) f FROM energy.eia_electricity_generation WHERE geo_level='state' AND sector_code='99' AND generation_year=2024 GROUP BY energy_source_code, fuel_is_rollup ORDER BY 1</code></pre></details>
+<details class="sqltoggle"><summary>query — 51 rows — 2016 ms</summary><pre><code>SELECT state_abbr,
+ SUM(CASE WHEN energy_source_code='ALL' THEN generation_thousand_mwh END) gen,
+ SUM(CASE WHEN energy_source_code='COW' THEN generation_thousand_mwh END) coal_gen,
+ SUM(CASE WHEN energy_source_code='NGO' THEN generation_thousand_mwh END) gas_gen,
+ SUM(CASE WHEN energy_source_code='COW' THEN fuel_consumed_for_eg_mmbtu END) coal_mmbtu,
+ SUM(CASE WHEN energy_source_code='NG' THEN fuel_consumed_for_eg_mmbtu END) ng_mmbtu,
+ SUM(CASE WHEN energy_source_code='PET' THEN fuel_consumed_for_eg_mmbtu END) pet_mmbtu
+FROM energy.eia_electricity_generation WHERE geo_level='state' AND sector_code='99' AND generation_year=2024
+GROUP BY state_abbr ORDER BY state_abbr</code></pre></details>
+<details class="sqltoggle"><summary>query — 27 rows — 1178 ms</summary><pre><code>SELECT subregion_acronym, co2_output_rate_lb_per_mwh r, annual_nonbaseload_generation_mwh/annual_net_generation_mwh nb_share, annual_net_generation_mwh g FROM environment.egrid_emission_rates WHERE year=2023 ORDER BY 1</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>WITH b AS (SELECT state_abbr,
+ SUM(CASE WHEN energy_source_code='ALL' THEN generation_thousand_mwh END) gen,
+ COALESCE(SUM(CASE WHEN energy_source_code='COW' THEN generation_thousand_mwh END),0) coal_gen,
+ COALESCE(SUM(CASE WHEN energy_source_code='NGO' THEN generation_thousand_mwh END),0) gas_gen,
+ COALESCE(SUM(CASE WHEN energy_source_code='COW' THEN fuel_consumed_for_eg_mmbtu END),0) cm,
+ COALESCE(SUM(CASE WHEN energy_source_code='NG' THEN fuel_consumed_for_eg_mmbtu END),0) gm,
+ COALESCE(SUM(CASE WHEN energy_source_code='PET' THEN fuel_consumed_for_eg_mmbtu END),0) pm
+FROM energy.eia_electricity_generation WHERE geo_level='state' AND sector_code='99' AND generation_year=2024 AND state_abbr&lt;&gt;'DC'
+GROUP BY state_abbr)
+SELECT state_abbr, gen, 100.0*coal_gen/gen coal_pct, 100.0*gas_gen/gen gas_pct,
+ (cm*95+gm*53.06+pm*73)/(gen*1000) g_per_kwh,
+ (cm*95+gm*53.06+pm*73)/(gen*1000)*2.20462 lb_mwh,
+ (cm*95+gm*53.06+pm*73)/(gen*1000)*0.32/0.95 ev_g_mi,
+ 1-((cm*95+gm*53.06+pm*73)/(gen*1000)*0.32/0.95)/(8887.0/30) cut30,
+ 1-((cm*95+gm*53.06+pm*73)/(gen*1000)*0.32/0.95)/(8887.0/40) cut40,
+ 1-((cm*95+gm*53.06+pm*73)/(gen*1000)*0.32/0.95)/(8887.0/50) cut50
+FROM b</code></pre></details>
+<details class="sqltoggle"><summary>query — 50 rows — 2280 ms</summary><pre><code>WITH st AS (WITH b AS (SELECT state_abbr,
+ SUM(CASE WHEN energy_source_code='ALL' THEN generation_thousand_mwh END) gen,
+ COALESCE(SUM(CASE WHEN energy_source_code='COW' THEN generation_thousand_mwh END),0) coal_gen,
+ COALESCE(SUM(CASE WHEN energy_source_code='NGO' THEN generation_thousand_mwh END),0) gas_gen,
+ COALESCE(SUM(CASE WHEN energy_source_code='COW' THEN fuel_consumed_for_eg_mmbtu END),0) cm,
+ COALESCE(SUM(CASE WHEN energy_source_code='NG' THEN fuel_consumed_for_eg_mmbtu END),0) gm,
+ COALESCE(SUM(CASE WHEN energy_source_code='PET' THEN fuel_consumed_for_eg_mmbtu END),0) pm
+FROM energy.eia_electricity_generation WHERE geo_level='state' AND sector_code='99' AND generation_year=2024 AND state_abbr&lt;&gt;'DC'
+GROUP BY state_abbr)
+SELECT state_abbr, gen, 100.0*coal_gen/gen coal_pct, 100.0*gas_gen/gen gas_pct,
+ (cm*95+gm*53.06+pm*73)/(gen*1000) g_per_kwh,
+ (cm*95+gm*53.06+pm*73)/(gen*1000)*2.20462 lb_mwh,
+ (cm*95+gm*53.06+pm*73)/(gen*1000)*0.32/0.95 ev_g_mi,
+ 1-((cm*95+gm*53.06+pm*73)/(gen*1000)*0.32/0.95)/(8887.0/30) cut30,
+ 1-((cm*95+gm*53.06+pm*73)/(gen*1000)*0.32/0.95)/(8887.0/40) cut40,
+ 1-((cm*95+gm*53.06+pm*73)/(gen*1000)*0.32/0.95)/(8887.0/50) cut50
+FROM b) SELECT state_abbr, ROUND(coal_pct,0) coal, ROUND(gas_pct,0) gas, ROUND(lb_mwh,0) lb, ROUND(ev_g_mi,0) ev, ROUND(100*cut30,0) c30, ROUND(100*cut40,0) c40, ROUND(100*cut50,0) c50, ROUND(8887/ev_g_mi,0) be_mpg FROM st ORDER BY lb_mwh DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 4 rows — 31 ms</summary><pre><code>WITH m AS (SELECT 900 mr UNION ALL SELECT 1100 UNION ALL SELECT 1300 UNION ALL SELECT 1500) SELECT mr, ROUND(mr/2.20462*0.32/0.95,0) ev_g_mi, ROUND(100*(1-(mr/2.20462*0.32/0.95)/(8887.0/30)),0) cut30, ROUND(100*(1-(mr/2.20462*0.32/0.95)/(8887.0/50)),0) cut50 FROM m ORDER BY mr</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1094 ms</summary><pre><code>WITH st AS (WITH b AS (SELECT state_abbr,
+ SUM(CASE WHEN energy_source_code='ALL' THEN generation_thousand_mwh END) gen,
+ COALESCE(SUM(CASE WHEN energy_source_code='COW' THEN generation_thousand_mwh END),0) coal_gen,
+ COALESCE(SUM(CASE WHEN energy_source_code='NGO' THEN generation_thousand_mwh END),0) gas_gen,
+ COALESCE(SUM(CASE WHEN energy_source_code='COW' THEN fuel_consumed_for_eg_mmbtu END),0) cm,
+ COALESCE(SUM(CASE WHEN energy_source_code='NG' THEN fuel_consumed_for_eg_mmbtu END),0) gm,
+ COALESCE(SUM(CASE WHEN energy_source_code='PET' THEN fuel_consumed_for_eg_mmbtu END),0) pm
+FROM energy.eia_electricity_generation WHERE geo_level='state' AND sector_code='99' AND generation_year=2024 AND state_abbr&lt;&gt;'DC'
+GROUP BY state_abbr)
+SELECT state_abbr, gen, 100.0*coal_gen/gen coal_pct, 100.0*gas_gen/gen gas_pct,
+ (cm*95+gm*53.06+pm*73)/(gen*1000) g_per_kwh,
+ (cm*95+gm*53.06+pm*73)/(gen*1000)*2.20462 lb_mwh,
+ (cm*95+gm*53.06+pm*73)/(gen*1000)*0.32/0.95 ev_g_mi,
+ 1-((cm*95+gm*53.06+pm*73)/(gen*1000)*0.32/0.95)/(8887.0/30) cut30,
+ 1-((cm*95+gm*53.06+pm*73)/(gen*1000)*0.32/0.95)/(8887.0/40) cut40,
+ 1-((cm*95+gm*53.06+pm*73)/(gen*1000)*0.32/0.95)/(8887.0/50) cut50
+FROM b) SELECT COUNT(*) n, MIN(cut30) mn, median(cut30) med, MAX(cut30) mx, median(cut50) med50, SUM(CASE WHEN cut50&lt;0 THEN 1 ELSE 0 END) worse50, SUM(CASE WHEN cut40&lt;0 THEN 1 ELSE 0 END) worse40, SUM(CASE WHEN cut30&lt;0 THEN 1 ELSE 0 END) worse30, corr(lb_mwh,coal_pct) r_coal, corr(lb_mwh,gas_pct) r_gas FROM st</code></pre></details>
 
 </section>
 <section class="sources">
 <h2>Sources</h2>
 <ol>
-<li><a href="https://www.eia.gov/electricity/data/browser/">energy.eia_electricity_generation (EIA-923), 2024, geo_level=state, sector 99</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT state_abbr, SUM(generation_thousand_mwh), SUM(fuel_consumed_for_eg_mmbtu) FROM energy.eia_electricity_generation WHERE geo_level='state' AND sector_code='99' AND generation_year=2024 AND energy_source_code IN ('ALL','COW','NG','PET') GROUP BY state_abbr, energy_source_code</code></pre></details></li>
+<li>EIA-923 state generation and fuel use (energy.eia_electricity_generation), 2024 <span class="note">— geo_level=state, sector 99, codes ALL/COW/NG/NGO/PET</span></li>
+<li>EPA eGRID subregion rates (environment.egrid_emission_rates) <span class="note">— checked; no nonbaseload CO2 rate column, nonbaseload generation only</span></li>
+<li><a href="https://www.epa.gov/energy/greenhouse-gases-equivalencies-calculator-calculations-and-references">EPA emission factors: coal 95 kg, natural gas 53.06 kg, petroleum 73 kg CO2 per MMBtu; gasoline 8,887 g CO2 per gallon</a></li>
 </ol>
 </section>
 <footer>
