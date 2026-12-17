@@ -235,11 +235,16 @@ export async function handleStudyPage(
   const banner = `
 <div style="position:sticky;top:0;z-index:999;background:#080b0f;border-bottom:1px solid #1e2d3d;
 padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
+  ${BRAND_LINK}
+  <span style="color:#768390;"> &middot; </span>
   <a href="/index" style="color:#e8a24a;text-decoration:none;">&larr; Back to this Studies page</a>
 </div>`.trim();
   const spliced = row.html.replace(/(<body[^>]*>)/, `$1\n${banner}`);
   return html(spliced);
 }
+
+/** The AskAmerica logo and name, linking to askamerica.ai, at the top of every studies page. */
+const BRAND_LINK = `<a href="https://askamerica.ai/" style="display:inline-flex;align-items:center;gap:8px;vertical-align:middle;color:#f0f6fc;font-weight:700;text-decoration:none;"><img src="https://askamerica.ai/icon.svg" width="22" height="22" alt="" style="border-radius:5px;display:block;">AskAmerica</a>`;
 
 function renderIndexPage(
   acct: StudiesAccount,
@@ -277,8 +282,13 @@ function renderIndexPage(
                   font-family:inherit; font-size:0.85rem; padding:0.4rem; width:20rem; }
   #manage button { font-family:inherit; }
   #status { font-size:0.85rem; color:#768390; margin-left:0.5rem; }
+  .brandbar { position:sticky; top:0; background:#080b0f; border-bottom:1px solid #1e2d3d;
+              padding:10px 20px; font-size:13px; }
+  footer { margin-top:2rem; padding-top:1rem; border-top:1px solid #1e2d3d; color:#768390;
+           font-size:0.85rem; }
 </style></head>
 <body>
+<div class="brandbar">${BRAND_LINK}</div>
 <main>
   <h1>${escapeHtml(acct.display_name)}'s AskAmerica Studies${orgLine}</h1>
   <ul>${items || '<li>No studies published yet.</li>'}</ul>
@@ -289,6 +299,7 @@ function renderIndexPage(
     <button id="unlock">Unlock</button>
     <span id="status"></span>
   </div>
+  <footer>Studies made with <a href="https://askamerica.ai/">AskAmerica</a>, US government data for AI clients.</footer>
 </main>
 <script>
 (function () {

@@ -156,6 +156,16 @@ describe('public pages', () => {
     expect(text.indexOf('Q2')).toBeLessThan(text.indexOf('Q1'));
   });
 
+  it('index carries the AskAmerica logo and a link back to askamerica.ai', async () => {
+    const { apiKey } = await seedUser();
+    await register(apiKey, 'Jane Ortiz');
+
+    const r = await handleStudiesIndex(new Request('http://x/studies/jane-ortiz'), env, 'jane-ortiz');
+    const text = await r.text();
+    expect(text).toContain('src="https://askamerica.ai/icon.svg"');
+    expect(text).toContain('href="https://askamerica.ai/"');
+  });
+
   it('index 404s for an unknown handle', async () => {
     const r = await handleStudiesIndex(new Request('http://x/studies/nobody'), env, 'nobody');
     expect(r.status).toBe(404);
@@ -173,6 +183,8 @@ describe('public pages', () => {
     expect(r.status).toBe(200);
     const text = await r.text();
     expect(text).toContain('Back to this Studies page');
+    expect(text).toContain('src="https://askamerica.ai/icon.svg"');
+    expect(text).toContain('href="https://askamerica.ai/"');
     expect(text).toContain('<h1>hi</h1>');
   });
 
