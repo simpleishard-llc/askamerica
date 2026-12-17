@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>About 57% of housing in high-seismic-risk counties was built before 1980, versus about 50% nationally</title>
+<title>About 58% of housing in high-seismic-risk counties was built before 1980, but the typical high-risk county sits at the national norm (~51%)</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -96,6 +96,38 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);font-si
 figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:1px solid var(--rule)}
 .dl{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;text-decoration:none;color:var(--muted);letter-spacing:.03em}
 .dl:hover{color:var(--link)}
+@media screen{
+#s2-t1-s1:checked ~ table tbody.s0{display:none}
+#s2-t1-s1:checked ~ table tbody.s1{display:table-row-group}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"]{color:var(--link)}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"] .srtcue{opacity:1}
+#s2-t1-s1:checked ~ .srtreset{display:inline-block}
+#s2-t1-s2:checked ~ table tbody.s0{display:none}
+#s2-t1-s2:checked ~ table tbody.s2{display:table-row-group}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"]{color:var(--link)}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"] .srtcue{opacity:1}
+#s2-t1-s2:checked ~ .srtreset{display:inline-block}
+#s2-t1-s3:checked ~ table tbody.s0{display:none}
+#s2-t1-s3:checked ~ table tbody.s3{display:table-row-group}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"]{color:var(--link)}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"] .srtcue{opacity:1}
+#s2-t1-s3:checked ~ .srtreset{display:inline-block}
+#s2-t1-s4:checked ~ table tbody.s0{display:none}
+#s2-t1-s4:checked ~ table tbody.s4{display:table-row-group}
+#s2-t1-s4:checked ~ table label[for="s2-t1-s4"]{color:var(--link)}
+#s2-t1-s4:checked ~ table label[for="s2-t1-s4"] .srtcue{opacity:1}
+#s2-t1-s4:checked ~ .srtreset{display:inline-block}
+#s2-t1-s5:checked ~ table tbody.s0{display:none}
+#s2-t1-s5:checked ~ table tbody.s5{display:table-row-group}
+#s2-t1-s5:checked ~ table label[for="s2-t1-s5"]{color:var(--link)}
+#s2-t1-s5:checked ~ table label[for="s2-t1-s5"] .srtcue{opacity:1}
+#s2-t1-s5:checked ~ .srtreset{display:inline-block}
+#s2-t1-s6:checked ~ table tbody.s0{display:none}
+#s2-t1-s6:checked ~ table tbody.s6{display:table-row-group}
+#s2-t1-s6:checked ~ table label[for="s2-t1-s6"]{color:var(--link)}
+#s2-t1-s6:checked ~ table label[for="s2-t1-s6"] .srtcue{opacity:1}
+#s2-t1-s6:checked ~ .srtreset{display:inline-block}
+}
 </style>
 </head>
 <body>
@@ -107,8 +139,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>About 57% of housing in high-seismic-risk counties was built before 1980, versus about 50% nationally</h1>
-<p class="subtitle">FEMA NRI earthquake rating (Relatively High or Very High, 48 counties) x ACS 2024 5-year B25034, county grain</p>
+<h1>About 58% of housing in high-seismic-risk counties was built before 1980, but the typical high-risk county sits at the national norm (~51%)</h1>
+<p class="subtitle">FEMA NRI earthquake risk rating (Very High / Relatively High) x ACS 5-year B25034, 2023 vintage; 61 counties</p>
 </header>
 <figure class="board">
 <!--
@@ -156,205 +188,82 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     }
   </style>
   <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Housing built before code-era cutoffs, high seismic risk counties</text>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Pre-1980 share of housing units</text>
   <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
   <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
     <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Share of units built before cutoff (%)</text>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Pre-1980 share (%)</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="42" y1="232" x2="390" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-0" class="tick" x="34" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="42" y1="206.86" x2="390" y2="206.86" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-1" class="tick" x="34" y="210.86" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
-      <line class="grid" x1="42" y1="181.71" x2="390" y2="181.71" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-2" class="tick" x="34" y="185.71" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20</text>
-      <line class="grid" x1="42" y1="156.57" x2="390" y2="156.57" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-3" class="tick" x="34" y="160.57" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">30</text>
-      <line class="grid" x1="42" y1="131.43" x2="390" y2="131.43" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-4" class="tick" x="34" y="135.43" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">40</text>
-      <line class="grid" x1="42" y1="106.29" x2="390" y2="106.29" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-5" class="tick" x="34" y="110.29" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">50</text>
-      <line class="grid" x1="42" y1="81.14" x2="390" y2="81.14" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-6" class="tick" x="34" y="85.14" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">60</text>
-      <line class="grid" x1="42" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-7" class="tick" x="34" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">70</text>
+      <line class="grid" x1="151" y1="56" x2="151" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-0" class="tick" x="151" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
+      <line class="grid" x1="176.75" y1="56" x2="176.75" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-1" class="tick" x="176.75" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10</text>
+      <line class="grid" x1="202.50" y1="56" x2="202.50" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-2" class="tick" x="202.50" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">20</text>
+      <line class="grid" x1="228.25" y1="56" x2="228.25" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-3" class="tick" x="228.25" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">30</text>
+      <line class="grid" x1="254" y1="56" x2="254" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-4" class="tick" x="254" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">40</text>
+      <line class="grid" x1="279.75" y1="56" x2="279.75" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-5" class="tick" x="279.75" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">50</text>
+      <line class="grid" x1="305.50" y1="56" x2="305.50" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-6" class="tick" x="305.50" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">60</text>
+      <line class="grid" x1="331.25" y1="56" x2="331.25" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-7" class="tick" x="331.25" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">70</text>
+      <line class="grid" x1="357" y1="56" x2="357" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-8" class="tick" x="357" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">80</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="42" y1="56" x2="42" y2="232" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="42" y1="232" x2="390" y2="232" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="151" y1="56" x2="151" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="151" y1="276" x2="357" y2="276" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <g id="p1-x-axis-labels">
-      <text id="p1-xtick-pre-1970" class="tick" x="100" y="250" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Pre-1970</text>
-      <text id="p1-xtick-pre-1980" class="tick" x="216" y="250" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Pre-1980</text>
-      <text id="p1-xtick-pre-1990" class="tick" x="332" y="250" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Pre-1990</text>
+    <g id="p1-category-axis-labels">
+      <text id="p1-xtick-vh-rh-pooled" class="tick" x="143" y="78.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">VH+RH pooled</text>
+      <text id="p1-xtick-vh-rh-county-median" class="tick" x="143" y="115" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">VH+RH county median</text>
+      <text id="p1-xtick-vh-rh-excl-los-angeles" class="tick" x="143" y="151.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">VH+RH excl. Los Angeles</text>
+      <text id="p1-xtick-vh-rh-western" class="tick" x="143" y="188.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">VH+RH western</text>
+      <text id="p1-xtick-vh-rh-non-western" class="tick" x="143" y="225" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">VH+RH non-western</text>
+      <text id="p1-xtick-all-us-pooled" class="tick" x="143" y="261.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">All US pooled</text>
     </g>
-    <g id="p1-series-48-high-risk-counties-pooled" class="series">
+    <g id="p1-series-pre-1980" class="series">
       <g class="hover">
-        <title>Pre-1970 — 48 high-risk counties (pooled): 42.9</title>
-        <rect id="p1-mark-48-high-risk-counties-pooled-pre-1970" class="bar" x="62.88" y="124.14" width="23.75" height="107.86" fill="#2563eb"/>
-        <rect class="hit" x="62.88" y="56" width="23.75" height="176" fill="#000" fill-opacity="0"/>
+        <title>VH+RH pooled — Pre-1980 %: 58.2</title>
+        <rect id="p1-mark-pre-1980-vh-rh-pooled" class="bar" x="151" y="62.60" width="149.87" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="151" y="62.60" width="206" height="22.47" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-48-high-risk-counties-pooled-pre-1970" class="value-label" x="74.75" y="120.14" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">42.9</text>
+      <text id="p1-value-pre-1980-vh-rh-pooled" class="value-label" x="304.87" y="78.33" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">58.2</text>
       <g class="hover">
-        <title>Pre-1980 — 48 high-risk counties (pooled): 57.3</title>
-        <rect id="p1-mark-48-high-risk-counties-pooled-pre-1980" class="bar" x="178.88" y="87.93" width="23.75" height="144.07" fill="#2563eb"/>
-        <rect class="hit" x="178.88" y="56" width="23.75" height="176" fill="#000" fill-opacity="0"/>
+        <title>VH+RH county median — Pre-1980 %: 50.6</title>
+        <rect id="p1-mark-pre-1980-vh-rh-county-median" class="bar" x="151" y="99.27" width="130.30" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="151" y="99.27" width="206" height="22.47" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-48-high-risk-counties-pooled-pre-1980" class="value-label" x="190.75" y="83.93" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">57.3</text>
+      <text id="p1-value-pre-1980-vh-rh-county-median" class="value-label" x="285.30" y="115.00" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">50.6</text>
       <g class="hover">
-        <title>Pre-1990 — 48 high-risk counties (pooled): 69.8</title>
-        <rect id="p1-mark-48-high-risk-counties-pooled-pre-1990" class="bar" x="294.88" y="56.50" width="23.75" height="175.50" fill="#2563eb"/>
-        <rect class="hit" x="294.88" y="56" width="23.75" height="176" fill="#000" fill-opacity="0"/>
+        <title>VH+RH excl. Los Angeles — Pre-1980 %: 56.1</title>
+        <rect id="p1-mark-pre-1980-vh-rh-excl-los-angeles" class="bar" x="151" y="135.93" width="144.46" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="151" y="135.93" width="206" height="22.47" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-48-high-risk-counties-pooled-pre-1990" class="value-label" x="306.75" y="52.50" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">69.8</text>
-    </g>
-    <g id="p1-series-unweighted-county-median" class="series">
+      <text id="p1-value-pre-1980-vh-rh-excl-los-angeles" class="value-label" x="299.46" y="151.67" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">56.1</text>
       <g class="hover">
-        <title>Pre-1970 — Unweighted county median: 32.5</title>
-        <rect id="p1-mark-unweighted-county-median-pre-1970" class="bar" x="87.63" y="150.29" width="23.75" height="81.71" fill="#ea580c"/>
-        <rect class="hit" x="87.63" y="56" width="23.75" height="176" fill="#000" fill-opacity="0"/>
+        <title>VH+RH western — Pre-1980 %: 52.8</title>
+        <rect id="p1-mark-pre-1980-vh-rh-western" class="bar" x="151" y="172.60" width="135.96" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="151" y="172.60" width="206" height="22.47" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-unweighted-county-median-pre-1970" class="value-label" x="99.50" y="146.29" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">32.5</text>
+      <text id="p1-value-pre-1980-vh-rh-western" class="value-label" x="290.96" y="188.33" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">52.8</text>
       <g class="hover">
-        <title>Pre-1980 — Unweighted county median: 51.8</title>
-        <rect id="p1-mark-unweighted-county-median-pre-1980" class="bar" x="203.63" y="101.76" width="23.75" height="130.24" fill="#ea580c"/>
-        <rect class="hit" x="203.63" y="56" width="23.75" height="176" fill="#000" fill-opacity="0"/>
+        <title>VH+RH non-western — Pre-1980 %: 72.1</title>
+        <rect id="p1-mark-pre-1980-vh-rh-non-western" class="bar" x="151" y="209.27" width="185.66" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="151" y="209.27" width="206" height="22.47" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-unweighted-county-median-pre-1980" class="value-label" x="215.50" y="97.76" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">51.8</text>
+      <text id="p1-value-pre-1980-vh-rh-non-western" class="value-label" x="340.66" y="225.00" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">72.1</text>
       <g class="hover">
-        <title>Pre-1990 — Unweighted county median: 0</title>
-        <rect id="p1-mark-unweighted-county-median-pre-1990" class="bar" x="319.63" y="232" width="23.75" height="0" fill="#ea580c"/>
-        <rect class="hit" x="319.63" y="56" width="23.75" height="176" fill="#000" fill-opacity="0"/>
+        <title>All US pooled — Pre-1980 %: 50.5</title>
+        <rect id="p1-mark-pre-1980-all-us-pooled" class="bar" x="151" y="245.93" width="130.04" height="22.47" fill="#2563eb"/>
+        <rect class="hit" x="151" y="245.93" width="206" height="22.47" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-unweighted-county-median-pre-1990" class="value-label" x="331.50" y="228" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">0</text>
-    </g>
-    <g id="p1-series-national-county-sum" class="series">
-      <g class="hover">
-        <title>Pre-1970 — National (county sum): 35.4</title>
-        <rect id="p1-mark-national-county-sum-pre-1970" class="bar" x="112.37" y="142.99" width="23.75" height="89.01" fill="#059669"/>
-        <rect class="hit" x="112.37" y="56" width="23.75" height="176" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-national-county-sum-pre-1970" class="value-label" x="124.25" y="138.99" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">35.4</text>
-      <g class="hover">
-        <title>Pre-1980 — National (county sum): 49.7</title>
-        <rect id="p1-mark-national-county-sum-pre-1980" class="bar" x="228.37" y="107.04" width="23.75" height="124.96" fill="#059669"/>
-        <rect class="hit" x="228.37" y="56" width="23.75" height="176" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-national-county-sum-pre-1980" class="value-label" x="240.25" y="103.04" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">49.7</text>
-      <g class="hover">
-        <title>Pre-1990 — National (county sum): 0</title>
-        <rect id="p1-mark-national-county-sum-pre-1990" class="bar" x="344.37" y="232" width="23.75" height="0" fill="#059669"/>
-        <rect class="hit" x="344.37" y="56" width="23.75" height="176" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-national-county-sum-pre-1990" class="value-label" x="356.25" y="228" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">0</text>
-    </g>
-    <g id="p1-legend">
-      <rect id="p1-legend-swatch-48-high-risk-counties-pooled" x="27.50" y="276" width="11" height="11" fill="#2563eb"/>
-      <text id="p1-legend-label-48-high-risk-counties-pooled" class="legend-label" x="43.50" y="285" fill="#1f2328" font-size="11" style="font-size:11px">48 high-risk counties (pooled)</text>
-      <rect id="p1-legend-swatch-unweighted-county-median" x="223.50" y="276" width="11" height="11" fill="#ea580c"/>
-      <text id="p1-legend-label-unweighted-county-median" class="legend-label" x="239.50" y="285" fill="#1f2328" font-size="11" style="font-size:11px">Unweighted county median</text>
-      <rect id="p1-legend-swatch-national-county-sum" x="139" y="296" width="11" height="11" fill="#059669"/>
-      <text id="p1-legend-label-national-county-sum" class="legend-label" x="155" y="305" fill="#1f2328" font-size="11" style="font-size:11px">National (county sum)</text>
+      <text id="p1-value-pre-1980-all-us-pooled" class="value-label" x="285.04" y="261.67" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">50.5</text>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
-  </svg>
-  <rect class="panel-edge" x="448" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="448" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="14" style="font-size:14px" font-weight="600" text-anchor="middle">Pre-1980 share, largest high-risk counties (%)</text>
-    <g id="p2-gridlines">
-      <line class="grid" x1="97" y1="56" x2="97" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-0" class="tick" x="97" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
-      <line class="grid" x1="149" y1="56" x2="149" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-1" class="tick" x="149" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">20</text>
-      <line class="grid" x1="201" y1="56" x2="201" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-2" class="tick" x="201" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">40</text>
-      <line class="grid" x1="253" y1="56" x2="253" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-3" class="tick" x="253" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">60</text>
-      <line class="grid" x1="305" y1="56" x2="305" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-4" class="tick" x="305" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">80</text>
-      <line class="grid" x1="357" y1="56" x2="357" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-5" class="tick" x="357" y="292" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">100</text>
-    </g>
-    <g id="p2-axes">
-      <line class="axis" x1="97" y1="56" x2="97" y2="276" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="97" y1="276" x2="357" y2="276" stroke="#9ca3af" stroke-width="1"/>
-    </g>
-    <g id="p2-category-axis-labels">
-      <text id="p2-xtick-los-angeles" class="tick" x="89" y="71" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Los Angeles</text>
-      <text id="p2-xtick-san-diego" class="tick" x="89" y="93" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">San Diego</text>
-      <text id="p2-xtick-orange" class="tick" x="89" y="115" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Orange</text>
-      <text id="p2-xtick-kings-ny" class="tick" x="89" y="137" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Kings NY</text>
-      <text id="p2-xtick-king-wa" class="tick" x="89" y="159" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">King WA</text>
-      <text id="p2-xtick-clark-nv" class="tick" x="89" y="181" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Clark NV</text>
-      <text id="p2-xtick-new-york-ny" class="tick" x="89" y="203" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">New York NY</text>
-      <text id="p2-xtick-queens" class="tick" x="89" y="225" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Queens</text>
-      <text id="p2-xtick-riverside" class="tick" x="89" y="247" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Riverside</text>
-      <text id="p2-xtick-san-bernardino" class="tick" x="89" y="269" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">San Bernardino</text>
-    </g>
-    <g id="p2-series-pre-1980" class="series">
-      <g class="hover">
-        <title>Los Angeles — Pre-1980 %: 70.3</title>
-        <rect id="p2-mark-pre-1980-los-angeles" class="bar" x="97" y="59.96" width="182.78" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="97" y="58.50" width="260" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-pre-1980-los-angeles" class="value-label" x="283.78" y="71" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">70.3</text>
-      <g class="hover">
-        <title>San Diego — Pre-1980 %: 49.5</title>
-        <rect id="p2-mark-pre-1980-san-diego" class="bar" x="97" y="81.96" width="128.70" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="97" y="80.50" width="260" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-pre-1980-san-diego" class="value-label" x="229.70" y="93" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">49.5</text>
-      <g class="hover">
-        <title>Orange — Pre-1980 %: 56.8</title>
-        <rect id="p2-mark-pre-1980-orange" class="bar" x="97" y="103.96" width="147.68" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="97" y="102.50" width="260" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-pre-1980-orange" class="value-label" x="248.68" y="115" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">56.8</text>
-      <g class="hover">
-        <title>Kings NY — Pre-1980 %: 80.1</title>
-        <rect id="p2-mark-pre-1980-kings-ny" class="bar" x="97" y="125.96" width="208.26" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="97" y="124.50" width="260" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-pre-1980-kings-ny" class="value-label" x="309.26" y="137" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">80.1</text>
-      <g class="hover">
-        <title>King WA — Pre-1980 %: 45.5</title>
-        <rect id="p2-mark-pre-1980-king-wa" class="bar" x="97" y="147.96" width="118.30" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="97" y="146.50" width="260" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-pre-1980-king-wa" class="value-label" x="219.30" y="159" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">45.5</text>
-      <g class="hover">
-        <title>Clark NV — Pre-1980 %: 17.5</title>
-        <rect id="p2-mark-pre-1980-clark-nv" class="bar" x="97" y="169.96" width="45.50" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="97" y="168.50" width="260" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-pre-1980-clark-nv" class="value-label" x="146.50" y="181" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">17.5</text>
-      <g class="hover">
-        <title>New York NY — Pre-1980 %: 78.2</title>
-        <rect id="p2-mark-pre-1980-new-york-ny" class="bar" x="97" y="191.96" width="203.32" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="97" y="190.50" width="260" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-pre-1980-new-york-ny" class="value-label" x="304.32" y="203" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">78.2</text>
-      <g class="hover">
-        <title>Queens — Pre-1980 %: 82.6</title>
-        <rect id="p2-mark-pre-1980-queens" class="bar" x="97" y="213.96" width="214.76" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="97" y="212.50" width="260" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-pre-1980-queens" class="value-label" x="315.76" y="225" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">82.6</text>
-      <g class="hover">
-        <title>Riverside — Pre-1980 %: 30.3</title>
-        <rect id="p2-mark-pre-1980-riverside" class="bar" x="97" y="235.96" width="78.78" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="97" y="234.50" width="260" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-pre-1980-riverside" class="value-label" x="179.78" y="247" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">30.3</text>
-      <g class="hover">
-        <title>San Bernardino — Pre-1980 %: 43</title>
-        <rect id="p2-mark-pre-1980-san-bernardino" class="bar" x="97" y="257.96" width="111.80" height="13.08" fill="#2563eb"/>
-        <rect class="hit" x="97" y="256.50" width="260" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-pre-1980-san-bernardino" class="value-label" x="212.80" y="269" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">43</text>
-    </g>
-    <g id="p2-annotations"><!-- panel annotations --></g>
   </svg>
   <g id="brand">
   <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
@@ -369,56 +278,44 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:61456/a/1e2ead8a15b093b9675ee500646f0557.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:60949/a/ce236c112d6b105e737781620923e3be.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Summary</h2>
-<p>In the 48 counties FEMA's National Risk Index rates earthquake risk Relatively High or Very High, <strong>57.3%</strong> of the 21.9 million housing units were built before 1980. 42.9% predate 1970 and 69.8% predate 1990. The national county-sum benchmark is 49.7% pre-1980 and 35.4% pre-1970.</p><p>The pooled figure leans on big old urban counties. The unweighted county median is <strong>51.8%</strong> pre-1980 (32.5% pre-1970). The pre-1990 median and national pre-1990 figure were not computed, so the chart shows 0 for those cells meaning not computed. Excluding Los Angeles (70.3%, 3.65M units) gives 54.7%, a 2.6-point drop. The excess over the national level comes from LA and the New York City boroughs (Kings 80%, Queens 83%, Manhattan 78%); the typical county is only about 2 points above national.</p>
+<p>In the 61 counties FEMA rates Very High or Relatively High for earthquake risk, <strong>58.2%</strong> of the 26.0 million housing units were built before 1980 (<strong>43.5%</strong> before 1970), versus 50.5% nationally. The unweighted county median is 50.6%, so the pooled figure is pulled up by large old urban counties (Los Angeles 71%, Cook 74%, Brooklyn 81%, Queens 84%, Philadelphia 84%).</p>
 </section>
 <section>
-<h2>Exclusions</h2>
-<p>Excluded for sensitivity only: Los Angeles County, CA (largest unit; pooled pre-1980 57.3% falls to 54.7% without it). I also split California (51.7% pre-1980) from the non-California counties (58.0%).</p>
+<h2>Results</h2>
+<input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s5"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s6"><table><tr><th><label class="srth" for="s2-t1-s1">Group<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s2">Counties<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">Units<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">Pre-1980 pooled<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s5">Pre-1970 pooled<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s6">Pre-1980 county median<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>VH+RH (all)</td><td>61</td><td>26.0M</td><td>58.2%</td><td>43.5%</td><td>50.6%</td></tr><tr><td>Very High only</td><td>8</td><td>9.1M</td><td>59.8%</td><td>44.6%</td><td>58.9%</td></tr><tr><td>VH+RH, western states</td><td>48</td><td>18.8M</td><td>52.8%</td><td>36.4%</td><td>49.0%</td></tr><tr><td>VH+RH, non-western (NYC, Cook, Philadelphia etc.)</td><td>13</td><td>7.3M</td><td>72.1%</td><td>61.9%</td><td>69.2%</td></tr><tr><td>Other counties</td><td>3,161</td><td>117.9M</td><td>48.8%</td><td>34.4%</td><td>52.1%</td></tr><tr><td>All US counties</td><td>3,222</td><td>143.9M</td><td>50.5%</td><td>36.0%</td><td>52.1%</td></tr></tbody><tbody class="srt s1"><tr><td>All US counties</td><td>3,222</td><td>143.9M</td><td>50.5%</td><td>36.0%</td><td>52.1%</td></tr><tr><td>Other counties</td><td>3,161</td><td>117.9M</td><td>48.8%</td><td>34.4%</td><td>52.1%</td></tr><tr><td>Very High only</td><td>8</td><td>9.1M</td><td>59.8%</td><td>44.6%</td><td>58.9%</td></tr><tr><td>VH+RH (all)</td><td>61</td><td>26.0M</td><td>58.2%</td><td>43.5%</td><td>50.6%</td></tr><tr><td>VH+RH, non-western (NYC, Cook, Philadelphia etc.)</td><td>13</td><td>7.3M</td><td>72.1%</td><td>61.9%</td><td>69.2%</td></tr><tr><td>VH+RH, western states</td><td>48</td><td>18.8M</td><td>52.8%</td><td>36.4%</td><td>49.0%</td></tr></tbody><tbody class="srt s2"><tr><td>All US counties</td><td>3,222</td><td>143.9M</td><td>50.5%</td><td>36.0%</td><td>52.1%</td></tr><tr><td>Other counties</td><td>3,161</td><td>117.9M</td><td>48.8%</td><td>34.4%</td><td>52.1%</td></tr><tr><td>VH+RH (all)</td><td>61</td><td>26.0M</td><td>58.2%</td><td>43.5%</td><td>50.6%</td></tr><tr><td>VH+RH, western states</td><td>48</td><td>18.8M</td><td>52.8%</td><td>36.4%</td><td>49.0%</td></tr><tr><td>VH+RH, non-western (NYC, Cook, Philadelphia etc.)</td><td>13</td><td>7.3M</td><td>72.1%</td><td>61.9%</td><td>69.2%</td></tr><tr><td>Very High only</td><td>8</td><td>9.1M</td><td>59.8%</td><td>44.6%</td><td>58.9%</td></tr></tbody><tbody class="srt s3"><tr><td>All US counties</td><td>3,222</td><td>143.9M</td><td>50.5%</td><td>36.0%</td><td>52.1%</td></tr><tr><td>Other counties</td><td>3,161</td><td>117.9M</td><td>48.8%</td><td>34.4%</td><td>52.1%</td></tr><tr><td>VH+RH (all)</td><td>61</td><td>26.0M</td><td>58.2%</td><td>43.5%</td><td>50.6%</td></tr><tr><td>VH+RH, western states</td><td>48</td><td>18.8M</td><td>52.8%</td><td>36.4%</td><td>49.0%</td></tr><tr><td>Very High only</td><td>8</td><td>9.1M</td><td>59.8%</td><td>44.6%</td><td>58.9%</td></tr><tr><td>VH+RH, non-western (NYC, Cook, Philadelphia etc.)</td><td>13</td><td>7.3M</td><td>72.1%</td><td>61.9%</td><td>69.2%</td></tr></tbody><tbody class="srt s4"><tr><td>VH+RH, non-western (NYC, Cook, Philadelphia etc.)</td><td>13</td><td>7.3M</td><td>72.1%</td><td>61.9%</td><td>69.2%</td></tr><tr><td>Very High only</td><td>8</td><td>9.1M</td><td>59.8%</td><td>44.6%</td><td>58.9%</td></tr><tr><td>VH+RH (all)</td><td>61</td><td>26.0M</td><td>58.2%</td><td>43.5%</td><td>50.6%</td></tr><tr><td>VH+RH, western states</td><td>48</td><td>18.8M</td><td>52.8%</td><td>36.4%</td><td>49.0%</td></tr><tr><td>All US counties</td><td>3,222</td><td>143.9M</td><td>50.5%</td><td>36.0%</td><td>52.1%</td></tr><tr><td>Other counties</td><td>3,161</td><td>117.9M</td><td>48.8%</td><td>34.4%</td><td>52.1%</td></tr></tbody><tbody class="srt s5"><tr><td>VH+RH, non-western (NYC, Cook, Philadelphia etc.)</td><td>13</td><td>7.3M</td><td>72.1%</td><td>61.9%</td><td>69.2%</td></tr><tr><td>Very High only</td><td>8</td><td>9.1M</td><td>59.8%</td><td>44.6%</td><td>58.9%</td></tr><tr><td>VH+RH (all)</td><td>61</td><td>26.0M</td><td>58.2%</td><td>43.5%</td><td>50.6%</td></tr><tr><td>VH+RH, western states</td><td>48</td><td>18.8M</td><td>52.8%</td><td>36.4%</td><td>49.0%</td></tr><tr><td>All US counties</td><td>3,222</td><td>143.9M</td><td>50.5%</td><td>36.0%</td><td>52.1%</td></tr><tr><td>Other counties</td><td>3,161</td><td>117.9M</td><td>48.8%</td><td>34.4%</td><td>52.1%</td></tr></tbody><tbody class="srt s6"><tr><td>VH+RH, non-western (NYC, Cook, Philadelphia etc.)</td><td>13</td><td>7.3M</td><td>72.1%</td><td>61.9%</td><td>69.2%</td></tr><tr><td>Very High only</td><td>8</td><td>9.1M</td><td>59.8%</td><td>44.6%</td><td>58.9%</td></tr><tr><td>Other counties</td><td>3,161</td><td>117.9M</td><td>48.8%</td><td>34.4%</td><td>52.1%</td></tr><tr><td>All US counties</td><td>3,222</td><td>143.9M</td><td>50.5%</td><td>36.0%</td><td>52.1%</td></tr><tr><td>VH+RH (all)</td><td>61</td><td>26.0M</td><td>58.2%</td><td>43.5%</td><td>50.6%</td></tr><tr><td>VH+RH, western states</td><td>48</td><td>18.8M</td><td>52.8%</td><td>36.4%</td><td>49.0%</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label>
 </section>
 <section>
-<h2>Method and caveats</h2>
-<ul><li>High risk: disasters.fema_nri_earthquake_by_county, earthquake_risk_rating Relatively High (47) or Very High (1).</li><li>Housing age: census.acs_housing_year_built_detail, 2024 vintage, B25034 brackets summed to pre-1970, pre-1980, pre-1990.</li><li>No single date is 'modern code'. 1980 is a proxy: seismic provisions tightened after the 1971 San Fernando quake, with further steps after 1989 Loma Prieta and 1994 Northridge; adoption varies by locality. Eastern counties such as the NYC boroughs and St. Louis County MO (86%) rate high on FEMA's exposure-driven index and have old stock built with no seismic code at all.</li><li>Pre-1980 measures age, not unretrofitted vulnerability; retrofits and structure type are not captured. ACS estimates carry margins of error; no leave-one-state-out test was run beyond the LA exclusion and CA split. Small n (48 counties).</li></ul>
+<h2>Exclusion check</h2>
+<p>Excluded unit: Los Angeles County (FIPS 06037, 3.6M units, the largest high-risk county, 71.1% pre-1980). Without it the pooled pre-1980 share falls from 58.2% to 56.1% (pre-1970 43.5% to 41.3%) across the remaining 60 counties. The result does not hinge on one county, but it does hinge on the old eastern cities.</p>
+</section>
+<section>
+<h2>Caveats</h2>
+<ul><li>No single date is 'modern code'. Seismic provisions tightened after the 1971 San Fernando quake and again after Northridge 1994, so pre-1980 is a proxy and pre-1970 the stricter one. Adoption dates vary by jurisdiction; I did not fetch outside sources on them.</li><li>The NRI rating blends hazard with exposure, which is why dense eastern counties are rated high. Western states alone: 52.8%, near the national 50.5%.</li><li>Age is not retrofit status. 2023 ACS 5-year; margins of error not propagated.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>7 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 5 rows — 1551 ms</summary><pre><code>SELECT earthquake_risk_rating, count(*) n FROM disasters.fema_nri_earthquake_by_county GROUP BY earthquake_risk_rating</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT n.county_fips, n.county_name, n.state_abbr, n.earthquake_risk_rating r, y.total_units tu,
- (y.built_1939_or_earlier+y.built_1940_to_1949+y.built_1950_to_1959+y.built_1960_to_1969+y.built_1970_to_1979) pre80,
- (y.built_1939_or_earlier+y.built_1940_to_1949+y.built_1950_to_1959+y.built_1960_to_1969) pre70,
- (y.built_1939_or_earlier+y.built_1940_to_1949+y.built_1950_to_1959+y.built_1960_to_1969+y.built_1970_to_1979+y.built_1980_to_1989) pre90
-FROM disasters.fema_nri_earthquake_by_county n JOIN census.acs_housing_year_built_detail y ON y.county_fips=n.county_fips AND y.year=2024
-WHERE n.earthquake_risk_rating IN ('Very High','Relatively High')</code></pre></details>
-<details class="sqltoggle"><summary>query — 12 rows — 1307 ms</summary><pre><code>WITH hr AS (SELECT n.county_fips, n.county_name, n.state_abbr, n.earthquake_risk_rating r, y.total_units tu,
- (y.built_1939_or_earlier+y.built_1940_to_1949+y.built_1950_to_1959+y.built_1960_to_1969+y.built_1970_to_1979) pre80,
- (y.built_1939_or_earlier+y.built_1940_to_1949+y.built_1950_to_1959+y.built_1960_to_1969) pre70,
- (y.built_1939_or_earlier+y.built_1940_to_1949+y.built_1950_to_1959+y.built_1960_to_1969+y.built_1970_to_1979+y.built_1980_to_1989) pre90
-FROM disasters.fema_nri_earthquake_by_county n JOIN census.acs_housing_year_built_detail y ON y.county_fips=n.county_fips AND y.year=2024
-WHERE n.earthquake_risk_rating IN ('Very High','Relatively High')) SELECT county_name, state_abbr, tu, round(100.0*pre80/tu,1) p80, round(100.0*pre70/tu,1) p70 FROM hr ORDER BY tu DESC LIMIT 12</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 572 ms</summary><pre><code>SELECT 100.0*sum(built_1939_or_earlier+built_1940_to_1949+built_1950_to_1959+built_1960_to_1969+built_1970_to_1979)/sum(total_units) p80, 100.0*sum(built_1939_or_earlier+built_1940_to_1949+built_1950_to_1959+built_1960_to_1969)/sum(total_units) p70 FROM census.acs_housing_year_built_detail WHERE year=2024 AND geography ILIKE '%county%'</code></pre></details>
-<details class="sqltoggle"><summary>query — 5 rows — 963 ms</summary><pre><code>WITH hr AS (SELECT n.county_fips, n.county_name, n.state_abbr, n.earthquake_risk_rating r, y.total_units tu,
- (y.built_1939_or_earlier+y.built_1940_to_1949+y.built_1950_to_1959+y.built_1960_to_1969+y.built_1970_to_1979) pre80,
- (y.built_1939_or_earlier+y.built_1940_to_1949+y.built_1950_to_1959+y.built_1960_to_1969) pre70,
- (y.built_1939_or_earlier+y.built_1940_to_1949+y.built_1950_to_1959+y.built_1960_to_1969+y.built_1970_to_1979+y.built_1980_to_1989) pre90
-FROM disasters.fema_nri_earthquake_by_county n JOIN census.acs_housing_year_built_detail y ON y.county_fips=n.county_fips AND y.year=2024
-WHERE n.earthquake_risk_rating IN ('Very High','Relatively High')) SELECT county_name, state_abbr, tu, round(100.0*pre80/tu,1) p80 FROM hr ORDER BY 100.0*pre80/tu DESC FETCH FIRST 5 ROWS ONLY</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 911 ms</summary><pre><code>WITH hr AS (SELECT n.county_fips, n.county_name, n.state_abbr, n.earthquake_risk_rating r, y.total_units tu,
- (y.built_1939_or_earlier+y.built_1940_to_1949+y.built_1950_to_1959+y.built_1960_to_1969+y.built_1970_to_1979) pre80,
- (y.built_1939_or_earlier+y.built_1940_to_1949+y.built_1950_to_1959+y.built_1960_to_1969) pre70,
- (y.built_1939_or_earlier+y.built_1940_to_1949+y.built_1950_to_1959+y.built_1960_to_1969+y.built_1970_to_1979+y.built_1980_to_1989) pre90
-FROM disasters.fema_nri_earthquake_by_county n JOIN census.acs_housing_year_built_detail y ON y.county_fips=n.county_fips AND y.year=2024
-WHERE n.earthquake_risk_rating IN ('Very High','Relatively High')) SELECT count(*) n, sum(tu) tu, cast(100.0*sum(pre80)/sum(tu) as double) p80, cast(100.0*sum(pre70)/sum(tu) as double) p70, cast(100.0*sum(pre90)/sum(tu) as double) p90, median(cast(100.0*pre80/tu as double)) med80, median(cast(100.0*pre70/tu as double)) med70, cast(100.0*(sum(pre80)-max(pre80))/(sum(tu)-max(tu)) as double) exmax FROM hr</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 934 ms</summary><pre><code>WITH hr AS (SELECT n.county_fips, n.county_name, n.state_abbr, n.earthquake_risk_rating r, y.total_units tu,
- (y.built_1939_or_earlier+y.built_1940_to_1949+y.built_1950_to_1959+y.built_1960_to_1969+y.built_1970_to_1979) pre80,
- (y.built_1939_or_earlier+y.built_1940_to_1949+y.built_1950_to_1959+y.built_1960_to_1969) pre70,
- (y.built_1939_or_earlier+y.built_1940_to_1949+y.built_1950_to_1959+y.built_1960_to_1969+y.built_1970_to_1979+y.built_1980_to_1989) pre90
-FROM disasters.fema_nri_earthquake_by_county n JOIN census.acs_housing_year_built_detail y ON y.county_fips=n.county_fips AND y.year=2024
-WHERE n.earthquake_risk_rating IN ('Very High','Relatively High')) SELECT cast(100.0*sum(pre80)/sum(tu) as double) p80_exLA, cast(100.0*sum(CASE WHEN state_abbr='CA' THEN pre80 ELSE 0 END)/sum(CASE WHEN state_abbr='CA' THEN tu ELSE 0 END) as double) ca80, cast(100.0*sum(CASE WHEN state_abbr&lt;&gt;'CA' THEN pre80 ELSE 0 END)/sum(CASE WHEN state_abbr&lt;&gt;'CA' THEN tu ELSE 0 END) as double) nonca80 FROM hr WHERE county_name&lt;&gt;'Los Angeles' OR state_abbr&lt;&gt;'CA'</code></pre></details>
+<p>3 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 12 rows — 3424 ms</summary><pre><code>SELECT n.state_abbr, n.county_name, n.earthquake_risk_rating, y.total_units, round(100.0*(y.built_1939_or_earlier+y.built_1940_to_1949+y.built_1950_to_1959+y.built_1960_to_1969+y.built_1970_to_1979)/y.total_units,1) pre1980 FROM disasters.fema_nri_earthquake_by_county n JOIN census.acs_housing_year_built_detail y ON y.county_fips=n.county_fips AND y.year=2023 WHERE n.earthquake_risk_rating IN ('Very High','Relatively High') ORDER BY y.total_units DESC LIMIT 12</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT n.county_fips, n.earthquake_risk_rating AS r, n.state_abbr, y.total_units AS tu, (y.built_1939_or_earlier+y.built_1940_to_1949+y.built_1950_to_1959+y.built_1960_to_1969+y.built_1970_to_1979) AS p80, (y.built_1939_or_earlier+y.built_1940_to_1949+y.built_1950_to_1959+y.built_1960_to_1969) AS p70, CASE WHEN n.earthquake_risk_rating IN ('Very High','Relatively High') THEN 1 ELSE 0 END AS hi, CASE WHEN n.state_abbr IN ('CA','OR','WA','AK','HI','NV','UT','ID','MT','WY') THEN 1 ELSE 0 END AS west FROM disasters.fema_nri_earthquake_by_county n JOIN census.acs_housing_year_built_detail y ON y.county_fips=n.county_fips AND y.&quot;year&quot;=2023 WHERE y.total_units&gt;0</code></pre></details>
+<details class="sqltoggle"><summary>query — 7 rows — 20010 ms</summary><pre><code>WITH h AS (SELECT n.county_fips, n.earthquake_risk_rating AS r, n.state_abbr, y.total_units AS tu, (y.built_1939_or_earlier+y.built_1940_to_1949+y.built_1950_to_1959+y.built_1960_to_1969+y.built_1970_to_1979) AS p80, (y.built_1939_or_earlier+y.built_1940_to_1949+y.built_1950_to_1959+y.built_1960_to_1969) AS p70, CASE WHEN n.earthquake_risk_rating IN ('Very High','Relatively High') THEN 1 ELSE 0 END AS hi, CASE WHEN n.state_abbr IN ('CA','OR','WA','AK','HI','NV','UT','ID','MT','WY') THEN 1 ELSE 0 END AS west FROM disasters.fema_nri_earthquake_by_county n JOIN census.acs_housing_year_built_detail y ON y.county_fips=n.county_fips AND y.&quot;year&quot;=2023 WHERE y.total_units&gt;0) SELECT 'VH+RH' g, count(*) n, sum(tu) units, round(100.0*sum(p80)/sum(tu),1) pooled80, round(100.0*sum(p70)/sum(tu),1) pooled70, round(median(100.0*p80/tu),1) med80 FROM h WHERE hi=1
+UNION ALL SELECT 'VeryHigh', count(*), sum(tu), round(100.0*sum(p80)/sum(tu),1), round(100.0*sum(p70)/sum(tu),1), round(median(100.0*p80/tu),1) FROM h WHERE r='Very High'
+UNION ALL SELECT 'VH+RH west only', count(*), sum(tu), round(100.0*sum(p80)/sum(tu),1), round(100.0*sum(p70)/sum(tu),1), round(median(100.0*p80/tu),1) FROM h WHERE hi=1 AND west=1
+UNION ALL SELECT 'VH+RH non-west', count(*), sum(tu), round(100.0*sum(p80)/sum(tu),1), round(100.0*sum(p70)/sum(tu),1), round(median(100.0*p80/tu),1) FROM h WHERE hi=1 AND west=0
+UNION ALL SELECT 'VH+RH excl LA', count(*), sum(tu), round(100.0*sum(p80)/sum(tu),1), round(100.0*sum(p70)/sum(tu),1), round(median(100.0*p80/tu),1) FROM h WHERE hi=1 AND county_fips&lt;&gt;'06037'
+UNION ALL SELECT 'Not high', count(*), sum(tu), round(100.0*sum(p80)/sum(tu),1), round(100.0*sum(p70)/sum(tu),1), round(median(100.0*p80/tu),1) FROM h WHERE hi=0
+UNION ALL SELECT 'All US counties', count(*), sum(tu), round(100.0*sum(p80)/sum(tu),1), round(100.0*sum(p70)/sum(tu),1), round(median(100.0*p80/tu),1) FROM h</code></pre></details>
 
+</section>
+<section class="sources">
+<h2>Sources</h2>
+<ol>
+<li><a href="https://hazards.fema.gov/nri/">FEMA NRI earthquake by county</a> <span class="note">— disasters.fema_nri_earthquake_by_county</span></li>
+<li><a href="https://data.census.gov/table/ACSDT5Y2023.B25034">ACS 5-year B25034</a> <span class="note">— census.acs_housing_year_built_detail, year=2023</span></li>
+</ol>
 </section>
 <footer>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
