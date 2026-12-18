@@ -9,11 +9,11 @@ workers_dev = true
 
 [vars]
 ENVIRONMENT = "production"
-# Stripe price ids of the two plans. These are the SANDBOX ids while we validate billing:
-# swap to the live ids at launch, and point STRIPE_SECRET_KEY and STRIPE_WEBHOOK_SECRET at the
-# live key and the live webhook endpoint (scripts/stripe_setup.py creates all of them).
-STRIPE_PRICE_STARTER = "price_1UcVUjIbUNCI0tkFISBIwSdd"
-STRIPE_PRICE_PRO = "price_1UcVUjIbUNCI0tkFJfAgTT3F"
+# Stripe price ids of the two plans (LIVE mode, created 2026-12-18 by scripts/stripe_setup.py).
+# STRIPE_SECRET_KEY and STRIPE_WEBHOOK_SECRET must be the live key and the live webhook
+# endpoint's secret; rerun scripts/stripe_setup.py against a mode to recreate any of them.
+STRIPE_PRICE_STARTER = "price_1Uo2DRExWkZKWg0wHCvpNEXW"
+STRIPE_PRICE_PRO = "price_1Uo2DRExWkZKWg0wemZbzoRm"
 
 [[d1_databases]]
 binding = "DB"
