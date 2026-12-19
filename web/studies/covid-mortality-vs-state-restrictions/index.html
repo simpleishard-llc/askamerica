@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>COVID death rates differed about 10-fold across states (cumulative 2020 to Sept 2023); roughly a third of the spread came before vaccines and two thirds after</title>
+<title>State COVID death rates ranged 4x by 2026 (117 to 472 per 100k); roughly 19-39% of the variance was in place before vaccines, most of the spread came after</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -96,6 +96,33 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);font-si
 figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:1px solid var(--rule)}
 .dl{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;text-decoration:none;color:var(--muted);letter-spacing:.03em}
 .dl:hover{color:var(--link)}
+@media screen{
+#s2-t1-s1:checked ~ table tbody.s0{display:none}
+#s2-t1-s1:checked ~ table tbody.s1{display:table-row-group}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"]{color:var(--link)}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"] .srtcue{opacity:1}
+#s2-t1-s1:checked ~ .srtreset{display:inline-block}
+#s2-t1-s2:checked ~ table tbody.s0{display:none}
+#s2-t1-s2:checked ~ table tbody.s2{display:table-row-group}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"]{color:var(--link)}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"] .srtcue{opacity:1}
+#s2-t1-s2:checked ~ .srtreset{display:inline-block}
+#s2-t1-s3:checked ~ table tbody.s0{display:none}
+#s2-t1-s3:checked ~ table tbody.s3{display:table-row-group}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"]{color:var(--link)}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"] .srtcue{opacity:1}
+#s2-t1-s3:checked ~ .srtreset{display:inline-block}
+#s2-t1-s4:checked ~ table tbody.s0{display:none}
+#s2-t1-s4:checked ~ table tbody.s4{display:table-row-group}
+#s2-t1-s4:checked ~ table label[for="s2-t1-s4"]{color:var(--link)}
+#s2-t1-s4:checked ~ table label[for="s2-t1-s4"] .srtcue{opacity:1}
+#s2-t1-s4:checked ~ .srtreset{display:inline-block}
+#s2-t1-s5:checked ~ table tbody.s0{display:none}
+#s2-t1-s5:checked ~ table tbody.s5{display:table-row-group}
+#s2-t1-s5:checked ~ table label[for="s2-t1-s5"]{color:var(--link)}
+#s2-t1-s5:checked ~ table label[for="s2-t1-s5"] .srtcue{opacity:1}
+#s2-t1-s5:checked ~ .srtreset{display:inline-block}
+}
 </style>
 </head>
 <body>
@@ -107,8 +134,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>COVID death rates differed about 10-fold across states (cumulative 2020 to Sept 2023); roughly a third of the spread came before vaccines and two thirds after</h1>
-<p class="subtitle">CDC/NCHS weekly provisional COVID-19 underlying-cause deaths by state of occurrence, per 100,000 (Census PEP population); crude, not age-adjusted</p>
+<h1>State COVID death rates ranged 4x by 2026 (117 to 472 per 100k); roughly 19-39% of the variance was in place before vaccines, most of the spread came after</h1>
 </header>
 <figure class="board">
 <!--
@@ -128,7 +154,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 446" width="460" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 570" width="880" height="570" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -155,206 +181,85 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="460" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:13px">COVID-19 deaths per 100,000, by period (selected st…</text>
-  <rect class="panel-edge" x="20" y="64" width="420" height="303" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="64" width="420" height="303" viewBox="0 0 420 303" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="420" height="303" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="210" y="26" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">Pre-vaccine (2020) vs after (2021 to Sep 2023) deaths per 100k</text>
-    <g id="p1-gridlines">
-      <line class="grid" x1="67" y1="186.20" x2="398" y2="186.20" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-0" class="tick" x="59" y="190.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="67" y1="164.50" x2="398" y2="164.50" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-1" class="tick" x="59" y="168.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">50</text>
-      <line class="grid" x1="67" y1="142.80" x2="398" y2="142.80" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-2" class="tick" x="59" y="146.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">100</text>
-      <line class="grid" x1="67" y1="121.10" x2="398" y2="121.10" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-3" class="tick" x="59" y="125.10" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">150</text>
-      <line class="grid" x1="67" y1="99.40" x2="398" y2="99.40" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-4" class="tick" x="59" y="103.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">200</text>
-      <line class="grid" x1="67" y1="77.70" x2="398" y2="77.70" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-5" class="tick" x="59" y="81.70" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">250</text>
-      <line class="grid" x1="67" y1="56" x2="398" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-6" class="tick" x="59" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">300</text>
+  <rect class="dash-bg" x="0" y="0" width="880" height="570" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">State age-adjusted COVID death rates, cumulative</text>
+  <g id="p1-stat">
+  <rect class="panel-edge" x="20" y="64" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="36" y="100" fill="#6b7280">Final range, 50 states</text>
+  <text class="stat-value" x="36" y="130" fill="#1f2328">117 to 472 per 100k</text>
+  <text class="stat-delta" x="36" y="150" fill="#6b7280">4.0x</text>
+  </g>
+  <g id="p2-stat">
+  <rect class="panel-edge" x="448" y="64" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="464" y="100" fill="#6b7280">Variance share pre-vaccine (Dec 2020 / Apr 2021)</text>
+  <text class="stat-value" x="464" y="130" fill="#1f2328">19% / 39%</text>
+  </g>
+  <rect class="panel-edge" x="20" y="188" width="840" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="188" width="840" height="330" viewBox="0 0 840 330" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="840" height="330" class="chart-bg" fill="#ffffff"/>
+    <text id="p3-chart-title" class="title" x="420" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Min and max state rate by cutoff</text>
+    <g id="p3-gridlines">
+      <line class="grid" x1="49" y1="276" x2="818" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-0" class="tick" x="41" y="280" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="49" y1="232" x2="818" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-1" class="tick" x="41" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">100</text>
+      <line class="grid" x1="49" y1="188" x2="818" y2="188" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-2" class="tick" x="41" y="192" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">200</text>
+      <line class="grid" x1="49" y1="144" x2="818" y2="144" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-3" class="tick" x="41" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">300</text>
+      <line class="grid" x1="49" y1="100" x2="818" y2="100" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-4" class="tick" x="41" y="104" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">400</text>
+      <line class="grid" x1="49" y1="56" x2="818" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-5" class="tick" x="41" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">500</text>
     </g>
-    <g id="p1-axes">
-      <line class="axis" x1="67" y1="56" x2="67" y2="186.20" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="67" y1="186.20" x2="398" y2="186.20" stroke="#9ca3af" stroke-width="1"/>
+    <g id="p3-axes">
+      <line class="axis" x1="49" y1="56" x2="49" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="49" y1="276" x2="818" y2="276" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <text id="p1-y-axis-title" class="axis-title" x="14" y="121.10" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 121.10)">deaths per 100k</text>
-    <g id="p1-x-axis-labels">
-      <text id="p1-xtick-mississippi" class="tick" x="80.79" y="200.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 80.79 200.20)">Mississippi</text>
-      <text id="p1-xtick-alabama" class="tick" x="108.38" y="200.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 108.38 200.20)">Alabama</text>
-      <text id="p1-xtick-tennessee" class="tick" x="135.96" y="200.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 135.96 200.20)">Tennessee</text>
-      <text id="p1-xtick-arizona" class="tick" x="163.54" y="200.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 163.54 200.20)">Arizona</text>
-      <text id="p1-xtick-ohio" class="tick" x="191.13" y="200.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 191.13 200.20)">Ohio</text>
-      <text id="p1-xtick-new-york" class="tick" x="218.71" y="200.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 218.71 200.20)">New York</text>
-      <text id="p1-xtick-new-jersey" class="tick" x="246.29" y="200.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 246.29 200.20)">New Jersey</text>
-      <text id="p1-xtick-connecticut" class="tick" x="273.88" y="200.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 273.88 200.20)">Connecticut</text>
-      <text id="p1-xtick-california" class="tick" x="301.46" y="200.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 301.46 200.20)">California</text>
-      <text id="p1-xtick-illinois" class="tick" x="329.04" y="200.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 329.04 200.20)">Illinois</text>
-      <text id="p1-xtick-washington" class="tick" x="356.63" y="200.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 356.63 200.20)">Washington</text>
-      <text id="p1-xtick-oregon" class="tick" x="384.21" y="200.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 384.21 200.20)">Oregon</text>
+    <g id="p3-x-axis-labels">
+      <text id="p3-xtick-dec-2020-min" class="tick" x="113.08" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Dec 2020 min</text>
+      <text id="p3-xtick-dec-2020-max" class="tick" x="241.25" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Dec 2020 max</text>
+      <text id="p3-xtick-apr-2021-min" class="tick" x="369.42" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Apr 2021 min</text>
+      <text id="p3-xtick-apr-2021-max" class="tick" x="497.58" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Apr 2021 max</text>
+      <text id="p3-xtick-2026-min" class="tick" x="625.75" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2026 min</text>
+      <text id="p3-xtick-2026-max" class="tick" x="753.92" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2026 max</text>
     </g>
-    <g id="p1-series-2020-pre-vaccine" class="series">
+    <g id="p3-series-age-adj-rate-per-100k" class="series">
       <g class="hover">
-        <title>Mississippi — 2020 (pre-vaccine): 148</title>
-        <rect id="p1-mark-2020-pre-vaccine-mississippi" class="bar" x="71.97" y="121.97" width="7.83" height="64.23" fill="#2563eb"/>
-        <rect class="hit" x="67.88" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
+        <title>Dec 2020 min — Age-adj rate per 100k: 13.5</title>
+        <rect id="p3-mark-age-adj-rate-per-100k-dec-2020-min" class="bar" x="72.07" y="270.06" width="81.03" height="5.94" fill="#2563eb"/>
+        <rect class="hit" x="72.07" y="56" width="81.03" height="220" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-2020-pre-vaccine-mississippi" class="value-label" x="75.88" y="117.97" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">148</text>
       <g class="hover">
-        <title>Alabama — 2020 (pre-vaccine): 118</title>
-        <rect id="p1-mark-2020-pre-vaccine-alabama" class="bar" x="99.55" y="134.99" width="7.83" height="51.21" fill="#2563eb"/>
-        <rect class="hit" x="95.46" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
+        <title>Dec 2020 max — Age-adj rate per 100k: 140.4</title>
+        <rect id="p3-mark-age-adj-rate-per-100k-dec-2020-max" class="bar" x="200.24" y="214.22" width="81.03" height="61.78" fill="#2563eb"/>
+        <rect class="hit" x="200.24" y="56" width="81.03" height="220" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-2020-pre-vaccine-alabama" class="value-label" x="103.46" y="130.99" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">118</text>
       <g class="hover">
-        <title>Tennessee — 2020 (pre-vaccine): 99</title>
-        <rect id="p1-mark-2020-pre-vaccine-tennessee" class="bar" x="127.13" y="143.23" width="7.83" height="42.97" fill="#2563eb"/>
-        <rect class="hit" x="123.04" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
+        <title>Apr 2021 min — Age-adj rate per 100k: 23.6</title>
+        <rect id="p3-mark-age-adj-rate-per-100k-apr-2021-min" class="bar" x="328.40" y="265.62" width="81.03" height="10.38" fill="#2563eb"/>
+        <rect class="hit" x="328.40" y="56" width="81.03" height="220" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-2020-pre-vaccine-tennessee" class="value-label" x="131.05" y="139.23" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">99</text>
       <g class="hover">
-        <title>Arizona — 2020 (pre-vaccine): 111</title>
-        <rect id="p1-mark-2020-pre-vaccine-arizona" class="bar" x="154.72" y="138.03" width="7.83" height="48.17" fill="#2563eb"/>
-        <rect class="hit" x="150.63" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
+        <title>Apr 2021 max — Age-adj rate per 100k: 210.8</title>
+        <rect id="p3-mark-age-adj-rate-per-100k-apr-2021-max" class="bar" x="456.57" y="183.25" width="81.03" height="92.75" fill="#2563eb"/>
+        <rect class="hit" x="456.57" y="56" width="81.03" height="220" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-2020-pre-vaccine-arizona" class="value-label" x="158.63" y="134.03" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">111</text>
       <g class="hover">
-        <title>Ohio — 2020 (pre-vaccine): 108</title>
-        <rect id="p1-mark-2020-pre-vaccine-ohio" class="bar" x="182.30" y="139.33" width="7.83" height="46.87" fill="#2563eb"/>
-        <rect class="hit" x="178.21" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
+        <title>2026 min — Age-adj rate per 100k: 116.8</title>
+        <rect id="p3-mark-age-adj-rate-per-100k-2026-min" class="bar" x="584.74" y="224.61" width="81.03" height="51.39" fill="#2563eb"/>
+        <rect class="hit" x="584.74" y="56" width="81.03" height="220" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-2020-pre-vaccine-ohio" class="value-label" x="186.21" y="135.33" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">108</text>
       <g class="hover">
-        <title>New York — 2020 (pre-vaccine): 173</title>
-        <rect id="p1-mark-2020-pre-vaccine-new-york" class="bar" x="209.88" y="111.12" width="7.83" height="75.08" fill="#2563eb"/>
-        <rect class="hit" x="205.80" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
+        <title>2026 max — Age-adj rate per 100k: 472.2</title>
+        <rect id="p3-mark-age-adj-rate-per-100k-2026-max" class="bar" x="712.90" y="68.23" width="81.03" height="207.77" fill="#2563eb"/>
+        <rect class="hit" x="712.90" y="56" width="81.03" height="220" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-2020-pre-vaccine-new-york" class="value-label" x="213.80" y="107.12" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">173</text>
-      <g class="hover">
-        <title>New Jersey — 2020 (pre-vaccine): 175</title>
-        <rect id="p1-mark-2020-pre-vaccine-new-jersey" class="bar" x="237.47" y="110.25" width="7.83" height="75.95" fill="#2563eb"/>
-        <rect class="hit" x="233.38" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2020-pre-vaccine-new-jersey" class="value-label" x="241.38" y="106.25" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">175</text>
-      <g class="hover">
-        <title>Connecticut — 2020 (pre-vaccine): 157</title>
-        <rect id="p1-mark-2020-pre-vaccine-connecticut" class="bar" x="265.05" y="118.06" width="7.83" height="68.14" fill="#2563eb"/>
-        <rect class="hit" x="260.96" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2020-pre-vaccine-connecticut" class="value-label" x="268.96" y="114.06" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">157</text>
-      <g class="hover">
-        <title>California — 2020 (pre-vaccine): 71</title>
-        <rect id="p1-mark-2020-pre-vaccine-california" class="bar" x="292.63" y="155.39" width="7.83" height="30.81" fill="#2563eb"/>
-        <rect class="hit" x="288.54" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2020-pre-vaccine-california" class="value-label" x="296.54" y="151.39" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">71</text>
-      <g class="hover">
-        <title>Illinois — 2020 (pre-vaccine): 115</title>
-        <rect id="p1-mark-2020-pre-vaccine-illinois" class="bar" x="320.22" y="136.29" width="7.83" height="49.91" fill="#2563eb"/>
-        <rect class="hit" x="316.13" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2020-pre-vaccine-illinois" class="value-label" x="324.13" y="132.29" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">115</text>
-      <g class="hover">
-        <title>Washington — 2020 (pre-vaccine): 41</title>
-        <rect id="p1-mark-2020-pre-vaccine-washington" class="bar" x="347.80" y="168.41" width="7.83" height="17.79" fill="#2563eb"/>
-        <rect class="hit" x="343.71" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2020-pre-vaccine-washington" class="value-label" x="351.71" y="164.41" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">41</text>
-      <g class="hover">
-        <title>Oregon — 2020 (pre-vaccine): 31</title>
-        <rect id="p1-mark-2020-pre-vaccine-oregon" class="bar" x="375.38" y="172.75" width="7.83" height="13.45" fill="#2563eb"/>
-        <rect class="hit" x="371.29" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2020-pre-vaccine-oregon" class="value-label" x="379.29" y="168.75" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">31</text>
     </g>
-    <g id="p1-series-2021-to-sep-2023" class="series">
-      <g class="hover">
-        <title>Mississippi — 2021 to Sep 2023: 264</title>
-        <rect id="p1-mark-2021-to-sep-2023-mississippi" class="bar" x="80.79" y="71.62" width="7.83" height="114.58" fill="#ea580c"/>
-        <rect class="hit" x="76.71" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2021-to-sep-2023-mississippi" class="value-label" x="84.71" y="67.62" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">264</text>
-      <g class="hover">
-        <title>Alabama — 2021 to Sep 2023: 265</title>
-        <rect id="p1-mark-2021-to-sep-2023-alabama" class="bar" x="108.38" y="71.19" width="7.83" height="115.01" fill="#ea580c"/>
-        <rect class="hit" x="104.29" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2021-to-sep-2023-alabama" class="value-label" x="112.29" y="67.19" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">265</text>
-      <g class="hover">
-        <title>Tennessee — 2021 to Sep 2023: 281</title>
-        <rect id="p1-mark-2021-to-sep-2023-tennessee" class="bar" x="135.96" y="64.25" width="7.83" height="121.95" fill="#ea580c"/>
-        <rect class="hit" x="131.87" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2021-to-sep-2023-tennessee" class="value-label" x="139.87" y="60.25" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">281</text>
-      <g class="hover">
-        <title>Arizona — 2021 to Sep 2023: 259</title>
-        <rect id="p1-mark-2021-to-sep-2023-arizona" class="bar" x="163.54" y="73.79" width="7.83" height="112.41" fill="#ea580c"/>
-        <rect class="hit" x="159.45" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2021-to-sep-2023-arizona" class="value-label" x="167.45" y="69.79" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">259</text>
-      <g class="hover">
-        <title>Ohio — 2021 to Sep 2023: 252</title>
-        <rect id="p1-mark-2021-to-sep-2023-ohio" class="bar" x="191.12" y="76.83" width="7.83" height="109.37" fill="#ea580c"/>
-        <rect class="hit" x="187.04" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2021-to-sep-2023-ohio" class="value-label" x="195.04" y="72.83" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">252</text>
-      <g class="hover">
-        <title>New York — 2021 to Sep 2023: 176</title>
-        <rect id="p1-mark-2021-to-sep-2023-new-york" class="bar" x="218.71" y="109.82" width="7.83" height="76.38" fill="#ea580c"/>
-        <rect class="hit" x="214.62" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2021-to-sep-2023-new-york" class="value-label" x="222.62" y="105.82" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">176</text>
-      <g class="hover">
-        <title>New Jersey — 2021 to Sep 2023: 159</title>
-        <rect id="p1-mark-2021-to-sep-2023-new-jersey" class="bar" x="246.29" y="117.19" width="7.83" height="69.01" fill="#ea580c"/>
-        <rect class="hit" x="242.20" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2021-to-sep-2023-new-jersey" class="value-label" x="250.20" y="113.19" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">159</text>
-      <g class="hover">
-        <title>Connecticut — 2021 to Sep 2023: 147</title>
-        <rect id="p1-mark-2021-to-sep-2023-connecticut" class="bar" x="273.87" y="122.40" width="7.83" height="63.80" fill="#ea580c"/>
-        <rect class="hit" x="269.79" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2021-to-sep-2023-connecticut" class="value-label" x="277.79" y="118.40" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">147</text>
-      <g class="hover">
-        <title>California — 2021 to Sep 2023: 176</title>
-        <rect id="p1-mark-2021-to-sep-2023-california" class="bar" x="301.46" y="109.82" width="7.83" height="76.38" fill="#ea580c"/>
-        <rect class="hit" x="297.37" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2021-to-sep-2023-california" class="value-label" x="305.37" y="105.82" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">176</text>
-      <g class="hover">
-        <title>Illinois — 2021 to Sep 2023: 150</title>
-        <rect id="p1-mark-2021-to-sep-2023-illinois" class="bar" x="329.04" y="121.10" width="7.83" height="65.10" fill="#ea580c"/>
-        <rect class="hit" x="324.96" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2021-to-sep-2023-illinois" class="value-label" x="332.96" y="117.10" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">150</text>
-      <g class="hover">
-        <title>Washington — 2021 to Sep 2023: 117</title>
-        <rect id="p1-mark-2021-to-sep-2023-washington" class="bar" x="356.62" y="135.42" width="7.83" height="50.78" fill="#ea580c"/>
-        <rect class="hit" x="352.54" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2021-to-sep-2023-washington" class="value-label" x="360.54" y="131.42" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">117</text>
-      <g class="hover">
-        <title>Oregon — 2021 to Sep 2023: 138</title>
-        <rect id="p1-mark-2021-to-sep-2023-oregon" class="bar" x="384.21" y="126.31" width="7.83" height="59.89" fill="#ea580c"/>
-        <rect class="hit" x="380.12" y="56" width="16" height="130.20" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-2021-to-sep-2023-oregon" class="value-label" x="388.12" y="122.31" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">138</text>
-    </g>
-    <g id="p1-legend">
-      <rect id="p1-legend-swatch-2020-pre-vaccine" x="87" y="269" width="11" height="11" fill="#2563eb"/>
-      <text id="p1-legend-label-2020-pre-vaccine" class="legend-label" x="103" y="278" fill="#1f2328" font-size="11" style="font-size:11px">2020 (pre-vaccine)</text>
-      <rect id="p1-legend-swatch-2021-to-sep-2023" x="222" y="269" width="11" height="11" fill="#ea580c"/>
-      <text id="p1-legend-label-2021-to-sep-2023" class="legend-label" x="238" y="278" fill="#1f2328" font-size="11" style="font-size:11px">2021 to Sep 2023</text>
-    </g>
-    <g id="p1-annotations"><!-- panel annotations --></g>
+    <g id="p3-annotations"><!-- panel annotations --></g>
   </svg>
-  <text class="footnote" x="20" y="393" fill="#6b7280">Crude rates. 2023 data ends week of 2023-09-16.</text>
   <g id="brand">
-  <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="529" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -363,48 +268,27 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="544" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:59528/a/3bb825cfd9fbe09426d93213abb2b7dc.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:60122/a/f6635a8518b9fd7b88516d3b73412c06.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Summary</h2>
-<p>Across the 50 states and DC, cumulative COVID-19 death rates from Jan 2020 to mid-Sept 2023 ranged from about 150 to 412 per 100,000 among reliably reported states (Mississippi 412, Alabama 383, West Virginia 382, Tennessee 380; Colorado/Minnesota about 212, Washington 158). That is roughly a 2.5 to 3-fold gap; the mean was 275 per 100k. Hawaii (71) and Vermont (39) look lower still, but those are biased downward by CDC small-count suppression, so treat them as floors.</p><p>About one third of the cross-state variance in the cumulative rate came from the pre-vaccine year 2020 and about two thirds from 2021 onward (variance shares including covariance: 34% / 66% across 51 jurisdictions; 31% / 69% across 27 well-reported states). The geography flipped: New Jersey (175), New York (173) and South Dakota (169) led in 2020, but the South led after vaccines.</p>
+<p>Through Sep 12 2026, age-adjusted cumulative COVID death rates across the 50 states ran from 116.8 per 100k (Hawaii) to 472.2 (Mississippi), a 4.0x gap (SD 71.8, mean 306.4). Before vaccines (cumulative through Dec 12 2020) the gap was proportionally larger, 13.5 (Vermont) to 140.4 (New Jersey), 10x, but small in absolute terms (SD 30.9). By variance, about 19% of the final cross-state variance existed before vaccines and about 39% by Apr 17 2021 as rollout began; the remaining 60 to 80% came afterward. So most of the absolute spread accumulated after vaccines, though the pre-vaccine period ranked states in a way that persisted (correlation of Dec 2020 and final rates 0.60; Apr 2021 and final 0.81).</p>
 </section>
 <section>
-<h2>How it was computed</h2>
-<p>Weekly COVID-19 underlying-cause deaths (health.cdc_mortality) summed by period: pre-vaccine = weeks ending through 2020-12-31 (vaccination began mid-December 2020); after = 2021-01-01 through 2023-09-16. New York City is added to New York. Rates use July 1 PEP population for 2020, 2021 and 2022 (2022 also used for 2023 weeks). Across 51 units: 2020 mean 96 (SD 41), 2021 mean 118 (SD 43), 2022 to Sept 2023 mean 61 (SD 24). Post mean 178 (SD 63) versus pre 96 (SD 41). Variance of the total = 7,206; var(pre)=1,660, var(post)=3,964, cov=791. The correlation between a state's 2020 rate and its later rate is only 0.31 (0.21 for 27 well-reported states): states hit hard before vaccines were not the same ones hit hard afterward (NY, NJ, CT, SD, ND high in 2020 and low in 2021; the Southeast, Appalachia and the Southwest the reverse).</p><p>Exclusions: the query excluded the 'United States' national total row (it would double count every state) and Puerto Rico (a territory, not a state). Neither is in the 51-unit figures above, so including them would only add two non-comparable rows; I did not compute the statistics with them. DC is kept in the 51.</p>
-</section>
-<section>
-<h2>Caveats</h2>
-<ul><li>Crude, not age-adjusted; states with older populations look worse. State of occurrence, COVID as underlying cause.</li><li>Weekly counts under 10 are suppressed (null). Small states are heavily affected (Vermont 119 of 194 weeks, Hawaii 127, Alaska 115, ND 115), biasing their rates down; I did not impute. Restricting to the 27 states with 30 or fewer suppressed weeks leaves conclusions unchanged (cumulative range 158 to 383; pre share 31%).</li><li>'Before vaccines' is calendar 2020, a proxy: vaccines were scarce until spring 2021, so the early-2021 winter wave counts as post. The variance share is descriptive, not causal; differing vaccination uptake, Delta/Omicron timing, early-wave seeding and coding practices all contribute.</li><li>No second source was cross-checked; figures come from one warehouse table and one Census population series.</li></ul>
-</section>
-<section>
-<h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Age adjustment</strong>: State weekly data is crude only; no state age-adjusted COVID rate was available in the warehouse, so older-population states are overstated.</li><li><strong>Complete small-state counts</strong>: CDC suppresses weekly counts under 10; small states understated. Reported with a well-reported 27-state check.</li></ul>
+<h2>Method and numbers</h2>
+<p>Source: health.cdc_covid_death_rates_state (NCHS provisional, deaths with COVID-19 listed, state of residence, age-adjusted to the 2000 standard), cumulative rows. Cutoffs: 2020-12-12 (first US vaccinations began Dec 14) and 2021-04-17 (just before universal adult eligibility on Apr 19). 50 states; DC and Puerto Rico excluded (DC would be 120 to 300, not changing the extremes at the end; PR 142).</p><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s5"><table><tr><th><label class="srth" for="s2-t1-s1">Cutoff<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s2">Mean<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">SD<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">Min<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s5">Max<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>Dec 12 2020</td><td>76.9</td><td>30.9</td><td>13.5</td><td>140.4</td></tr><tr><td>Apr 17 2021</td><td>131.1</td><td>44.7</td><td>23.6</td><td>210.8</td></tr><tr><td>Sep 12 2026</td><td>306.4</td><td>71.8</td><td>116.8</td><td>472.2</td></tr><tr><td>Added after Apr 17 2021</td><td>175.3</td><td>44.3</td><td>93.2</td><td>285.7</td></tr></tbody><tbody class="srt s1"><tr><td>Apr 17 2021</td><td>131.1</td><td>44.7</td><td>23.6</td><td>210.8</td></tr><tr><td>Added after Apr 17 2021</td><td>175.3</td><td>44.3</td><td>93.2</td><td>285.7</td></tr><tr><td>Sep 12 2026</td><td>306.4</td><td>71.8</td><td>116.8</td><td>472.2</td></tr><tr><td>Dec 12 2020</td><td>76.9</td><td>30.9</td><td>13.5</td><td>140.4</td></tr></tbody><tbody class="srt s2"><tr><td>Sep 12 2026</td><td>306.4</td><td>71.8</td><td>116.8</td><td>472.2</td></tr><tr><td>Added after Apr 17 2021</td><td>175.3</td><td>44.3</td><td>93.2</td><td>285.7</td></tr><tr><td>Apr 17 2021</td><td>131.1</td><td>44.7</td><td>23.6</td><td>210.8</td></tr><tr><td>Dec 12 2020</td><td>76.9</td><td>30.9</td><td>13.5</td><td>140.4</td></tr></tbody><tbody class="srt s3"><tr><td>Sep 12 2026</td><td>306.4</td><td>71.8</td><td>116.8</td><td>472.2</td></tr><tr><td>Apr 17 2021</td><td>131.1</td><td>44.7</td><td>23.6</td><td>210.8</td></tr><tr><td>Added after Apr 17 2021</td><td>175.3</td><td>44.3</td><td>93.2</td><td>285.7</td></tr><tr><td>Dec 12 2020</td><td>76.9</td><td>30.9</td><td>13.5</td><td>140.4</td></tr></tbody><tbody class="srt s4"><tr><td>Sep 12 2026</td><td>306.4</td><td>71.8</td><td>116.8</td><td>472.2</td></tr><tr><td>Added after Apr 17 2021</td><td>175.3</td><td>44.3</td><td>93.2</td><td>285.7</td></tr><tr><td>Apr 17 2021</td><td>131.1</td><td>44.7</td><td>23.6</td><td>210.8</td></tr><tr><td>Dec 12 2020</td><td>76.9</td><td>30.9</td><td>13.5</td><td>140.4</td></tr></tbody><tbody class="srt s5"><tr><td>Sep 12 2026</td><td>306.4</td><td>71.8</td><td>116.8</td><td>472.2</td></tr><tr><td>Added after Apr 17 2021</td><td>175.3</td><td>44.3</td><td>93.2</td><td>285.7</td></tr><tr><td>Apr 17 2021</td><td>131.1</td><td>44.7</td><td>23.6</td><td>210.8</td></tr><tr><td>Dec 12 2020</td><td>76.9</td><td>30.9</td><td>13.5</td><td>140.4</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>Variance share (cutoff variance / final variance): 18.5% for Dec 2020, 38.8% for Apr 2021. The post-Apr-2021 increment alone has SD 44.3, as large as the whole pre-April spread, and is only weakly correlated with the earlier rate (r=0.30): states hit hard early (Northeast, Louisiana, Dakotas) were not the ones hit hardest later (Kentucky, West Virginia, Oklahoma, Wyoming, which rose from mid or low levels). Pre-vaccine rank leaders: New Jersey, New York, South Dakota, North Dakota, Mississippi, Louisiana. Final leaders: Mississippi, Kentucky, Oklahoma, New Mexico, West Virginia.</p><p>Caveats: cumulative rates are not annualized and cover very different durations (9 months versus 6 years), so absolute SD growth partly reflects accumulation time; the proportional spread (coefficient of variation 0.40 pre-vaccine, 0.33 at Apr 2021, 0.23 now) actually narrowed. Deaths are provisional, with COVID listed as underlying or contributing cause; early-2020 testing undercounts hit states unevenly. This is descriptive, not causal: differences after vaccines mix vaccine uptake, variants, age and comorbidity beyond age adjustment, and later waves. I did not test drivers.</p>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>10 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 8 rows — 537 ms</summary><pre><code>SELECT year, cause_name, full_cause_name, count(*) n, count(distinct state) st, count(distinct week_ending_date) wk, sum(cast(deaths as double)) d FROM health.cdc_mortality WHERE source_type='weekly' AND year&gt;='2020' AND state='United States' GROUP BY year, cause_name, full_cause_name ORDER BY 1,2</code></pre></details>
-<details class="sqltoggle"><summary>query — 5 rows — 486 ms</summary><pre><code>SELECT geography, state, county, year, population FROM census.pep_population WHERE (county IS NULL OR county='' OR county='000') AND year=2021 ORDER BY state FETCH FIRST 5 ROWS ONLY</code></pre></details>
-<details class="sqltoggle"><summary>query — 12 rows — 485 ms</summary><pre><code>SELECT state, count(*) n, min(week_ending_date) mn, max(week_ending_date) mx, sum(case when deaths is null then 1 else 0 end) nulls FROM health.cdc_mortality WHERE source_type='weekly' AND cause_name='COVID-19' AND year&gt;='2020' GROUP BY state ORDER BY nulls DESC FETCH FIRST 12 ROWS ONLY</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>WITH w AS (SELECT CASE WHEN state='New York City' THEN 'New York' ELSE state END st, week_ending_date wd, cast(deaths as double) d FROM health.cdc_mortality WHERE source_type='weekly' AND cause_name='COVID-19' AND state NOT IN ('United States','Puerto Rico')), p AS (SELECT geo_name st, year, population pop FROM census.pep_population WHERE geography='state' AND year IN (2020,2021,2022,2023)), a AS (SELECT st, sum(CASE WHEN wd&lt;='2020-12-31' THEN d END) pre_lo, sum(CASE WHEN wd&lt;='2020-12-31' AND d IS NULL THEN 9 ELSE 0 END)+sum(CASE WHEN wd&lt;='2020-12-31' THEN d END) pre_hi, sum(CASE WHEN wd&gt;='2021-01-01' AND wd&lt;='2021-12-31' THEN d END) y21_lo, sum(CASE WHEN wd&gt;='2021-01-01' AND wd&lt;='2021-12-31' AND d IS NULL THEN 9 ELSE 0 END)+sum(CASE WHEN wd&gt;='2021-01-01' AND wd&lt;='2021-12-31' THEN d END) y21_hi, sum(CASE WHEN wd&gt;='2022-01-01' THEN d END) y2223_lo, sum(CASE WHEN wd&gt;='2022-01-01' AND d IS NULL THEN 9 ELSE 0 END)+sum(CASE WHEN wd&gt;='2022-01-01' THEN d END) y2223_hi FROM w GROUP BY st) SELECT a.st, a.pre_lo, a.pre_hi, a.y21_lo, a.y21_hi, a.y2223_lo, a.y2223_hi, p20.pop p20, p21.pop p21, p22.pop p22 FROM a JOIN p p20 ON p20.st=a.st AND p20.year=2020 JOIN p p21 ON p21.st=a.st AND p21.year=2021 JOIN p p22 ON p22.st=a.st AND p22.year=2022</code></pre></details>
-<details class="sqltoggle"><summary>query — 51 rows — 7415 ms</summary><pre><code>SELECT CASE WHEN state='New York City' THEN 'New York' ELSE state END st, sum(CASE WHEN week_ending_date&lt;='2020-12-31' THEN cast(deaths as double) END) pre_lo, sum(CASE WHEN week_ending_date&lt;='2020-12-31' AND deaths IS NULL THEN 1 ELSE 0 END) pre_nulls, sum(CASE WHEN week_ending_date BETWEEN '2021-01-01' AND '2021-12-31' THEN cast(deaths as double) END) y21_lo, sum(CASE WHEN week_ending_date BETWEEN '2021-01-01' AND '2021-12-31' AND deaths IS NULL THEN 1 ELSE 0 END) y21_nulls, sum(CASE WHEN week_ending_date&gt;='2022-01-01' THEN cast(deaths as double) END) y2223_lo, sum(CASE WHEN week_ending_date&gt;='2022-01-01' AND deaths IS NULL THEN 1 ELSE 0 END) y2223_nulls FROM health.cdc_mortality WHERE source_type='weekly' AND cause_name='COVID-19' AND state NOT IN ('United States','Puerto Rico') GROUP BY CASE WHEN state='New York City' THEN 'New York' ELSE state END ORDER BY 1</code></pre></details>
-<details class="sqltoggle"><summary>query — 156 rows — 1031 ms</summary><pre><code>SELECT geo_name, year, population FROM census.pep_population WHERE geography='state' AND year IN (2020,2021,2022) ORDER BY geo_name, year</code></pre></details>
-<details class="sqltoggle"><summary>query — 52 rows — 7730 ms</summary><pre><code>WITH p AS (SELECT geo_name st, max(CASE WHEN year=2020 THEN population END) a, max(CASE WHEN year=2021 THEN population END) b, max(CASE WHEN year=2022 THEN population END) c FROM census.pep_population WHERE geography='state' GROUP BY geo_name) SELECT st, a, b, c FROM p ORDER BY st</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 1202 ms</summary><pre><code>WITH d AS (SELECT CASE WHEN state='New York City' THEN 'New York' ELSE state END st, sum(CASE WHEN week_ending_date&lt;='2020-12-31' THEN cast(deaths as double) END) pre, sum(CASE WHEN week_ending_date BETWEEN '2021-01-01' AND '2021-12-31' THEN cast(deaths as double) END) y21, sum(CASE WHEN week_ending_date&gt;='2022-01-01' THEN cast(deaths as double) END) y23 FROM health.cdc_mortality WHERE source_type='weekly' AND cause_name='COVID-19' GROUP BY CASE WHEN state='New York City' THEN 'New York' ELSE state END), p AS (SELECT geo_name st, max(CASE WHEN year=2020 THEN population END) a, max(CASE WHEN year=2021 THEN population END) b, max(CASE WHEN year=2022 THEN population END) c FROM census.pep_population WHERE geography='state' GROUP BY geo_name), r AS (SELECT d.st, pre*1e5/a r0, y21*1e5/b r1, y23*1e5/c r2 FROM d JOIN p ON d.st=p.st WHERE d.st&lt;&gt;'Puerto Rico') SELECT count(*) n, avg(r0) m0, stddev_samp(r0) s0, min(r0) mn0, max(r0) mx0, avg(r1) m1, stddev_samp(r1) s1, avg(r2) m2, stddev_samp(r2) s2, avg(r1+r2) mp, stddev_samp(r1+r2) sp, min(r1+r2) mnp, max(r1+r2) mxp, avg(r0+r1+r2) mt, stddev_samp(r0+r1+r2) sdt, min(r0+r1+r2) mnt, max(r0+r1+r2) mxt, corr(r0,r1+r2) c, var_samp(r0) v0, var_samp(r1+r2) vp, covar_samp(r0,r1+r2) cv FROM r</code></pre></details>
-<details class="sqltoggle"><summary>query — 51 rows — 943 ms</summary><pre><code>WITH d AS (SELECT CASE WHEN state='New York City' THEN 'New York' ELSE state END st, sum(CASE WHEN week_ending_date&lt;='2020-12-31' THEN cast(deaths as double) END) pre, sum(CASE WHEN week_ending_date BETWEEN '2021-01-01' AND '2021-12-31' THEN cast(deaths as double) END) y21, sum(CASE WHEN week_ending_date&gt;='2022-01-01' THEN cast(deaths as double) END) y23, sum(CASE WHEN deaths IS NULL THEN 1 ELSE 0 END) nn FROM health.cdc_mortality WHERE source_type='weekly' AND cause_name='COVID-19' GROUP BY CASE WHEN state='New York City' THEN 'New York' ELSE state END), p AS (SELECT geo_name st, max(CASE WHEN year=2020 THEN population END) a, max(CASE WHEN year=2021 THEN population END) b, max(CASE WHEN year=2022 THEN population END) c FROM census.pep_population WHERE geography='state' GROUP BY geo_name) SELECT d.st, round(pre*1e5/a,0) r0, round(y21*1e5/b,0) r1, round(y23*1e5/c,0) r2, round((pre*1e5/a)+(y21*1e5/b)+(y23*1e5/c),0) tot, nn FROM d JOIN p ON d.st=p.st WHERE d.st&lt;&gt;'Puerto Rico' ORDER BY tot DESC</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 941 ms</summary><pre><code>WITH d AS (SELECT CASE WHEN state='New York City' THEN 'New York' ELSE state END st, sum(CASE WHEN week_ending_date&lt;='2020-12-31' THEN cast(deaths as double) END) pre, sum(CASE WHEN week_ending_date BETWEEN '2021-01-01' AND '2021-12-31' THEN cast(deaths as double) END) y21, sum(CASE WHEN week_ending_date&gt;='2022-01-01' THEN cast(deaths as double) END) y23, sum(CASE WHEN deaths IS NULL THEN 1 ELSE 0 END) nn FROM health.cdc_mortality WHERE source_type='weekly' AND cause_name='COVID-19' GROUP BY CASE WHEN state='New York City' THEN 'New York' ELSE state END), p AS (SELECT geo_name st, max(CASE WHEN year=2020 THEN population END) a, max(CASE WHEN year=2021 THEN population END) b, max(CASE WHEN year=2022 THEN population END) c FROM census.pep_population WHERE geography='state' GROUP BY geo_name), r AS (SELECT d.st, pre*1e5/a r0, y21*1e5/b r1, y23*1e5/c r2 FROM d JOIN p ON d.st=p.st WHERE d.nn&lt;=30 AND d.st&lt;&gt;'Puerto Rico') SELECT count(*) n, avg(r0) m0, stddev_samp(r0) s0, min(r0) mn0, max(r0) mx0, avg(r1+r2) mp, stddev_samp(r1+r2) sp, min(r1+r2) mnp, max(r1+r2) mxp, avg(r0+r1+r2) mt, stddev_samp(r0+r1+r2) sdt, min(r0+r1+r2) mnt, max(r0+r1+r2) mxt, corr(r0,r1+r2) c, var_samp(r0) v0, var_samp(r1+r2) vp, covar_samp(r0,r1+r2) cv FROM r</code></pre></details>
+<p>3 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 3 rows — 2578 ms</summary><pre><code>SELECT * FROM health.cdc_covid_death_rates_state WHERE period_type='cumulative' ORDER BY period_end DESC FETCH FIRST 3 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 52 rows — 2160 ms</summary><pre><code>SELECT a.state_name, a.age_adjusted_rate AS aa_dec20, b.age_adjusted_rate AS aa_apr21, c.age_adjusted_rate AS aa_now, a.crude_rate c_dec20, b.crude_rate c_apr21, c.crude_rate c_now, c.covid_deaths FROM health.cdc_covid_death_rates_state a JOIN health.cdc_covid_death_rates_state b ON a.state_name=b.state_name AND b.period_type='cumulative' AND b.period_end='2021-04-17' JOIN health.cdc_covid_death_rates_state c ON a.state_name=c.state_name AND c.period_type='cumulative' AND c.period_end='2026-09-12' WHERE a.period_type='cumulative' AND a.period_end='2020-12-12' AND a.geo_level='state' ORDER BY a.state_name</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1483 ms</summary><pre><code>WITH t AS (SELECT a.state_name, a.age_adjusted_rate x20, b.age_adjusted_rate x21, c.age_adjusted_rate xn FROM health.cdc_covid_death_rates_state a JOIN health.cdc_covid_death_rates_state b ON a.state_name=b.state_name AND b.period_type='cumulative' AND b.period_end='2021-04-17' JOIN health.cdc_covid_death_rates_state c ON a.state_name=c.state_name AND c.period_type='cumulative' AND c.period_end='2026-09-12' WHERE a.period_type='cumulative' AND a.period_end='2020-12-12' AND a.geo_level='state' AND a.state_name NOT IN ('Puerto Rico','District of Columbia'))
+SELECT count(*) n, min(xn) mn, max(xn) mx, stddev_samp(xn) sd_now, stddev_samp(x20) sd20, stddev_samp(x21) sd21, stddev_samp(xn-x21) sd_post21, stddev_samp(xn-x20) sd_post20, avg(xn) avg_now, avg(x20) avg20, avg(x21) avg21, corr(x20,xn) r20, corr(x21,xn) r21, corr(xn-x21,x21) r_post_pre21, max(x20) mx20, min(x20) mn20, max(x21) mx21, min(x21) mn21, max(xn-x21) mxp, min(xn-x21) mnp, var_samp(x21)/var_samp(xn) v21, var_samp(x20)/var_samp(xn) v20, var_samp(xn-x21)/var_samp(xn) vp21 FROM t</code></pre></details>
 
-</section>
-<section class="sources">
-<h2>Sources</h2>
-<ol>
-<li><a href="https://data.cdc.gov/resource/muzy-jte6">health.cdc_mortality (CDC/NCHS weekly provisional deaths by state)</a></li>
-<li><a href="https://www.census.gov/programs-surveys/popest.html">census.pep_population (Census PEP state population 2020-2022)</a></li>
-</ol>
 </section>
 <footer>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>

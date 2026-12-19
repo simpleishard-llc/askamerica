@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Federal land burned about 3.4 times as much per acre as other land in 2020-2025, but only about 1.6 times in the 12 western states</title>
+<title>Federally managed land burned about 3.4 times as much per acre as non-federal land in 2020-2025, about 5 times outside Alaska, and the gap has narrowed since 2022</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -107,8 +107,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Federal land burned about 3.4 times as much per acre as other land in 2020-2025, but only about 1.6 times in the 12 western states</h1>
-<p class="subtitle">NIFC WFIGS wildfire perimeters 2020-2025 (WF only) over CRS R42346 federal acreage (FY2024); burn-per-acre ratio</p>
+<h1>Federally managed land burned about 3.4 times as much per acre as non-federal land in 2020-2025, about 5 times outside Alaska, and the gap has narrowed since 2022</h1>
+<p class="subtitle">NIFC WFIGS wildfire acres by point-of-origin owner, 2020-2025, divided by CRS R42346 acreage; states only</p>
 </header>
 <figure class="board">
 <!--
@@ -128,7 +128,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 570" width="880" height="570" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 732" width="880" height="732" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -155,66 +155,152 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="570" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Burned share of land, 2020-2025</text>
-  <rect class="panel-edge" x="20" y="64" width="412" height="454" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="64" width="412" height="454" viewBox="0 0 412 454" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="454" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Burned acres per 100 acres of land</text>
-    <g id="p1-gridlines">
-      <line class="grid" x1="138" y1="56" x2="138" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-0" class="tick" x="138" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.00</text>
-      <line class="grid" x1="201" y1="56" x2="201" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-1" class="tick" x="201" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1.00</text>
-      <line class="grid" x1="264" y1="56" x2="264" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-2" class="tick" x="264" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2.00</text>
-      <line class="grid" x1="327" y1="56" x2="327" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-3" class="tick" x="327" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">3.00</text>
-      <line class="grid" x1="390" y1="56" x2="390" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-value-tick-4" class="tick" x="390" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">4.00</text>
-    </g>
-    <g id="p1-axes">
-      <line class="axis" x1="138" y1="56" x2="138" y2="400" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="138" y1="400" x2="390" y2="400" stroke="#9ca3af" stroke-width="1"/>
-    </g>
-    <g id="p1-category-axis-labels">
-      <text id="p1-xtick-us-federal-5-agencies" class="tick" x="130" y="103" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">US federal (5 agencies)</text>
-      <text id="p1-xtick-us-other-land" class="tick" x="130" y="189" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">US other land</text>
-      <text id="p1-xtick-west12-federal" class="tick" x="130" y="275" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">West12 federal</text>
-      <text id="p1-xtick-west12-other" class="tick" x="130" y="361" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">West12 other</text>
-    </g>
-    <g id="p1-series-burned" class="series">
-      <g class="hover">
-        <title>US federal (5 agencies) — % burned: 3.39</title>
-        <rect id="p1-mark-burned-us-federal-5-agencies" class="bar" x="138" y="71.48" width="213.57" height="54.04" fill="#2563eb"/>
-        <rect class="hit" x="138" y="71.48" width="252" height="54.04" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>US other land — % burned: 0.99</title>
-        <rect id="p1-mark-burned-us-other-land" class="bar" x="138" y="157.48" width="62.37" height="54.04" fill="#2563eb"/>
-        <rect class="hit" x="138" y="157.48" width="252" height="54.04" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>West12 federal — % burned: 3.55</title>
-        <rect id="p1-mark-burned-west12-federal" class="bar" x="138" y="243.48" width="223.65" height="54.04" fill="#2563eb"/>
-        <rect class="hit" x="138" y="243.48" width="252" height="54.04" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>West12 other — % burned: 2.25</title>
-        <rect id="p1-mark-burned-west12-other" class="bar" x="138" y="329.48" width="141.75" height="54.04" fill="#2563eb"/>
-        <rect class="hit" x="138" y="329.48" width="252" height="54.04" fill="#000" fill-opacity="0"/>
-      </g>
-    </g>
-    <g id="p1-annotations"><!-- panel annotations --></g>
-  </svg>
-  <g id="p2-stat">
-  <rect class="panel-edge" x="448" y="237" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="464" y="273" fill="#6b7280">National federal/other burn-rate ratio</text>
-  <text class="stat-value" x="464" y="303" fill="#1f2328">3.4x</text>
-  <text class="stat-delta" x="464" y="323" fill="#6b7280">West 12 states: 1.6x</text>
+  <rect class="dash-bg" x="0" y="0" width="880" height="732" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Federal vs non-federal wildfire burn rate</text>
+  <g id="p1-stat">
+  <rect class="panel-edge" x="20" y="160" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="36" y="196" fill="#6b7280">Federal / non-federal burn rate, 2020-25</text>
+  <text class="stat-value" x="36" y="226" fill="#1f2328">3.4x</text>
+  <text class="stat-delta" x="36" y="246" fill="#059669">5.4x excluding Alaska</text>
   </g>
+  <rect class="panel-edge" x="448" y="64" width="412" height="300" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="448" y="64" width="412" height="300" viewBox="0 0 412 300" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="300" class="chart-bg" fill="#ffffff"/>
+    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Ratio of federal to non-federal burn rate</text>
+    <g id="p2-gridlines">
+      <line class="grid" x1="124" y1="56" x2="124" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-0" class="tick" x="124" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
+      <line class="grid" x1="162.83" y1="56" x2="162.83" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-1" class="tick" x="162.83" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1</text>
+      <line class="grid" x1="201.67" y1="56" x2="201.67" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-2" class="tick" x="201.67" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2</text>
+      <line class="grid" x1="240.50" y1="56" x2="240.50" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-3" class="tick" x="240.50" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">3</text>
+      <line class="grid" x1="279.33" y1="56" x2="279.33" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-4" class="tick" x="279.33" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">4</text>
+      <line class="grid" x1="318.17" y1="56" x2="318.17" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-5" class="tick" x="318.17" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">5</text>
+      <line class="grid" x1="357" y1="56" x2="357" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p2-value-tick-6" class="tick" x="357" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">6</text>
+    </g>
+    <g id="p2-axes">
+      <line class="axis" x1="124" y1="56" x2="124" y2="232" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="124" y1="232" x2="357" y2="232" stroke="#9ca3af" stroke-width="1"/>
+    </g>
+    <text id="p2-value-axis-title" class="axis-title" x="240.50" y="276" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">x non-federal rate</text>
+    <g id="p2-category-axis-labels">
+      <text id="p2-xtick-all-states" class="tick" x="116" y="82" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">All states</text>
+      <text id="p2-xtick-excl-alaska" class="tick" x="116" y="126" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Excl. Alaska</text>
+      <text id="p2-xtick-11-western-states" class="tick" x="116" y="170" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">11 Western states</text>
+      <text id="p2-xtick-median-state-n-47" class="tick" x="116" y="214" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Median state (n=47)</text>
+    </g>
+    <g id="p2-series-ratio" class="series">
+      <g class="hover">
+        <title>All states — Ratio: 3.44</title>
+        <rect id="p2-mark-ratio-all-states" class="bar" x="124" y="63.92" width="133.59" height="27.16" fill="#2563eb"/>
+        <rect class="hit" x="124" y="63.92" width="233" height="27.16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p2-value-ratio-all-states" class="value-label" x="261.59" y="82" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">3.44</text>
+      <g class="hover">
+        <title>Excl. Alaska — Ratio: 5.39</title>
+        <rect id="p2-mark-ratio-excl-alaska" class="bar" x="124" y="107.92" width="209.31" height="27.16" fill="#2563eb"/>
+        <rect class="hit" x="124" y="107.92" width="233" height="27.16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p2-value-ratio-excl-alaska" class="value-label" x="337.31" y="126" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">5.39</text>
+      <g class="hover">
+        <title>11 Western states — Ratio: 2.57</title>
+        <rect id="p2-mark-ratio-11-western-states" class="bar" x="124" y="151.92" width="99.80" height="27.16" fill="#2563eb"/>
+        <rect class="hit" x="124" y="151.92" width="233" height="27.16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p2-value-ratio-11-western-states" class="value-label" x="227.80" y="170" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">2.57</text>
+      <g class="hover">
+        <title>Median state (n=47) — Ratio: 4.81</title>
+        <rect id="p2-mark-ratio-median-state-n-47" class="bar" x="124" y="195.92" width="186.79" height="27.16" fill="#2563eb"/>
+        <rect class="hit" x="124" y="195.92" width="233" height="27.16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p2-value-ratio-median-state-n-47" class="value-label" x="314.79" y="214" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">4.81</text>
+    </g>
+    <g id="p2-annotations"><!-- panel annotations --></g>
+  </svg>
+  <rect class="panel-edge" x="20" y="380" width="412" height="300" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="380" width="412" height="300" viewBox="0 0 412 300" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="300" class="chart-bg" fill="#ffffff"/>
+    <text id="p3-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Federal share of acres burned by year</text>
+    <g id="p3-gridlines">
+      <line class="grid" x1="60" y1="246" x2="390" y2="246" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-0" class="tick" x="52" y="250" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="60" y1="222.25" x2="390" y2="222.25" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-1" class="tick" x="52" y="226.25" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
+      <line class="grid" x1="60" y1="198.50" x2="390" y2="198.50" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-2" class="tick" x="52" y="202.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20</text>
+      <line class="grid" x1="60" y1="174.75" x2="390" y2="174.75" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-3" class="tick" x="52" y="178.75" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">30</text>
+      <line class="grid" x1="60" y1="151" x2="390" y2="151" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-4" class="tick" x="52" y="155" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">40</text>
+      <line class="grid" x1="60" y1="127.25" x2="390" y2="127.25" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-5" class="tick" x="52" y="131.25" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">50</text>
+      <line class="grid" x1="60" y1="103.50" x2="390" y2="103.50" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-6" class="tick" x="52" y="107.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">60</text>
+      <line class="grid" x1="60" y1="79.75" x2="390" y2="79.75" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-7" class="tick" x="52" y="83.75" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">70</text>
+      <line class="grid" x1="60" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-8" class="tick" x="52" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">80</text>
+    </g>
+    <g id="p3-axes">
+      <line class="axis" x1="60" y1="56" x2="60" y2="246" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="60" y1="246" x2="390" y2="246" stroke="#9ca3af" stroke-width="1"/>
+    </g>
+    <text id="p3-y-axis-title" class="axis-title" x="14" y="151" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 151)">% of acres</text>
+    <g id="p3-x-axis-labels">
+      <text id="p3-xtick-2020" class="tick" x="87.50" y="264" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2020</text>
+      <text id="p3-xtick-2021" class="tick" x="142.50" y="264" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2021</text>
+      <text id="p3-xtick-2022" class="tick" x="197.50" y="264" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2022</text>
+      <text id="p3-xtick-2023" class="tick" x="252.50" y="264" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2023</text>
+      <text id="p3-xtick-2024" class="tick" x="307.50" y="264" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2024</text>
+      <text id="p3-xtick-2025" class="tick" x="362.50" y="264" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2025</text>
+    </g>
+    <g id="p3-series-federal-share" class="series">
+      <g class="hover">
+        <title>2020 — Federal share %: 66</title>
+        <rect id="p3-mark-federal-share-2020" class="bar" x="69.90" y="89.25" width="34.20" height="156.75" fill="#2563eb"/>
+        <rect class="hit" x="69.90" y="56" width="34.20" height="190" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p3-value-federal-share-2020" class="value-label" x="87" y="85.25" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">66</text>
+      <g class="hover">
+        <title>2021 — Federal share %: 73</title>
+        <rect id="p3-mark-federal-share-2021" class="bar" x="124.90" y="72.63" width="34.20" height="173.38" fill="#2563eb"/>
+        <rect class="hit" x="124.90" y="56" width="34.20" height="190" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p3-value-federal-share-2021" class="value-label" x="142" y="68.63" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">73</text>
+      <g class="hover">
+        <title>2022 — Federal share %: 46</title>
+        <rect id="p3-mark-federal-share-2022" class="bar" x="179.90" y="136.75" width="34.20" height="109.25" fill="#2563eb"/>
+        <rect class="hit" x="179.90" y="56" width="34.20" height="190" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p3-value-federal-share-2022" class="value-label" x="197" y="132.75" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">46</text>
+      <g class="hover">
+        <title>2023 — Federal share %: 44</title>
+        <rect id="p3-mark-federal-share-2023" class="bar" x="234.90" y="141.50" width="34.20" height="104.50" fill="#2563eb"/>
+        <rect class="hit" x="234.90" y="56" width="34.20" height="190" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p3-value-federal-share-2023" class="value-label" x="252" y="137.50" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">44</text>
+      <g class="hover">
+        <title>2024 — Federal share %: 44</title>
+        <rect id="p3-mark-federal-share-2024" class="bar" x="289.90" y="141.50" width="34.20" height="104.50" fill="#2563eb"/>
+        <rect class="hit" x="289.90" y="56" width="34.20" height="190" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p3-value-federal-share-2024" class="value-label" x="307" y="137.50" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">44</text>
+      <g class="hover">
+        <title>2025 — Federal share %: 52</title>
+        <rect id="p3-mark-federal-share-2025" class="bar" x="344.90" y="122.50" width="34.20" height="123.50" fill="#2563eb"/>
+        <rect class="hit" x="344.90" y="56" width="34.20" height="190" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p3-value-federal-share-2025" class="value-label" x="362" y="118.50" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">52</text>
+    </g>
+    <g id="p3-annotations"><!-- panel annotations --></g>
+  </svg>
   <g id="brand">
-  <svg x="20" y="529" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="691" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -223,40 +309,35 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="544" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="706" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:55621/a/869289bd0ee686e32cb82ff6d215ddf9.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:55429/a/e2c1f89381aa9dfdda6c41ad214a76ca.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Answer</h2>
-<p>Per acre, land managed by the five big federal agencies (USFS, BLM, NPS, FWS, DOD) burned about <strong>3.4 times</strong> as much as all other land in 2020-2025: 20.9M burned acres on 615M federal acres (3.4%) versus 16.4M on about 1,655M other acres (1.0%). That national ratio is inflated by geography. Within the 12 western states the ratio is <strong>1.6x</strong> (20.2M/568M vs 12.4M/551M). In 40 of 47 states with both kinds of fire, federal land burned more per acre, but the ratio is below 1 in Alaska (0.46), Wyoming (0.96), Hawaii, Wisconsin, Maine, Maryland, Vermont, and near 1 in Montana (1.06), Washington (1.07), Nevada (1.14). Large ratios (NM 15x, CO 9x, AZ 4.8x, ID 3.4x, CA 2.7x, OR 2.1x) are the fire-prone interior West.</p>
+<p>Federally managed land burns at roughly <strong>3.4 times</strong> the per-acre rate of everything else (2020-2025 wildfire acres, pooled over 47 states). Excluding Alaska it is <strong>5.4 times</strong>. Within states, federal land burned faster than non-federal land in 41 of 47 states (median ratio 4.8). In the 11 Western states it is <strong>2.6 times</strong>. Federal land is about 27% of US acreage but took 56% of burned acres. The gap has narrowed: federal land was 66-73% of burned acres in 2020-21 but 44-52% in 2022-25.</p>
 </section>
 <section>
-<h2>Method and caveats</h2>
-<ul><li>Numerator: wildfire (WF) perimeter acres, COALESCE(gis_acres, incident_size_acres), grouped by point-of-origin owner category. Federal = USFS, BLM, NPS, USFWS, DOD to match the CRS denominator. Everything else (private, state, tribal, BIA, other federal) is the comparison group; it is not purely state and private land.</li><li>Excluded: 3 wildfire perimeters with no state FIPS (21 acres total) were left out by the state_fips IS NOT NULL filter; they change nothing at the reported precision. Also, 3 states (DE, RI, DC) have no usable ratio and are absent from the 47-state count because they lack fires on one side or federal acreage.</li><li>Fire is assigned to the owner at the point of origin, not by area burned per owner, so fires that cross ownership lines are credited whole to the origin owner.</li><li>WFIGS perimeters are complete only from 2020; 2020-2025 is six years. Prescribed burns excluded. Federal acreage is a single FY2024 snapshot.</li><li>Eastern states have tiny federal acreage and few fires, so state ratios there (up to 400x) are unstable; I rely on pooled ratios and the sign count (40 of 47 above 1). No formal paired test or aridity control was run, so this is descriptive, not causal. Federal land is also more remote, steeper and forested, and the West is drier.</li></ul>
+<h2>Method</h2>
+<p>Numerator: incident acres of wildfires (type WF) by point-of-origin owner, <code>disasters.wildfire_occurrence_by_owner_year</code>, 2020-2025. Federal: 23.6M acres. Private plus Other (state, tribal, county, city): 18.4M acres. Denominator: <code>lands.federal_land_acreage_by_state</code> (CRS R42346): 615M federal acres (BLM, USFS, FWS, NPS, DOD) and 1,651M acres for everything else. Ratio = (federal burned / federal acres) / (non-federal burned / non-federal acres), computed within each state and then pooled, so ownership is separated from geography.</p><table><tr><th>Group</th><th>Ratio</th><th>States with ratio over 1</th></tr><tr><td>All states with data (n=47)</td><td>3.44 pooled, 4.81 median</td><td>41</td></tr><tr><td>Excluding Alaska (n=46)</td><td>5.39 pooled, 5.21 median</td><td>41</td></tr><tr><td>11 Western states</td><td>2.57 pooled, 2.62 median</td><td>10</td></tr></table><p><strong>Exclusions.</strong> Alaska (AK) is excluded in the second row: the pooled ratio is 3.44 with AK and 5.39 without it, because AK has 222M federal acres but much of its burning is on state, Native and other land. DC (District of Columbia) is excluded from every row as a city, not a state. The base also drops any state with zero federal or zero non-federal burned acres (small eastern states such as DE, RI and CT).</p>
+</section>
+<section>
+<h2>Caveats</h2>
+<ul><li>The federal denominator counts only five agencies. Federal burn includes BIA, Bureau of Reclamation and others, so the numerator is somewhat broader than the denominator, which inflates the ratio slightly. The non-federal denominator also includes tribal land and unmapped federal land.</li><li>I could not split state from private. Non-federal means private, state, tribal and local land combined.</li><li>Owner is the ignition point, not where the fire spread. Owner fields are optional in reporting, so unreported owners drop out, which can bias either side.</li><li>This is descriptive. Federal land is higher, steeper, more forested and less grazed or farmed, and suppression policy differs. I did not control for these and ran no significance test. The yearly range is wide, so six years is short. Years before 2020 have incomplete owner coding and were left out of the headline.</li><li>Prescribed burns are excluded.</li></ul>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Separate state and private land</strong>: Denominator cannot split state vs private acreage; comparison group is all non-five-agency land.</li></ul>
+<ul><li><strong>Separate state vs private rates</strong>: No state-by-state split of non-federal acreage denominator exists; non-federal is private, state, tribal and other combined.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>6 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 22 rows — 1228 ms</summary><pre><code>SELECT fire_year, landowner_kind, count(*) n, sum(coalesce(gis_acres,incident_size_acres)) acres FROM disasters.wildfire_perimeters WHERE incident_type_category='WF' AND fire_year BETWEEN 2020 AND 2025 GROUP BY fire_year, landowner_kind ORDER BY 1,2</code></pre></details>
-<details class="sqltoggle"><summary>query — 3 rows — 2032 ms</summary><pre><code>SELECT * FROM lands.federal_land_acreage_by_state FETCH FIRST 3 ROWS ONLY</code></pre></details>
-<details class="sqltoggle"><summary>query — 41 rows — 509 ms</summary><pre><code>SELECT landowner_kind, landowner_category, count(*) n, sum(coalesce(gis_acres,incident_size_acres)) acres FROM disasters.wildfire_perimeters WHERE incident_type_category='WF' AND fire_year BETWEEN 2020 AND 2025 GROUP BY landowner_kind, landowner_category ORDER BY acres DESC</code></pre></details>
-<details class="sqltoggle"><summary>query — 47 rows — 2166 ms</summary><pre><code>WITH b AS (SELECT state_fips, sum(CASE WHEN landowner_category IN ('USFS','BLM','NPS','USFWS','DOD') THEN coalesce(gis_acres,incident_size_acres) ELSE 0 END) fed_burn, sum(CASE WHEN landowner_category IN ('USFS','BLM','NPS','USFWS','DOD') THEN 0 ELSE coalesce(gis_acres,incident_size_acres) END) non_burn FROM disasters.wildfire_perimeters WHERE incident_type_category='WF' AND fire_year BETWEEN 2020 AND 2025 AND state_fips IS NOT NULL GROUP BY state_fips) SELECT l.state_abbr, b.fed_burn, b.non_burn, l.federal_acres, l.state_total_acres - l.federal_acres non_acres, (b.fed_burn/l.federal_acres)/(b.non_burn/(l.state_total_acres-l.federal_acres)) ratio FROM b JOIN lands.federal_land_acreage_by_state l ON l.state_fips=b.state_fips WHERE l.federal_acres&gt;0 AND b.non_burn&gt;0 AND b.fed_burn&gt;0 ORDER BY l.state_abbr</code></pre></details>
-<details class="sqltoggle"><summary>query — 2 rows — 1670 ms</summary><pre><code>WITH b AS (SELECT state_fips, sum(CASE WHEN landowner_category IN ('USFS','BLM','NPS','USFWS','DOD') THEN coalesce(gis_acres,incident_size_acres) ELSE 0 END) fed_burn, sum(CASE WHEN landowner_category IN ('USFS','BLM','NPS','USFWS','DOD') THEN 0 ELSE coalesce(gis_acres,incident_size_acres) END) non_burn FROM disasters.wildfire_perimeters WHERE incident_type_category='WF' AND fire_year BETWEEN 2020 AND 2025 AND state_fips IS NOT NULL GROUP BY state_fips) SELECT CASE WHEN l.state_abbr IN ('AK','AZ','CA','CO','ID','MT','NV','NM','OR','UT','WA','WY') THEN 'West12' ELSE 'Other' END grp, sum(b.fed_burn) fb, sum(b.non_burn) nb, sum(l.federal_acres) fa, sum(l.state_total_acres-l.federal_acres) na, (sum(b.fed_burn)/sum(l.federal_acres))/(sum(b.non_burn)/sum(l.state_total_acres-l.federal_acres)) ratio FROM b JOIN lands.federal_land_acreage_by_state l ON l.state_fips=b.state_fips GROUP BY CASE WHEN l.state_abbr IN ('AK','AZ','CA','CO','ID','MT','NV','NM','OR','UT','WA','WY') THEN 'West12' ELSE 'Other' END</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 487 ms</summary><pre><code>SELECT count(*) n, sum(coalesce(gis_acres,incident_size_acres)) acres FROM disasters.wildfire_perimeters WHERE incident_type_category='WF' AND fire_year BETWEEN 2020 AND 2025 AND state_fips IS NULL</code></pre></details>
+<p>4 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 54 rows — 6094 ms</summary><pre><code>SELECT o.state_abbr, SUM(CASE WHEN poo_landowner_kind='Federal' THEN incident_acres END) fed_ac, SUM(CASE WHEN poo_landowner_kind='Private' THEN incident_acres END) priv_ac, SUM(CASE WHEN poo_landowner_kind='Other' THEN incident_acres END) oth_ac, SUM(incident_acres) tot_ac FROM disasters.wildfire_occurrence_by_owner_year o WHERE incident_type_category='WF' AND &quot;year&quot; BETWEEN 2020 AND 2025 AND country='US' GROUP BY o.state_abbr ORDER BY tot_ac DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 51 rows — 5043 ms</summary><pre><code>SELECT s.state_abbr, f.federal_acres, f.state_total_acres FROM lands.federal_land_acreage_by_state f JOIN geo.state_ref s ON s.state_fips=f.state_fips ORDER BY 1</code></pre></details>
+<details class="sqltoggle"><summary>query — 3 rows — 6492 ms</summary><pre><code>WITH b AS (SELECT state_abbr, SUM(CASE WHEN poo_landowner_kind='Federal' THEN incident_acres ELSE 0 END) fb, SUM(CASE WHEN poo_landowner_kind IN ('Private','Other') THEN incident_acres ELSE 0 END) nb FROM disasters.wildfire_occurrence_by_owner_year WHERE incident_type_category='WF' AND &quot;year&quot; BETWEEN 2020 AND 2025 AND country='US' GROUP BY state_abbr), d AS (SELECT s.state_abbr, f.federal_acres fa, f.state_total_acres-f.federal_acres na FROM lands.federal_land_acreage_by_state f JOIN geo.state_ref s ON s.state_fips=f.state_fips), j AS (SELECT b.*, d.fa, d.na, (fb/fa)/(nb/na) ratio FROM b JOIN d USING(state_abbr) WHERE fb&gt;0 AND nb&gt;0 AND d.state_abbr&lt;&gt;'DC') SELECT 'all' k, SUM(fb)/SUM(fa)*1.0/(SUM(nb)/SUM(na)) r, count(*) n, SUM(CASE WHEN ratio&gt;1 THEN 1 ELSE 0 END) gt1, median(ratio) med, SUM(fb) fb, SUM(nb) nb, SUM(fa) fa, SUM(na) na, median(ln(ratio)) mln FROM j UNION ALL SELECT 'exAK', SUM(fb)/SUM(fa)*1.0/(SUM(nb)/SUM(na)), count(*), SUM(CASE WHEN ratio&gt;1 THEN 1 ELSE 0 END), median(ratio), SUM(fb),SUM(nb),SUM(fa),SUM(na),0 FROM j WHERE state_abbr&lt;&gt;'AK' UNION ALL SELECT 'west11', SUM(fb)/SUM(fa)*1.0/(SUM(nb)/SUM(na)), count(*), SUM(CASE WHEN ratio&gt;1 THEN 1 ELSE 0 END), median(ratio), SUM(fb),SUM(nb),SUM(fa),SUM(na),0 FROM j WHERE state_abbr IN ('CA','OR','WA','ID','MT','WY','NV','UT','CO','AZ','NM')</code></pre></details>
+<details class="sqltoggle"><summary>query — 11 rows — 795 ms</summary><pre><code>WITH b AS (SELECT &quot;year&quot;, SUM(CASE WHEN poo_landowner_kind='Federal' THEN incident_acres ELSE 0 END) fb, SUM(CASE WHEN poo_landowner_kind IN ('Private','Other') THEN incident_acres ELSE 0 END) nb FROM disasters.wildfire_occurrence_by_owner_year WHERE incident_type_category='WF' AND &quot;year&quot; BETWEEN 2015 AND 2025 AND country='US' GROUP BY &quot;year&quot;) SELECT &quot;year&quot;, fb, nb, (fb/615200000.0)/(nb/(1.9e9-615200000.0+0)) r FROM b ORDER BY 1</code></pre></details>
 
-</section>
-<section class="sources">
-<h2>Sources</h2>
-<ol>
-<li><a href="https://data-nifc.opendata.arcgis.com/">disasters.wildfire_perimeters (NIFC WFIGS)</a></li>
-<li><a href="https://www.congress.gov/crs-product/R42346">lands.federal_land_acreage_by_state (CRS R42346)</a></li>
-</ol>
 </section>
 <footer>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
