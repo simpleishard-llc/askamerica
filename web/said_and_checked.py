@@ -1072,13 +1072,23 @@ def email_subject(day):
 
 
 EMAIL_GET_STARTED_URL = SITE + "/#download"
+EMAIL_PROVISA_URL = "https://provisa.dev/?utm_source=askamerica.ai&amp;utm_medium=email"
+
+# The line above each day's checks, crediting the data and the platform.
+EMAIL_MASTHEAD = (
+    '<p style="font-size:13px;color:#57606a;margin:0 0 16px">'
+    "Checked against federal data with AskAmerica &middot; "
+    '<a href="%s" style="color:#57606a">Built with Provisa</a></p>' % EMAIL_PROVISA_URL)
 EMAIL_HOW_CHECKED = (
     '<hr style="border:0;border-top:1px solid #d0d7de;margin:24px 0 16px"/>'
     '<p style="font-size:14px;color:#57606a"><strong>How these checks are made.</strong> '
     "Every statement above was checked against AskAmerica&rsquo;s warehouse of government "
     "data, with each figure traced to its primary source. You can query the same data "
     "yourself: ask Claude or any MCP client, or use standard SQL from Python, Java, Node or "
-    'DBeaver. <a href="%s">Get started &rarr;</a></p>' % EMAIL_GET_STARTED_URL)
+    'DBeaver. <a href="%s">Get started &rarr;</a></p>'
+    '<p style="font-size:14px;color:#57606a">Want grounded answers over your own data? '
+    '<a href="%s">Try Provisa, free to evaluate.</a></p>'
+    % (EMAIL_GET_STARTED_URL, EMAIL_PROVISA_URL))
 
 
 def email_html(day):
@@ -1090,8 +1100,8 @@ def email_html(day):
     image = SITE + feed_image_path("all", day["date"])
     alt = "Said & Checked %s: %s" % (day["date"], html.unescape(statements_summary(stmts)))
     return ('<div style="max-width:640px;margin:0 auto;font:16px/1.55 -apple-system,'
-            'BlinkMacSystemFont,\'Segoe UI\',Roboto,sans-serif;color:#1f2328">%s%s</div>'
-            % (_feed_description(stmts, url, image, alt), EMAIL_HOW_CHECKED))
+            'BlinkMacSystemFont,\'Segoe UI\',Roboto,sans-serif;color:#1f2328">%s%s%s</div>'
+            % (EMAIL_MASTHEAD, _feed_description(stmts, url, image, alt), EMAIL_HOW_CHECKED))
 
 
 def send_email(path):

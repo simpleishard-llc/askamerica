@@ -28,3 +28,24 @@ def test_feed_description_has_no_how_checked_block():
     desc = sc._feed_description(day["statements"], "https://askamerica.ai/studies/x/",
                                 "https://askamerica.ai/x.png", "alt")
     assert "How these checks are made." not in desc
+
+
+def test_email_opens_with_built_with_provisa_masthead():
+    body = sc.email_html(_day())
+    inner = body.split(">", 1)[1]
+    assert inner.startswith(sc.EMAIL_MASTHEAD)
+    assert "Checked against federal data with AskAmerica" in sc.EMAIL_MASTHEAD
+    assert "Built with Provisa" in sc.EMAIL_MASTHEAD
+    assert 'href="https://provisa.dev/?utm_source=askamerica.ai&amp;utm_medium=email' in sc.EMAIL_MASTHEAD
+
+
+def test_how_checked_block_invites_provisa_trial():
+    assert "Try Provisa, free to evaluate." in sc.EMAIL_HOW_CHECKED
+    assert 'href="https://provisa.dev/?utm_source=askamerica.ai&amp;utm_medium=email' in sc.EMAIL_HOW_CHECKED
+
+
+def test_feed_description_has_no_masthead():
+    day = _day()
+    desc = sc._feed_description(day["statements"], "https://askamerica.ai/studies/x/",
+                                "https://askamerica.ai/x.png", "alt")
+    assert "Built with Provisa" not in desc
