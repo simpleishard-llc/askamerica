@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>New-drug review time is roughly flat to modestly shorter over twenty years, about 10 months in the 2000s and 8 to 12 months now; the big drop came in the 1990s</title>
+<title>FDA review of new drugs got shorter and steadier: about 13 months pre-2012 to 10-12 months since, while total development time rose</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -107,8 +107,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>New-drug review time is roughly flat to modestly shorter over twenty years, about 10 months in the 2000s and 8 to 12 months now; the big drop came in the 1990s</h1>
-<p class="subtitle">FDA review-time medians from a peer-reviewed 1980-2022 study (PDUFA periods) and trade-press 2022-2024 figures; the AskAmerica warehouse cannot compute review time</p>
+<h1>FDA review of new drugs got shorter and steadier: about 13 months pre-2012 to 10-12 months since, while total development time rose</h1>
 </header>
 <figure class="board">
 <!--
@@ -128,7 +127,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 446" width="880" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 570" width="880" height="570" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -155,170 +154,69 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Median FDA review time for new drugs, months</text>
-  <rect class="panel-edge" x="20" y="64" width="412" height="298" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="64" width="412" height="298" viewBox="0 0 412 298" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="298" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">All new drugs, by PDUFA period</text>
+  <rect class="dash-bg" x="0" y="0" width="880" height="570" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Median FDA review time for new drugs (months)</text>
+  <text class="dash-subtitle" x="20" y="66" fill="#6b7280" style="font-size:13px">Nature Sci Rep 2024 (FDA approval letters, 1980-2022)</text>
+  <rect class="panel-edge" x="20" y="82" width="412" height="436" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="82" width="412" height="436" viewBox="0 0 412 436" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="436" class="chart-bg" fill="#ffffff"/>
+    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Median review time by era</text>
     <g id="p1-gridlines">
-      <line class="grid" x1="60" y1="178.64" x2="390" y2="178.64" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-0" class="tick" x="52" y="182.64" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="60" y1="158.20" x2="390" y2="158.20" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-1" class="tick" x="52" y="162.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">5</text>
-      <line class="grid" x1="60" y1="137.76" x2="390" y2="137.76" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-2" class="tick" x="52" y="141.76" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
-      <line class="grid" x1="60" y1="117.32" x2="390" y2="117.32" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-3" class="tick" x="52" y="121.32" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">15</text>
-      <line class="grid" x1="60" y1="96.88" x2="390" y2="96.88" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-4" class="tick" x="52" y="100.88" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20</text>
-      <line class="grid" x1="60" y1="76.44" x2="390" y2="76.44" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-5" class="tick" x="52" y="80.44" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">25</text>
-      <line class="grid" x1="60" y1="56.00" x2="390" y2="56.00" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-6" class="tick" x="52" y="60.00" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">30</text>
+      <line class="grid" x1="134" y1="56" x2="134" y2="382" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-0" class="tick" x="134" y="398" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
+      <line class="grid" x1="171.17" y1="56" x2="171.17" y2="382" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-1" class="tick" x="171.17" y="398" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">5</text>
+      <line class="grid" x1="208.33" y1="56" x2="208.33" y2="382" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-2" class="tick" x="208.33" y="398" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10</text>
+      <line class="grid" x1="245.50" y1="56" x2="245.50" y2="382" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-3" class="tick" x="245.50" y="398" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">15</text>
+      <line class="grid" x1="282.67" y1="56" x2="282.67" y2="382" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-4" class="tick" x="282.67" y="398" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">20</text>
+      <line class="grid" x1="319.83" y1="56" x2="319.83" y2="382" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-5" class="tick" x="319.83" y="398" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">25</text>
+      <line class="grid" x1="357" y1="56" x2="357" y2="382" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p1-value-tick-6" class="tick" x="357" y="398" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">30</text>
     </g>
     <g id="p1-axes">
-      <line class="axis" x1="60" y1="56" x2="60" y2="178.64" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="60" y1="178.64" x2="390" y2="178.64" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="134" y1="56" x2="134" y2="382" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="134" y1="382" x2="357" y2="382" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <text id="p1-y-axis-title" class="axis-title" x="14" y="117.32" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 117.32)">Months</text>
-    <g id="p1-x-axis-labels">
-      <text id="p1-xtick-pre-pdufa-1992" class="tick" x="83.57" y="192.64" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 83.57 192.64)">Pre-PDUFA (&lt;19…</text>
-      <text id="p1-xtick-1992-97" class="tick" x="130.71" y="192.64" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 130.71 192.64)">1992-97</text>
-      <text id="p1-xtick-1997-2002" class="tick" x="177.86" y="192.64" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 177.86 192.64)">1997-2002</text>
-      <text id="p1-xtick-2002-07" class="tick" x="225" y="192.64" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 225 192.64)">2002-07</text>
-      <text id="p1-xtick-2007-12" class="tick" x="272.14" y="192.64" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 272.14 192.64)">2007-12</text>
-      <text id="p1-xtick-2012-17" class="tick" x="319.29" y="192.64" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 319.29 192.64)">2012-17</text>
-      <text id="p1-xtick-2017-22" class="tick" x="366.43" y="192.64" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 366.43 192.64)">2017-22</text>
+    <g id="p1-category-axis-labels">
+      <text id="p1-xtick-pre-pdufa-1980-92" class="tick" x="126" y="114.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Pre-PDUFA (1980-92)</text>
+      <text id="p1-xtick-pdufa-to-fdasia-1992-2012" class="tick" x="126" y="216.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">PDUFA to FDASIA</text>
+      <text id="p1-xtick-pdufa-to-fdasia-1992-2012-2" class="tick" x="126" y="229.50" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">(1992-2012)</text>
+      <text id="p1-xtick-fdasia-to-2022" class="tick" x="126" y="331.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">FDASIA to 2022</text>
     </g>
-    <g id="p1-series-median-months" class="series">
+    <g id="p1-series-months" class="series">
       <g class="hover">
-        <title>Pre-PDUFA (&lt;1992) — Median months: 26.6</title>
-        <rect id="p1-mark-median-months-pre-pdufa-1992" class="bar" x="68.49" y="69.90" width="29.17" height="108.74" fill="#2563eb"/>
-        <rect class="hit" x="68.49" y="56" width="29.17" height="122.64" fill="#000" fill-opacity="0"/>
+        <title>Pre-PDUFA (1980-92) — Months: 26.6</title>
+        <rect id="p1-mark-months-pre-pdufa-1980-92" class="bar" x="134" y="75.56" width="197.73" height="68.55" fill="#2563eb"/>
+        <rect class="hit" x="134" y="75.56" width="223" height="68.55" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-median-months-pre-pdufa-1992" class="value-label" x="83.07" y="65.90" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">26.6</text>
+      <text id="p1-value-months-pre-pdufa-1980-92" class="value-label" x="335.73" y="114.33" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">26.6</text>
       <g class="hover">
-        <title>1992-97 — Median months: 18.5</title>
-        <rect id="p1-mark-median-months-1992-97" class="bar" x="115.63" y="103.01" width="29.17" height="75.63" fill="#2563eb"/>
-        <rect class="hit" x="115.63" y="56" width="29.17" height="122.64" fill="#000" fill-opacity="0"/>
+        <title>PDUFA to FDASIA (1992-2012) — Months: 12.9</title>
+        <rect id="p1-mark-months-pdufa-to-fdasia-1992-2012" class="bar" x="134" y="184.23" width="95.89" height="68.55" fill="#2563eb"/>
+        <rect class="hit" x="134" y="184.23" width="223" height="68.55" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-median-months-1992-97" class="value-label" x="130.21" y="99.01" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">18.5</text>
+      <text id="p1-value-months-pdufa-to-fdasia-1992-2012" class="value-label" x="233.89" y="223.00" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">12.9</text>
       <g class="hover">
-        <title>1997-2002 — Median months: 12.2</title>
-        <rect id="p1-mark-median-months-1997-2002" class="bar" x="162.77" y="128.77" width="29.17" height="49.87" fill="#2563eb"/>
-        <rect class="hit" x="162.77" y="56" width="29.17" height="122.64" fill="#000" fill-opacity="0"/>
+        <title>FDASIA to 2022 — Months: 9.9</title>
+        <rect id="p1-mark-months-fdasia-to-2022" class="bar" x="134" y="292.89" width="73.59" height="68.55" fill="#2563eb"/>
+        <rect class="hit" x="134" y="292.89" width="223" height="68.55" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p1-value-median-months-1997-2002" class="value-label" x="177.36" y="124.77" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">12.2</text>
-      <g class="hover">
-        <title>2002-07 — Median months: 10</title>
-        <rect id="p1-mark-median-months-2002-07" class="bar" x="209.91" y="137.76" width="29.17" height="40.88" fill="#2563eb"/>
-        <rect class="hit" x="209.91" y="56" width="29.17" height="122.64" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-median-months-2002-07" class="value-label" x="224.50" y="133.76" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">10</text>
-      <g class="hover">
-        <title>2007-12 — Median months: 10</title>
-        <rect id="p1-mark-median-months-2007-12" class="bar" x="257.06" y="137.76" width="29.17" height="40.88" fill="#2563eb"/>
-        <rect class="hit" x="257.06" y="56" width="29.17" height="122.64" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-median-months-2007-12" class="value-label" x="271.64" y="133.76" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">10</text>
-      <g class="hover">
-        <title>2012-17 — Median months: 10.6</title>
-        <rect id="p1-mark-median-months-2012-17" class="bar" x="304.20" y="135.31" width="29.17" height="43.33" fill="#2563eb"/>
-        <rect class="hit" x="304.20" y="56" width="29.17" height="122.64" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-median-months-2012-17" class="value-label" x="318.79" y="131.31" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">10.6</text>
-      <g class="hover">
-        <title>2017-22 — Median months: 8.1</title>
-        <rect id="p1-mark-median-months-2017-22" class="bar" x="351.34" y="145.53" width="29.17" height="33.11" fill="#2563eb"/>
-        <rect class="hit" x="351.34" y="56" width="29.17" height="122.64" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p1-value-median-months-2017-22" class="value-label" x="365.93" y="141.53" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">8.1</text>
+      <text id="p1-value-months-fdasia-to-2022" class="value-label" x="211.59" y="331.67" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">9.9</text>
     </g>
     <g id="p1-annotations"><!-- panel annotations --></g>
   </svg>
-  <text class="caption" x="24" y="375" fill="#6b7280">Source: PMC10858128 Table 4 (approval to submission review time, 1355</text>
-  <text class="caption" x="24" y="388" fill="#6b7280">products)</text>
-  <rect class="panel-edge" x="448" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="448" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Priority-review drugs, by PDUFA period</text>
-    <g id="p2-gridlines">
-      <line class="grid" x1="60" y1="239.36" x2="390" y2="239.36" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-0" class="tick" x="52" y="243.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="60" y1="202.69" x2="390" y2="202.69" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-1" class="tick" x="52" y="206.69" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">5</text>
-      <line class="grid" x1="60" y1="166.02" x2="390" y2="166.02" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-2" class="tick" x="52" y="170.02" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
-      <line class="grid" x1="60" y1="129.34" x2="390" y2="129.34" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-3" class="tick" x="52" y="133.34" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">15</text>
-      <line class="grid" x1="60" y1="92.67" x2="390" y2="92.67" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-4" class="tick" x="52" y="96.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20</text>
-      <line class="grid" x1="60" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-ytick-5" class="tick" x="52" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">25</text>
-    </g>
-    <g id="p2-axes">
-      <line class="axis" x1="60" y1="56" x2="60" y2="239.36" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="60" y1="239.36" x2="390" y2="239.36" stroke="#9ca3af" stroke-width="1"/>
-    </g>
-    <text id="p2-y-axis-title" class="axis-title" x="14" y="147.68" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 147.68)">Months</text>
-    <g id="p2-x-axis-labels">
-      <text id="p2-xtick-pre" class="tick" x="83.57" y="253.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 83.57 253.36)">Pre</text>
-      <text id="p2-xtick-1992-97" class="tick" x="130.71" y="253.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 130.71 253.36)">1992-97</text>
-      <text id="p2-xtick-1997-2002" class="tick" x="177.86" y="253.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 177.86 253.36)">1997-2002</text>
-      <text id="p2-xtick-2002-07" class="tick" x="225" y="253.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 225 253.36)">2002-07</text>
-      <text id="p2-xtick-2007-12" class="tick" x="272.14" y="253.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 272.14 253.36)">2007-12</text>
-      <text id="p2-xtick-2012-17" class="tick" x="319.29" y="253.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 319.29 253.36)">2012-17</text>
-      <text id="p2-xtick-2017-22" class="tick" x="366.43" y="253.36" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end" transform="rotate(-45 366.43 253.36)">2017-22</text>
-    </g>
-    <g id="p2-series-median-months" class="series">
-      <g class="hover">
-        <title>Pre — Median months: 21.6</title>
-        <rect id="p2-mark-median-months-pre" class="bar" x="68.49" y="80.94" width="29.17" height="158.42" fill="#2563eb"/>
-        <rect class="hit" x="68.49" y="56" width="29.17" height="183.36" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-median-months-pre" class="value-label" x="83.07" y="76.94" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">21.6</text>
-      <g class="hover">
-        <title>1992-97 — Median months: 12.1</title>
-        <rect id="p2-mark-median-months-1992-97" class="bar" x="115.63" y="150.61" width="29.17" height="88.75" fill="#2563eb"/>
-        <rect class="hit" x="115.63" y="56" width="29.17" height="183.36" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-median-months-1992-97" class="value-label" x="130.21" y="146.61" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">12.1</text>
-      <g class="hover">
-        <title>1997-2002 — Median months: 6.4</title>
-        <rect id="p2-mark-median-months-1997-2002" class="bar" x="162.77" y="192.42" width="29.17" height="46.94" fill="#2563eb"/>
-        <rect class="hit" x="162.77" y="56" width="29.17" height="183.36" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-median-months-1997-2002" class="value-label" x="177.36" y="188.42" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">6.4</text>
-      <g class="hover">
-        <title>2002-07 — Median months: 6</title>
-        <rect id="p2-mark-median-months-2002-07" class="bar" x="209.91" y="195.35" width="29.17" height="44.01" fill="#2563eb"/>
-        <rect class="hit" x="209.91" y="56" width="29.17" height="183.36" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-median-months-2002-07" class="value-label" x="224.50" y="191.35" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">6</text>
-      <g class="hover">
-        <title>2007-12 — Median months: 7.1</title>
-        <rect id="p2-mark-median-months-2007-12" class="bar" x="257.06" y="187.29" width="29.17" height="52.07" fill="#2563eb"/>
-        <rect class="hit" x="257.06" y="56" width="29.17" height="183.36" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-median-months-2007-12" class="value-label" x="271.64" y="183.29" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">7.1</text>
-      <g class="hover">
-        <title>2012-17 — Median months: 8</title>
-        <rect id="p2-mark-median-months-2012-17" class="bar" x="304.20" y="180.68" width="29.17" height="58.68" fill="#2563eb"/>
-        <rect class="hit" x="304.20" y="56" width="29.17" height="183.36" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-median-months-2012-17" class="value-label" x="318.79" y="176.68" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">8</text>
-      <g class="hover">
-        <title>2017-22 — Median months: 8</title>
-        <rect id="p2-mark-median-months-2017-22" class="bar" x="351.34" y="180.68" width="29.17" height="58.68" fill="#2563eb"/>
-        <rect class="hit" x="351.34" y="56" width="29.17" height="183.36" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p2-value-median-months-2017-22" class="value-label" x="365.93" y="176.68" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">8</text>
-    </g>
-    <g id="p2-annotations"><!-- panel annotations --></g>
-  </svg>
+  <g id="p2-stat">
+  <rect class="panel-edge" x="448" y="246" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="464" y="282" fill="#6b7280">Tufts: total IND-to-approval, 2014-18 mean</text>
+  <text class="stat-value" x="464" y="312" fill="#1f2328">101.5 months</text>
+  <text class="stat-delta" x="464" y="332" fill="#059669">+5% vs 2008-13</text>
+  </g>
   <g id="brand">
-  <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="529" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -327,41 +225,37 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="544" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:56866/a/9644a7e98e57fcdc02c98f07b66596a5.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:58118/a/9007afc8bf50ee62a9c3b4b4143f25ca.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
-<h2>Answer</h2>
-<p>Over the last twenty years the median time to review a new drug has changed little to modestly: about 10 months for approvals in 2002-2012, 10.6 months in 2012-17, 8.1 months in 2017-22 (peer-reviewed study of 1,355 new products), then roughly 11 to 12 months for CDER novel approvals in 2022-2024 (trade-press figures). The large change was earlier: from 26.6 months before the 1992 user-fee law to about 10 months by the early 2000s. Priority reviews are about 6 to 8 months; standard reviews are longer.</p>
+<h2>Summary</h2>
+<p>Over roughly the last 20 years, FDA review time for new drugs has been modestly shorter, not dramatically. Median review was 12.9 months across 1992-2012 and 9.9 months across 2012-2022 (Nature Scientific Reports, from FDA approval letters); the large fall from 26.6 months came before 2000 under PDUFA. Recent orphan novel drugs (2020-23) had a 244-day median. Total development time did not shrink: Tufts CSDD found IND-to-approval averaged 101.5 months in 2014-18, up 5% from 2008-13, even as the regulatory phase fell 14% to 11.7 months.</p>
 </section>
 <section>
-<h2>What the numbers say</h2>
-<ul><li>Study medians by period (total review time): 12.2 months (1997-2002), 10.0 (2002-07), 10.0 (2007-12), 10.6 (2012-17), 8.1 (2017-22).</li><li>Priority reviews: 6.0 months (2002-07), 7.1, 8.0, 8.0 (2017-22): slightly longer than in the 2000s.</li><li>Pink Sheet reports a 2024 median of 11.7 months for novel agents (CDER 11.8, CBER 10.6), described as creeping upward; 2022 and 2023 CDER were about 11 months.</li><li>FDA's own goals: 10 months standard, 6 months priority, plus 2 months for new molecular entities; CDER met goal dates on 47 of 50 novel approvals in 2024.</li></ul>
-</section>
-<section>
-<h2>Caveats</h2>
-<p>The warehouse (health.fda_drug_approvals, health.fda_drug_submissions) has approval dates but no filing date, so review time cannot be computed there; I did not compute it. Figures are external and come from different sources and definitions (the study's period medians versus trade-press annual medians for CDER novel drugs), so the 8.1 versus 11.7 gap is not a clean trend. FDA's PDUFA performance report (FY2024) charts median total approval time by cohort, but its numbers were in a chart image I could not read. Time from first filing to approval including resubmissions, and total development time, are different quantities and not covered.</p>
+<h2>Evidence</h2>
+<ul><li>Median review: 26.6 months pre-PDUFA, 12.9 months 1992-2012, 9.9 months 2012-2022; priority 8.1 months vs standard 18.2 months across all years (<a href='https://www.nature.com/articles/s41598-024-53554-7'>Nature Sci Rep 2024</a>).</li><li>Tufts CSDD, 377 CDER approvals 2008-2018: regulatory phase mean 11.7 months in 2014-18, 1.9 months shorter than 2008-13; total 101.5 months, +4.8 months (<a href='https://www.appliedclinicaltrialsonline.com/view/applying-pre-pandemic-benchmarks-to-assess-future-speed-strategies'>Applied Clinical Trials</a>).</li><li>Novel orphan drugs approved June 2020-May 2023: FDA median 244 days, n=73; clinical development median 7.2 years (<a href='https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11188924/'>Frontiers in Medicine 2024 via PMC</a>).</li><li>FDA PDUFA reports track median approval time by receipt cohort and show first-cycle approval rates falling in recent years (FY2023 standard 56%) (<a href='https://www.fda.gov/media/188188/download'>FY2024 report</a>). The trend graph values did not extract, so I did not use them.</li></ul><p>Caveats: sources differ in definition (all new drugs vs orphan only, means vs medians, FDA review vs including resubmissions), so they cannot be chained into one exact series. The warehouse holds approval dates but no filing date, so I could not compute review time myself; a warehouse count of original applications (including generics) is not informative on speed. Era boundaries (1992, 2012) do not align exactly with 20 years.</p>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Year-by-year series from FDA data</strong>: Warehouse lacks filing dates; FDA PDUFA chart values were not machine-readable; period medians used instead.</li></ul>
+<ul><li><strong>Annual review-time series computed in the warehouse</strong>: health.fda_drug_submissions has no filing date, so review time cannot be computed there (its own description says so). FDA PDUFA report Figure 2 is an image whose values did not extract. The warehouse query only returned approval counts.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
 <p>1 warehouse call ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 22 rows — 3365 ms</summary><pre><code>SELECT substr(original_approval_date,1,4) AS yr, count(*) n, sum(case when application_number like 'NDA%' then 1 else 0 end) nda, sum(case when application_number like 'BLA%' then 1 else 0 end) bla FROM health.fda_drug_approvals WHERE original_approval_date &gt;= '20050101' GROUP BY substr(original_approval_date,1,4) ORDER BY yr</code></pre></details>
+<details class="sqltoggle"><summary>query — 21 rows — 2464 ms</summary><pre><code>SELECT substr(submission_status_date,1,4) AS yr, count(*) AS orig_approvals, sum(CASE WHEN review_priority='PRIORITY' THEN 1 ELSE 0 END) AS priority FROM health.fda_drug_submissions WHERE submission_type='ORIG' AND submission_status='AP' AND substr(submission_status_date,1,4) BETWEEN '2004' AND '2024' GROUP BY substr(submission_status_date,1,4) ORDER BY yr</code></pre></details>
 
 </section>
 <section class="sources">
 <h2>Sources</h2>
 <ol>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/10858128">Review time 1980-2022 by PDUFA period (PMC10858128)</a></li>
-<li><a href="https://insights.citeline.com/pink-sheet/pink-sheet-perspectives/us-fdas-median-review-time-remains-less-than-one-year-despite-swell-of-missed-goal-dates-VIEE6AVOQRGMZNKB53B52GPQG4/link-JDZRCNKOIBGDTGBXDETPYZMEIM">Pink Sheet: median review time 2024</a></li>
-<li><a href="https://www.fda.gov/media/188188/download">FDA PDUFA Performance Report FY2024</a></li>
-<li><a href="https://www.gao.gov/assets/gao-20-301.pdf">GAO-20-301</a></li>
-<li><a href="https://open.fda.gov/apis/drug/drugsfda/">health.fda_drug_submissions (no filing date, per table description)</a></li>
+<li><a href="https://www.nature.com/articles/s41598-024-53554-7">Nature Sci Rep 2024</a></li>
+<li><a href="https://www.fda.gov/media/188188/download">FDA PDUFA FY2024 report</a></li>
+<li><a href="https://www.fda.gov/about-fda/user-fee-performance-reports/pdufa-performance-reports">FDA PDUFA performance reports</a></li>
+<li><a href="https://www.appliedclinicaltrialsonline.com/view/applying-pre-pandemic-benchmarks-to-assess-future-speed-strategies">Applied Clinical Trials (Tufts CSDD)</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11188924/">Frontiers in Medicine 2024 (PMC)</a></li>
 </ol>
 </section>
 <footer>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>State COVID death rates ranged 4x by 2026 (117 to 472 per 100k); roughly 19-39% of the variance was in place before vaccines, most of the spread came after</title>
+<title>State COVID death rates differed about 4-fold, and roughly three-quarters of that spread arose after vaccines became available</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -117,11 +117,6 @@ figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:
 #s2-t1-s4:checked ~ table label[for="s2-t1-s4"]{color:var(--link)}
 #s2-t1-s4:checked ~ table label[for="s2-t1-s4"] .srtcue{opacity:1}
 #s2-t1-s4:checked ~ .srtreset{display:inline-block}
-#s2-t1-s5:checked ~ table tbody.s0{display:none}
-#s2-t1-s5:checked ~ table tbody.s5{display:table-row-group}
-#s2-t1-s5:checked ~ table label[for="s2-t1-s5"]{color:var(--link)}
-#s2-t1-s5:checked ~ table label[for="s2-t1-s5"] .srtcue{opacity:1}
-#s2-t1-s5:checked ~ .srtreset{display:inline-block}
 }
 </style>
 </head>
@@ -134,7 +129,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>State COVID death rates ranged 4x by 2026 (117 to 472 per 100k); roughly 19-39% of the variance was in place before vaccines, most of the spread came after</h1>
+<h1>State COVID death rates differed about 4-fold, and roughly three-quarters of that spread arose after vaccines became available</h1>
+<p class="subtitle">CDC/NCHS provisional, age-adjusted deaths per 100,000 (2000 std pop), cumulative from 2020-01-01 to 2026-09-12; 50 states + DC</p>
 </header>
 <figure class="board">
 <!--
@@ -182,79 +178,116 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     }
   </style>
   <rect class="dash-bg" x="0" y="0" width="880" height="570" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">State age-adjusted COVID death rates, cumulative</text>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">State COVID age-adjusted death rates: before vs after vaccines</text>
   <g id="p1-stat">
   <rect class="panel-edge" x="20" y="64" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="36" y="100" fill="#6b7280">Final range, 50 states</text>
-  <text class="stat-value" x="36" y="130" fill="#1f2328">117 to 472 per 100k</text>
-  <text class="stat-delta" x="36" y="150" fill="#6b7280">4.0x</text>
+  <text class="stat-label" x="36" y="100" fill="#6b7280">Highest / lowest state rate</text>
+  <text class="stat-value" x="36" y="130" fill="#1f2328">472 / 117</text>
+  <text class="stat-delta" x="36" y="150" fill="#6b7280">about 4.0x</text>
   </g>
   <g id="p2-stat">
   <rect class="panel-edge" x="448" y="64" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="464" y="100" fill="#6b7280">Variance share pre-vaccine (Dec 2020 / Apr 2021)</text>
-  <text class="stat-value" x="464" y="130" fill="#1f2328">19% / 39%</text>
+  <text class="stat-label" x="464" y="100" fill="#6b7280">Share of cross-state variance from pre-vaccine period</text>
+  <text class="stat-value" x="464" y="130" fill="#1f2328">26%</text>
+  <text class="stat-delta" x="464" y="150" fill="#6b7280">50% with Apr 2021 cutoff</text>
   </g>
   <rect class="panel-edge" x="20" y="188" width="840" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
   <svg x="20" y="188" width="840" height="330" viewBox="0 0 840 330" preserveAspectRatio="xMidYMid meet">
     <rect x="0" y="0" width="840" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p3-chart-title" class="title" x="420" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Min and max state rate by cutoff</text>
+    <text id="p3-chart-title" class="title" x="420" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Age-adjusted COVID deaths per 100k, pre vs after Dec 12 2020</text>
     <g id="p3-gridlines">
-      <line class="grid" x1="49" y1="276" x2="818" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-0" class="tick" x="41" y="280" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="49" y1="232" x2="818" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-1" class="tick" x="41" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">100</text>
-      <line class="grid" x1="49" y1="188" x2="818" y2="188" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-2" class="tick" x="41" y="192" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">200</text>
-      <line class="grid" x1="49" y1="144" x2="818" y2="144" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-3" class="tick" x="41" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">300</text>
-      <line class="grid" x1="49" y1="100" x2="818" y2="100" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-4" class="tick" x="41" y="104" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">400</text>
+      <line class="grid" x1="49" y1="252" x2="818" y2="252" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-0" class="tick" x="41" y="256" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="49" y1="203" x2="818" y2="203" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-1" class="tick" x="41" y="207" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">100</text>
+      <line class="grid" x1="49" y1="154" x2="818" y2="154" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-2" class="tick" x="41" y="158" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">200</text>
+      <line class="grid" x1="49" y1="105" x2="818" y2="105" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-3" class="tick" x="41" y="109" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">300</text>
       <line class="grid" x1="49" y1="56" x2="818" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-5" class="tick" x="41" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">500</text>
+      <text id="p3-ytick-4" class="tick" x="41" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">400</text>
     </g>
     <g id="p3-axes">
-      <line class="axis" x1="49" y1="56" x2="49" y2="276" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="49" y1="276" x2="818" y2="276" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="49" y1="56" x2="49" y2="252" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="49" y1="252" x2="818" y2="252" stroke="#9ca3af" stroke-width="1"/>
     </g>
     <g id="p3-x-axis-labels">
-      <text id="p3-xtick-dec-2020-min" class="tick" x="113.08" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Dec 2020 min</text>
-      <text id="p3-xtick-dec-2020-max" class="tick" x="241.25" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Dec 2020 max</text>
-      <text id="p3-xtick-apr-2021-min" class="tick" x="369.42" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Apr 2021 min</text>
-      <text id="p3-xtick-apr-2021-max" class="tick" x="497.58" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Apr 2021 max</text>
-      <text id="p3-xtick-2026-min" class="tick" x="625.75" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2026 min</text>
-      <text id="p3-xtick-2026-max" class="tick" x="753.92" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2026 max</text>
+      <text id="p3-xtick-mississippi" class="tick" x="113.08" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Mississippi</text>
+      <text id="p3-xtick-oklahoma" class="tick" x="241.25" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Oklahoma</text>
+      <text id="p3-xtick-kentucky" class="tick" x="369.42" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Kentucky</text>
+      <text id="p3-xtick-new-jersey" class="tick" x="497.58" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">New Jersey</text>
+      <text id="p3-xtick-vermont" class="tick" x="625.75" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Vermont</text>
+      <text id="p3-xtick-hawaii" class="tick" x="753.92" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Hawaii</text>
     </g>
-    <g id="p3-series-age-adj-rate-per-100k" class="series">
+    <g id="p3-series-pre-vaccine" class="series">
       <g class="hover">
-        <title>Dec 2020 min — Age-adj rate per 100k: 13.5</title>
-        <rect id="p3-mark-age-adj-rate-per-100k-dec-2020-min" class="bar" x="72.07" y="270.06" width="81.03" height="5.94" fill="#2563eb"/>
-        <rect class="hit" x="72.07" y="56" width="81.03" height="220" fill="#000" fill-opacity="0"/>
+        <title>Mississippi — Pre-vaccine: 126.6</title>
+        <rect id="p3-mark-pre-vaccine-mississippi" class="bar" x="72.07" y="189.97" width="40.01" height="62.03" fill="#2563eb"/>
+        <rect class="hit" x="72.07" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Dec 2020 max — Age-adj rate per 100k: 140.4</title>
-        <rect id="p3-mark-age-adj-rate-per-100k-dec-2020-max" class="bar" x="200.24" y="214.22" width="81.03" height="61.78" fill="#2563eb"/>
-        <rect class="hit" x="200.24" y="56" width="81.03" height="220" fill="#000" fill-opacity="0"/>
+        <title>Oklahoma — Pre-vaccine: 92.8</title>
+        <rect id="p3-mark-pre-vaccine-oklahoma" class="bar" x="200.24" y="206.53" width="40.01" height="45.47" fill="#2563eb"/>
+        <rect class="hit" x="200.24" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Apr 2021 min — Age-adj rate per 100k: 23.6</title>
-        <rect id="p3-mark-age-adj-rate-per-100k-apr-2021-min" class="bar" x="328.40" y="265.62" width="81.03" height="10.38" fill="#2563eb"/>
-        <rect class="hit" x="328.40" y="56" width="81.03" height="220" fill="#000" fill-opacity="0"/>
+        <title>Kentucky — Pre-vaccine: 67.5</title>
+        <rect id="p3-mark-pre-vaccine-kentucky" class="bar" x="328.40" y="218.93" width="40.01" height="33.07" fill="#2563eb"/>
+        <rect class="hit" x="328.40" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>Apr 2021 max — Age-adj rate per 100k: 210.8</title>
-        <rect id="p3-mark-age-adj-rate-per-100k-apr-2021-max" class="bar" x="456.57" y="183.25" width="81.03" height="92.75" fill="#2563eb"/>
-        <rect class="hit" x="456.57" y="56" width="81.03" height="220" fill="#000" fill-opacity="0"/>
+        <title>New Jersey — Pre-vaccine: 140.4</title>
+        <rect id="p3-mark-pre-vaccine-new-jersey" class="bar" x="456.57" y="183.20" width="40.01" height="68.80" fill="#2563eb"/>
+        <rect class="hit" x="456.57" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2026 min — Age-adj rate per 100k: 116.8</title>
-        <rect id="p3-mark-age-adj-rate-per-100k-2026-min" class="bar" x="584.74" y="224.61" width="81.03" height="51.39" fill="#2563eb"/>
-        <rect class="hit" x="584.74" y="56" width="81.03" height="220" fill="#000" fill-opacity="0"/>
+        <title>Vermont — Pre-vaccine: 13.5</title>
+        <rect id="p3-mark-pre-vaccine-vermont" class="bar" x="584.74" y="245.39" width="40.01" height="6.62" fill="#2563eb"/>
+        <rect class="hit" x="584.74" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>2026 max — Age-adj rate per 100k: 472.2</title>
-        <rect id="p3-mark-age-adj-rate-per-100k-2026-max" class="bar" x="712.90" y="68.23" width="81.03" height="207.77" fill="#2563eb"/>
-        <rect class="hit" x="712.90" y="56" width="81.03" height="220" fill="#000" fill-opacity="0"/>
+        <title>Hawaii — Pre-vaccine: 17.5</title>
+        <rect id="p3-mark-pre-vaccine-hawaii" class="bar" x="712.90" y="243.43" width="40.01" height="8.57" fill="#2563eb"/>
+        <rect class="hit" x="712.90" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
       </g>
+    </g>
+    <g id="p3-series-after" class="series">
+      <g class="hover">
+        <title>Mississippi — After: 345.6</title>
+        <rect id="p3-mark-after-mississippi" class="bar" x="113.08" y="82.66" width="40.01" height="169.34" fill="#ea580c"/>
+        <rect class="hit" x="113.08" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Oklahoma — After: 374.2</title>
+        <rect id="p3-mark-after-oklahoma" class="bar" x="241.25" y="68.64" width="40.01" height="183.36" fill="#ea580c"/>
+        <rect class="hit" x="241.25" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Kentucky — After: 352.6</title>
+        <rect id="p3-mark-after-kentucky" class="bar" x="369.42" y="79.23" width="40.01" height="172.77" fill="#ea580c"/>
+        <rect class="hit" x="369.42" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>New Jersey — After: 185.1</title>
+        <rect id="p3-mark-after-new-jersey" class="bar" x="497.58" y="161.30" width="40.01" height="90.70" fill="#ea580c"/>
+        <rect class="hit" x="497.58" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Vermont — After: 140.7</title>
+        <rect id="p3-mark-after-vermont" class="bar" x="625.75" y="183.06" width="40.01" height="68.94" fill="#ea580c"/>
+        <rect class="hit" x="625.75" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Hawaii — After: 99.3</title>
+        <rect id="p3-mark-after-hawaii" class="bar" x="753.92" y="203.34" width="40.01" height="48.66" fill="#ea580c"/>
+        <rect class="hit" x="753.92" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p3-legend">
+      <rect id="p3-legend-swatch-pre-vaccine" x="351" y="296" width="11" height="11" fill="#2563eb"/>
+      <text id="p3-legend-label-pre-vaccine" class="legend-label" x="367" y="305" fill="#1f2328" font-size="11" style="font-size:11px">Pre-vaccine</text>
+      <rect id="p3-legend-swatch-after" x="446" y="296" width="11" height="11" fill="#ea580c"/>
+      <text id="p3-legend-label-after" class="legend-label" x="462" y="305" fill="#1f2328" font-size="11" style="font-size:11px">After</text>
     </g>
     <g id="p3-annotations"><!-- panel annotations --></g>
   </svg>
@@ -271,24 +304,50 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <text class="brand-mark" x="45" y="544" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:60122/a/f6635a8518b9fd7b88516d3b73412c06.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:56407/a/a9e655bf993bb9e43f359f29cdb79ba3.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
-<h2>Summary</h2>
-<p>Through Sep 12 2026, age-adjusted cumulative COVID death rates across the 50 states ran from 116.8 per 100k (Hawaii) to 472.2 (Mississippi), a 4.0x gap (SD 71.8, mean 306.4). Before vaccines (cumulative through Dec 12 2020) the gap was proportionally larger, 13.5 (Vermont) to 140.4 (New Jersey), 10x, but small in absolute terms (SD 30.9). By variance, about 19% of the final cross-state variance existed before vaccines and about 39% by Apr 17 2021 as rollout began; the remaining 60 to 80% came afterward. So most of the absolute spread accumulated after vaccines, though the pre-vaccine period ranked states in a way that persisted (correlation of Dec 2020 and final rates 0.60; Apr 2021 and final 0.81).</p>
+<h2>Answer</h2>
+<p>Age-adjusted cumulative COVID death rates (2020 to Sept 2026) ran from <b>116.8 per 100,000 (Hawaii)</b> to <b>472.2 (Mississippi)</b>, about 4.0x, mean 306, SD 71 across 50 states + DC. Before vaccines (through Dec 12, 2020) rates ran 13.5 (Vermont) to 140.4 (New Jersey), a 10x ratio but a much smaller absolute gap (127 points vs 355 overall). In variance terms, the pre-vaccine period accounts for only <b>about 26%</b> of the cross-state variance in the final rate; <b>about 74%</b> came from deaths after Dec 12, 2020.</p><p>Where you put the cutoff matters: if vaccines are counted as available only once adults were broadly eligible (Apr 17 2021), the pre share rises to about 50%, and with a Jun 26 2021 cutoff, about 52%. So the honest answer is roughly one quarter (strict cutoff) to one half (late cutoff) before, the rest after.</p>
 </section>
 <section>
-<h2>Method and numbers</h2>
-<p>Source: health.cdc_covid_death_rates_state (NCHS provisional, deaths with COVID-19 listed, state of residence, age-adjusted to the 2000 standard), cumulative rows. Cutoffs: 2020-12-12 (first US vaccinations began Dec 14) and 2021-04-17 (just before universal adult eligibility on Apr 19). 50 states; DC and Puerto Rico excluded (DC would be 120 to 300, not changing the extremes at the end; PR 142).</p><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s5"><table><tr><th><label class="srth" for="s2-t1-s1">Cutoff<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s2">Mean<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">SD<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">Min<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s5">Max<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>Dec 12 2020</td><td>76.9</td><td>30.9</td><td>13.5</td><td>140.4</td></tr><tr><td>Apr 17 2021</td><td>131.1</td><td>44.7</td><td>23.6</td><td>210.8</td></tr><tr><td>Sep 12 2026</td><td>306.4</td><td>71.8</td><td>116.8</td><td>472.2</td></tr><tr><td>Added after Apr 17 2021</td><td>175.3</td><td>44.3</td><td>93.2</td><td>285.7</td></tr></tbody><tbody class="srt s1"><tr><td>Apr 17 2021</td><td>131.1</td><td>44.7</td><td>23.6</td><td>210.8</td></tr><tr><td>Added after Apr 17 2021</td><td>175.3</td><td>44.3</td><td>93.2</td><td>285.7</td></tr><tr><td>Sep 12 2026</td><td>306.4</td><td>71.8</td><td>116.8</td><td>472.2</td></tr><tr><td>Dec 12 2020</td><td>76.9</td><td>30.9</td><td>13.5</td><td>140.4</td></tr></tbody><tbody class="srt s2"><tr><td>Sep 12 2026</td><td>306.4</td><td>71.8</td><td>116.8</td><td>472.2</td></tr><tr><td>Added after Apr 17 2021</td><td>175.3</td><td>44.3</td><td>93.2</td><td>285.7</td></tr><tr><td>Apr 17 2021</td><td>131.1</td><td>44.7</td><td>23.6</td><td>210.8</td></tr><tr><td>Dec 12 2020</td><td>76.9</td><td>30.9</td><td>13.5</td><td>140.4</td></tr></tbody><tbody class="srt s3"><tr><td>Sep 12 2026</td><td>306.4</td><td>71.8</td><td>116.8</td><td>472.2</td></tr><tr><td>Apr 17 2021</td><td>131.1</td><td>44.7</td><td>23.6</td><td>210.8</td></tr><tr><td>Added after Apr 17 2021</td><td>175.3</td><td>44.3</td><td>93.2</td><td>285.7</td></tr><tr><td>Dec 12 2020</td><td>76.9</td><td>30.9</td><td>13.5</td><td>140.4</td></tr></tbody><tbody class="srt s4"><tr><td>Sep 12 2026</td><td>306.4</td><td>71.8</td><td>116.8</td><td>472.2</td></tr><tr><td>Added after Apr 17 2021</td><td>175.3</td><td>44.3</td><td>93.2</td><td>285.7</td></tr><tr><td>Apr 17 2021</td><td>131.1</td><td>44.7</td><td>23.6</td><td>210.8</td></tr><tr><td>Dec 12 2020</td><td>76.9</td><td>30.9</td><td>13.5</td><td>140.4</td></tr></tbody><tbody class="srt s5"><tr><td>Sep 12 2026</td><td>306.4</td><td>71.8</td><td>116.8</td><td>472.2</td></tr><tr><td>Added after Apr 17 2021</td><td>175.3</td><td>44.3</td><td>93.2</td><td>285.7</td></tr><tr><td>Apr 17 2021</td><td>131.1</td><td>44.7</td><td>23.6</td><td>210.8</td></tr><tr><td>Dec 12 2020</td><td>76.9</td><td>30.9</td><td>13.5</td><td>140.4</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>Variance share (cutoff variance / final variance): 18.5% for Dec 2020, 38.8% for Apr 2021. The post-Apr-2021 increment alone has SD 44.3, as large as the whole pre-April spread, and is only weakly correlated with the earlier rate (r=0.30): states hit hard early (Northeast, Louisiana, Dakotas) were not the ones hit hardest later (Kentucky, West Virginia, Oklahoma, Wyoming, which rose from mid or low levels). Pre-vaccine rank leaders: New Jersey, New York, South Dakota, North Dakota, Mississippi, Louisiana. Final leaders: Mississippi, Kentucky, Oklahoma, New Mexico, West Virginia.</p><p>Caveats: cumulative rates are not annualized and cover very different durations (9 months versus 6 years), so absolute SD growth partly reflects accumulation time; the proportional spread (coefficient of variation 0.40 pre-vaccine, 0.33 at Apr 2021, 0.23 now) actually narrowed. Deaths are provisional, with COVID listed as underlying or contributing cause; early-2020 testing undercounts hit states unevenly. This is descriptive, not causal: differences after vaccines mix vaccine uptake, variants, age and comorbidity beyond age adjustment, and later waves. I did not test drivers.</p>
+<h2>What changed in the ranking</h2>
+<p>Pre-vaccine and post-vaccine rates are only weakly correlated across states (r = 0.18 for the strict cutoff). The early hot spots (New Jersey 140, New York 139, South Dakota 131, North Dakota 128, Mississippi 127) were not the final worst states except Mississippi. Oklahoma (467), Kentucky (420) and West Virginia (384) had modest early rates (93, 68, 45) but very large later ones (374, 353, 338). Post-Dec-2020 rates alone ranged 99 (Hawaii) to 374 (Oklahoma), mean 229, SD 58, versus a pre-vaccine mean of 78 and SD 31. The northeast, hit first, were later overtaken by the South and Appalachia.</p><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><table><tr><th><label class="srth" for="s2-t1-s1">State<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s2">Pre (to Dec 12, 2020)<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">After<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">Total<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>Mississippi</td><td>126.6</td><td>345.6</td><td>472.2</td></tr><tr><td>Oklahoma</td><td>92.8</td><td>374.2</td><td>467.0</td></tr><tr><td>Kentucky</td><td>67.5</td><td>352.6</td><td>420.1</td></tr><tr><td>New Jersey</td><td>140.4</td><td>185.1</td><td>325.5</td></tr><tr><td>Vermont</td><td>13.5</td><td>140.7</td><td>154.2</td></tr><tr><td>Hawaii</td><td>17.5</td><td>99.3</td><td>116.8</td></tr></tbody><tbody class="srt s1"><tr><td>Hawaii</td><td>17.5</td><td>99.3</td><td>116.8</td></tr><tr><td>Kentucky</td><td>67.5</td><td>352.6</td><td>420.1</td></tr><tr><td>Mississippi</td><td>126.6</td><td>345.6</td><td>472.2</td></tr><tr><td>New Jersey</td><td>140.4</td><td>185.1</td><td>325.5</td></tr><tr><td>Oklahoma</td><td>92.8</td><td>374.2</td><td>467.0</td></tr><tr><td>Vermont</td><td>13.5</td><td>140.7</td><td>154.2</td></tr></tbody><tbody class="srt s2"><tr><td>New Jersey</td><td>140.4</td><td>185.1</td><td>325.5</td></tr><tr><td>Mississippi</td><td>126.6</td><td>345.6</td><td>472.2</td></tr><tr><td>Oklahoma</td><td>92.8</td><td>374.2</td><td>467.0</td></tr><tr><td>Kentucky</td><td>67.5</td><td>352.6</td><td>420.1</td></tr><tr><td>Hawaii</td><td>17.5</td><td>99.3</td><td>116.8</td></tr><tr><td>Vermont</td><td>13.5</td><td>140.7</td><td>154.2</td></tr></tbody><tbody class="srt s3"><tr><td>Oklahoma</td><td>92.8</td><td>374.2</td><td>467.0</td></tr><tr><td>Kentucky</td><td>67.5</td><td>352.6</td><td>420.1</td></tr><tr><td>Mississippi</td><td>126.6</td><td>345.6</td><td>472.2</td></tr><tr><td>New Jersey</td><td>140.4</td><td>185.1</td><td>325.5</td></tr><tr><td>Vermont</td><td>13.5</td><td>140.7</td><td>154.2</td></tr><tr><td>Hawaii</td><td>17.5</td><td>99.3</td><td>116.8</td></tr></tbody><tbody class="srt s4"><tr><td>Mississippi</td><td>126.6</td><td>345.6</td><td>472.2</td></tr><tr><td>Oklahoma</td><td>92.8</td><td>374.2</td><td>467.0</td></tr><tr><td>Kentucky</td><td>67.5</td><td>352.6</td><td>420.1</td></tr><tr><td>New Jersey</td><td>140.4</td><td>185.1</td><td>325.5</td></tr><tr><td>Vermont</td><td>13.5</td><td>140.7</td><td>154.2</td></tr><tr><td>Hawaii</td><td>17.5</td><td>99.3</td><td>116.8</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label>
+</section>
+<section>
+<h2>Method and caveats</h2>
+<ul><li>Source: health.cdc_covid_death_rates_state, period_type=cumulative, geo_level=state. Post-period = final cumulative minus cumulative at the cutoff date (the table instructs subtracting cumulative values). Age weights are applied to each cumulative window separately, so subtraction is approximate.</li><li>Puerto Rico excluded (141.6 total), leaving 51 units. DC is included. Including PR would widen the min/max only marginally (not the maximum).</li><li>Cutoff Dec 12, 2020 is the week before first US vaccinations; the vaccine era starts Dec 14, 2020, but doses reached few people for months. The variance share is a timing decomposition, not a causal estimate of vaccine effect: later waves (Delta, Omicron) were also different viruses, and states differ in age, race, nursing-home exposure and vaccination uptake. State vaccination rates were not in the warehouse (the table is national only), so I did not test uptake.</li><li>Deaths are by state of residence, COVID as underlying or contributing cause, provisional. n=51 is small; no leave-one-out test was run on the shares.</li></ul>
+</section>
+<section>
+<h2>What This Report Does Not Answer</h2>
+<ul><li><strong>Vaccination rates by state as a driver</strong>: The warehouse vaccination table is national only; I did not test vaccination coverage as a cause. The split is timing, not a causal effect of vaccines.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>3 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 3 rows — 2578 ms</summary><pre><code>SELECT * FROM health.cdc_covid_death_rates_state WHERE period_type='cumulative' ORDER BY period_end DESC FETCH FIRST 3 ROWS ONLY</code></pre></details>
-<details class="sqltoggle"><summary>query — 52 rows — 2160 ms</summary><pre><code>SELECT a.state_name, a.age_adjusted_rate AS aa_dec20, b.age_adjusted_rate AS aa_apr21, c.age_adjusted_rate AS aa_now, a.crude_rate c_dec20, b.crude_rate c_apr21, c.crude_rate c_now, c.covid_deaths FROM health.cdc_covid_death_rates_state a JOIN health.cdc_covid_death_rates_state b ON a.state_name=b.state_name AND b.period_type='cumulative' AND b.period_end='2021-04-17' JOIN health.cdc_covid_death_rates_state c ON a.state_name=c.state_name AND c.period_type='cumulative' AND c.period_end='2026-09-12' WHERE a.period_type='cumulative' AND a.period_end='2020-12-12' AND a.geo_level='state' ORDER BY a.state_name</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 1483 ms</summary><pre><code>WITH t AS (SELECT a.state_name, a.age_adjusted_rate x20, b.age_adjusted_rate x21, c.age_adjusted_rate xn FROM health.cdc_covid_death_rates_state a JOIN health.cdc_covid_death_rates_state b ON a.state_name=b.state_name AND b.period_type='cumulative' AND b.period_end='2021-04-17' JOIN health.cdc_covid_death_rates_state c ON a.state_name=c.state_name AND c.period_type='cumulative' AND c.period_end='2026-09-12' WHERE a.period_type='cumulative' AND a.period_end='2020-12-12' AND a.geo_level='state' AND a.state_name NOT IN ('Puerto Rico','District of Columbia'))
-SELECT count(*) n, min(xn) mn, max(xn) mx, stddev_samp(xn) sd_now, stddev_samp(x20) sd20, stddev_samp(x21) sd21, stddev_samp(xn-x21) sd_post21, stddev_samp(xn-x20) sd_post20, avg(xn) avg_now, avg(x20) avg20, avg(x21) avg21, corr(x20,xn) r20, corr(x21,xn) r21, corr(xn-x21,x21) r_post_pre21, max(x20) mx20, min(x20) mn20, max(x21) mx21, min(x21) mn21, max(xn-x21) mxp, min(xn-x21) mnp, var_samp(x21)/var_samp(xn) v21, var_samp(x20)/var_samp(xn) v20, var_samp(xn-x21)/var_samp(xn) vp21 FROM t</code></pre></details>
+<p>4 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 3 rows — 850 ms</summary><pre><code>SELECT * FROM health.cdc_covid_death_rates_state FETCH FIRST 3 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 3 rows — 954 ms</summary><pre><code>SELECT period_type, MIN(period_end) mn, MAX(period_end) mx, COUNT(*) n FROM health.cdc_covid_death_rates_state GROUP BY period_type</code></pre></details>
+<details class="sqltoggle"><summary>query — 52 rows — 534 ms</summary><pre><code>WITH c AS (SELECT state_name, jurisdiction, period_end, age_adjusted_rate aa, crude_rate cr, covid_deaths d FROM health.cdc_covid_death_rates_state WHERE period_type='cumulative' AND geo_level='state' AND period_end IN ('2020-12-12','2021-04-17','2021-06-26','2026-09-12'))
+SELECT jurisdiction,
+ MAX(CASE WHEN period_end='2020-12-12' THEN aa END) aa_pre, MAX(CASE WHEN period_end='2021-04-17' THEN aa END) aa_apr21,
+ MAX(CASE WHEN period_end='2021-06-26' THEN aa END) aa_jun21, MAX(CASE WHEN period_end='2026-09-12' THEN aa END) aa_tot,
+ MAX(CASE WHEN period_end='2026-09-12' THEN d END) d_tot
+FROM c GROUP BY jurisdiction ORDER BY aa_tot DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 680 ms</summary><pre><code>WITH c AS (SELECT jurisdiction j, MAX(CASE WHEN period_end='2020-12-12' THEN age_adjusted_rate END) p1, MAX(CASE WHEN period_end='2021-04-17' THEN age_adjusted_rate END) p2, MAX(CASE WHEN period_end='2021-06-26' THEN age_adjusted_rate END) p3, MAX(CASE WHEN period_end='2026-09-12' THEN age_adjusted_rate END) t FROM health.cdc_covid_death_rates_state WHERE period_type='cumulative' AND geo_level='state' AND period_end IN ('2020-12-12','2021-04-17','2021-06-26','2026-09-12') AND jurisdiction&lt;&gt;'Puerto Rico' GROUP BY jurisdiction)
+SELECT COUNT(*) n, MIN(t) tmin, MAX(t) tmax, AVG(t) tmean, stddev_samp(t) tsd, median(t) tmed,
+ MIN(p1) p1min, MAX(p1) p1max, AVG(p1) p1mean, stddev_samp(p1) p1sd,
+ stddev_samp(t-p1) post1sd, AVG(t-p1) post1mean, MIN(t-p1) post1min, MAX(t-p1) post1max, corr(p1,t-p1) c1,
+ covar_samp(p1,t)/var_samp(t) shpre1, covar_samp(t-p1,t)/var_samp(t) shpost1, corr(p1,t) ctot1,
+ AVG(p2) p2mean, stddev_samp(p2) p2sd, covar_samp(p2,t)/var_samp(t) shpre2, corr(p2,t-p2) c2, stddev_samp(t-p2) post2sd,
+ AVG(p3) p3mean, stddev_samp(p3) p3sd, covar_samp(p3,t)/var_samp(t) shpre3, corr(p3,t-p3) c3, stddev_samp(t-p3) post3sd
+FROM c</code></pre></details>
 
+</section>
+<section class="sources">
+<h2>Sources</h2>
+<ol>
+<li><a href="https://data.cdc.gov/resource/mpx5-t7tu">health.cdc_covid_death_rates_state (CDC NCHS data.cdc.gov mpx5-t7tu)</a> <span class="note">— data_as_of 2026-09-17</span><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT jurisdiction, period_end, age_adjusted_rate FROM health.cdc_covid_death_rates_state WHERE period_type='cumulative' AND geo_level='state' AND period_end IN ('2020-12-12','2021-04-17','2021-06-26','2026-09-12')</code></pre></details></li>
+</ol>
 </section>
 <footer>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
