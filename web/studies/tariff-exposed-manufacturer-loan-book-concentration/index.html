@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Federally backed manufacturing loans to import-dependent industries total about $6.5B (FY2021-25), led by CA, TX, FL, IL, OH; total bank lending by industry is not in the data</title>
+<title>About $243 billion of bank loans sits with manufacturers in heavily tariff-exposed input industries ($352 billion on a wider definition), with roughly a third of it estimated to be in California, Texas, Michigan and Ohio</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -117,6 +117,46 @@ figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:
 #s2-t1-s4:checked ~ table label[for="s2-t1-s4"]{color:var(--link)}
 #s2-t1-s4:checked ~ table label[for="s2-t1-s4"] .srtcue{opacity:1}
 #s2-t1-s4:checked ~ .srtreset{display:inline-block}
+#s2-t1-s5:checked ~ table tbody.s0{display:none}
+#s2-t1-s5:checked ~ table tbody.s5{display:table-row-group}
+#s2-t1-s5:checked ~ table label[for="s2-t1-s5"]{color:var(--link)}
+#s2-t1-s5:checked ~ table label[for="s2-t1-s5"] .srtcue{opacity:1}
+#s2-t1-s5:checked ~ .srtreset{display:inline-block}
+#s2-t1-s6:checked ~ table tbody.s0{display:none}
+#s2-t1-s6:checked ~ table tbody.s6{display:table-row-group}
+#s2-t1-s6:checked ~ table label[for="s2-t1-s6"]{color:var(--link)}
+#s2-t1-s6:checked ~ table label[for="s2-t1-s6"] .srtcue{opacity:1}
+#s2-t1-s6:checked ~ .srtreset{display:inline-block}
+#s3-t1-s1:checked ~ table tbody.s0{display:none}
+#s3-t1-s1:checked ~ table tbody.s1{display:table-row-group}
+#s3-t1-s1:checked ~ table label[for="s3-t1-s1"]{color:var(--link)}
+#s3-t1-s1:checked ~ table label[for="s3-t1-s1"] .srtcue{opacity:1}
+#s3-t1-s1:checked ~ .srtreset{display:inline-block}
+#s3-t1-s2:checked ~ table tbody.s0{display:none}
+#s3-t1-s2:checked ~ table tbody.s2{display:table-row-group}
+#s3-t1-s2:checked ~ table label[for="s3-t1-s2"]{color:var(--link)}
+#s3-t1-s2:checked ~ table label[for="s3-t1-s2"] .srtcue{opacity:1}
+#s3-t1-s2:checked ~ .srtreset{display:inline-block}
+#s3-t1-s3:checked ~ table tbody.s0{display:none}
+#s3-t1-s3:checked ~ table tbody.s3{display:table-row-group}
+#s3-t1-s3:checked ~ table label[for="s3-t1-s3"]{color:var(--link)}
+#s3-t1-s3:checked ~ table label[for="s3-t1-s3"] .srtcue{opacity:1}
+#s3-t1-s3:checked ~ .srtreset{display:inline-block}
+#s3-t1-s4:checked ~ table tbody.s0{display:none}
+#s3-t1-s4:checked ~ table tbody.s4{display:table-row-group}
+#s3-t1-s4:checked ~ table label[for="s3-t1-s4"]{color:var(--link)}
+#s3-t1-s4:checked ~ table label[for="s3-t1-s4"] .srtcue{opacity:1}
+#s3-t1-s4:checked ~ .srtreset{display:inline-block}
+#s3-t1-s5:checked ~ table tbody.s0{display:none}
+#s3-t1-s5:checked ~ table tbody.s5{display:table-row-group}
+#s3-t1-s5:checked ~ table label[for="s3-t1-s5"]{color:var(--link)}
+#s3-t1-s5:checked ~ table label[for="s3-t1-s5"] .srtcue{opacity:1}
+#s3-t1-s5:checked ~ .srtreset{display:inline-block}
+#s3-t1-s6:checked ~ table tbody.s0{display:none}
+#s3-t1-s6:checked ~ table tbody.s6{display:table-row-group}
+#s3-t1-s6:checked ~ table label[for="s3-t1-s6"]{color:var(--link)}
+#s3-t1-s6:checked ~ table label[for="s3-t1-s6"] .srtcue{opacity:1}
+#s3-t1-s6:checked ~ .srtreset{display:inline-block}
 }
 </style>
 </head>
@@ -129,7 +169,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Federally backed manufacturing loans to import-dependent industries total about $6.5B (FY2021-25), led by CA, TX, FL, IL, OH; total bank lending by industry is not in the data</h1>
+<h1>About $243 billion of bank loans sits with manufacturers in heavily tariff-exposed input industries ($352 billion on a wider definition), with roughly a third of it estimated to be in California, Texas, Michigan and Ohio</h1>
+<p class="subtitle">Census QFR 2026 Q3 bank-loan balances; BEA 2025 input-output tables; BLS QCEW 2025 wages. State figures are modelled, not reported.</p>
 </header>
 <figure class="board">
 <!--
@@ -149,7 +190,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 570" width="880" height="570" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 901" width="880" height="901" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -176,106 +217,327 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="570" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">SBA loans to import-dependent manufacturers, top states FY2021-25</text>
+  <rect class="dash-bg" x="0" y="0" width="880" height="901" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Bank loans to tariff-exposed manufacturers</text>
+  <text class="dash-subtitle" x="20" y="66" fill="#6b7280" style="font-size:13px">Census QFR 2026 Q3; BEA 2025; BLS QCEW 2025. State split is modelled.</text>
   <g id="p1-stat">
-  <rect class="panel-edge" x="20" y="237" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="36" y="273" fill="#6b7280">Exposed-industry SBA approvals</text>
-  <text class="stat-value" x="36" y="303" fill="#1f2328">$6.49B</text>
-  <text class="stat-delta" x="36" y="323" fill="#6b7280">37% of mfg SBA lending</text>
+  <rect class="panel-edge" x="20" y="82" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="36" y="118" fill="#6b7280">Core exposed bank loans, 2026 Q3</text>
+  <text class="stat-value" x="36" y="148" fill="#1f2328">$243bn</text>
+  <text class="stat-delta" x="36" y="168" fill="#6b7280">-0.1% vs 2025 Q3</text>
   </g>
-  <rect class="panel-edge" x="448" y="64" width="412" height="454" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="448" y="64" width="412" height="454" viewBox="0 0 412 454" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="454" class="chart-bg" fill="#ffffff"/>
-    <text id="p2-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Top 10 states ($M)</text>
-    <g id="p2-gridlines">
-      <line class="grid" x1="33" y1="56" x2="33" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-0" class="tick" x="33" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
-      <line class="grid" x1="92.50" y1="56" x2="92.50" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-1" class="tick" x="92.50" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">200</text>
-      <line class="grid" x1="152" y1="56" x2="152" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-2" class="tick" x="152" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">400</text>
-      <line class="grid" x1="211.50" y1="56" x2="211.50" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-3" class="tick" x="211.50" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">600</text>
-      <line class="grid" x1="271" y1="56" x2="271" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-4" class="tick" x="271" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">800</text>
-      <line class="grid" x1="330.50" y1="56" x2="330.50" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-5" class="tick" x="330.50" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1,000</text>
-      <line class="grid" x1="390" y1="56" x2="390" y2="400" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p2-value-tick-6" class="tick" x="390" y="416" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">1,200</text>
+  <g id="p2-stat">
+  <rect class="panel-edge" x="448" y="82" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="464" y="118" fill="#6b7280">Wider definition</text>
+  <text class="stat-value" x="464" y="148" fill="#1f2328">$352bn</text>
+  <text class="stat-delta" x="464" y="168" fill="#059669">+1.5% vs 2025 Q3</text>
+  </g>
+  <rect class="panel-edge" x="20" y="206" width="840" height="268" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="206" width="840" height="268" viewBox="0 0 840 268" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="840" height="268" class="chart-bg" fill="#ffffff"/>
+    <text id="p3-chart-title" class="title" x="420" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Estimated core exposed bank loans by state, $bn</text>
+    <g id="p3-gridlines">
+      <line class="grid" x1="85" y1="56" x2="85" y2="176" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-0" class="tick" x="85" y="192" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
+      <line class="grid" x1="268.25" y1="56" x2="268.25" y2="176" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-1" class="tick" x="268.25" y="192" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10</text>
+      <line class="grid" x1="451.50" y1="56" x2="451.50" y2="176" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-2" class="tick" x="451.50" y="192" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">20</text>
+      <line class="grid" x1="634.75" y1="56" x2="634.75" y2="176" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-3" class="tick" x="634.75" y="192" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">30</text>
+      <line class="grid" x1="818" y1="56" x2="818" y2="176" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-4" class="tick" x="818" y="192" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">40</text>
     </g>
-    <g id="p2-axes">
-      <line class="axis" x1="33" y1="56" x2="33" y2="400" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="33" y1="400" x2="390" y2="400" stroke="#9ca3af" stroke-width="1"/>
+    <g id="p3-axes">
+      <line class="axis" x1="85" y1="56" x2="85" y2="176" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="85" y1="176" x2="818" y2="176" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <g id="p2-category-axis-labels">
-      <text id="p2-xtick-ca" class="tick" x="25" y="77.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">CA</text>
-      <text id="p2-xtick-tx" class="tick" x="25" y="111.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">TX</text>
-      <text id="p2-xtick-fl" class="tick" x="25" y="146" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">FL</text>
-      <text id="p2-xtick-il" class="tick" x="25" y="180.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">IL</text>
-      <text id="p2-xtick-oh" class="tick" x="25" y="214.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">OH</text>
-      <text id="p2-xtick-wi" class="tick" x="25" y="249.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">WI</text>
-      <text id="p2-xtick-mn" class="tick" x="25" y="283.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">MN</text>
-      <text id="p2-xtick-mi" class="tick" x="25" y="318" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">MI</text>
-      <text id="p2-xtick-pa" class="tick" x="25" y="352.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">PA</text>
-      <text id="p2-xtick-ny" class="tick" x="25" y="386.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NY</text>
+    <text id="p3-value-axis-title" class="axis-title" x="451.50" y="220" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">$ billions</text>
+    <g id="p3-category-axis-labels">
+      <text id="p3-xtick-california" class="tick" x="77" y="65" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">California</text>
+      <text id="p3-xtick-texas" class="tick" x="77" y="75" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Texas</text>
+      <text id="p3-xtick-michigan" class="tick" x="77" y="85" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Michigan</text>
+      <text id="p3-xtick-ohio" class="tick" x="77" y="95" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Ohio</text>
+      <text id="p3-xtick-illinois" class="tick" x="77" y="105" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Illinois</text>
+      <text id="p3-xtick-indiana" class="tick" x="77" y="115" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Indiana</text>
+      <text id="p3-xtick-florida" class="tick" x="77" y="125" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Florida</text>
+      <text id="p3-xtick-pennsylvania" class="tick" x="77" y="135" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Pennsylvania</text>
+      <text id="p3-xtick-wisconsin" class="tick" x="77" y="145" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Wisconsin</text>
+      <text id="p3-xtick-washington" class="tick" x="77" y="155" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Washington</text>
+      <text id="p3-xtick-new-york" class="tick" x="77" y="165" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">New York</text>
+      <text id="p3-xtick-tennessee" class="tick" x="77" y="175" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Tennessee</text>
     </g>
-    <g id="p2-series-approvals-m" class="series">
+    <g id="p3-series-split-by-wages" class="series">
       <g class="hover">
-        <title>CA — Approvals $M: 1,034</title>
-        <rect id="p2-mark-approvals-m-ca" class="bar" x="33" y="62.19" width="307.62" height="21.02" fill="#2563eb"/>
-        <rect class="hit" x="33" y="62.19" width="357" height="21.02" fill="#000" fill-opacity="0"/>
+        <title>California — Split by wages: 39.5</title>
+        <rect id="p3-mark-split-by-wages-california" class="bar" x="85" y="57.80" width="723.84" height="2.20" fill="#2563eb"/>
+        <rect class="hit" x="85" y="50.90" width="733" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>TX — Approvals $M: 484</title>
-        <rect id="p2-mark-approvals-m-tx" class="bar" x="33" y="96.59" width="143.99" height="21.02" fill="#2563eb"/>
-        <rect class="hit" x="33" y="96.59" width="357" height="21.02" fill="#000" fill-opacity="0"/>
+        <title>Texas — Split by wages: 22.2</title>
+        <rect id="p3-mark-split-by-wages-texas" class="bar" x="85" y="67.80" width="406.81" height="2.20" fill="#2563eb"/>
+        <rect class="hit" x="85" y="60.90" width="733" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>FL — Approvals $M: 419</title>
-        <rect id="p2-mark-approvals-m-fl" class="bar" x="33" y="130.99" width="124.65" height="21.02" fill="#2563eb"/>
-        <rect class="hit" x="33" y="130.99" width="357" height="21.02" fill="#000" fill-opacity="0"/>
+        <title>Michigan — Split by wages: 14.7</title>
+        <rect id="p3-mark-split-by-wages-michigan" class="bar" x="85" y="77.80" width="269.38" height="2.20" fill="#2563eb"/>
+        <rect class="hit" x="85" y="70.90" width="733" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>IL — Approvals $M: 319</title>
-        <rect id="p2-mark-approvals-m-il" class="bar" x="33" y="165.39" width="94.90" height="21.02" fill="#2563eb"/>
-        <rect class="hit" x="33" y="165.39" width="357" height="21.02" fill="#000" fill-opacity="0"/>
+        <title>Ohio — Split by wages: 12.8</title>
+        <rect id="p3-mark-split-by-wages-ohio" class="bar" x="85" y="87.80" width="234.56" height="2.20" fill="#2563eb"/>
+        <rect class="hit" x="85" y="80.90" width="733" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>OH — Approvals $M: 318</title>
-        <rect id="p2-mark-approvals-m-oh" class="bar" x="33" y="199.79" width="94.61" height="21.02" fill="#2563eb"/>
-        <rect class="hit" x="33" y="199.79" width="357" height="21.02" fill="#000" fill-opacity="0"/>
+        <title>Illinois — Split by wages: 10</title>
+        <rect id="p3-mark-split-by-wages-illinois" class="bar" x="85" y="97.80" width="183.25" height="2.20" fill="#2563eb"/>
+        <rect class="hit" x="85" y="90.90" width="733" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>WI — Approvals $M: 311</title>
-        <rect id="p2-mark-approvals-m-wi" class="bar" x="33" y="234.19" width="92.52" height="21.02" fill="#2563eb"/>
-        <rect class="hit" x="33" y="234.19" width="357" height="21.02" fill="#000" fill-opacity="0"/>
+        <title>Indiana — Split by wages: 9.4</title>
+        <rect id="p3-mark-split-by-wages-indiana" class="bar" x="85" y="107.80" width="172.26" height="2.20" fill="#2563eb"/>
+        <rect class="hit" x="85" y="100.90" width="733" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>MN — Approvals $M: 291</title>
-        <rect id="p2-mark-approvals-m-mn" class="bar" x="33" y="268.59" width="86.57" height="21.02" fill="#2563eb"/>
-        <rect class="hit" x="33" y="268.59" width="357" height="21.02" fill="#000" fill-opacity="0"/>
+        <title>Florida — Split by wages: 8</title>
+        <rect id="p3-mark-split-by-wages-florida" class="bar" x="85" y="117.80" width="146.60" height="2.20" fill="#2563eb"/>
+        <rect class="hit" x="85" y="110.90" width="733" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>MI — Approvals $M: 277</title>
-        <rect id="p2-mark-approvals-m-mi" class="bar" x="33" y="302.99" width="82.41" height="21.02" fill="#2563eb"/>
-        <rect class="hit" x="33" y="302.99" width="357" height="21.02" fill="#000" fill-opacity="0"/>
+        <title>Pennsylvania — Split by wages: 7.9</title>
+        <rect id="p3-mark-split-by-wages-pennsylvania" class="bar" x="85" y="127.80" width="144.77" height="2.20" fill="#2563eb"/>
+        <rect class="hit" x="85" y="120.90" width="733" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>PA — Approvals $M: 245</title>
-        <rect id="p2-mark-approvals-m-pa" class="bar" x="33" y="337.39" width="72.89" height="21.02" fill="#2563eb"/>
-        <rect class="hit" x="33" y="337.39" width="357" height="21.02" fill="#000" fill-opacity="0"/>
+        <title>Wisconsin — Split by wages: 7.3</title>
+        <rect id="p3-mark-split-by-wages-wisconsin" class="bar" x="85" y="137.80" width="133.77" height="2.20" fill="#2563eb"/>
+        <rect class="hit" x="85" y="130.90" width="733" height="16" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>NY — Approvals $M: 184</title>
-        <rect id="p2-mark-approvals-m-ny" class="bar" x="33" y="371.79" width="54.74" height="21.02" fill="#2563eb"/>
-        <rect class="hit" x="33" y="371.79" width="357" height="21.02" fill="#000" fill-opacity="0"/>
+        <title>Washington — Split by wages: 7.3</title>
+        <rect id="p3-mark-split-by-wages-washington" class="bar" x="85" y="147.80" width="133.77" height="2.20" fill="#2563eb"/>
+        <rect class="hit" x="85" y="140.90" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>New York — Split by wages: 6.5</title>
+        <rect id="p3-mark-split-by-wages-new-york" class="bar" x="85" y="157.80" width="119.11" height="2.20" fill="#2563eb"/>
+        <rect class="hit" x="85" y="150.90" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Tennessee — Split by wages: 6.4</title>
+        <rect id="p3-mark-split-by-wages-tennessee" class="bar" x="85" y="167.80" width="117.28" height="2.20" fill="#2563eb"/>
+        <rect class="hit" x="85" y="160.90" width="733" height="16" fill="#000" fill-opacity="0"/>
       </g>
     </g>
-    <g id="p2-annotations"><!-- panel annotations --></g>
+    <g id="p3-series-split-by-jobs" class="series">
+      <g class="hover">
+        <title>California — Split by jobs: 27.1</title>
+        <rect id="p3-mark-split-by-jobs-california" class="bar" x="85" y="61" width="496.61" height="2.20" fill="#ea580c"/>
+        <rect class="hit" x="85" y="54.10" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Texas — Split by jobs: 20.9</title>
+        <rect id="p3-mark-split-by-jobs-texas" class="bar" x="85" y="71" width="382.99" height="2.20" fill="#ea580c"/>
+        <rect class="hit" x="85" y="64.10" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Michigan — Split by jobs: 14.5</title>
+        <rect id="p3-mark-split-by-jobs-michigan" class="bar" x="85" y="81" width="265.71" height="2.20" fill="#ea580c"/>
+        <rect class="hit" x="85" y="74.10" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Ohio — Split by jobs: 13.9</title>
+        <rect id="p3-mark-split-by-jobs-ohio" class="bar" x="85" y="91" width="254.72" height="2.20" fill="#ea580c"/>
+        <rect class="hit" x="85" y="84.10" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Illinois — Split by jobs: 10.2</title>
+        <rect id="p3-mark-split-by-jobs-illinois" class="bar" x="85" y="101" width="186.91" height="2.20" fill="#ea580c"/>
+        <rect class="hit" x="85" y="94.10" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Indiana — Split by jobs: 10.1</title>
+        <rect id="p3-mark-split-by-jobs-indiana" class="bar" x="85" y="111" width="185.08" height="2.20" fill="#ea580c"/>
+        <rect class="hit" x="85" y="104.10" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Florida — Split by jobs: 8.8</title>
+        <rect id="p3-mark-split-by-jobs-florida" class="bar" x="85" y="121" width="161.26" height="2.20" fill="#ea580c"/>
+        <rect class="hit" x="85" y="114.10" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Pennsylvania — Split by jobs: 8.9</title>
+        <rect id="p3-mark-split-by-jobs-pennsylvania" class="bar" x="85" y="131" width="163.09" height="2.20" fill="#ea580c"/>
+        <rect class="hit" x="85" y="124.10" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Wisconsin — Split by jobs: 8.2</title>
+        <rect id="p3-mark-split-by-jobs-wisconsin" class="bar" x="85" y="141" width="150.27" height="2.20" fill="#ea580c"/>
+        <rect class="hit" x="85" y="134.10" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Washington — Split by jobs: 6.6</title>
+        <rect id="p3-mark-split-by-jobs-washington" class="bar" x="85" y="151" width="120.95" height="2.20" fill="#ea580c"/>
+        <rect class="hit" x="85" y="144.10" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>New York — Split by jobs: 7</title>
+        <rect id="p3-mark-split-by-jobs-new-york" class="bar" x="85" y="161" width="128.28" height="2.20" fill="#ea580c"/>
+        <rect class="hit" x="85" y="154.10" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Tennessee — Split by jobs: 6.9</title>
+        <rect id="p3-mark-split-by-jobs-tennessee" class="bar" x="85" y="171" width="126.44" height="2.20" fill="#ea580c"/>
+        <rect class="hit" x="85" y="164.10" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p3-legend">
+      <rect id="p3-legend-swatch-split-by-wages" x="326" y="234" width="11" height="11" fill="#2563eb"/>
+      <text id="p3-legend-label-split-by-wages" class="legend-label" x="342" y="243" fill="#1f2328" font-size="11" style="font-size:11px">Split by wages</text>
+      <rect id="p3-legend-swatch-split-by-jobs" x="433" y="234" width="11" height="11" fill="#ea580c"/>
+      <text id="p3-legend-label-split-by-jobs" class="legend-label" x="449" y="243" fill="#1f2328" font-size="11" style="font-size:11px">Split by jobs</text>
+    </g>
+    <g id="p3-annotations"><!-- panel annotations --></g>
   </svg>
+  <text class="caption" x="24" y="487" fill="#6b7280">Modelled from national industry totals; not reported loan data.</text>
+  <rect class="panel-edge" x="20" y="522" width="840" height="268" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="522" width="840" height="268" viewBox="0 0 840 268" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="840" height="268" class="chart-bg" fill="#ffffff"/>
+    <text id="p4-chart-title" class="title" x="420" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Manufacturers' bank loans by industry, $bn</text>
+    <g id="p4-gridlines">
+      <line class="grid" x1="141" y1="56" x2="141" y2="176" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-value-tick-0" class="tick" x="141" y="192" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
+      <line class="grid" x1="310.25" y1="56" x2="310.25" y2="176" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-value-tick-1" class="tick" x="310.25" y="192" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">20</text>
+      <line class="grid" x1="479.50" y1="56" x2="479.50" y2="176" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-value-tick-2" class="tick" x="479.50" y="192" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">40</text>
+      <line class="grid" x1="648.75" y1="56" x2="648.75" y2="176" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-value-tick-3" class="tick" x="648.75" y="192" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">60</text>
+      <line class="grid" x1="818" y1="56" x2="818" y2="176" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-value-tick-4" class="tick" x="818" y="192" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">80</text>
+    </g>
+    <g id="p4-axes">
+      <line class="axis" x1="141" y1="56" x2="141" y2="176" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="141" y1="176" x2="818" y2="176" stroke="#9ca3af" stroke-width="1"/>
+    </g>
+    <text id="p4-value-axis-title" class="axis-title" x="479.50" y="220" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">$ billions</text>
+    <g id="p4-category-axis-labels">
+      <text id="p4-xtick-transport-equip" class="tick" x="133" y="66.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Transport equip.</text>
+      <text id="p4-xtick-computers-electronics" class="tick" x="133" y="80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Computers, electronics</text>
+      <text id="p4-xtick-misc-wider" class="tick" x="133" y="93.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Misc. (wider)</text>
+      <text id="p4-xtick-machinery" class="tick" x="133" y="106.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Machinery</text>
+      <text id="p4-xtick-fabricated-metals" class="tick" x="133" y="120" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Fabricated metals</text>
+      <text id="p4-xtick-electrical-equip" class="tick" x="133" y="133.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Electrical equip.</text>
+      <text id="p4-xtick-primary-metals-wider" class="tick" x="133" y="146.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Primary metals (wider)</text>
+      <text id="p4-xtick-furniture-wider" class="tick" x="133" y="160" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Furniture (wider)</text>
+      <text id="p4-xtick-textiles-wider" class="tick" x="133" y="173.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Textiles (wider)</text>
+    </g>
+    <g id="p4-series-2025-q3" class="series">
+      <g class="hover">
+        <title>Transport equip. — 2025 Q3: 74.3</title>
+        <rect id="p4-mark-2025-q3-transport-equip" class="bar" x="141" y="58.40" width="628.76" height="3.27" fill="#2563eb"/>
+        <rect class="hit" x="141" y="52.03" width="677" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Computers, electronics — 2025 Q3: 57.1</title>
+        <rect id="p4-mark-2025-q3-computers-electronics" class="bar" x="141" y="71.73" width="483.21" height="3.27" fill="#2563eb"/>
+        <rect class="hit" x="141" y="65.37" width="677" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Misc. (wider) — 2025 Q3: 56.4</title>
+        <rect id="p4-mark-2025-q3-misc-wider" class="bar" x="141" y="85.07" width="477.28" height="3.27" fill="#2563eb"/>
+        <rect class="hit" x="141" y="78.70" width="677" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Machinery — 2025 Q3: 44.7</title>
+        <rect id="p4-mark-2025-q3-machinery" class="bar" x="141" y="98.40" width="378.27" height="3.27" fill="#2563eb"/>
+        <rect class="hit" x="141" y="92.03" width="677" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Fabricated metals — 2025 Q3: 41.5</title>
+        <rect id="p4-mark-2025-q3-fabricated-metals" class="bar" x="141" y="111.73" width="351.19" height="3.27" fill="#2563eb"/>
+        <rect class="hit" x="141" y="105.37" width="677" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Electrical equip. — 2025 Q3: 26</title>
+        <rect id="p4-mark-2025-q3-electrical-equip" class="bar" x="141" y="125.07" width="220.02" height="3.27" fill="#2563eb"/>
+        <rect class="hit" x="141" y="118.70" width="677" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Primary metals (wider) — 2025 Q3: 23.4</title>
+        <rect id="p4-mark-2025-q3-primary-metals-wider" class="bar" x="141" y="138.40" width="198.02" height="3.27" fill="#2563eb"/>
+        <rect class="hit" x="141" y="132.03" width="677" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Furniture (wider) — 2025 Q3: 17.3</title>
+        <rect id="p4-mark-2025-q3-furniture-wider" class="bar" x="141" y="151.73" width="146.40" height="3.27" fill="#2563eb"/>
+        <rect class="hit" x="141" y="145.37" width="677" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Textiles (wider) — 2025 Q3: 5.8</title>
+        <rect id="p4-mark-2025-q3-textiles-wider" class="bar" x="141" y="165.07" width="49.08" height="3.27" fill="#2563eb"/>
+        <rect class="hit" x="141" y="158.70" width="677" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p4-series-2026-q3" class="series">
+      <g class="hover">
+        <title>Transport equip. — 2026 Q3: 75.3</title>
+        <rect id="p4-mark-2026-q3-transport-equip" class="bar" x="141" y="62.67" width="637.23" height="3.27" fill="#ea580c"/>
+        <rect class="hit" x="141" y="56.30" width="677" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Computers, electronics — 2026 Q3: 50.4</title>
+        <rect id="p4-mark-2026-q3-computers-electronics" class="bar" x="141" y="76" width="426.51" height="3.27" fill="#ea580c"/>
+        <rect class="hit" x="141" y="69.63" width="677" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Misc. (wider) — 2026 Q3: 57.3</title>
+        <rect id="p4-mark-2026-q3-misc-wider" class="bar" x="141" y="89.33" width="484.90" height="3.27" fill="#ea580c"/>
+        <rect class="hit" x="141" y="82.97" width="677" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Machinery — 2026 Q3: 51.2</title>
+        <rect id="p4-mark-2026-q3-machinery" class="bar" x="141" y="102.67" width="433.28" height="3.27" fill="#ea580c"/>
+        <rect class="hit" x="141" y="96.30" width="677" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Fabricated metals — 2026 Q3: 47.5</title>
+        <rect id="p4-mark-2026-q3-fabricated-metals" class="bar" x="141" y="116.00" width="401.97" height="3.27" fill="#ea580c"/>
+        <rect class="hit" x="141" y="109.63" width="677" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Electrical equip. — 2026 Q3: 19</title>
+        <rect id="p4-mark-2026-q3-electrical-equip" class="bar" x="141" y="129.33" width="160.79" height="3.27" fill="#ea580c"/>
+        <rect class="hit" x="141" y="122.97" width="677" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Primary metals (wider) — 2026 Q3: 29.8</title>
+        <rect id="p4-mark-2026-q3-primary-metals-wider" class="bar" x="141" y="142.67" width="252.18" height="3.27" fill="#ea580c"/>
+        <rect class="hit" x="141" y="136.30" width="677" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Furniture (wider) — 2026 Q3: 15.9</title>
+        <rect id="p4-mark-2026-q3-furniture-wider" class="bar" x="141" y="156.00" width="134.55" height="3.27" fill="#ea580c"/>
+        <rect class="hit" x="141" y="149.63" width="677" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Textiles (wider) — 2026 Q3: 5.3</title>
+        <rect id="p4-mark-2026-q3-textiles-wider" class="bar" x="141" y="169.33" width="44.85" height="3.27" fill="#ea580c"/>
+        <rect class="hit" x="141" y="162.97" width="677" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p4-legend">
+      <rect id="p4-legend-swatch-2025-q3" x="349" y="234" width="11" height="11" fill="#2563eb"/>
+      <text id="p4-legend-label-2025-q3" class="legend-label" x="365" y="243" fill="#1f2328" font-size="11" style="font-size:11px">2025 Q3</text>
+      <rect id="p4-legend-swatch-2026-q3" x="428" y="234" width="11" height="11" fill="#ea580c"/>
+      <text id="p4-legend-label-2026-q3" class="legend-label" x="444" y="243" fill="#1f2328" font-size="11" style="font-size:11px">2026 Q3</text>
+    </g>
+    <g id="p4-annotations"><!-- panel annotations --></g>
+  </svg>
+  <text class="caption" x="24" y="803" fill="#6b7280">Census Quarterly Financial Report balance sheets.</text>
+  <text class="footnote" x="20" y="848" fill="#6b7280">Drawn bank loans only; corporations with assets of $5 million and over.</text>
   <g id="brand">
-  <svg x="20" y="529" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="860" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -284,39 +546,210 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="544" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="875" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:50368/a/4bcef0c677b9aa37ffe51fc197e62584.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:62315/a/a915fe13ab4c22f3bf1eb07fc156cbaa.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
-<h2>Answer</h2>
-<p>No source here splits all commercial lending by borrower industry, so the total cannot be stated. The one lending dataset with industry and state is SBA 7(a)/504 approvals. Using it, manufacturers in the import-dependent industries received <strong>$6.49 billion across 7,421 loans (FY2021-2025)</strong>. That is 37% of the $17.6B approved to all manufacturers and 3.3% of the $196.5B approved to all borrowers. It is a floor, covering small-business federally backed credit only. By state it is concentrated in California ($1.03B, 16%), Texas ($484M), Florida ($419M), Illinois ($319M) and Ohio ($318M). The top ten states hold about 60%.</p>
+<h2>Summary</h2>
+<p><strong>How much:</strong> US manufacturing corporations with at least $5 million in assets owed banks <strong>$758 billion</strong> on 2026 Q3 balance sheets. Of that, <strong>$243 billion (32%)</strong> is in industry groups that both rely heavily on imported inputs and carried a high 2025 duty bill on them. A wider definition gives <strong>$352 billion (46%)</strong>, and a narrower one (duty burden of at least 2% of inputs) about $157 billion. "Commercial lending" here means drawn loans from banks only: bonds, commercial paper, nonbank loans and unused credit lines are not counted.</p><p><strong>Where:</strong> no public dataset I found records commercial loans by both borrower industry and state, so the state split is an <strong>estimate</strong>. California, Texas, Michigan and Ohio are the top four whether loans are split by each state's share of industry payroll or of industry jobs. California holds about <strong>$27-39 billion</strong>, Texas $21-22 billion, Michigan about $15 billion and Ohio $13-14 billion; Illinois is next at about $10 billion. The top four hold 31-37% and the top five 36-41%. California's size depends heavily on computers and electronics and on the payroll method.</p><p><strong>Direction:</strong> the heavily exposed total was flat over the year ($243.7 billion in 2025 Q3, $243.5 billion in 2026 Q3), while all manufacturers' bank debt rose 6.8%.</p>
 </section>
 <section>
-<h2>Method</h2>
-<p>Exposure: BEA-derived imported share of intermediate inputs (econ.input_output_imported_input_share, latest year, derived estimate). 'Heavily dependent' = 15% or more: electronics (334, 26%), petroleum and coal (324, 22%), motor vehicles and parts (3361-3363, 20%), electrical equipment (335, 18%), machinery (333, 18%), other transport equipment (3364-3369, 16%), fabricated metals (332, 15.5%). The 15% cutoff is my choice; lowering it adds chemicals, plastics and textiles. Lending: fiscal.sba_loan_approvals gross approvals by borrower state and NAICS, FY2021-2025 (five full fiscal years; FY2026 is partial).</p><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><table><tr><th><label class="srth" for="s2-t1-s1">State<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s2">Exposed-industry SBA approvals ($M)<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">Loans<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">Share of state mfg SBA lending<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>CA</td><td>1,034</td><td>910</td><td>38%</td></tr><tr><td>TX</td><td>484</td><td>446</td><td>37%</td></tr><tr><td>FL</td><td>419</td><td>456</td><td>35%</td></tr><tr><td>IL</td><td>319</td><td>330</td><td>36%</td></tr><tr><td>OH</td><td>318</td><td>511</td><td>41%</td></tr><tr><td>WI</td><td>311</td><td>346</td><td>43%</td></tr><tr><td>MN</td><td>291</td><td>348</td><td>41%</td></tr><tr><td>MI</td><td>277</td><td>395</td><td>50%</td></tr><tr><td>PA</td><td>245</td><td>285</td><td>38%</td></tr><tr><td>NY</td><td>184</td><td>271</td><td>27%</td></tr></tbody><tbody class="srt s1"><tr><td>CA</td><td>1,034</td><td>910</td><td>38%</td></tr><tr><td>FL</td><td>419</td><td>456</td><td>35%</td></tr><tr><td>IL</td><td>319</td><td>330</td><td>36%</td></tr><tr><td>MI</td><td>277</td><td>395</td><td>50%</td></tr><tr><td>MN</td><td>291</td><td>348</td><td>41%</td></tr><tr><td>NY</td><td>184</td><td>271</td><td>27%</td></tr><tr><td>OH</td><td>318</td><td>511</td><td>41%</td></tr><tr><td>PA</td><td>245</td><td>285</td><td>38%</td></tr><tr><td>TX</td><td>484</td><td>446</td><td>37%</td></tr><tr><td>WI</td><td>311</td><td>346</td><td>43%</td></tr></tbody><tbody class="srt s2"><tr><td>CA</td><td>1,034</td><td>910</td><td>38%</td></tr><tr><td>TX</td><td>484</td><td>446</td><td>37%</td></tr><tr><td>FL</td><td>419</td><td>456</td><td>35%</td></tr><tr><td>IL</td><td>319</td><td>330</td><td>36%</td></tr><tr><td>OH</td><td>318</td><td>511</td><td>41%</td></tr><tr><td>WI</td><td>311</td><td>346</td><td>43%</td></tr><tr><td>MN</td><td>291</td><td>348</td><td>41%</td></tr><tr><td>MI</td><td>277</td><td>395</td><td>50%</td></tr><tr><td>PA</td><td>245</td><td>285</td><td>38%</td></tr><tr><td>NY</td><td>184</td><td>271</td><td>27%</td></tr></tbody><tbody class="srt s3"><tr><td>CA</td><td>1,034</td><td>910</td><td>38%</td></tr><tr><td>OH</td><td>318</td><td>511</td><td>41%</td></tr><tr><td>FL</td><td>419</td><td>456</td><td>35%</td></tr><tr><td>TX</td><td>484</td><td>446</td><td>37%</td></tr><tr><td>MI</td><td>277</td><td>395</td><td>50%</td></tr><tr><td>MN</td><td>291</td><td>348</td><td>41%</td></tr><tr><td>WI</td><td>311</td><td>346</td><td>43%</td></tr><tr><td>IL</td><td>319</td><td>330</td><td>36%</td></tr><tr><td>PA</td><td>245</td><td>285</td><td>38%</td></tr><tr><td>NY</td><td>184</td><td>271</td><td>27%</td></tr></tbody><tbody class="srt s4"><tr><td>MI</td><td>277</td><td>395</td><td>50%</td></tr><tr><td>WI</td><td>311</td><td>346</td><td>43%</td></tr><tr><td>OH</td><td>318</td><td>511</td><td>41%</td></tr><tr><td>MN</td><td>291</td><td>348</td><td>41%</td></tr><tr><td>CA</td><td>1,034</td><td>910</td><td>38%</td></tr><tr><td>PA</td><td>245</td><td>285</td><td>38%</td></tr><tr><td>TX</td><td>484</td><td>446</td><td>37%</td></tr><tr><td>IL</td><td>319</td><td>330</td><td>36%</td></tr><tr><td>FL</td><td>419</td><td>456</td><td>35%</td></tr><tr><td>NY</td><td>184</td><td>271</td><td>27%</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>Relative to state manufacturing credit, Michigan, Arizona (47%), Kansas (62%), Louisiana (53%) and Wyoming (67%, small base) lean most heavily toward exposed industries.</p>
+<h2>What counts as tariff-exposed</h2>
+<p>Two measures from BEA's 2025 input-output tables: the <em>imported share</em> of each industry's intermediate inputs, and the <em>duty burden</em>, meaning estimated import duties on those inputs as a percentage of all intermediate inputs. Both assume each industry uses imports of a commodity in the same proportion as the economy does, and count only directly imported inputs.</p><p><strong>Core:</strong> imported share at least 15% and duty burden at least 1.2%. <strong>Wider:</strong> share at least 12% with the same duty test.</p><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s5"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s6"><table><tr><th><label class="srth" for="s2-t1-s1">Industry (NAICS)<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s2">Set<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s3">Imported share<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">Duty burden<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s5">Bank loans 2025 Q3, $bn<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s6">2026 Q3, $bn<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>Transportation equipment (336)</td><td>core</td><td>19.9% vehicles; 15.6% other</td><td>2.43%; 1.23%</td><td>74.3</td><td>75.3</td></tr><tr><td>Machinery (333)</td><td>core</td><td>17.8%</td><td>2.29%</td><td>44.7</td><td>51.2</td></tr><tr><td>Computer and electronic (334)</td><td>core</td><td>26.0%</td><td>1.52%</td><td>57.1</td><td>50.4</td></tr><tr><td>Fabricated metals (332)</td><td>core</td><td>15.5%</td><td>2.02%</td><td>41.5</td><td>47.5</td></tr><tr><td>Electrical equipment (335)</td><td>core</td><td>18.2%</td><td>2.28%</td><td>26.0</td><td>19.0</td></tr><tr><td><strong>Core total</strong></td><td></td><td></td><td></td><td><strong>243.7</strong></td><td><strong>243.5</strong></td></tr><tr><td>Miscellaneous (339)</td><td>wider</td><td>12.4%</td><td>1.27%</td><td>56.4</td><td>57.3</td></tr><tr><td>Primary metals (331)</td><td>wider</td><td>13.8%</td><td>1.57%</td><td>23.4</td><td>29.8</td></tr><tr><td>Furniture (337)</td><td>wider</td><td>12.4%</td><td>1.47%</td><td>17.3</td><td>15.9</td></tr><tr><td>Textiles (313-314)</td><td>wider</td><td>14.7%</td><td>1.34%</td><td>5.8</td><td>5.3</td></tr><tr><td><strong>Wider total</strong></td><td></td><td></td><td></td><td><strong>346.6</strong></td><td><strong>351.8</strong></td></tr></tbody><tbody class="srt s1"><tr><td>Miscellaneous (339)</td><td>wider</td><td>12.4%</td><td>1.27%</td><td>56.4</td><td>57.3</td></tr><tr><td>Furniture (337)</td><td>wider</td><td>12.4%</td><td>1.47%</td><td>17.3</td><td>15.9</td></tr><tr><td>Transportation equipment (336)</td><td>core</td><td>19.9% vehicles; 15.6% other</td><td>2.43%; 1.23%</td><td>74.3</td><td>75.3</td></tr><tr><td>Electrical equipment (335)</td><td>core</td><td>18.2%</td><td>2.28%</td><td>26.0</td><td>19.0</td></tr><tr><td>Computer and electronic (334)</td><td>core</td><td>26.0%</td><td>1.52%</td><td>57.1</td><td>50.4</td></tr><tr><td>Machinery (333)</td><td>core</td><td>17.8%</td><td>2.29%</td><td>44.7</td><td>51.2</td></tr><tr><td>Fabricated metals (332)</td><td>core</td><td>15.5%</td><td>2.02%</td><td>41.5</td><td>47.5</td></tr><tr><td>Primary metals (331)</td><td>wider</td><td>13.8%</td><td>1.57%</td><td>23.4</td><td>29.8</td></tr><tr><td><strong>Core total</strong></td><td></td><td></td><td></td><td><strong>243.7</strong></td><td><strong>243.5</strong></td></tr><tr><td>Textiles (313-314)</td><td>wider</td><td>14.7%</td><td>1.34%</td><td>5.8</td><td>5.3</td></tr><tr><td><strong>Wider total</strong></td><td></td><td></td><td></td><td><strong>346.6</strong></td><td><strong>351.8</strong></td></tr></tbody><tbody class="srt s2"><tr><td><strong>Core total</strong></td><td></td><td></td><td></td><td><strong>243.7</strong></td><td><strong>243.5</strong></td></tr><tr><td><strong>Wider total</strong></td><td></td><td></td><td></td><td><strong>346.6</strong></td><td><strong>351.8</strong></td></tr><tr><td>Transportation equipment (336)</td><td>core</td><td>19.9% vehicles; 15.6% other</td><td>2.43%; 1.23%</td><td>74.3</td><td>75.3</td></tr><tr><td>Machinery (333)</td><td>core</td><td>17.8%</td><td>2.29%</td><td>44.7</td><td>51.2</td></tr><tr><td>Computer and electronic (334)</td><td>core</td><td>26.0%</td><td>1.52%</td><td>57.1</td><td>50.4</td></tr><tr><td>Fabricated metals (332)</td><td>core</td><td>15.5%</td><td>2.02%</td><td>41.5</td><td>47.5</td></tr><tr><td>Electrical equipment (335)</td><td>core</td><td>18.2%</td><td>2.28%</td><td>26.0</td><td>19.0</td></tr><tr><td>Miscellaneous (339)</td><td>wider</td><td>12.4%</td><td>1.27%</td><td>56.4</td><td>57.3</td></tr><tr><td>Primary metals (331)</td><td>wider</td><td>13.8%</td><td>1.57%</td><td>23.4</td><td>29.8</td></tr><tr><td>Furniture (337)</td><td>wider</td><td>12.4%</td><td>1.47%</td><td>17.3</td><td>15.9</td></tr><tr><td>Textiles (313-314)</td><td>wider</td><td>14.7%</td><td>1.34%</td><td>5.8</td><td>5.3</td></tr></tbody><tbody class="srt s3"><tr><td>Computer and electronic (334)</td><td>core</td><td>26.0%</td><td>1.52%</td><td>57.1</td><td>50.4</td></tr><tr><td>Electrical equipment (335)</td><td>core</td><td>18.2%</td><td>2.28%</td><td>26.0</td><td>19.0</td></tr><tr><td>Machinery (333)</td><td>core</td><td>17.8%</td><td>2.29%</td><td>44.7</td><td>51.2</td></tr><tr><td>Fabricated metals (332)</td><td>core</td><td>15.5%</td><td>2.02%</td><td>41.5</td><td>47.5</td></tr><tr><td>Textiles (313-314)</td><td>wider</td><td>14.7%</td><td>1.34%</td><td>5.8</td><td>5.3</td></tr><tr><td>Primary metals (331)</td><td>wider</td><td>13.8%</td><td>1.57%</td><td>23.4</td><td>29.8</td></tr><tr><td>Miscellaneous (339)</td><td>wider</td><td>12.4%</td><td>1.27%</td><td>56.4</td><td>57.3</td></tr><tr><td>Furniture (337)</td><td>wider</td><td>12.4%</td><td>1.47%</td><td>17.3</td><td>15.9</td></tr><tr><td>Transportation equipment (336)</td><td>core</td><td>19.9% vehicles; 15.6% other</td><td>2.43%; 1.23%</td><td>74.3</td><td>75.3</td></tr><tr><td><strong>Core total</strong></td><td></td><td></td><td></td><td><strong>243.7</strong></td><td><strong>243.5</strong></td></tr><tr><td><strong>Wider total</strong></td><td></td><td></td><td></td><td><strong>346.6</strong></td><td><strong>351.8</strong></td></tr></tbody><tbody class="srt s4"><tr><td>Machinery (333)</td><td>core</td><td>17.8%</td><td>2.29%</td><td>44.7</td><td>51.2</td></tr><tr><td>Electrical equipment (335)</td><td>core</td><td>18.2%</td><td>2.28%</td><td>26.0</td><td>19.0</td></tr><tr><td>Fabricated metals (332)</td><td>core</td><td>15.5%</td><td>2.02%</td><td>41.5</td><td>47.5</td></tr><tr><td>Primary metals (331)</td><td>wider</td><td>13.8%</td><td>1.57%</td><td>23.4</td><td>29.8</td></tr><tr><td>Computer and electronic (334)</td><td>core</td><td>26.0%</td><td>1.52%</td><td>57.1</td><td>50.4</td></tr><tr><td>Furniture (337)</td><td>wider</td><td>12.4%</td><td>1.47%</td><td>17.3</td><td>15.9</td></tr><tr><td>Textiles (313-314)</td><td>wider</td><td>14.7%</td><td>1.34%</td><td>5.8</td><td>5.3</td></tr><tr><td>Miscellaneous (339)</td><td>wider</td><td>12.4%</td><td>1.27%</td><td>56.4</td><td>57.3</td></tr><tr><td>Transportation equipment (336)</td><td>core</td><td>19.9% vehicles; 15.6% other</td><td>2.43%; 1.23%</td><td>74.3</td><td>75.3</td></tr><tr><td><strong>Core total</strong></td><td></td><td></td><td></td><td><strong>243.7</strong></td><td><strong>243.5</strong></td></tr><tr><td><strong>Wider total</strong></td><td></td><td></td><td></td><td><strong>346.6</strong></td><td><strong>351.8</strong></td></tr></tbody><tbody class="srt s5"><tr><td><strong>Wider total</strong></td><td></td><td></td><td></td><td><strong>346.6</strong></td><td><strong>351.8</strong></td></tr><tr><td><strong>Core total</strong></td><td></td><td></td><td></td><td><strong>243.7</strong></td><td><strong>243.5</strong></td></tr><tr><td>Transportation equipment (336)</td><td>core</td><td>19.9% vehicles; 15.6% other</td><td>2.43%; 1.23%</td><td>74.3</td><td>75.3</td></tr><tr><td>Computer and electronic (334)</td><td>core</td><td>26.0%</td><td>1.52%</td><td>57.1</td><td>50.4</td></tr><tr><td>Miscellaneous (339)</td><td>wider</td><td>12.4%</td><td>1.27%</td><td>56.4</td><td>57.3</td></tr><tr><td>Machinery (333)</td><td>core</td><td>17.8%</td><td>2.29%</td><td>44.7</td><td>51.2</td></tr><tr><td>Fabricated metals (332)</td><td>core</td><td>15.5%</td><td>2.02%</td><td>41.5</td><td>47.5</td></tr><tr><td>Electrical equipment (335)</td><td>core</td><td>18.2%</td><td>2.28%</td><td>26.0</td><td>19.0</td></tr><tr><td>Primary metals (331)</td><td>wider</td><td>13.8%</td><td>1.57%</td><td>23.4</td><td>29.8</td></tr><tr><td>Furniture (337)</td><td>wider</td><td>12.4%</td><td>1.47%</td><td>17.3</td><td>15.9</td></tr><tr><td>Textiles (313-314)</td><td>wider</td><td>14.7%</td><td>1.34%</td><td>5.8</td><td>5.3</td></tr></tbody><tbody class="srt s6"><tr><td><strong>Wider total</strong></td><td></td><td></td><td></td><td><strong>346.6</strong></td><td><strong>351.8</strong></td></tr><tr><td><strong>Core total</strong></td><td></td><td></td><td></td><td><strong>243.7</strong></td><td><strong>243.5</strong></td></tr><tr><td>Transportation equipment (336)</td><td>core</td><td>19.9% vehicles; 15.6% other</td><td>2.43%; 1.23%</td><td>74.3</td><td>75.3</td></tr><tr><td>Miscellaneous (339)</td><td>wider</td><td>12.4%</td><td>1.27%</td><td>56.4</td><td>57.3</td></tr><tr><td>Machinery (333)</td><td>core</td><td>17.8%</td><td>2.29%</td><td>44.7</td><td>51.2</td></tr><tr><td>Computer and electronic (334)</td><td>core</td><td>26.0%</td><td>1.52%</td><td>57.1</td><td>50.4</td></tr><tr><td>Fabricated metals (332)</td><td>core</td><td>15.5%</td><td>2.02%</td><td>41.5</td><td>47.5</td></tr><tr><td>Primary metals (331)</td><td>wider</td><td>13.8%</td><td>1.57%</td><td>23.4</td><td>29.8</td></tr><tr><td>Electrical equipment (335)</td><td>core</td><td>18.2%</td><td>2.28%</td><td>26.0</td><td>19.0</td></tr><tr><td>Furniture (337)</td><td>wider</td><td>12.4%</td><td>1.47%</td><td>17.3</td><td>15.9</td></tr><tr><td>Textiles (313-314)</td><td>wider</td><td>14.7%</td><td>1.34%</td><td>5.8</td><td>5.3</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>Petroleum refining imports 21.7% of its inputs but paid almost no duty on them (0.06%), so it is left out of both sets. A screen on import share alone would have wrongly included it.</p><p>Bank debt is the sum of short-term loans, the current portion of long-term loans and long-term loans from banks. Changes in single industries over one year are survey estimates and can be noisy; I did not propagate the QFR's sampling error.</p>
 </section>
 <section>
-<h2>Caveats</h2>
-<ul><li>SBA loans are a small slice of commercial lending; bank Call Report C&amp;I totals carry no industry or borrower-state split here, and the Fed's industry-level data and Y-14 are not in the warehouse. Not sourced externally in this run.</li><li>Exposure is industry-level, not firm-level; a firm in an exposed industry may source domestically.</li><li>The import share is derived with a proportionality assumption and differs from BEA's published Import Matrix.</li><li>State is borrower state; approvals are not outstanding balances.</li></ul>
+<h2>Estimated distribution by state</h2>
+<p>Each industry's national bank debt is split across states by that industry's share of 2025 private-sector wages. A second split by employment tests the assumption. It keeps the same top four but changes California's figure by about $12 billion.</p><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s0" checked><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s1"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s2"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s3"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s4"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s5"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s6"><table><tr><th><label class="srth" for="s3-t1-s1">State<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s3-t1-s2">Core, by wages, $bn<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s3">Core, by jobs, $bn<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s4">Without computers/electronics (wages), $bn<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s5">Wider set (wages), $bn<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s6">Core industries as share of state factory wages<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>California</td><td>39.5</td><td>27.1</td><td>20.0</td><td>52.1</td><td>67%</td></tr><tr><td>Texas</td><td>22.2</td><td>20.9</td><td>17.1</td><td>28.5</td><td>55%</td></tr><tr><td>Michigan</td><td>14.7</td><td>14.5</td><td>14.1</td><td>20.4</td><td>62%</td></tr><tr><td>Ohio</td><td>12.8</td><td>13.9</td><td>12.2</td><td>17.9</td><td>52%</td></tr><tr><td>Illinois</td><td>10.0</td><td>10.2</td><td>9.1</td><td>15.6</td><td>42%</td></tr><tr><td>Indiana</td><td>9.4</td><td>10.1</td><td>9.0</td><td>16.3</td><td>45%</td></tr><tr><td>Florida</td><td>8.0</td><td>8.8</td><td>6.2</td><td>12.7</td><td>53%</td></tr><tr><td>Pennsylvania</td><td>7.9</td><td>8.9</td><td>7.1</td><td>13.8</td><td>40%</td></tr><tr><td>Wisconsin</td><td>7.3</td><td>8.2</td><td>6.9</td><td>9.9</td><td>46%</td></tr><tr><td>Washington</td><td>7.3</td><td>6.6</td><td>6.5</td><td>9.1</td><td>65%</td></tr></tbody><tbody class="srt s1"><tr><td>California</td><td>39.5</td><td>27.1</td><td>20.0</td><td>52.1</td><td>67%</td></tr><tr><td>Florida</td><td>8.0</td><td>8.8</td><td>6.2</td><td>12.7</td><td>53%</td></tr><tr><td>Illinois</td><td>10.0</td><td>10.2</td><td>9.1</td><td>15.6</td><td>42%</td></tr><tr><td>Indiana</td><td>9.4</td><td>10.1</td><td>9.0</td><td>16.3</td><td>45%</td></tr><tr><td>Michigan</td><td>14.7</td><td>14.5</td><td>14.1</td><td>20.4</td><td>62%</td></tr><tr><td>Ohio</td><td>12.8</td><td>13.9</td><td>12.2</td><td>17.9</td><td>52%</td></tr><tr><td>Pennsylvania</td><td>7.9</td><td>8.9</td><td>7.1</td><td>13.8</td><td>40%</td></tr><tr><td>Texas</td><td>22.2</td><td>20.9</td><td>17.1</td><td>28.5</td><td>55%</td></tr><tr><td>Washington</td><td>7.3</td><td>6.6</td><td>6.5</td><td>9.1</td><td>65%</td></tr><tr><td>Wisconsin</td><td>7.3</td><td>8.2</td><td>6.9</td><td>9.9</td><td>46%</td></tr></tbody><tbody class="srt s2"><tr><td>California</td><td>39.5</td><td>27.1</td><td>20.0</td><td>52.1</td><td>67%</td></tr><tr><td>Texas</td><td>22.2</td><td>20.9</td><td>17.1</td><td>28.5</td><td>55%</td></tr><tr><td>Michigan</td><td>14.7</td><td>14.5</td><td>14.1</td><td>20.4</td><td>62%</td></tr><tr><td>Ohio</td><td>12.8</td><td>13.9</td><td>12.2</td><td>17.9</td><td>52%</td></tr><tr><td>Illinois</td><td>10.0</td><td>10.2</td><td>9.1</td><td>15.6</td><td>42%</td></tr><tr><td>Indiana</td><td>9.4</td><td>10.1</td><td>9.0</td><td>16.3</td><td>45%</td></tr><tr><td>Florida</td><td>8.0</td><td>8.8</td><td>6.2</td><td>12.7</td><td>53%</td></tr><tr><td>Pennsylvania</td><td>7.9</td><td>8.9</td><td>7.1</td><td>13.8</td><td>40%</td></tr><tr><td>Wisconsin</td><td>7.3</td><td>8.2</td><td>6.9</td><td>9.9</td><td>46%</td></tr><tr><td>Washington</td><td>7.3</td><td>6.6</td><td>6.5</td><td>9.1</td><td>65%</td></tr></tbody><tbody class="srt s3"><tr><td>California</td><td>39.5</td><td>27.1</td><td>20.0</td><td>52.1</td><td>67%</td></tr><tr><td>Texas</td><td>22.2</td><td>20.9</td><td>17.1</td><td>28.5</td><td>55%</td></tr><tr><td>Michigan</td><td>14.7</td><td>14.5</td><td>14.1</td><td>20.4</td><td>62%</td></tr><tr><td>Ohio</td><td>12.8</td><td>13.9</td><td>12.2</td><td>17.9</td><td>52%</td></tr><tr><td>Illinois</td><td>10.0</td><td>10.2</td><td>9.1</td><td>15.6</td><td>42%</td></tr><tr><td>Indiana</td><td>9.4</td><td>10.1</td><td>9.0</td><td>16.3</td><td>45%</td></tr><tr><td>Pennsylvania</td><td>7.9</td><td>8.9</td><td>7.1</td><td>13.8</td><td>40%</td></tr><tr><td>Florida</td><td>8.0</td><td>8.8</td><td>6.2</td><td>12.7</td><td>53%</td></tr><tr><td>Wisconsin</td><td>7.3</td><td>8.2</td><td>6.9</td><td>9.9</td><td>46%</td></tr><tr><td>Washington</td><td>7.3</td><td>6.6</td><td>6.5</td><td>9.1</td><td>65%</td></tr></tbody><tbody class="srt s4"><tr><td>California</td><td>39.5</td><td>27.1</td><td>20.0</td><td>52.1</td><td>67%</td></tr><tr><td>Texas</td><td>22.2</td><td>20.9</td><td>17.1</td><td>28.5</td><td>55%</td></tr><tr><td>Michigan</td><td>14.7</td><td>14.5</td><td>14.1</td><td>20.4</td><td>62%</td></tr><tr><td>Ohio</td><td>12.8</td><td>13.9</td><td>12.2</td><td>17.9</td><td>52%</td></tr><tr><td>Illinois</td><td>10.0</td><td>10.2</td><td>9.1</td><td>15.6</td><td>42%</td></tr><tr><td>Indiana</td><td>9.4</td><td>10.1</td><td>9.0</td><td>16.3</td><td>45%</td></tr><tr><td>Pennsylvania</td><td>7.9</td><td>8.9</td><td>7.1</td><td>13.8</td><td>40%</td></tr><tr><td>Wisconsin</td><td>7.3</td><td>8.2</td><td>6.9</td><td>9.9</td><td>46%</td></tr><tr><td>Washington</td><td>7.3</td><td>6.6</td><td>6.5</td><td>9.1</td><td>65%</td></tr><tr><td>Florida</td><td>8.0</td><td>8.8</td><td>6.2</td><td>12.7</td><td>53%</td></tr></tbody><tbody class="srt s5"><tr><td>California</td><td>39.5</td><td>27.1</td><td>20.0</td><td>52.1</td><td>67%</td></tr><tr><td>Texas</td><td>22.2</td><td>20.9</td><td>17.1</td><td>28.5</td><td>55%</td></tr><tr><td>Michigan</td><td>14.7</td><td>14.5</td><td>14.1</td><td>20.4</td><td>62%</td></tr><tr><td>Ohio</td><td>12.8</td><td>13.9</td><td>12.2</td><td>17.9</td><td>52%</td></tr><tr><td>Indiana</td><td>9.4</td><td>10.1</td><td>9.0</td><td>16.3</td><td>45%</td></tr><tr><td>Illinois</td><td>10.0</td><td>10.2</td><td>9.1</td><td>15.6</td><td>42%</td></tr><tr><td>Pennsylvania</td><td>7.9</td><td>8.9</td><td>7.1</td><td>13.8</td><td>40%</td></tr><tr><td>Florida</td><td>8.0</td><td>8.8</td><td>6.2</td><td>12.7</td><td>53%</td></tr><tr><td>Wisconsin</td><td>7.3</td><td>8.2</td><td>6.9</td><td>9.9</td><td>46%</td></tr><tr><td>Washington</td><td>7.3</td><td>6.6</td><td>6.5</td><td>9.1</td><td>65%</td></tr></tbody><tbody class="srt s6"><tr><td>California</td><td>39.5</td><td>27.1</td><td>20.0</td><td>52.1</td><td>67%</td></tr><tr><td>Washington</td><td>7.3</td><td>6.6</td><td>6.5</td><td>9.1</td><td>65%</td></tr><tr><td>Michigan</td><td>14.7</td><td>14.5</td><td>14.1</td><td>20.4</td><td>62%</td></tr><tr><td>Texas</td><td>22.2</td><td>20.9</td><td>17.1</td><td>28.5</td><td>55%</td></tr><tr><td>Florida</td><td>8.0</td><td>8.8</td><td>6.2</td><td>12.7</td><td>53%</td></tr><tr><td>Ohio</td><td>12.8</td><td>13.9</td><td>12.2</td><td>17.9</td><td>52%</td></tr><tr><td>Wisconsin</td><td>7.3</td><td>8.2</td><td>6.9</td><td>9.9</td><td>46%</td></tr><tr><td>Indiana</td><td>9.4</td><td>10.1</td><td>9.0</td><td>16.3</td><td>45%</td></tr><tr><td>Illinois</td><td>10.0</td><td>10.2</td><td>9.1</td><td>15.6</td><td>42%</td></tr><tr><td>Pennsylvania</td><td>7.9</td><td>8.9</td><td>7.1</td><td>13.8</td><td>40%</td></tr></tbody></table><label class="srtreset" for="s3-t1-s0">reset order</label><p>The top ten hold 57% by wages and 53% by jobs. Dollar rankings mostly follow industrial size. By dependence, Arizona, California and New Hampshire (about 67% of factory wages in core industries), Washington (65%) and Michigan (62%) stand out. The dependence ranking leaves out Wyoming, Maryland, Alaska, D.C., Hawaii and Louisiana, which have no all-manufacturing wage total in the data used.</p>
+</section>
+<section>
+<h2>The one observed industry-by-state lending record used: SBA loans</h2>
+<p><strong>Excluded from the SBA figures: loans with status CANCLD (cancelled) and NOT FUNDED</strong>, $1.1 billion in total, because no money was lent. For core industries (NAICS 332-336), fiscal 2022-2026 SBA 7(a) and 504 approvals are $5.0 billion with those two statuses excluded and $6.1 billion with them included. California is $817 million excluded and $1,007 million included; Texas $369 million and $456 million; Florida $314 million and $403 million. The top five states hold 40.7% excluded and 40.8% included; the top ten 59.9% and about 59%. The first four states keep their order; Wisconsin moves ahead of Ohio for fifth when CANCLD and NOT FUNDED loans are included.</p><p>This is about 2% of the QFR figure in size and measures new approvals, not balances. After California, Texas and Florida come Illinois $287 million, Ohio $245 million, Wisconsin, Michigan and Minnesota. California and Texas lead in both the SBA record and the modelled split; Michigan is third in the model but seventh for SBA, and Florida the reverse. SBA covers small borrowers only, so it checks the geography loosely and says nothing about large-company debt.</p>
+</section>
+<section>
+<h2>What the research says about banks, and what has changed on tariffs</h2>
+<p>A <a href="https://www.federalreserve.gov/econres/notes/feds-notes/supply-chain-risk-and-bank-lending-amid-trade-policy-uncertainty-20260130.html">January 2026 Federal Reserve note</a>, using confidential loan-level data for 23 banks, found that lending grew more slowly at banks more exposed to supply-chain risk after trade-policy uncertainty rose in late 2024. Around the April 2025 tariff announcements, credit-line use and loan spreads then rose more at those banks, which the authors say likely reflects borrowers financing inventories and imported equipment ahead of the tariffs. Its exposure measure is supply-chain risk, not tariffs on inputs. <a href="https://www.hbs.edu/ris/Publication%20Files/Alfaro-etal-Supply_Chain_Financing-30Apr2025_updated_80e8329f-ec84-44f2-8c4b-a56a366e07ce.pdf">Alfaro and coauthors</a> found that importers hit by the 2018-19 China tariffs drew more on credit lines and borrowed at higher rates.</p><p>The duty screen uses 2025 collections, which include emergency-powers (IEEPA) tariffs that the Supreme Court <a href="https://www.scotusblog.com/2026/02/a-breakdown-of-the-courts-tariff-decision/">ruled unauthorized on 20 February 2026</a>. On <a href="https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations">23 July 2026 USTR announced Section 301 action</a> on 60 economies. The annual input-output tables do not yet cover 2026, so the classification may shift.</p>
+</section>
+<section>
+<h2>Limits</h2>
+<ul><li>The national dollars come from a sample survey of corporations with assets of $5 million and over. Smaller firms and non-corporate businesses are outside it.</li><li>Whole companies are assigned to one industry, and the state split assumes bank debt per payroll dollar (or per job) is the same everywhere within an industry. Large borrowers may book debt at headquarters, not at plants. Treat state values as rough orders of magnitude, not measured exposure.</li><li>These are loans to manufacturers, not losses at risk. Nothing here measures default probability.</li><li>Undrawn commitments are not counted, so total credit exposure is larger.</li><li>Which banks hold the loans, and the state of those banks, cannot be derived from these sources. For scale, FDIC-insured banks reported $2.68 trillion of commercial and industrial loans at 30 September 2026; QFR 'loans from banks' is not defined on the same lender basis, so the two should not be read as a share.</li></ul>
+</section>
+<section>
+<h2>What This Report Does Not Answer</h2>
+<ul><li><strong>Concentration by state</strong>: Only a modelled estimate: I found no public data recording commercial loans by borrower industry and state. SBA approvals are observed industry-by-state lending but cover small borrowers only.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>4 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 71 rows — 2631 ms</summary><pre><code>SELECT industry_code, industry_description, imported_input_share, imported_intermediate_inputs FROM econ.input_output_imported_input_share WHERE year=(SELECT max(year) FROM econ.input_output_imported_input_share) ORDER BY imported_input_share DESC</code></pre></details>
-<details class="sqltoggle"><summary>query — 18 rows — 1560 ms</summary><pre><code>SELECT year, program, count(*) n, sum(gross_approval)/1e9 b FROM fiscal.sba_loan_approvals WHERE year&gt;=2018 GROUP BY year, program ORDER BY year, program</code></pre></details>
-<details class="sqltoggle"><summary>query — 54 rows — 1292 ms</summary><pre><code>WITH m AS (SELECT borrower_state st, gross_approval g, substr(naics_code,1,3) n3, substr(naics_code,1,4) n4 FROM fiscal.sba_loan_approvals WHERE year BETWEEN 2021 AND 2025 AND substr(naics_code,1,2) IN ('31','32','33')),
-c AS (SELECT st, g, CASE WHEN n3 IN ('334','324','335','333','332') OR n4 IN ('3361','3362','3363','3364','3365','3366','3369') THEN 1 ELSE 0 END h FROM m)
-SELECT st, count(*) n_all, sum(g)/1e6 mfg_m, sum(CASE WHEN h=1 THEN g END)/1e6 heavy_m, sum(CASE WHEN h=1 THEN 1 END) n_heavy, sum(CASE WHEN h=1 THEN g END)/sum(g) heavy_share FROM c GROUP BY st ORDER BY heavy_m DESC NULLS LAST</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 562 ms</summary><pre><code>SELECT sum(gross_approval)/1e9 all_b, sum(CASE WHEN substr(naics_code,1,2) IN ('31','32','33') THEN gross_approval END)/1e9 mfg_b, sum(CASE WHEN substr(naics_code,1,3) IN ('334','324','335','333','332') OR substr(naics_code,1,4) IN ('3361','3362','3363','3364','3365','3366','3369') THEN gross_approval END)/1e9 heavy_b, sum(CASE WHEN substr(naics_code,1,3) IN ('334','324','335','333','332') OR substr(naics_code,1,4) IN ('3361','3362','3363','3364','3365','3366','3369') THEN 1 END) n_heavy FROM fiscal.sba_loan_approvals WHERE year BETWEEN 2021 AND 2025</code></pre></details>
+<p>20 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 38 rows — 1228 ms</summary><pre><code>SELECT &quot;year&quot;, industry_code, industry_description, intermediate_inputs_total, imported_intermediate_inputs, imported_input_share FROM econ.input_output_imported_input_share WHERE &quot;year&quot; IN (2024, 2025) AND (industry_code LIKE '3%') ORDER BY &quot;year&quot;, imported_input_share DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 8 rows — 1489 ms</summary><pre><code>SELECT &quot;year&quot;, col_code, COUNT(*) AS n, SUM(&quot;value&quot;) AS total FROM econ.input_output_accounts WHERE table_id = '262' AND &quot;year&quot; IN (2024,2025) AND col_code IN ('MCIF','MDTY','T016','T013') GROUP BY &quot;year&quot;, col_code ORDER BY col_code, &quot;year&quot;</code></pre></details>
+<details class="sqltoggle"><summary>query — 38 rows — 871 ms</summary><pre><code>WITH sup AS (SELECT &quot;year&quot;, row_code, MAX(CASE WHEN col_code='MDTY' THEN &quot;value&quot; END) mdty, MAX(CASE WHEN col_code='T016' THEN &quot;value&quot; END) t016, MAX(CASE WHEN col_code='MCIF' THEN &quot;value&quot; END) mcif FROM econ.input_output_accounts WHERE table_id='262' AND &quot;year&quot; IN (2024,2025) AND row_code NOT LIKE 'T%' GROUP BY &quot;year&quot;, row_code),
+u AS (SELECT &quot;year&quot;, row_code, col_code, &quot;value&quot; FROM econ.input_output_accounts WHERE table_id='259' AND &quot;year&quot; IN (2024,2025) AND col_code LIKE '3%' AND row_code NOT LIKE 'T%' AND row_code NOT LIKE 'V%')
+SELECT u.&quot;year&quot;, u.col_code, SUM(u.&quot;value&quot;) AS inputs, SUM(u.&quot;value&quot;*COALESCE(sup.mcif,0)/NULLIF(sup.t016,0)) AS imported, SUM(u.&quot;value&quot;*COALESCE(sup.mdty,0)/NULLIF(sup.t016,0)) AS duty,
+SUM(CASE WHEN u.row_code NOT IN ('211') THEN u.&quot;value&quot;*COALESCE(sup.mcif,0)/NULLIF(sup.t016,0) ELSE 0 END) AS imported_ex_oil
+FROM u LEFT JOIN sup ON sup.&quot;year&quot;=u.&quot;year&quot; AND sup.row_code=u.row_code GROUP BY u.&quot;year&quot;, u.col_code ORDER BY u.&quot;year&quot;, u.col_code</code></pre></details>
+<details class="sqltoggle"><summary>query — 44 rows — 2417 ms</summary><pre><code>SELECT &quot;year&quot;, program, loan_status, COUNT(*) n, SUM(gross_approval)/1e9 bil FROM fiscal.sba_loan_approvals WHERE &quot;year&quot;&gt;=2022 AND naics_code LIKE '33%' GROUP BY &quot;year&quot;, program, loan_status ORDER BY &quot;year&quot;, program, loan_status</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1253 ms</summary><pre><code>SELECT * FROM banking.financials WHERE &quot;year&quot;=2026 AND cert=628 ORDER BY repdte DESC FETCH FIRST 1 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 2 ms</summary><pre><code>WITH q AS (
+ SELECT * FROM (VALUES ('334',50428,1),('333',51223,1),('335',19042,1),('MV',39649,1),('OT',35638,1),('332',47474,1),('TX',5316,0),('331',29775,0),('337',15899,0),('339',57337,0)) AS t(grp, loans_m, is_core)
+),
+w AS (
+ SELECT state_fips, state_name,
+   CASE WHEN industry_code IN ('3361','3362','3363') THEN 'MV' WHEN industry_code IN ('3364','3365','3366','3369') THEN 'OT' WHEN industry_code IN ('313','314') THEN 'TX' ELSE industry_code END AS grp,
+   SUM(total_annual_wages) wages, SUM(annual_avg_emplvl) emp
+ FROM econ.state_wages
+ WHERE &quot;year&quot;=2025 AND own_code='5' AND state_fips &lt;= '56'
+   AND ((agglvl_code='55' AND industry_code IN ('313','314','331','332','333','334','335','337','339'))
+     OR (agglvl_code='56' AND industry_code IN ('3361','3362','3363','3364','3365','3366','3369')))
+ GROUP BY state_fips, state_name, CASE WHEN industry_code IN ('3361','3362','3363') THEN 'MV' WHEN industry_code IN ('3364','3365','3366','3369') THEN 'OT' WHEN industry_code IN ('313','314') THEN 'TX' ELSE industry_code END
+),
+n AS (SELECT grp, SUM(wages) nw, SUM(emp) ne FROM w GROUP BY grp)
+SELECT w.state_fips, w.state_name, w.grp, q.is_core, q.loans_m*CAST(w.wages AS DOUBLE)/n.nw AS est_wage_m, q.loans_m*CAST(w.emp AS DOUBLE)/n.ne AS est_emp_m, w.wages, n.nw
+FROM w JOIN q ON q.grp=w.grp JOIN n ON n.grp=w.grp</code></pre></details>
+<details class="sqltoggle"><summary>query — 51 rows — 1527 ms</summary><pre><code>WITH alloc AS (WITH q AS (
+ SELECT * FROM (VALUES ('334',50428,1),('333',51223,1),('335',19042,1),('MV',39649,1),('OT',35638,1),('332',47474,1),('TX',5316,0),('331',29775,0),('337',15899,0),('339',57337,0)) AS t(grp, loans_m, is_core)
+),
+w AS (
+ SELECT state_fips, state_name,
+   CASE WHEN industry_code IN ('3361','3362','3363') THEN 'MV' WHEN industry_code IN ('3364','3365','3366','3369') THEN 'OT' WHEN industry_code IN ('313','314') THEN 'TX' ELSE industry_code END AS grp,
+   SUM(total_annual_wages) wages, SUM(annual_avg_emplvl) emp
+ FROM econ.state_wages
+ WHERE &quot;year&quot;=2025 AND own_code='5' AND state_fips &lt;= '56'
+   AND ((agglvl_code='55' AND industry_code IN ('313','314','331','332','333','334','335','337','339'))
+     OR (agglvl_code='56' AND industry_code IN ('3361','3362','3363','3364','3365','3366','3369')))
+ GROUP BY state_fips, state_name, CASE WHEN industry_code IN ('3361','3362','3363') THEN 'MV' WHEN industry_code IN ('3364','3365','3366','3369') THEN 'OT' WHEN industry_code IN ('313','314') THEN 'TX' ELSE industry_code END
+),
+n AS (SELECT grp, SUM(wages) nw, SUM(emp) ne FROM w GROUP BY grp)
+SELECT w.state_fips, w.state_name, w.grp, q.is_core, q.loans_m*CAST(w.wages AS DOUBLE)/n.nw AS est_wage_m, q.loans_m*CAST(w.emp AS DOUBLE)/n.ne AS est_emp_m, w.wages, n.nw
+FROM w JOIN q ON q.grp=w.grp JOIN n ON n.grp=w.grp), s AS (SELECT state_fips, state_name, SUM(CASE WHEN is_core=1 THEN est_wage_m ELSE 0 END) core_w, SUM(est_wage_m) broad_w, SUM(CASE WHEN is_core=1 THEN est_emp_m ELSE 0 END) core_e, SUM(CASE WHEN is_core=1 THEN wages ELSE 0 END) core_wages FROM alloc GROUP BY state_fips, state_name),
+m AS (SELECT state_fips, SUM(total_annual_wages) mfg_wages FROM econ.state_wages WHERE &quot;year&quot;=2025 AND own_code='5' AND agglvl_code='54' AND industry_code='31-33' GROUP BY state_fips)
+SELECT s.state_name, s.core_w, s.broad_w, s.core_e, CAST(s.core_wages AS DOUBLE)/m.mfg_wages AS exposed_share_of_mfg_wages, RANK() OVER (ORDER BY s.core_w DESC) rk_w, RANK() OVER (ORDER BY s.core_e DESC) rk_e, RANK() OVER (ORDER BY s.broad_w DESC) rk_b FROM s JOIN m ON m.state_fips=s.state_fips ORDER BY s.core_w DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 7 rows — 3698 ms</summary><pre><code>WITH alloc AS (WITH q AS (
+ SELECT * FROM (VALUES ('334',50428,1),('333',51223,1),('335',19042,1),('MV',39649,1),('OT',35638,1),('332',47474,1),('TX',5316,0),('331',29775,0),('337',15899,0),('339',57337,0)) AS t(grp, loans_m, is_core)
+),
+w AS (
+ SELECT state_fips, state_name,
+   CASE WHEN industry_code IN ('3361','3362','3363') THEN 'MV' WHEN industry_code IN ('3364','3365','3366','3369') THEN 'OT' WHEN industry_code IN ('313','314') THEN 'TX' ELSE industry_code END AS grp,
+   SUM(total_annual_wages) wages, SUM(annual_avg_emplvl) emp
+ FROM econ.state_wages
+ WHERE &quot;year&quot;=2025 AND own_code='5' AND state_fips &lt;= '56'
+   AND ((agglvl_code='55' AND industry_code IN ('313','314','331','332','333','334','335','337','339'))
+     OR (agglvl_code='56' AND industry_code IN ('3361','3362','3363','3364','3365','3366','3369')))
+ GROUP BY state_fips, state_name, CASE WHEN industry_code IN ('3361','3362','3363') THEN 'MV' WHEN industry_code IN ('3364','3365','3366','3369') THEN 'OT' WHEN industry_code IN ('313','314') THEN 'TX' ELSE industry_code END
+),
+n AS (SELECT grp, SUM(wages) nw, SUM(emp) ne FROM w GROUP BY grp)
+SELECT w.state_fips, w.state_name, w.grp, q.is_core, q.loans_m*CAST(w.wages AS DOUBLE)/n.nw AS est_wage_m, q.loans_m*CAST(w.emp AS DOUBLE)/n.ne AS est_emp_m, w.wages, n.nw
+FROM w JOIN q ON q.grp=w.grp JOIN n ON n.grp=w.grp), x AS (SELECT grp, SUM(wages) disclosed FROM alloc GROUP BY grp),
+nat AS (SELECT CASE WHEN industry_code IN ('3361','3362','3363') THEN 'MV' WHEN industry_code IN ('3364','3365','3366','3369') THEN 'OT' WHEN industry_code IN ('313','314') THEN 'TX' ELSE industry_code END grp, SUM(total_annual_wages) total FROM econ.national_wages WHERE &quot;year&quot;=2025 AND own_code='5' AND area_fips='US000' AND ((agglvl_code='16' AND industry_code IN ('3361','3362','3363','3364','3365','3366','3369')) OR (agglvl_code='15' AND industry_code IN ('313','314','331','332','333','334','335','337','339'))) GROUP BY CASE WHEN industry_code IN ('3361','3362','3363') THEN 'MV' WHEN industry_code IN ('3364','3365','3366','3369') THEN 'OT' WHEN industry_code IN ('313','314') THEN 'TX' ELSE industry_code END)
+SELECT x.grp, x.disclosed, nat.total, CAST(x.disclosed AS DOUBLE)/nat.total AS coverage FROM x LEFT JOIN nat ON nat.grp=x.grp ORDER BY x.grp</code></pre></details>
+<details class="sqltoggle"><summary>query — 1969 ms</summary><pre><code>SELECT * FROM banking.financials WHERE &quot;year&quot;=2026 AND cert=628 AND repdte=DATE '2026-09-30' AND 1=0</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>WITH q AS (
+ SELECT * FROM (VALUES ('334',50428,1),('333',51223,1),('335',19042,1),('MVH',39649,1),('OTE',35638,1),('332',47474,1),('TXT',5316,0),('331',29775,0),('337',15899,0),('339',57337,0)) AS t(grp, loans_m, is_core)
+),
+w AS (
+ SELECT state_fips, state_name,
+   CASE WHEN industry_code IN ('3361','3362','3363') THEN 'MVH' WHEN industry_code IN ('3364','3365','3366','3369') THEN 'OTE' WHEN industry_code IN ('313','314') THEN 'TXT' ELSE industry_code END AS grp,
+   SUM(total_annual_wages) wages, SUM(annual_avg_emplvl) emp
+ FROM econ.state_wages
+ WHERE &quot;year&quot;=2025 AND own_code='5' AND state_fips &lt;= '56'
+   AND ((agglvl_code='55' AND industry_code IN ('313','314','331','332','333','334','335','337','339'))
+     OR (agglvl_code='56' AND industry_code IN ('3361','3362','3363','3364','3365','3366','3369')))
+ GROUP BY state_fips, state_name, CASE WHEN industry_code IN ('3361','3362','3363') THEN 'MVH' WHEN industry_code IN ('3364','3365','3366','3369') THEN 'OTE' WHEN industry_code IN ('313','314') THEN 'TXT' ELSE industry_code END
+),
+n AS (SELECT grp, SUM(wages) nw, SUM(emp) ne FROM w GROUP BY grp)
+SELECT w.state_fips, w.state_name, w.grp, q.is_core, q.loans_m*CAST(w.wages AS DOUBLE)/n.nw AS est_wage_m, q.loans_m*CAST(w.emp AS DOUBLE)/n.ne AS est_emp_m, w.wages, w.emp
+FROM w JOIN q ON TRIM(q.grp)=TRIM(w.grp) JOIN n ON n.grp=w.grp</code></pre></details>
+<details class="sqltoggle"><summary>query — 10 rows — 1444 ms</summary><pre><code>WITH alloc AS (WITH q AS (
+ SELECT * FROM (VALUES ('334',50428,1),('333',51223,1),('335',19042,1),('MVH',39649,1),('OTE',35638,1),('332',47474,1),('TXT',5316,0),('331',29775,0),('337',15899,0),('339',57337,0)) AS t(grp, loans_m, is_core)
+),
+w AS (
+ SELECT state_fips, state_name,
+   CASE WHEN industry_code IN ('3361','3362','3363') THEN 'MVH' WHEN industry_code IN ('3364','3365','3366','3369') THEN 'OTE' WHEN industry_code IN ('313','314') THEN 'TXT' ELSE industry_code END AS grp,
+   SUM(total_annual_wages) wages, SUM(annual_avg_emplvl) emp
+ FROM econ.state_wages
+ WHERE &quot;year&quot;=2025 AND own_code='5' AND state_fips &lt;= '56'
+   AND ((agglvl_code='55' AND industry_code IN ('313','314','331','332','333','334','335','337','339'))
+     OR (agglvl_code='56' AND industry_code IN ('3361','3362','3363','3364','3365','3366','3369')))
+ GROUP BY state_fips, state_name, CASE WHEN industry_code IN ('3361','3362','3363') THEN 'MVH' WHEN industry_code IN ('3364','3365','3366','3369') THEN 'OTE' WHEN industry_code IN ('313','314') THEN 'TXT' ELSE industry_code END
+),
+n AS (SELECT grp, SUM(wages) nw, SUM(emp) ne FROM w GROUP BY grp)
+SELECT w.state_fips, w.state_name, w.grp, q.is_core, q.loans_m*CAST(w.wages AS DOUBLE)/n.nw AS est_wage_m, q.loans_m*CAST(w.emp AS DOUBLE)/n.ne AS est_emp_m, w.wages, w.emp
+FROM w JOIN q ON TRIM(q.grp)=TRIM(w.grp) JOIN n ON n.grp=w.grp) SELECT grp, COUNT(*) states, SUM(wages) disclosed_wages, SUM(est_wage_m) alloc_m FROM alloc GROUP BY grp ORDER BY grp</code></pre></details>
+<details class="sqltoggle"><summary>query — 3 rows — 1374 ms</summary><pre><code>SELECT CASE WHEN industry_code IN ('3361','3362','3363') THEN 'MVH' WHEN industry_code IN ('3364','3365','3366','3369') THEN 'OTE' ELSE 'TXT' END grp, SUM(total_annual_wages) national FROM econ.national_wages WHERE &quot;year&quot;=2025 AND own_code='5' AND area_fips='US000' AND industry_code IN ('3361','3362','3363','3364','3365','3366','3369','313','314') AND agglvl_code IN ('15','16') GROUP BY CASE WHEN industry_code IN ('3361','3362','3363') THEN 'MVH' WHEN industry_code IN ('3364','3365','3366','3369') THEN 'OTE' ELSE 'TXT' END</code></pre></details>
+<details class="sqltoggle"><summary>query — 51 rows — 1387 ms</summary><pre><code>WITH alloc AS (WITH q AS (
+ SELECT * FROM (VALUES ('334',50428,1),('333',51223,1),('335',19042,1),('MVH',39649,1),('OTE',35638,1),('332',47474,1),('TXT',5316,0),('331',29775,0),('337',15899,0),('339',57337,0)) AS t(grp, loans_m, is_core)
+),
+w AS (
+ SELECT state_fips, state_name,
+   CASE WHEN industry_code IN ('3361','3362','3363') THEN 'MVH' WHEN industry_code IN ('3364','3365','3366','3369') THEN 'OTE' WHEN industry_code IN ('313','314') THEN 'TXT' ELSE industry_code END AS grp,
+   SUM(total_annual_wages) wages, SUM(annual_avg_emplvl) emp
+ FROM econ.state_wages
+ WHERE &quot;year&quot;=2025 AND own_code='5' AND state_fips &lt;= '56'
+   AND ((agglvl_code='55' AND industry_code IN ('313','314','331','332','333','334','335','337','339'))
+     OR (agglvl_code='56' AND industry_code IN ('3361','3362','3363','3364','3365','3366','3369')))
+ GROUP BY state_fips, state_name, CASE WHEN industry_code IN ('3361','3362','3363') THEN 'MVH' WHEN industry_code IN ('3364','3365','3366','3369') THEN 'OTE' WHEN industry_code IN ('313','314') THEN 'TXT' ELSE industry_code END
+),
+n AS (SELECT grp, SUM(wages) nw, SUM(emp) ne FROM w GROUP BY grp)
+SELECT w.state_fips, w.state_name, w.grp, q.is_core, q.loans_m*CAST(w.wages AS DOUBLE)/n.nw AS est_wage_m, q.loans_m*CAST(w.emp AS DOUBLE)/n.ne AS est_emp_m, w.wages, w.emp
+FROM w JOIN q ON TRIM(q.grp)=TRIM(w.grp) JOIN n ON n.grp=w.grp), s AS (SELECT state_fips, state_name, SUM(CASE WHEN is_core=1 THEN est_wage_m ELSE 0 END) core_w, SUM(est_wage_m) broad_w, SUM(CASE WHEN is_core=1 THEN est_emp_m ELSE 0 END) core_e, SUM(CASE WHEN is_core=1 THEN wages ELSE 0 END) core_wages, SUM(CASE WHEN is_core=1 AND grp&lt;&gt;'334' THEN est_wage_m ELSE 0 END) core_no334 FROM alloc GROUP BY state_fips, state_name),
+m AS (SELECT state_fips, SUM(total_annual_wages) mfg_wages FROM econ.state_wages WHERE &quot;year&quot;=2025 AND own_code='5' AND agglvl_code='54' AND industry_code='31-33' GROUP BY state_fips)
+SELECT s.state_name, s.core_w, s.broad_w, s.core_e, s.core_no334, CAST(s.core_wages AS DOUBLE)/m.mfg_wages AS exposed_share_of_mfg_wages, RANK() OVER (ORDER BY s.core_w DESC) rk_w, RANK() OVER (ORDER BY s.core_e DESC) rk_e, RANK() OVER (ORDER BY s.broad_w DESC) rk_b, RANK() OVER (ORDER BY s.core_no334 DESC) rk_x FROM s LEFT JOIN m ON m.state_fips=s.state_fips ORDER BY s.core_w DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 51 rows — 1889 ms</summary><pre><code>SELECT borrower_state, SUM(CASE WHEN program='7a' THEN gross_approval ELSE 0 END)/1e6 sba7a_m, SUM(CASE WHEN program='504' THEN gross_approval ELSE 0 END)/1e6 sba504_m, COUNT(*) n, SUM(gross_approval)/1e6 total_m FROM fiscal.sba_loan_approvals WHERE &quot;year&quot; BETWEEN 2022 AND 2026 AND loan_status NOT IN ('CANCLD','NOT FUNDED') AND SUBSTRING(naics_code,1,3) IN ('332','333','334','335','336') GROUP BY borrower_state ORDER BY total_m DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 12 rows — 744 ms</summary><pre><code>SELECT &quot;year&quot;, program, COUNT(*) n, SUM(gross_approval)/1e9 bil, COUNT(DISTINCT borrower_state) st, SUM(CASE WHEN SUBSTRING(naics_code,1,1)='3' THEN 1 ELSE 0 END) mfg_n FROM fiscal.sba_loan_approvals WHERE &quot;year&quot;&gt;=2021 GROUP BY &quot;year&quot;, program ORDER BY &quot;year&quot;, program</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1850 ms</summary><pre><code>WITH alloc AS (WITH q AS (
+ SELECT * FROM (VALUES ('334',50428,1),('333',51223,1),('335',19042,1),('MVH',39649,1),('OTE',35638,1),('332',47474,1),('TXT',5316,0),('331',29775,0),('337',15899,0),('339',57337,0)) AS t(grp, loans_m, is_core)
+),
+w AS (
+ SELECT state_fips, state_name,
+   CASE WHEN industry_code IN ('3361','3362','3363') THEN 'MVH' WHEN industry_code IN ('3364','3365','3366','3369') THEN 'OTE' WHEN industry_code IN ('313','314') THEN 'TXT' ELSE industry_code END AS grp,
+   SUM(total_annual_wages) wages, SUM(annual_avg_emplvl) emp
+ FROM econ.state_wages
+ WHERE &quot;year&quot;=2025 AND own_code='5' AND state_fips &lt;= '56'
+   AND ((agglvl_code='55' AND industry_code IN ('313','314','331','332','333','334','335','337','339'))
+     OR (agglvl_code='56' AND industry_code IN ('3361','3362','3363','3364','3365','3366','3369')))
+ GROUP BY state_fips, state_name, CASE WHEN industry_code IN ('3361','3362','3363') THEN 'MVH' WHEN industry_code IN ('3364','3365','3366','3369') THEN 'OTE' WHEN industry_code IN ('313','314') THEN 'TXT' ELSE industry_code END
+),
+n AS (SELECT grp, SUM(wages) nw, SUM(emp) ne FROM w GROUP BY grp)
+SELECT w.state_fips, w.state_name, w.grp, q.is_core, q.loans_m*CAST(w.wages AS DOUBLE)/n.nw AS est_wage_m, q.loans_m*CAST(w.emp AS DOUBLE)/n.ne AS est_emp_m, w.wages, w.emp
+FROM w JOIN q ON TRIM(q.grp)=TRIM(w.grp) JOIN n ON n.grp=w.grp), s AS (SELECT state_name, SUM(CASE WHEN is_core=1 THEN est_wage_m ELSE 0 END) v, SUM(CASE WHEN is_core=1 THEN est_emp_m ELSE 0 END) e FROM alloc GROUP BY state_name), t AS (SELECT SUM(v) tv, SUM(e) te FROM s), r AS (SELECT v, e, ROW_NUMBER() OVER (ORDER BY v DESC) rv, ROW_NUMBER() OVER (ORDER BY e DESC) re FROM s)
+SELECT t.tv, t.te, SUM(CASE WHEN rv&lt;=5 THEN v ELSE 0 END)/t.tv top5_w, SUM(CASE WHEN rv&lt;=10 THEN v ELSE 0 END)/t.tv top10_w, SUM((v/t.tv*100)*(v/t.tv*100)) hhi_w, SUM(CASE WHEN re&lt;=5 THEN e ELSE 0 END)/t.te top5_e, SUM(CASE WHEN re&lt;=10 THEN e ELSE 0 END)/t.te top10_e FROM r, t GROUP BY t.tv, t.te</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1498 ms</summary><pre><code>WITH s AS (SELECT borrower_state st, SUM(gross_approval)/1e6 v FROM fiscal.sba_loan_approvals WHERE &quot;year&quot; BETWEEN 2022 AND 2026 AND loan_status NOT IN ('CANCLD','NOT FUNDED') AND SUBSTRING(naics_code,1,3) IN ('332','333','334','335','336') GROUP BY borrower_state), r AS (SELECT v, ROW_NUMBER() OVER (ORDER BY v DESC) rn FROM s), t AS (SELECT SUM(v) tv FROM s)
+SELECT t.tv, SUM(CASE WHEN rn&lt;=5 THEN v ELSE 0 END)/t.tv top5, SUM(CASE WHEN rn&lt;=10 THEN v ELSE 0 END)/t.tv top10, SUM((v/t.tv*100)*(v/t.tv*100)) hhi FROM r,t GROUP BY t.tv</code></pre></details>
+<details class="sqltoggle"><summary>query — 2 rows — 513 ms</summary><pre><code>SELECT CASE WHEN loan_status IN ('CANCLD','NOT FUNDED') THEN 'excluded' ELSE 'kept' END k, SUM(gross_approval)/1e6 m, COUNT(*) n FROM fiscal.sba_loan_approvals WHERE &quot;year&quot; BETWEEN 2022 AND 2026 AND SUBSTRING(naics_code,1,3) IN ('332','333','334','335','336') GROUP BY CASE WHEN loan_status IN ('CANCLD','NOT FUNDED') THEN 'excluded' ELSE 'kept' END</code></pre></details>
+<details class="sqltoggle"><summary>query — 12 rows — 891 ms</summary><pre><code>SELECT borrower_state, SUM(gross_approval)/1e6 AS all_m, SUM(CASE WHEN loan_status IN ('CANCLD','NOT FUNDED') THEN 0 ELSE gross_approval END)/1e6 AS kept_m, SUM(CASE WHEN loan_status='CANCLD' THEN gross_approval ELSE 0 END)/1e6 AS cancld_m, SUM(CASE WHEN loan_status='NOT FUNDED' THEN gross_approval ELSE 0 END)/1e6 AS notfunded_m, SUM(SUM(gross_approval)) OVER ()/1e6 AS nat_all_m FROM fiscal.sba_loan_approvals WHERE &quot;year&quot; BETWEEN 2022 AND 2026 AND SUBSTRING(naics_code,1,3) IN ('332','333','334','335','336') GROUP BY borrower_state ORDER BY all_m DESC FETCH FIRST 12 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 51 rows — 2041 ms</summary><pre><code>WITH alloc AS (WITH q AS (
+ SELECT * FROM (VALUES ('334',50428,1),('333',51223,1),('335',19042,1),('MVH',39649,1),('OTE',35638,1),('332',47474,1),('TXT',5316,0),('331',29775,0),('337',15899,0),('339',57337,0)) AS t(grp, loans_m, is_core)
+),
+w AS (
+ SELECT state_fips, state_name,
+   CASE WHEN industry_code IN ('3361','3362','3363') THEN 'MVH' WHEN industry_code IN ('3364','3365','3366','3369') THEN 'OTE' WHEN industry_code IN ('313','314') THEN 'TXT' ELSE industry_code END AS grp,
+   SUM(total_annual_wages) wages, SUM(annual_avg_emplvl) emp
+ FROM econ.state_wages
+ WHERE &quot;year&quot;=2025 AND own_code='5' AND state_fips &lt;= '56'
+   AND ((agglvl_code='55' AND industry_code IN ('313','314','331','332','333','334','335','337','339'))
+     OR (agglvl_code='56' AND industry_code IN ('3361','3362','3363','3364','3365','3366','3369')))
+ GROUP BY state_fips, state_name, CASE WHEN industry_code IN ('3361','3362','3363') THEN 'MVH' WHEN industry_code IN ('3364','3365','3366','3369') THEN 'OTE' WHEN industry_code IN ('313','314') THEN 'TXT' ELSE industry_code END
+),
+n AS (SELECT grp, SUM(wages) nw, SUM(emp) ne FROM w GROUP BY grp)
+SELECT w.state_fips, w.state_name, w.grp, q.is_core, q.loans_m*CAST(w.wages AS DOUBLE)/n.nw AS est_wage_m, q.loans_m*CAST(w.emp AS DOUBLE)/n.ne AS est_emp_m, w.wages, w.emp
+FROM w JOIN q ON TRIM(q.grp)=TRIM(w.grp) JOIN n ON n.grp=w.grp), t AS (SELECT state_name, CAST(SUM(total_annual_wages) AS DOUBLE) mfg FROM econ.state_wages WHERE &quot;year&quot;=2025 AND own_code='5' AND state_fips &lt;= '56' AND industry_code='31-33' GROUP BY state_name), c AS (SELECT state_name, CAST(SUM(wages) AS DOUBLE) core_w FROM alloc WHERE is_core=1 GROUP BY state_name) SELECT c.state_name, c.core_w/1e9 AS core_bn, t.mfg/1e9 AS mfg_bn, 100.0*c.core_w/t.mfg AS pct FROM c JOIN t ON t.state_name=c.state_name ORDER BY pct DESC</code></pre></details>
 
 </section>
 <section class="sources">
 <h2>Sources</h2>
 <ol>
-<li><a href="https://www.bea.gov/industry/input-output-accounts-data">econ.input_output_imported_input_share (BEA)</a></li>
-<li><a href="https://data.sba.gov/dataset/7-a-504-foia">fiscal.sba_loan_approvals (SBA FOIA)</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT borrower_state, sum(gross_approval) FROM fiscal.sba_loan_approvals WHERE year BETWEEN 2021 AND 2025 AND (substr(naics_code,1,3) IN ('334','324','335','333','332') OR substr(naics_code,1,4) IN ('3361','3362','3363','3364','3365','3366','3369')) GROUP BY 1</code></pre></details></li>
+<li><a href="https://www.census.gov/econ/qfr/mmws/current/qfr_tabs_f.xlsx">Census Quarterly Financial Report, 2026 Q3, financial data tables (Tables 1.1, 5.1, 18.1, 22.1-24.1, 28.1-33.1)</a></li>
+<li><a href="https://www.census.gov/econ/qfr/mmws/current/qfr_pub.pdf">Census QFR publication, survey methodology</a></li>
+<li><a href="https://www.bea.gov/industry/input-output-accounts-data">BEA input-output accounts (AskAmerica econ.input_output_accounts), imports and duties by industry</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>WITH sup AS (SELECT &quot;year&quot;, row_code, MAX(CASE WHEN col_code='MDTY' THEN &quot;value&quot; END) mdty, MAX(CASE WHEN col_code='T016' THEN &quot;value&quot; END) t016, MAX(CASE WHEN col_code='MCIF' THEN &quot;value&quot; END) mcif FROM econ.input_output_accounts WHERE table_id='262' AND &quot;year&quot; IN (2024,2025) AND row_code NOT LIKE 'T%' GROUP BY &quot;year&quot;, row_code), u AS (SELECT &quot;year&quot;, row_code, col_code, &quot;value&quot; FROM econ.input_output_accounts WHERE table_id='259' AND &quot;year&quot; IN (2024,2025) AND col_code LIKE '3%' AND row_code NOT LIKE 'T%' AND row_code NOT LIKE 'V%') SELECT u.&quot;year&quot;, u.col_code, SUM(u.&quot;value&quot;) inputs, SUM(u.&quot;value&quot;*COALESCE(sup.mcif,0)/NULLIF(sup.t016,0)) imported, SUM(u.&quot;value&quot;*COALESCE(sup.mdty,0)/NULLIF(sup.t016,0)) duty FROM u LEFT JOIN sup ON sup.&quot;year&quot;=u.&quot;year&quot; AND sup.row_code=u.row_code GROUP BY u.&quot;year&quot;, u.col_code</code></pre></details></li>
+<li><a href="https://www.bls.gov/cew/">BLS QCEW 2025 state wages and employment (AskAmerica econ.state_wages)</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT state_name, industry_code, total_annual_wages, annual_avg_emplvl FROM econ.state_wages WHERE &quot;year&quot;=2025 AND own_code='5' AND ((agglvl_code='55' AND industry_code IN ('313','314','331','332','333','334','335','337','339')) OR (agglvl_code='56' AND industry_code IN ('3361','3362','3363','3364','3365','3366','3369')))</code></pre></details></li>
+<li><a href="https://data.sba.gov/">SBA 7(a) and 504 loan approvals (AskAmerica fiscal.sba_loan_approvals), with and without CANCLD and NOT FUNDED</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT borrower_state, SUM(gross_approval)/1e6 all_m, SUM(CASE WHEN loan_status IN ('CANCLD','NOT FUNDED') THEN 0 ELSE gross_approval END)/1e6 kept_m FROM fiscal.sba_loan_approvals WHERE &quot;year&quot; BETWEEN 2022 AND 2026 AND SUBSTRING(naics_code,1,3) IN ('332','333','334','335','336') GROUP BY borrower_state ORDER BY all_m DESC</code></pre></details></li>
+<li><a href="https://api.fdic.gov/banks/financials?filters=REPDTE%3A20260930&amp;agg_by=REPDTE&amp;agg_sum_fields=LNCI&amp;limit=1&amp;format=json">FDIC BankFind: total C&amp;I loans, 30 September 2026</a></li>
+<li><a href="https://www.federalreserve.gov/econres/notes/feds-notes/supply-chain-risk-and-bank-lending-amid-trade-policy-uncertainty-20260130.html">Federal Reserve FEDS Note, Supply Chain Risk and Bank Lending Amid Trade Policy Uncertainty (Jan 2026)</a></li>
+<li><a href="https://www.hbs.edu/ris/Publication%20Files/Alfaro-etal-Supply_Chain_Financing-30Apr2025_updated_80e8329f-ec84-44f2-8c4b-a56a366e07ce.pdf">Alfaro, Brussevich, Minoiu, Presbitero, Bank Financing of Global Supply Chains</a></li>
+<li><a href="https://www.scotusblog.com/2026/02/a-breakdown-of-the-courts-tariff-decision/">SCOTUSblog, breakdown of the 20 February 2026 tariff decision</a></li>
+<li><a href="https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations">USTR, Section 301 forced-labor action, 23 July 2026</a></li>
+<li><a href="https://www.richmondfed.org/publications/research/economic_brief/2025/eb_25-12">Richmond Fed Economic Brief 25-12, tariffs and imported inputs (background)</a></li>
 </ol>
 </section>
 <footer>

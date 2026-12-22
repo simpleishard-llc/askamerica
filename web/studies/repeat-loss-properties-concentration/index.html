@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Repeat-loss properties account for about 27% of all NFIP paid claims by count (741,826 of 2.73M) from just 241,056 structures; GAO puts their share of claim dollars near 48%</title>
+<title>Properties that have flooded repeatedly account for about 38% of paid federal flood claims</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -97,26 +97,26 @@ figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:
 .dl{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;text-decoration:none;color:var(--muted);letter-spacing:.03em}
 .dl:hover{color:var(--link)}
 @media screen{
-#s2-t1-s1:checked ~ table tbody.s0{display:none}
-#s2-t1-s1:checked ~ table tbody.s1{display:table-row-group}
-#s2-t1-s1:checked ~ table label[for="s2-t1-s1"]{color:var(--link)}
-#s2-t1-s1:checked ~ table label[for="s2-t1-s1"] .srtcue{opacity:1}
-#s2-t1-s1:checked ~ .srtreset{display:inline-block}
-#s2-t1-s2:checked ~ table tbody.s0{display:none}
-#s2-t1-s2:checked ~ table tbody.s2{display:table-row-group}
-#s2-t1-s2:checked ~ table label[for="s2-t1-s2"]{color:var(--link)}
-#s2-t1-s2:checked ~ table label[for="s2-t1-s2"] .srtcue{opacity:1}
-#s2-t1-s2:checked ~ .srtreset{display:inline-block}
-#s2-t1-s3:checked ~ table tbody.s0{display:none}
-#s2-t1-s3:checked ~ table tbody.s3{display:table-row-group}
-#s2-t1-s3:checked ~ table label[for="s2-t1-s3"]{color:var(--link)}
-#s2-t1-s3:checked ~ table label[for="s2-t1-s3"] .srtcue{opacity:1}
-#s2-t1-s3:checked ~ .srtreset{display:inline-block}
-#s2-t1-s4:checked ~ table tbody.s0{display:none}
-#s2-t1-s4:checked ~ table tbody.s4{display:table-row-group}
-#s2-t1-s4:checked ~ table label[for="s2-t1-s4"]{color:var(--link)}
-#s2-t1-s4:checked ~ table label[for="s2-t1-s4"] .srtcue{opacity:1}
-#s2-t1-s4:checked ~ .srtreset{display:inline-block}
+#s3-t1-s1:checked ~ table tbody.s0{display:none}
+#s3-t1-s1:checked ~ table tbody.s1{display:table-row-group}
+#s3-t1-s1:checked ~ table label[for="s3-t1-s1"]{color:var(--link)}
+#s3-t1-s1:checked ~ table label[for="s3-t1-s1"] .srtcue{opacity:1}
+#s3-t1-s1:checked ~ .srtreset{display:inline-block}
+#s3-t1-s2:checked ~ table tbody.s0{display:none}
+#s3-t1-s2:checked ~ table tbody.s2{display:table-row-group}
+#s3-t1-s2:checked ~ table label[for="s3-t1-s2"]{color:var(--link)}
+#s3-t1-s2:checked ~ table label[for="s3-t1-s2"] .srtcue{opacity:1}
+#s3-t1-s2:checked ~ .srtreset{display:inline-block}
+#s3-t1-s3:checked ~ table tbody.s0{display:none}
+#s3-t1-s3:checked ~ table tbody.s3{display:table-row-group}
+#s3-t1-s3:checked ~ table label[for="s3-t1-s3"]{color:var(--link)}
+#s3-t1-s3:checked ~ table label[for="s3-t1-s3"] .srtcue{opacity:1}
+#s3-t1-s3:checked ~ .srtreset{display:inline-block}
+#s3-t1-s4:checked ~ table tbody.s0{display:none}
+#s3-t1-s4:checked ~ table tbody.s4{display:table-row-group}
+#s3-t1-s4:checked ~ table label[for="s3-t1-s4"]{color:var(--link)}
+#s3-t1-s4:checked ~ table label[for="s3-t1-s4"] .srtcue{opacity:1}
+#s3-t1-s4:checked ~ .srtreset{display:inline-block}
 }
 </style>
 </head>
@@ -129,7 +129,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Repeat-loss properties account for about 27% of all NFIP paid claims by count (741,826 of 2.73M) from just 241,056 structures; GAO puts their share of claim dollars near 48%</h1>
+<h1>Properties that have flooded repeatedly account for about 38% of paid federal flood claims</h1>
+<p class="subtitle">National Flood Insurance Program, losses 1978 to 2026; FEMA multiple-loss property file as of 9 December 2026; claim counts over $1,000</p>
 </header>
 <figure class="board">
 <!--
@@ -149,7 +150,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 446" width="880" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 933" width="1300" height="933" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -176,65 +177,354 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Repeat-loss share of NFIP claims</text>
-  <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Share of all NFIP claims (count)</text>
-    <g id="p1-gridlines">
-      <line class="grid" x1="60" y1="276" x2="390" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-0" class="tick" x="52" y="280" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="60" y1="239.33" x2="390" y2="239.33" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-1" class="tick" x="52" y="243.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">5</text>
-      <line class="grid" x1="60" y1="202.67" x2="390" y2="202.67" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-2" class="tick" x="52" y="206.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
-      <line class="grid" x1="60" y1="166" x2="390" y2="166" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-3" class="tick" x="52" y="170" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">15</text>
-      <line class="grid" x1="60" y1="129.33" x2="390" y2="129.33" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-4" class="tick" x="52" y="133.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20</text>
-      <line class="grid" x1="60" y1="92.67" x2="390" y2="92.67" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-5" class="tick" x="52" y="96.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">25</text>
-      <line class="grid" x1="60" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-6" class="tick" x="52" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">30</text>
+  <rect class="dash-bg" x="0" y="0" width="1300" height="933" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Repeat flooding and federal flood claims</text>
+  <text class="dash-subtitle" x="20" y="66" fill="#6b7280" style="font-size:13px">NFIP paid claims over $1,000, 1978-2026, against FEMA's multiple-loss property file (9 Dec 2026)</text>
+  <g id="p1-stat">
+  <rect class="panel-edge" x="20" y="82" width="409.33" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="36" y="118" fill="#6b7280">Share of claims (count)</text>
+  <text class="stat-value" x="36" y="148" fill="#1f2328">38.3%</text>
+  </g>
+  <text class="caption" x="24" y="203" fill="#6b7280">741,826 of 1,938,742 claims over $1,000</text>
+  <g id="p2-stat">
+  <rect class="panel-edge" x="445.33" y="82" width="409.33" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="461.33" y="118" fill="#6b7280">Properties in FEMA's file</text>
+  <text class="stat-value" x="461.33" y="148" fill="#1f2328">241,056</text>
+  </g>
+  <text class="caption" x="449.33" y="203" fill="#6b7280">98,308 still insured, about 2% of policies in force</text>
+  <g id="p3-stat">
+  <rect class="panel-edge" x="870.67" y="82" width="409.33" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="886.67" y="118" fill="#6b7280">Share of dollars (GAO, Dec 2021)</text>
+  <text class="stat-value" x="886.67" y="148" fill="#1f2328">48%</text>
+  </g>
+  <text class="caption" x="874.67" y="203" fill="#6b7280">Published figure, not recomputed here</text>
+  <rect class="panel-edge" x="20" y="238" width="834.67" height="300" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="238" width="834.67" height="300" viewBox="0 0 835 300" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="835" height="300" class="chart-bg" fill="#ffffff"/>
+    <text id="p4-chart-title" class="title" x="417.50" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Share of all claims by repeat-loss group</text>
+    <g id="p4-gridlines">
+      <line class="grid" x1="129" y1="56" x2="129" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-value-tick-0" class="tick" x="129" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.0%</text>
+      <line class="grid" x1="289.25" y1="56" x2="289.25" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-value-tick-1" class="tick" x="289.25" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10.0%</text>
+      <line class="grid" x1="449.50" y1="56" x2="449.50" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-value-tick-2" class="tick" x="449.50" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">20.0%</text>
+      <line class="grid" x1="609.75" y1="56" x2="609.75" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-value-tick-3" class="tick" x="609.75" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">30.0%</text>
+      <line class="grid" x1="770" y1="56" x2="770" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-value-tick-4" class="tick" x="770" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">40.0%</text>
     </g>
-    <g id="p1-axes">
-      <line class="axis" x1="60" y1="56" x2="60" y2="276" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="60" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
+    <g id="p4-axes">
+      <line class="axis" x1="129" y1="56" x2="129" y2="232" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="129" y1="232" x2="770" y2="232" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <text id="p1-y-axis-title" class="axis-title" x="14" y="166" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 166)">% of claims</text>
-    <g id="p1-x-axis-labels">
-      <text id="p1-xtick-all-rl-srl" class="tick" x="101.25" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">All RL/SRL</text>
-      <text id="p1-xtick-4-claims" class="tick" x="183.75" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">4+ claims</text>
-      <text id="p1-xtick-srl" class="tick" x="266.25" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">SRL</text>
-      <text id="p1-xtick-10-claims" class="tick" x="348.75" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10+ claims</text>
+    <text id="p4-value-axis-title" class="axis-title" x="449.50" y="276" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">% of claims</text>
+    <g id="p4-category-axis-labels">
+      <text id="p4-xtick-2-or-more-losses" class="tick" x="121" y="77.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2 or more losses</text>
+      <text id="p4-xtick-nfip-rl-or-srl-flag" class="tick" x="121" y="112.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NFIP RL or SRL flag</text>
+      <text id="p4-xtick-5-or-more" class="tick" x="121" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">5 or more</text>
+      <text id="p4-xtick-severe-repetitive-loss" class="tick" x="121" y="183.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Severe repetitive loss</text>
+      <text id="p4-xtick-10-or-more" class="tick" x="121" y="218.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10 or more</text>
     </g>
-    <g id="p1-series-unnamed" class="series">
+    <g id="p4-series-of-claims-over-1-000" class="series">
       <g class="hover">
-        <title>All RL/SRL — %: 27.2</title>
-        <rect id="p1-mark-unnamed-all-rl-srl" class="bar" x="74.85" y="76.53" width="51.80" height="199.47" fill="#2563eb"/>
-        <rect class="hit" x="74.85" y="56" width="51.80" height="220" fill="#000" fill-opacity="0"/>
+        <title>2 or more losses — % of claims over $1,000: 38.2%</title>
+        <rect id="p4-mark-of-claims-over-1-000-2-or-more-losses" class="bar" x="129" y="62.34" width="612.16" height="21.53" fill="#2563eb"/>
+        <rect class="hit" x="129" y="62.34" width="641" height="21.53" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p4-value-of-claims-over-1-000-2-or-more-losses" class="value-label" x="745.16" y="77.60" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">38.2%</text>
       <g class="hover">
-        <title>4+ claims — %: 11.8</title>
-        <rect id="p1-mark-unnamed-4-claims" class="bar" x="157.35" y="189.47" width="51.80" height="86.53" fill="#2563eb"/>
-        <rect class="hit" x="157.35" y="56" width="51.80" height="220" fill="#000" fill-opacity="0"/>
+        <title>NFIP RL or SRL flag — % of claims over $1,000: 33.9%</title>
+        <rect id="p4-mark-of-claims-over-1-000-nfip-rl-or-srl-flag" class="bar" x="129" y="97.54" width="543.25" height="21.53" fill="#2563eb"/>
+        <rect class="hit" x="129" y="97.54" width="641" height="21.53" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p4-value-of-claims-over-1-000-nfip-rl-or-srl-flag" class="value-label" x="676.25" y="112.80" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">33.9%</text>
       <g class="hover">
-        <title>SRL — %: 6.8</title>
-        <rect id="p1-mark-unnamed-srl" class="bar" x="239.85" y="226.13" width="51.80" height="49.87" fill="#2563eb"/>
-        <rect class="hit" x="239.85" y="56" width="51.80" height="220" fill="#000" fill-opacity="0"/>
+        <title>5 or more — % of claims over $1,000: 10.9%</title>
+        <rect id="p4-mark-of-claims-over-1-000-5-or-more" class="bar" x="129" y="132.74" width="174.67" height="21.53" fill="#2563eb"/>
+        <rect class="hit" x="129" y="132.74" width="641" height="21.53" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p4-value-of-claims-over-1-000-5-or-more" class="value-label" x="307.67" y="148.00" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">10.9%</text>
       <g class="hover">
-        <title>10+ claims — %: 1.5</title>
-        <rect id="p1-mark-unnamed-10-claims" class="bar" x="322.35" y="265" width="51.80" height="11" fill="#2563eb"/>
-        <rect class="hit" x="322.35" y="56" width="51.80" height="220" fill="#000" fill-opacity="0"/>
+        <title>Severe repetitive loss — % of claims over $1,000: 9.6%</title>
+        <rect id="p4-mark-of-claims-over-1-000-severe-repetitive-loss" class="bar" x="129" y="167.94" width="153.84" height="21.53" fill="#2563eb"/>
+        <rect class="hit" x="129" y="167.94" width="641" height="21.53" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p4-value-of-claims-over-1-000-severe-repetitive-loss" class="value-label" x="286.84" y="183.20" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">9.6%</text>
+      <g class="hover">
+        <title>10 or more — % of claims over $1,000: 2.1%</title>
+        <rect id="p4-mark-of-claims-over-1-000-10-or-more" class="bar" x="129" y="203.14" width="33.65" height="21.53" fill="#2563eb"/>
+        <rect class="hit" x="129" y="203.14" width="641" height="21.53" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p4-value-of-claims-over-1-000-10-or-more" class="value-label" x="166.65" y="218.40" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">2.1%</text>
     </g>
-    <g id="p1-annotations"><!-- panel annotations --></g>
+    <g id="p4-annotations"><!-- panel annotations --></g>
   </svg>
+  <rect class="panel-edge" x="870.67" y="238" width="409.33" height="268" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="870.67" y="238" width="409.33" height="268" viewBox="0 0 409 268" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="409" height="268" class="chart-bg" fill="#ffffff"/>
+    <text id="p5-chart-title" class="title" x="204.50" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Share depends on the denominator</text>
+    <g id="p5-gridlines">
+      <line class="grid" x1="130" y1="56" x2="130" y2="200" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p5-value-tick-0" class="tick" x="130" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.0%</text>
+      <line class="grid" x1="183.50" y1="56" x2="183.50" y2="200" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p5-value-tick-1" class="tick" x="183.50" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10.0%</text>
+      <line class="grid" x1="237" y1="56" x2="237" y2="200" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p5-value-tick-2" class="tick" x="237" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">20.0%</text>
+      <line class="grid" x1="290.50" y1="56" x2="290.50" y2="200" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p5-value-tick-3" class="tick" x="290.50" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">30.0%</text>
+      <line class="grid" x1="344" y1="56" x2="344" y2="200" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p5-value-tick-4" class="tick" x="344" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">40.0%</text>
+    </g>
+    <g id="p5-axes">
+      <line class="axis" x1="130" y1="56" x2="130" y2="200" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="130" y1="200" x2="344" y2="200" stroke="#9ca3af" stroke-width="1"/>
+    </g>
+    <text id="p5-value-axis-title" class="axis-title" x="237" y="244" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">% share</text>
+    <g id="p5-category-axis-labels">
+      <text id="p5-xtick-claims-over-1-000" class="tick" x="122" y="84" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Claims over $1,000</text>
+      <text id="p5-xtick-claims-paid-above-0" class="tick" x="122" y="132" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Claims paid above $0</text>
+      <text id="p5-xtick-all-claim-records" class="tick" x="122" y="180" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">All claim records</text>
+    </g>
+    <g id="p5-series-repeat-property-share" class="series">
+      <g class="hover">
+        <title>Claims over $1,000 — Repeat-property share: 38.3%</title>
+        <rect id="p5-mark-repeat-property-share-claims-over-1-000" class="bar" x="130" y="64.64" width="204.90" height="29.72" fill="#2563eb"/>
+        <rect class="hit" x="130" y="64.64" width="214" height="29.72" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p5-value-repeat-property-share-claims-over-1-000" class="value-label" x="338.91" y="84" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">38.3%</text>
+      <g class="hover">
+        <title>Claims paid above $0 — Repeat-property share: 35.0%</title>
+        <rect id="p5-mark-repeat-property-share-claims-paid-above-0" class="bar" x="130" y="112.64" width="187.25" height="29.72" fill="#2563eb"/>
+        <rect class="hit" x="130" y="112.64" width="214" height="29.72" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p5-value-repeat-property-share-claims-paid-above-0" class="value-label" x="321.25" y="132" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">35.0%</text>
+      <g class="hover">
+        <title>All claim records — Repeat-property share: 27.2%</title>
+        <rect id="p5-mark-repeat-property-share-all-claim-records" class="bar" x="130" y="160.64" width="145.52" height="29.72" fill="#2563eb"/>
+        <rect class="hit" x="130" y="160.64" width="214" height="29.72" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p5-value-repeat-property-share-all-claim-records" class="value-label" x="279.52" y="180" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">27.2%</text>
+    </g>
+    <g id="p5-annotations"><!-- panel annotations --></g>
+  </svg>
+  <text class="caption" x="874.67" y="519" fill="#6b7280">Only the first matches how losses are counted</text>
+  <rect class="panel-edge" x="20" y="554" width="1260" height="300" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="554" width="1260" height="300" viewBox="0 0 1260 300" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="1260" height="300" class="chart-bg" fill="#ffffff"/>
+    <text id="p6-chart-title" class="title" x="630" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Repeat-property share of claims, states and territories with 10,000+ claims</text>
+    <g id="p6-gridlines">
+      <line class="grid" x1="34" y1="56" x2="34" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p6-value-tick-0" class="tick" x="34" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.0%</text>
+      <line class="grid" x1="227.50" y1="56" x2="227.50" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p6-value-tick-1" class="tick" x="227.50" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10.0%</text>
+      <line class="grid" x1="421" y1="56" x2="421" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p6-value-tick-2" class="tick" x="421" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">20.0%</text>
+      <line class="grid" x1="614.50" y1="56" x2="614.50" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p6-value-tick-3" class="tick" x="614.50" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">30.0%</text>
+      <line class="grid" x1="808" y1="56" x2="808" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p6-value-tick-4" class="tick" x="808" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">40.0%</text>
+      <line class="grid" x1="1001.50" y1="56" x2="1001.50" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p6-value-tick-5" class="tick" x="1001.50" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">50.0%</text>
+      <line class="grid" x1="1195" y1="56" x2="1195" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p6-value-tick-6" class="tick" x="1195" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">60.0%</text>
+    </g>
+    <g id="p6-axes">
+      <line class="axis" x1="34" y1="56" x2="34" y2="232" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="34" y1="232" x2="1195" y2="232" stroke="#9ca3af" stroke-width="1"/>
+    </g>
+    <text id="p6-value-axis-title" class="axis-title" x="614.50" y="276" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">% of state claims</text>
+    <g id="p6-category-axis-labels">
+      <text id="p6-xtick-va" class="tick" x="26" y="63.38" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">VA</text>
+      <text id="p6-xtick-pa" class="tick" x="26" y="70.15" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">PA</text>
+      <text id="p6-xtick-al" class="tick" x="26" y="76.92" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">AL</text>
+      <text id="p6-xtick-nc" class="tick" x="26" y="83.69" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NC</text>
+      <text id="p6-xtick-ct" class="tick" x="26" y="90.46" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">CT</text>
+      <text id="p6-xtick-mo" class="tick" x="26" y="97.23" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">MO</text>
+      <text id="p6-xtick-ma" class="tick" x="26" y="104" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">MA</text>
+      <text id="p6-xtick-ky" class="tick" x="26" y="110.77" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">KY</text>
+      <text id="p6-xtick-oh" class="tick" x="26" y="117.54" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">OH</text>
+      <text id="p6-xtick-ny" class="tick" x="26" y="124.31" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NY</text>
+      <text id="p6-xtick-wv" class="tick" x="26" y="131.08" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">WV</text>
+      <text id="p6-xtick-pr" class="tick" x="26" y="137.85" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">PR</text>
+      <text id="p6-xtick-tx" class="tick" x="26" y="144.62" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">TX</text>
+      <text id="p6-xtick-il" class="tick" x="26" y="151.38" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">IL</text>
+      <text id="p6-xtick-wa" class="tick" x="26" y="158.15" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">WA</text>
+      <text id="p6-xtick-in" class="tick" x="26" y="164.92" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">IN</text>
+      <text id="p6-xtick-ms" class="tick" x="26" y="171.69" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">MS</text>
+      <text id="p6-xtick-ga" class="tick" x="26" y="178.46" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">GA</text>
+      <text id="p6-xtick-tn" class="tick" x="26" y="185.23" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">TN</text>
+      <text id="p6-xtick-nj" class="tick" x="26" y="192" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NJ</text>
+      <text id="p6-xtick-sc" class="tick" x="26" y="198.77" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">SC</text>
+      <text id="p6-xtick-la" class="tick" x="26" y="205.54" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">LA</text>
+      <text id="p6-xtick-ca" class="tick" x="26" y="212.31" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">CA</text>
+      <text id="p6-xtick-ia" class="tick" x="26" y="219.08" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">IA</text>
+      <text id="p6-xtick-fl" class="tick" x="26" y="225.85" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">FL</text>
+      <text id="p6-xtick-md" class="tick" x="26" y="232.62" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">MD</text>
+    </g>
+    <g id="p6-series-of-claims" class="series">
+      <g class="hover">
+        <title>VA — % of claims: 52.5%</title>
+        <rect id="p6-mark-of-claims-va" class="bar" x="34" y="57.22" width="1015.88" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="50.88" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-va" class="value-label" x="1053.88" y="63.38" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">52.5%</text>
+      <g class="hover">
+        <title>PA — % of claims: 49.8%</title>
+        <rect id="p6-mark-of-claims-pa" class="bar" x="34" y="63.99" width="963.63" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="57.65" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-pa" class="value-label" x="1001.63" y="70.15" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">49.8%</text>
+      <g class="hover">
+        <title>AL — % of claims: 49.0%</title>
+        <rect id="p6-mark-of-claims-al" class="bar" x="34" y="70.76" width="948.15" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="64.42" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-al" class="value-label" x="986.15" y="76.92" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">49.0%</text>
+      <g class="hover">
+        <title>NC — % of claims: 48.9%</title>
+        <rect id="p6-mark-of-claims-nc" class="bar" x="34" y="77.53" width="946.21" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="71.19" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-nc" class="value-label" x="984.21" y="83.69" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">48.9%</text>
+      <g class="hover">
+        <title>CT — % of claims: 48.0%</title>
+        <rect id="p6-mark-of-claims-ct" class="bar" x="34" y="84.30" width="928.80" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="77.96" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-ct" class="value-label" x="966.80" y="90.46" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">48.0%</text>
+      <g class="hover">
+        <title>MO — % of claims: 47.6%</title>
+        <rect id="p6-mark-of-claims-mo" class="bar" x="34" y="91.06" width="921.06" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="84.73" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-mo" class="value-label" x="959.06" y="97.23" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">47.6%</text>
+      <g class="hover">
+        <title>MA — % of claims: 47.0%</title>
+        <rect id="p6-mark-of-claims-ma" class="bar" x="34" y="97.83" width="909.45" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="91.50" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-ma" class="value-label" x="947.45" y="104" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">47.0%</text>
+      <g class="hover">
+        <title>KY — % of claims: 45.0%</title>
+        <rect id="p6-mark-of-claims-ky" class="bar" x="34" y="104.60" width="870.75" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="98.27" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-ky" class="value-label" x="908.75" y="110.77" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">45.0%</text>
+      <g class="hover">
+        <title>OH — % of claims: 42.7%</title>
+        <rect id="p6-mark-of-claims-oh" class="bar" x="34" y="111.37" width="826.25" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="105.04" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-oh" class="value-label" x="864.25" y="117.54" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">42.7%</text>
+      <g class="hover">
+        <title>NY — % of claims: 42.6%</title>
+        <rect id="p6-mark-of-claims-ny" class="bar" x="34" y="118.14" width="824.31" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="111.81" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-ny" class="value-label" x="862.31" y="124.31" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">42.6%</text>
+      <g class="hover">
+        <title>WV — % of claims: 42.3%</title>
+        <rect id="p6-mark-of-claims-wv" class="bar" x="34" y="124.91" width="818.51" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="118.58" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-wv" class="value-label" x="856.51" y="131.08" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">42.3%</text>
+      <g class="hover">
+        <title>PR — % of claims: 41.8%</title>
+        <rect id="p6-mark-of-claims-pr" class="bar" x="34" y="131.68" width="808.83" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="125.35" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-pr" class="value-label" x="846.83" y="137.85" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">41.8%</text>
+      <g class="hover">
+        <title>TX — % of claims: 40.9%</title>
+        <rect id="p6-mark-of-claims-tx" class="bar" x="34" y="138.45" width="791.42" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="132.12" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-tx" class="value-label" x="829.42" y="144.62" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">40.9%</text>
+      <g class="hover">
+        <title>IL — % of claims: 40.6%</title>
+        <rect id="p6-mark-of-claims-il" class="bar" x="34" y="145.22" width="785.61" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="138.88" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-il" class="value-label" x="823.61" y="151.38" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">40.6%</text>
+      <g class="hover">
+        <title>WA — % of claims: 40.2%</title>
+        <rect id="p6-mark-of-claims-wa" class="bar" x="34" y="151.99" width="777.87" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="145.65" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-wa" class="value-label" x="815.87" y="158.15" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">40.2%</text>
+      <g class="hover">
+        <title>IN — % of claims: 39.0%</title>
+        <rect id="p6-mark-of-claims-in" class="bar" x="34" y="158.76" width="754.65" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="152.42" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-in" class="value-label" x="792.65" y="164.92" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">39.0%</text>
+      <g class="hover">
+        <title>MS — % of claims: 38.5%</title>
+        <rect id="p6-mark-of-claims-ms" class="bar" x="34" y="165.53" width="744.98" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="159.19" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-ms" class="value-label" x="782.98" y="171.69" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">38.5%</text>
+      <g class="hover">
+        <title>GA — % of claims: 37.8%</title>
+        <rect id="p6-mark-of-claims-ga" class="bar" x="34" y="172.30" width="731.43" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="165.96" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-ga" class="value-label" x="769.43" y="178.46" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">37.8%</text>
+      <g class="hover">
+        <title>TN — % of claims: 37.8%</title>
+        <rect id="p6-mark-of-claims-tn" class="bar" x="34" y="179.06" width="731.43" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="172.73" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-tn" class="value-label" x="769.43" y="185.23" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">37.8%</text>
+      <g class="hover">
+        <title>NJ — % of claims: 36.8%</title>
+        <rect id="p6-mark-of-claims-nj" class="bar" x="34" y="185.83" width="712.08" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="179.50" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-nj" class="value-label" x="750.08" y="192.00" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">36.8%</text>
+      <g class="hover">
+        <title>SC — % of claims: 34.9%</title>
+        <rect id="p6-mark-of-claims-sc" class="bar" x="34" y="192.60" width="675.32" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="186.27" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-sc" class="value-label" x="713.32" y="198.77" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">34.9%</text>
+      <g class="hover">
+        <title>LA — % of claims: 34.7%</title>
+        <rect id="p6-mark-of-claims-la" class="bar" x="34" y="199.37" width="671.45" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="193.04" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-la" class="value-label" x="709.45" y="205.54" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">34.7%</text>
+      <g class="hover">
+        <title>CA — % of claims: 34.4%</title>
+        <rect id="p6-mark-of-claims-ca" class="bar" x="34" y="206.14" width="665.64" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="199.81" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-ca" class="value-label" x="703.64" y="212.31" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">34.4%</text>
+      <g class="hover">
+        <title>IA — % of claims: 32.8%</title>
+        <rect id="p6-mark-of-claims-ia" class="bar" x="34" y="212.91" width="634.68" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="206.58" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-ia" class="value-label" x="672.68" y="219.08" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">32.8%</text>
+      <g class="hover">
+        <title>FL — % of claims: 32.3%</title>
+        <rect id="p6-mark-of-claims-fl" class="bar" x="34" y="219.68" width="625.01" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="213.35" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-fl" class="value-label" x="663.01" y="225.85" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">32.3%</text>
+      <g class="hover">
+        <title>MD — % of claims: 26.6%</title>
+        <rect id="p6-mark-of-claims-md" class="bar" x="34" y="226.45" width="514.71" height="3.33" fill="#2563eb"/>
+        <rect class="hit" x="34" y="220.12" width="1161" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p6-value-of-claims-md" class="value-label" x="552.71" y="232.62" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">26.6%</text>
+    </g>
+    <g id="p6-annotations"><!-- panel annotations --></g>
+  </svg>
+  <text class="footnote" x="20" y="880" fill="#6b7280">FEMA cautions that loss counts may be inflated by incorrectly linked structures. The property file omits some multiple-loss properties that never met a repetitive-loss threshold.</text>
   <g id="brand">
-  <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="892" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -243,45 +533,76 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="907" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:58212/a/14b6a2b462a73fdcf3dde58d696db4cf.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:54987/a/072fa88c1a0456bff1273e167145eb1f.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Answer</h2>
-<p>FEMA's property-level repetitive-loss file lists 241,056 structures that ever met the Repetitive Loss or Severe Repetitive Loss test. Together they hold 741,826 paid claims. Total paid NFIP claims since 1978 are 2,731,064, so these properties account for <strong>27.2% of all claims by count</strong>. Dollar share is higher: GAO cites about 48% of claim dollars to properties with two or more losses (a different basis and vintage).</p>
+<p><strong>Very concentrated.</strong> Properties in FEMA's multiple-loss file account for <strong>38% of all NFIP claims over $1,000 since 1978</strong> (741,826 of 1,938,742). By dollars, GAO reports that <strong>48%</strong> of claim payments had gone to properties with two or more losses as of December 2021.</p><p>The group is small. It has 241,056 structures, of which 98,308 are currently insured, about 2% of policies in force. Among all structures that ever had a claim over $1,000, these are at least about 17% and hold 38% of the claims. The 17% is a bound derived from FEMA's property linkage, not a measured count.</p>
 </section>
 <section>
-<h2>Distribution (computed)</h2>
-<input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><table><tr><th><label class="srth" for="s2-t1-s1">Group<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s2">Properties<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">Claims<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">Share of all 2.73M claims<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>All RL/SRL structures</td><td>241,056</td><td>741,826</td><td>27.2%</td></tr><tr><td>4+ claims</td><td>59,160</td><td>321,297</td><td>11.8%</td></tr><tr><td>10+ claims</td><td>3,064</td><td>39,991</td><td>1.5%</td></tr><tr><td>Severe repetitive loss (NFIP SRL)</td><td>35,047</td><td>185,527</td><td>6.8%</td></tr></tbody><tbody class="srt s1"><tr><td>10+ claims</td><td>3,064</td><td>39,991</td><td>1.5%</td></tr><tr><td>4+ claims</td><td>59,160</td><td>321,297</td><td>11.8%</td></tr><tr><td>All RL/SRL structures</td><td>241,056</td><td>741,826</td><td>27.2%</td></tr><tr><td>Severe repetitive loss (NFIP SRL)</td><td>35,047</td><td>185,527</td><td>6.8%</td></tr></tbody><tbody class="srt s2"><tr><td>All RL/SRL structures</td><td>241,056</td><td>741,826</td><td>27.2%</td></tr><tr><td>4+ claims</td><td>59,160</td><td>321,297</td><td>11.8%</td></tr><tr><td>Severe repetitive loss (NFIP SRL)</td><td>35,047</td><td>185,527</td><td>6.8%</td></tr><tr><td>10+ claims</td><td>3,064</td><td>39,991</td><td>1.5%</td></tr></tbody><tbody class="srt s3"><tr><td>All RL/SRL structures</td><td>241,056</td><td>741,826</td><td>27.2%</td></tr><tr><td>4+ claims</td><td>59,160</td><td>321,297</td><td>11.8%</td></tr><tr><td>Severe repetitive loss (NFIP SRL)</td><td>35,047</td><td>185,527</td><td>6.8%</td></tr><tr><td>10+ claims</td><td>3,064</td><td>39,991</td><td>1.5%</td></tr></tbody><tbody class="srt s4"><tr><td>All RL/SRL structures</td><td>241,056</td><td>741,826</td><td>27.2%</td></tr><tr><td>4+ claims</td><td>59,160</td><td>321,297</td><td>11.8%</td></tr><tr><td>Severe repetitive loss (NFIP SRL)</td><td>35,047</td><td>185,527</td><td>6.8%</td></tr><tr><td>10+ claims</td><td>3,064</td><td>39,991</td><td>1.5%</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>Most repeat properties are shallow: 123,805 have exactly 2 claims and 57,414 have 3. The tail is long: the maximum is 65 claims on one structure.</p>
+<h2>Records excluded from the county check (county_fips empty)</h2>
+<p>One cross-check of the property file against the claims table, county by county, <strong>excluded records with an empty county_fips</strong>: 1,660 properties with 5,208 counted losses, and 36,743 claims over $1,000. They were excluded only because they cannot be assigned to a county. With them included, which is the headline, the repeat share is 38.3% (741,826 of 1,938,742). Without them (county_fips present only) it is 38.7% (736,618 of 1,901,999). In the county check, only 13 of 2,278 counties have more losses in the property file than claims over $1,000 in the claims table, by 592 claims in total.</p>
 </section>
 <section>
-<h2>Caveats</h2>
-<ul><li>Lower bound: structures with 2+ claims that do not meet RL/SRL thresholds (for example claims more than 10 years apart) are not in the file.</li><li>FEMA warns total_losses may be inflated by incorrectly linked structures; the file counts claims over $1,000, while nfip_claims may include smaller ones, so the denominator is slightly generous.</li><li>Count basis, not dollars; the 48% dollar figure is GAO's (GAO-26-109045 testimony), not recomputed. Earlier GAO work gave about 38% (2004) and Pew about 30%+.</li><li>No year dimension in the property table, so no trend.</li></ul>
+<h2>How far it concentrates</h2>
+<input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s0" checked><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s1"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s2"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s3"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s4"><table><tr><th><label class="srth" for="s3-t1-s1">Group<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s2">Properties<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s3">Claims<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s4">Share of claims over $1,000<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>2 or more losses</td><td>240,379</td><td>741,149</td><td>38.2%</td></tr><tr><td>Flagged NFIP repetitive or severe repetitive loss</td><td>219,504</td><td>656,915</td><td>33.9%</td></tr><tr><td>5 or more losses</td><td>31,773</td><td>211,749</td><td>10.9%</td></tr><tr><td>Severe repetitive loss</td><td>35,047</td><td>185,527</td><td>9.6%</td></tr><tr><td>10 or more losses</td><td>3,064</td><td>39,991</td><td>2.1%</td></tr></tbody><tbody class="srt s1"><tr><td>10 or more losses</td><td>3,064</td><td>39,991</td><td>2.1%</td></tr><tr><td>5 or more losses</td><td>31,773</td><td>211,749</td><td>10.9%</td></tr><tr><td>2 or more losses</td><td>240,379</td><td>741,149</td><td>38.2%</td></tr><tr><td>Flagged NFIP repetitive or severe repetitive loss</td><td>219,504</td><td>656,915</td><td>33.9%</td></tr><tr><td>Severe repetitive loss</td><td>35,047</td><td>185,527</td><td>9.6%</td></tr></tbody><tbody class="srt s2"><tr><td>2 or more losses</td><td>240,379</td><td>741,149</td><td>38.2%</td></tr><tr><td>Flagged NFIP repetitive or severe repetitive loss</td><td>219,504</td><td>656,915</td><td>33.9%</td></tr><tr><td>Severe repetitive loss</td><td>35,047</td><td>185,527</td><td>9.6%</td></tr><tr><td>5 or more losses</td><td>31,773</td><td>211,749</td><td>10.9%</td></tr><tr><td>10 or more losses</td><td>3,064</td><td>39,991</td><td>2.1%</td></tr></tbody><tbody class="srt s3"><tr><td>2 or more losses</td><td>240,379</td><td>741,149</td><td>38.2%</td></tr><tr><td>Flagged NFIP repetitive or severe repetitive loss</td><td>219,504</td><td>656,915</td><td>33.9%</td></tr><tr><td>5 or more losses</td><td>31,773</td><td>211,749</td><td>10.9%</td></tr><tr><td>Severe repetitive loss</td><td>35,047</td><td>185,527</td><td>9.6%</td></tr><tr><td>10 or more losses</td><td>3,064</td><td>39,991</td><td>2.1%</td></tr></tbody><tbody class="srt s4"><tr><td>2 or more losses</td><td>240,379</td><td>741,149</td><td>38.2%</td></tr><tr><td>Flagged NFIP repetitive or severe repetitive loss</td><td>219,504</td><td>656,915</td><td>33.9%</td></tr><tr><td>5 or more losses</td><td>31,773</td><td>211,749</td><td>10.9%</td></tr><tr><td>Severe repetitive loss</td><td>35,047</td><td>185,527</td><td>9.6%</td></tr><tr><td>10 or more losses</td><td>3,064</td><td>39,991</td><td>2.1%</td></tr></tbody></table><label class="srtreset" for="s3-t1-s0">reset order</label><p>The 31,773 structures with five or more losses are at least 2% of claiming structures and hold 11% of claims. One structure has 65. The file also holds 677 structures with a single counted loss, and some with no NFIP repetitive-loss flag, so the whole file is not the same set as the NFIP definition. The severe-loss share of 9.6% is close to NRDC's figure of about 10% of claims, from data through 2022.</p>
+</section>
+<section>
+<h2>Why the denominator matters</h2>
+<p>FEMA's loss count includes only paid claims over $1,000, so the matching base is claims over $1,000. Dividing the same numerator by all claims paid above zero gives 35.0% (of 2,119,091). Dividing by all claim records, about 612,000 of which show no building or contents payment, gives 27.2% (of 2,731,064).</p>
+</section>
+<section>
+<h2>Dollars, and how this compares with published figures</h2>
+<p>Neither loaded table ties payments to a property, so no dollar share was computed here. GAO's March 2026 testimony repeats FEMA's figure that 48% of claim dollars had been paid to properties with two or more losses, dated December 2021 in the body of the testimony. The same testimony puts insured <em>unmitigated repetitive loss</em> properties (112,640 in January 2026) at about 2.5% of policies. Those two numbers cover different groups, since the 48% is not limited to properties still insured. They should not be read as '2.5% of policies got 48% of the money'.</p><p>Older figures are lower: GAO in 2004 gave about 38% of claim costs and about 1% of insured properties. Pew in 2016, citing FEMA and a 2012 Congressional Research Service report among its sources, gave 25-30% of claims and 1% of policies. The definitions and bases differ, so these do not form a trend. A broader 'two or more losses' population may explain part of why GAO's 48% exceeds the 38% here, but this was not tested.</p><p>This file's insured count (98,308) is below GAO's 112,640. It is 2.1% of the 4.67 million policies in force on 31 December 2025, or 2.2% of the 4.51 million on 30 September 2026. These sums include terms later cancelled.</p>
+</section>
+<section>
+<h2>Where</h2>
+<p>Louisiana, Texas and Florida hold 46% of repeat-property claims, close to their 49% of all claims over $1,000, so repeat claims are not more geographically bunched than claims generally. The <em>intensity</em> is higher elsewhere: Virginia 52.5%, Pennsylvania 49.8%, Alabama 49.0% and North Carolina 48.9%, against 34.7% in Louisiana and 32.3% in Florida.</p><p>States and territories under 10,000 claims (repeat share of claims over $1,000, percent): MN 19.6, ND 9.9, AR 47.5, WI 28.3, KS 27.5, RI 32.1, DE 36.3, OR 29.0, NE 28.3, HI 24.7, ME 28.1, CO 8.5, AZ 17.3, NH 37.6, VT 27.5, SD 25.6, VI 47.8, MT 18.0, NV 22.2, NM 18.3, ID 16.2, UT 8.0, AK 23.5, WY 14.9, DC 28.1, GU 29.5, AS 44.4, OK 36.7, MI 35.5. The state ranking leaves out claims coded to an unknown state (9,622) and the Northern Mariana Islands (4 claims, no property rows); both remain in the national figure.</p>
+</section>
+<section>
+<h2>What could change the number</h2>
+<ul><li>A structure whose losses are more than ten years apart, or below the thresholds, may be missing from FEMA's file. That would make 38% low.</li><li>FEMA warns that some structures may be wrongly linked. That would make it high.</li><li>The claims table runs to 14 November 2026 and the property file is dated 9 December 2026.</li><li>Uninsured flood damage is not in either table. This describes NFIP claims only.</li></ul>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Dollar-basis share</strong>: Property-level table has no dollars and nfip_claims has no property ID; dollar share is cited from GAO only, not computed.</li><li><strong>Properties with 2+ claims that fail the RL/SRL rules</strong>: Table holds only RL/SRL structures; excluded structures cannot be counted, so 27% is a lower bound.</li></ul>
+<ul><li><strong>Share of claim dollars, computed from current data</strong>: Neither loaded table ties dollar payments to a property, so no current dollar share could be computed. GAO's published 48% (claims as of December 2021) is reported instead.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>3 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 1 rows — 8391 ms</summary><pre><code>SELECT count(*) n, sum(coalesce(amount_paid_building,0)+coalesce(amount_paid_contents,0)+coalesce(amount_paid_icc,0)) paid FROM disasters.nfip_claims</code></pre></details>
-<details class="sqltoggle"><summary>query — 47 rows — 2166 ms</summary><pre><code>SELECT total_losses tl, count(*) props, sum(CASE WHEN nfip_srl THEN 1 ELSE 0 END) srl FROM disasters.nfip_multiple_loss_properties GROUP BY total_losses ORDER BY total_losses</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 588 ms</summary><pre><code>SELECT count(*) props, sum(total_losses) claims, sum(CASE WHEN total_losses&gt;=2 THEN total_losses ELSE 0 END) c2, sum(CASE WHEN total_losses&gt;=4 THEN total_losses ELSE 0 END) c4, sum(CASE WHEN total_losses&gt;=4 THEN 1 ELSE 0 END) p4, sum(CASE WHEN total_losses&gt;=10 THEN total_losses ELSE 0 END) c10, sum(CASE WHEN total_losses&gt;=10 THEN 1 ELSE 0 END) p10, sum(CASE WHEN nfip_srl THEN total_losses ELSE 0 END) srlc, sum(CASE WHEN nfip_srl THEN 1 ELSE 0 END) srlp FROM disasters.nfip_multiple_loss_properties</code></pre></details>
+<p>9 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 47 rows — 2713 ms</summary><pre><code>SELECT total_losses, COUNT(*) AS properties, SUM(CASE WHEN nfip_rl THEN 1 ELSE 0 END) AS rl, SUM(CASE WHEN nfip_srl THEN 1 ELSE 0 END) AS srl, SUM(CASE WHEN nfip_rl OR nfip_srl THEN 1 ELSE 0 END) AS rl_or_srl, SUM(CASE WHEN mitigated_indicator THEN 1 ELSE 0 END) AS mitigated, SUM(CASE WHEN insured_indicator THEN 1 ELSE 0 END) AS insured, MIN(as_of_date) AS a, MAX(as_of_date) AS b FROM disasters.nfip_multiple_loss_properties GROUP BY total_losses ORDER BY total_losses</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 124477 ms</summary><pre><code>SELECT COUNT(*) AS all_rows, SUM(CASE WHEN COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)&gt;0 THEN 1 ELSE 0 END) AS paid_claims, SUM(CASE WHEN COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)&gt;1000 THEN 1 ELSE 0 END) AS paid_over_1000, SUM(COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)) AS paid_bc, SUM(COALESCE(amount_paid_icc,0)) AS paid_icc, SUM(CASE WHEN COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)&gt;1000 THEN COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0) ELSE 0 END) AS paid_bc_over_1000, MAX(date_of_loss) AS last_loss FROM disasters.nfip_claims</code></pre></details>
+<details class="sqltoggle"><summary>query — 58 rows — 92085 ms</summary><pre><code>WITH p AS (SELECT state_abbr, COUNT(*) AS props, SUM(total_losses) AS rep_claims, SUM(CASE WHEN total_losses&gt;=5 THEN total_losses ELSE 0 END) AS claims_5plus FROM disasters.nfip_multiple_loss_properties GROUP BY state_abbr), c AS (SELECT state_abbr, COUNT(*) AS claims, SUM(COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)) AS paid FROM disasters.nfip_claims WHERE COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)&gt;1000 GROUP BY state_abbr) SELECT c.state_abbr, c.claims, c.paid, p.props, p.rep_claims, p.claims_5plus, CAST(p.rep_claims AS DOUBLE)/c.claims AS share FROM c LEFT JOIN p ON c.state_abbr=p.state_abbr ORDER BY c.claims DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 2896 ms</summary><pre><code>SELECT SUM(policy_count) AS policies_in_force FROM disasters.nfip_policies WHERE &quot;year&quot; IN (2024,2025,2026) AND policy_effective_date &lt;= DATE '2025-12-31' AND policy_termination_date &gt; DATE '2025-12-31'</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 638 ms</summary><pre><code>SELECT COUNT(*) AS props, SUM(total_losses) AS claims, SUM(CASE WHEN insured_indicator THEN 1 ELSE 0 END) AS insured, SUM(CASE WHEN insured_indicator AND NOT COALESCE(mitigated_indicator,FALSE) THEN 1 ELSE 0 END) AS insured_unmit, SUM(CASE WHEN insured_indicator AND NOT COALESCE(mitigated_indicator,FALSE) AND nfip_rl THEN 1 ELSE 0 END) AS insured_unmit_rl, SUM(CASE WHEN nfip_rl OR nfip_srl THEN total_losses ELSE 0 END) AS claims_rl_or_srl, SUM(CASE WHEN nfip_srl THEN total_losses ELSE 0 END) AS claims_srl, SUM(CASE WHEN nfip_srl THEN 1 ELSE 0 END) AS srl_props, SUM(CASE WHEN total_losses&gt;=2 THEN total_losses ELSE 0 END) AS claims_2plus, SUM(CASE WHEN total_losses&gt;=2 THEN 1 ELSE 0 END) AS props_2plus, SUM(CASE WHEN total_losses&gt;=5 THEN total_losses ELSE 0 END) AS claims_5plus, SUM(CASE WHEN total_losses&gt;=5 THEN 1 ELSE 0 END) AS props_5plus, SUM(CASE WHEN total_losses&gt;=10 THEN total_losses ELSE 0 END) AS claims_10plus, SUM(CASE WHEN total_losses&gt;=10 THEN 1 ELSE 0 END) AS props_10plus, SUM(CASE WHEN mitigated_indicator THEN 1 ELSE 0 END) AS mitigated FROM disasters.nfip_multiple_loss_properties</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 4791 ms</summary><pre><code>WITH p AS (SELECT county_fips, SUM(total_losses) AS rep FROM disasters.nfip_multiple_loss_properties WHERE county_fips IS NOT NULL GROUP BY county_fips), c AS (SELECT county_fips, COUNT(*) AS n_all, SUM(CASE WHEN COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)&gt;0 THEN 1 ELSE 0 END) AS n0, SUM(CASE WHEN COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)&gt;1000 THEN 1 ELSE 0 END) AS n1k FROM disasters.nfip_claims WHERE county_fips IS NOT NULL GROUP BY county_fips) SELECT COUNT(*) AS counties, SUM(p.rep) AS rep_total, SUM(c.n1k) AS n1k, SUM(CASE WHEN p.rep&gt;COALESCE(c.n1k,0) THEN 1 ELSE 0 END) AS over_1k, SUM(CASE WHEN p.rep&gt;COALESCE(c.n1k,0) THEN p.rep-COALESCE(c.n1k,0) ELSE 0 END) AS excess_1k, SUM(CASE WHEN p.rep&gt;COALESCE(c.n0,0) THEN 1 ELSE 0 END) AS over_0, SUM(CASE WHEN p.rep&gt;COALESCE(c.n0,0) THEN p.rep-COALESCE(c.n0,0) ELSE 0 END) AS excess_0, SUM(CASE WHEN p.rep&gt;COALESCE(c.n_all,0) THEN 1 ELSE 0 END) AS over_all FROM p LEFT JOIN c ON p.county_fips=c.county_fips</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1250 ms</summary><pre><code>SELECT SUM(policy_count) AS policies_in_force FROM disasters.nfip_policies WHERE &quot;year&quot; IN (2025,2026) AND policy_effective_date &lt;= DATE '2026-09-30' AND policy_termination_date &gt; DATE '2026-09-30'</code></pre></details>
+<details class="sqltoggle"><summary>query — 2 rows — 1180 ms</summary><pre><code>SELECT 'property_file' AS src, COUNT(*) AS rows_no_county, SUM(total_losses) AS claims FROM disasters.nfip_multiple_loss_properties WHERE county_fips IS NULL UNION ALL SELECT 'claims_over_1000', COUNT(*), COUNT(*) FROM disasters.nfip_claims WHERE county_fips IS NULL AND COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)&gt;1000</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 510 ms</summary><pre><code>SELECT COUNT(*) AS rl_or_srl_props, SUM(total_losses) AS claims FROM disasters.nfip_multiple_loss_properties WHERE nfip_rl OR nfip_srl</code></pre></details>
 
 </section>
 <section class="sources">
 <h2>Sources</h2>
 <ol>
-<li><a href="https://www.fema.gov/api/open/v1/NfipMultipleLossProperties">disasters.nfip_multiple_loss_properties</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT count(*) props, sum(total_losses) claims FROM disasters.nfip_multiple_loss_properties</code></pre></details></li>
-<li><a href="https://www.fema.gov/about/reports-and-data/openfema/v3/NfipClaimsV3.parquet">disasters.nfip_claims (2,731,064 rows)</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT count(*) FROM disasters.nfip_claims</code></pre></details></li>
-<li><a href="https://www.gao.gov/products/gao-26-109045">GAO-26-109045</a></li>
-<li><a href="https://www.pewtrusts.org/en/research-and-analysis/articles/2020/10/01/repeatedly-flooded-properties-will-continue-to-cost-taxpayers-billions-of-dollars">Pew on repeatedly flooded properties</a></li>
+<li>disasters.nfip_multiple_loss_properties (FEMA, as of 2026-12-09) <span class="note">— Property counts and loss tiers</span><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT COUNT(*) AS props, SUM(total_losses) AS claims, SUM(CASE WHEN insured_indicator THEN 1 ELSE 0 END) AS insured, SUM(CASE WHEN nfip_rl OR nfip_srl THEN total_losses ELSE 0 END) AS claims_rl_or_srl, SUM(CASE WHEN nfip_srl THEN total_losses ELSE 0 END) AS claims_srl, SUM(CASE WHEN nfip_srl THEN 1 ELSE 0 END) AS srl_props, SUM(CASE WHEN total_losses&gt;=2 THEN total_losses ELSE 0 END) AS claims_2plus, SUM(CASE WHEN total_losses&gt;=2 THEN 1 ELSE 0 END) AS props_2plus, SUM(CASE WHEN total_losses&gt;=5 THEN total_losses ELSE 0 END) AS claims_5plus, SUM(CASE WHEN total_losses&gt;=5 THEN 1 ELSE 0 END) AS props_5plus, SUM(CASE WHEN total_losses&gt;=10 THEN total_losses ELSE 0 END) AS claims_10plus, SUM(CASE WHEN total_losses&gt;=10 THEN 1 ELSE 0 END) AS props_10plus FROM disasters.nfip_multiple_loss_properties</code></pre></details></li>
+<li>NFIP RL or SRL flagged properties<details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT COUNT(*), SUM(total_losses) FROM disasters.nfip_multiple_loss_properties WHERE nfip_rl OR nfip_srl</code></pre></details></li>
+<li>disasters.nfip_claims: denominators<details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT COUNT(*) AS all_rows, SUM(CASE WHEN COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)&gt;0 THEN 1 ELSE 0 END) AS paid_claims, SUM(CASE WHEN COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)&gt;1000 THEN 1 ELSE 0 END) AS paid_over_1000 FROM disasters.nfip_claims</code></pre></details></li>
+<li>Claims and property file by state<details class="sqltoggle"><summary>Show SQL</summary><pre><code>WITH p AS (SELECT state_abbr, SUM(total_losses) AS rep_claims FROM disasters.nfip_multiple_loss_properties GROUP BY state_abbr), c AS (SELECT state_abbr, COUNT(*) AS claims FROM disasters.nfip_claims WHERE COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)&gt;1000 GROUP BY state_abbr) SELECT c.state_abbr, c.claims, p.rep_claims, CAST(p.rep_claims AS DOUBLE)/c.claims AS share FROM c LEFT JOIN p ON c.state_abbr=p.state_abbr ORDER BY c.claims DESC</code></pre></details></li>
+<li>County consistency check<details class="sqltoggle"><summary>Show SQL</summary><pre><code>WITH p AS (SELECT county_fips, SUM(total_losses) AS rep FROM disasters.nfip_multiple_loss_properties WHERE county_fips IS NOT NULL GROUP BY county_fips), c AS (SELECT county_fips, SUM(CASE WHEN COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)&gt;1000 THEN 1 ELSE 0 END) AS n1k FROM disasters.nfip_claims WHERE county_fips IS NOT NULL GROUP BY county_fips) SELECT COUNT(*) AS counties, SUM(CASE WHEN p.rep&gt;COALESCE(c.n1k,0) THEN 1 ELSE 0 END) AS over_1k, SUM(CASE WHEN p.rep&gt;COALESCE(c.n1k,0) THEN p.rep-COALESCE(c.n1k,0) ELSE 0 END) AS excess FROM p LEFT JOIN c ON p.county_fips=c.county_fips</code></pre></details></li>
+<li>Records without a county code<details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT 'property_file' AS src, COUNT(*), SUM(total_losses) FROM disasters.nfip_multiple_loss_properties WHERE county_fips IS NULL UNION ALL SELECT 'claims_over_1000', COUNT(*), COUNT(*) FROM disasters.nfip_claims WHERE county_fips IS NULL AND COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)&gt;1000</code></pre></details></li>
+<li>disasters.nfip_policies: policies in force 2025-12-31<details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT SUM(policy_count) FROM disasters.nfip_policies WHERE &quot;year&quot; IN (2024,2025,2026) AND policy_effective_date &lt;= DATE '2025-12-31' AND policy_termination_date &gt; DATE '2025-12-31'</code></pre></details></li>
+<li>disasters.nfip_policies: policies in force 2026-09-30<details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT SUM(policy_count) FROM disasters.nfip_policies WHERE &quot;year&quot; IN (2025,2026) AND policy_effective_date &lt;= DATE '2026-09-30' AND policy_termination_date &gt; DATE '2026-09-30'</code></pre></details></li>
+<li><a href="https://docs.house.gov/meetings/BA/BA04/20260326/119111/HHRG-119-BA04-Wstate-CackleyA-20260326.pdf">GAO-26-109045, Flood Risk Mitigation (March 2026 testimony)</a></li>
+<li><a href="https://govinfo.gov/content/pkg/GAOREPORTS-GAO-04-401T/html/GAOREPORTS-GAO-04-401T.htm">GAO-04-401T (2004)</a></li>
+<li><a href="https://www.pew.org/-/media/assets/2016/10/repeatedly_flooded_properties_cost_billions.pdf">Pew, Repeatedly Flooded Properties Cost Billions (2016)</a></li>
+<li><a href="https://www.nrdc.org/press-releases/nrdc-report-repeatedly-flooded-homes-demonstrate-policy-failures">NRDC release on severe repetitive loss properties (January 2024)</a></li>
 </ol>
 </section>
 <footer>
+<p class="footnote">Shares are of claim counts, not dollars, except the GAO 48%. FEMA cautions that loss counts may be inflated by incorrectly linked structures.</p>
 <p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
 </footer>
 </main>
