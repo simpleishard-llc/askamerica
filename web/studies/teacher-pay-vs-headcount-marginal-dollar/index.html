@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Per extra dollar, hiring is the better-evidenced bet for young and poor students, but state data cannot separate it from raising pay</title>
+<title>Spend the next teacher dollar on targeted pay; between a flat raise and more teachers, hiring has the better proof only in the early grades</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -96,6 +96,23 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);font-si
 figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:1px solid var(--rule)}
 .dl{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;text-decoration:none;color:var(--muted);letter-spacing:.03em}
 .dl:hover{color:var(--link)}
+@media screen{
+#s2-t1-s1:checked ~ table tbody.s0{display:none}
+#s2-t1-s1:checked ~ table tbody.s1{display:table-row-group}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"]{color:var(--link)}
+#s2-t1-s1:checked ~ table label[for="s2-t1-s1"] .srtcue{opacity:1}
+#s2-t1-s1:checked ~ .srtreset{display:inline-block}
+#s2-t1-s2:checked ~ table tbody.s0{display:none}
+#s2-t1-s2:checked ~ table tbody.s2{display:table-row-group}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"]{color:var(--link)}
+#s2-t1-s2:checked ~ table label[for="s2-t1-s2"] .srtcue{opacity:1}
+#s2-t1-s2:checked ~ .srtreset{display:inline-block}
+#s2-t1-s3:checked ~ table tbody.s0{display:none}
+#s2-t1-s3:checked ~ table tbody.s3{display:table-row-group}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"]{color:var(--link)}
+#s2-t1-s3:checked ~ table label[for="s2-t1-s3"] .srtcue{opacity:1}
+#s2-t1-s3:checked ~ .srtreset{display:inline-block}
+}
 </style>
 </head>
 <body>
@@ -107,7 +124,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Per extra dollar, hiring is the better-evidenced bet for young and poor students, but state data cannot separate it from raising pay</h1>
+<h1>Spend the next teacher dollar on targeted pay; between a flat raise and more teachers, hiring has the better proof only in the early grades</h1>
+<p class="subtitle">US public schools, FY2024 costs; published causal studies; state NAEP 2013-2024. Effects in student standard deviations (SD).</p>
 </header>
 <figure class="board">
 <!--
@@ -127,7 +145,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 446" width="880" height="446" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 590" width="880" height="590" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -154,62 +172,74 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="446" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Pay vs hiring: effect per 1% on NAEP grade 8 math (points)</text>
-  <rect class="panel-edge" x="20" y="64" width="412" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="64" width="412" height="330" viewBox="0 0 412 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="412" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p1-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Coefficients on ln(PTR) and ln(pay)</text>
-    <g id="p1-gridlines">
-      <line class="grid" x1="41" y1="276" x2="390" y2="276" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-0" class="tick" x="33" y="280" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-6</text>
-      <line class="grid" x1="41" y1="232" x2="390" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-1" class="tick" x="33" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-4</text>
-      <line class="grid" x1="41" y1="188" x2="390" y2="188" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-2" class="tick" x="33" y="192" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">-2</text>
-      <line class="grid" x1="41" y1="144" x2="390" y2="144" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-3" class="tick" x="33" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="41" y1="100" x2="390" y2="100" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-4" class="tick" x="33" y="104" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2</text>
-      <line class="grid" x1="41" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p1-ytick-5" class="tick" x="33" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">4</text>
+  <rect class="dash-bg" x="0" y="0" width="880" height="590" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">What the money buys, and what it is known to do</text>
+  <text class="dash-subtitle" x="20" y="66" fill="#6b7280" style="font-size:13px">FY2024 costs; effects in student SD</text>
+  <g id="p1-stat">
+  <rect class="panel-edge" x="20" y="82" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="36" y="118" fill="#6b7280">$1,000 per pupil as a flat raise</text>
+  <text class="stat-value" x="36" y="148" fill="#1f2328">+17%</text>
+  </g>
+  <text class="caption" x="24" y="203" fill="#6b7280">About $12,100 per teacher, 25% salary-linked benefits</text>
+  <g id="p2-stat">
+  <rect class="panel-edge" x="448" y="82" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="464" y="118" fill="#6b7280">Or as more teachers at average pay</text>
+  <text class="stat-value" x="464" y="148" fill="#1f2328">+15%</text>
+  </g>
+  <text class="caption" x="452" y="203" fill="#6b7280">Pupils per teacher 15.1 to 13.2, classrooms not counted</text>
+  <rect class="panel-edge" x="20" y="238" width="840" height="268" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="238" width="840" height="268" viewBox="0 0 840 268" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="840" height="268" class="chart-bg" fill="#ffffff"/>
+    <text id="p3-chart-title" class="title" x="420" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Score effect of $1,000 per pupil, by evidence (SD)</text>
+    <g id="p3-gridlines">
+      <line class="grid" x1="193" y1="56" x2="193" y2="214" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-0" class="tick" x="193" y="230" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.000</text>
+      <line class="grid" x1="349.25" y1="56" x2="349.25" y2="214" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-1" class="tick" x="349.25" y="230" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.020</text>
+      <line class="grid" x1="505.50" y1="56" x2="505.50" y2="214" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-2" class="tick" x="505.50" y="230" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.040</text>
+      <line class="grid" x1="661.75" y1="56" x2="661.75" y2="214" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-3" class="tick" x="661.75" y="230" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.060</text>
+      <line class="grid" x1="818" y1="56" x2="818" y2="214" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-value-tick-4" class="tick" x="818" y="230" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.080</text>
     </g>
-    <g id="p1-axes">
-      <line class="axis" x1="41" y1="56" x2="41" y2="276" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="41" y1="276" x2="390" y2="276" stroke="#9ca3af" stroke-width="1"/>
+    <g id="p3-axes">
+      <line class="axis" x1="193" y1="56" x2="193" y2="214" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="193" y1="214" x2="818" y2="214" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <g id="p1-x-axis-labels">
-      <text id="p1-xtick-ln-ptr-fe" class="tick" x="84.63" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">ln PTR (FE)</text>
-      <text id="p1-xtick-ln-pay-fe" class="tick" x="171.88" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">ln pay (FE)</text>
-      <text id="p1-xtick-ln-ptr-pooled" class="tick" x="259.13" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">ln PTR (pooled)</text>
-      <text id="p1-xtick-ln-pay-pooled" class="tick" x="346.38" y="294" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">ln pay (pooled)</text>
+    <g id="p3-category-axis-labels">
+      <text id="p3-xtick-hire-star-k-3-scaled" class="tick" x="185" y="79.75" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Hire: STAR K-3, scaled</text>
+      <text id="p3-xtick-hire-half-that-texas-gr-4-5" class="tick" x="185" y="119.25" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Hire: half that (Texas gr 4-5)</text>
+      <text id="p3-xtick-hire-fl-ct-no-detectable-effect" class="tick" x="185" y="158.75" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Hire: FL, CT (no detectable effect)</text>
+      <text id="p3-xtick-any-spending-meta-analysis" class="tick" x="185" y="198.25" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Any spending (meta-analysis)</text>
     </g>
-    <g id="p1-series-coef" class="series">
+    <g id="p3-series-sd" class="series">
       <g class="hover">
-        <title>ln PTR (FE) — coef: 3.37</title>
-        <rect id="p1-mark-coef-ln-ptr-fe" class="bar" x="56.71" y="69.86" width="54.84" height="74.14" fill="#2563eb"/>
-        <rect class="hit" x="56.71" y="56" width="54.84" height="220" fill="#000" fill-opacity="0"/>
+        <title>Hire: STAR K-3, scaled — SD: 0.079</title>
+        <rect id="p3-mark-sd-hire-star-k-3-scaled" class="bar" x="193" y="63.11" width="617.19" height="24.28" fill="#2563eb"/>
+        <rect class="hit" x="193" y="63.11" width="625" height="24.28" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>ln pay (FE) — coef: 1.83</title>
-        <rect id="p1-mark-coef-ln-pay-fe" class="bar" x="143.96" y="103.74" width="54.84" height="40.26" fill="#2563eb"/>
-        <rect class="hit" x="143.96" y="56" width="54.84" height="220" fill="#000" fill-opacity="0"/>
+        <title>Hire: half that (Texas gr 4-5) — SD: 0.039</title>
+        <rect id="p3-mark-sd-hire-half-that-texas-gr-4-5" class="bar" x="193" y="102.61" width="304.69" height="24.28" fill="#2563eb"/>
+        <rect class="hit" x="193" y="102.61" width="625" height="24.28" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>ln PTR (pooled) — coef: -4.97</title>
-        <rect id="p1-mark-coef-ln-ptr-pooled" class="bar" x="231.21" y="144" width="54.84" height="109.34" fill="#2563eb"/>
-        <rect class="hit" x="231.21" y="56" width="54.84" height="220" fill="#000" fill-opacity="0"/>
+        <title>Hire: FL, CT (no detectable effect) — SD: 0.000</title>
+        <rect id="p3-mark-sd-hire-fl-ct-no-detectable-effect" class="bar" x="193" y="142.11" width="0" height="24.28" fill="#2563eb"/>
+        <rect class="hit" x="193" y="142.11" width="625" height="24.28" fill="#000" fill-opacity="0"/>
       </g>
       <g class="hover">
-        <title>ln pay (pooled) — coef: -1.96</title>
-        <rect id="p1-mark-coef-ln-pay-pooled" class="bar" x="318.46" y="144" width="54.84" height="43.12" fill="#2563eb"/>
-        <rect class="hit" x="318.46" y="56" width="54.84" height="220" fill="#000" fill-opacity="0"/>
+        <title>Any spending (meta-analysis) — SD: 0.032</title>
+        <rect id="p3-mark-sd-any-spending-meta-analysis" class="bar" x="193" y="181.61" width="250" height="24.28" fill="#2563eb"/>
+        <rect class="hit" x="193" y="181.61" width="625" height="24.28" fill="#000" fill-opacity="0"/>
       </g>
     </g>
-    <g id="p1-annotations"><!-- panel annotations --></g>
+    <g id="p3-annotations"><!-- panel annotations --></g>
   </svg>
+  <text class="caption" x="24" y="519" fill="#6b7280">Florida and Connecticut: no detectable effect. A flat raise is not plotted because no source read gives a test-score SD for it.</text>
   <g id="brand">
-  <svg x="20" y="405" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="549" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -218,48 +248,167 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="420" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="564" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:53043/a/16a8bf34b0735ce247ae059991e1f731.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:56495/a/a54e0ba38934d2ae9f2ce95c52183423.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Answer</h2>
-<p>Lean toward hiring if your students are young or poor, and toward pay if your problem is attracting or keeping good teachers. Neither is proven better per dollar. Across states, a lower pupil-teacher ratio goes with higher NAEP grade 8 math scores. That link vanishes once each state is compared with itself over time. Pay shows no link in either view. State data cannot separate the two levers.</p>
+<p><strong>Raise pay, but not evenly.</strong> Tie the money to effectiveness (performance bonuses) and to keeping early-career teachers. In one calibrated model, a $5,000 bonus for the top quarter of teachers costs about $80-100 per pupil and raises achievement about 0.07 SD through effort. That rests on a model and a single bonus study, not a trial of this policy.</p><p><strong>If it has to be an across-the-board choice between a flat raise and more teachers:</strong> hire more teachers in the early grades where classes are large, poverty is high and qualified applicants exist. That option has a randomized experiment behind it. I read no comparable evidence that a flat raise lifts US test scores. In upper grades, or where classes are already small, neither is well supported.</p><p>My confidence is moderate to low. The best estimates come from different places, grades and designs, and no study I read pits a flat raise against hiring head to head on achievement.</p>
 </section>
 <section>
-<h2>What I computed</h2>
-<p>Sample: 183 state-years (49 jurisdictions, NAEP waves 2013, 2015, 2017, 2019, chosen to avoid COVID-era waves). Outcome: grade 8 math. Regressors: ln(pupil-teacher ratio), ln(average pay in local-government education, QCEW NAICS 611), and the free/reduced-lunch rate. A 1% raise and 1% more teachers cost about the same share of payroll, so I compared them per 1%.</p><p>Excluded by the filter avg_frpl_rate IS NOT NULL: Delaware 2017, Delaware 2019, District of Columbia 2017, District of Columbia 2019, Massachusetts 2017, Massachusetts 2019, Tennessee 2017, Tennessee 2019 (8 state-years). Reason: these states publish no free/reduced-lunch count under community eligibility. Headline with the exclusion: fixed-effects ln PTR +3.37 (p=0.23), ln pay +1.83 (p=0.75). Without the filter and without the poverty control (n=189): ln PTR +3.37 (p=0.27), ln pay +4.45 (p=0.52). Same conclusion.</p><table><tr><th>Model</th><th>ln PTR coef (pts)</th><th>ln pay coef (pts)</th></tr><tr><td>Pooled OLS, n=183</td><td>-4.97 (p=0.014)</td><td>-1.96 (p=0.35)</td></tr><tr><td>State + year FE, clustered, n=183</td><td>+3.37 (p=0.23)</td><td>+1.83 (p=0.75)</td></tr><tr><td>State + year FE, no poverty control, n=189</td><td>+3.37 (p=0.27)</td><td>+4.45 (p=0.52)</td></tr></table><p>Pooled: 1% fewer pupils per teacher goes with about +0.05 NAEP points, tiny, and poverty (-44 points per unit of FRPL share) dominates. Within-state, both estimates are noisy with wide intervals.</p>
+<h2>What the same money buys</h2>
+<p>A single dollar splits the same way as a large sum, so the two across-the-board options use $1,000 more per pupil per year.</p><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><table><tr><th><label class="srth" for="s2-t1-s1">Option<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s2">Buys<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s3">Assumption<span class="srtcue" aria-hidden="true">↑</span></label></th></tr><tbody class="srt s0"><tr><td>Flat raise</td><td>about 17% (about $12,100 on a $71,985 average salary)</td><td>benefits tied to salary add 25%; range 18.3% at 15% to 14.7% at 43%</td></tr><tr><td>More teachers at average pay</td><td>14.7% more; pupils per teacher 15.1 to 13.2</td><td>new positions carry full benefits (43% of salary)</td></tr><tr><td>More teachers at starting pay ($46,526)</td><td>22.7% more; 15.1 to 12.3</td><td>same benefits; these are novices</td></tr><tr><td>Targeted: $5,000 bonus to the top quarter</td><td>costs $83 per pupil ($103 with 25% add-ons); about 0.07 SD a year from effort</td><td>$1,250 per teacher on average, 15.1 pupils per teacher; effect from Johnston's model</td></tr></tbody><tbody class="srt s1"><tr><td>Flat raise</td><td>about 17% (about $12,100 on a $71,985 average salary)</td><td>benefits tied to salary add 25%; range 18.3% at 15% to 14.7% at 43%</td></tr><tr><td>More teachers at average pay</td><td>14.7% more; pupils per teacher 15.1 to 13.2</td><td>new positions carry full benefits (43% of salary)</td></tr><tr><td>More teachers at starting pay ($46,526)</td><td>22.7% more; 15.1 to 12.3</td><td>same benefits; these are novices</td></tr><tr><td>Targeted: $5,000 bonus to the top quarter</td><td>costs $83 per pupil ($103 with 25% add-ons); about 0.07 SD a year from effort</td><td>$1,250 per teacher on average, 15.1 pupils per teacher; effect from Johnston's model</td></tr></tbody><tbody class="srt s2"><tr><td>More teachers at average pay</td><td>14.7% more; pupils per teacher 15.1 to 13.2</td><td>new positions carry full benefits (43% of salary)</td></tr><tr><td>More teachers at starting pay ($46,526)</td><td>22.7% more; 15.1 to 12.3</td><td>same benefits; these are novices</td></tr><tr><td>Flat raise</td><td>about 17% (about $12,100 on a $71,985 average salary)</td><td>benefits tied to salary add 25%; range 18.3% at 15% to 14.7% at 43%</td></tr><tr><td>Targeted: $5,000 bonus to the top quarter</td><td>costs $83 per pupil ($103 with 25% add-ons); about 0.07 SD a year from effort</td><td>$1,250 per teacher on average, 15.1 pupils per teacher; effect from Johnston's model</td></tr></tbody><tbody class="srt s3"><tr><td>Targeted: $5,000 bonus to the top quarter</td><td>costs $83 per pupil ($103 with 25% add-ons); about 0.07 SD a year from effort</td><td>$1,250 per teacher on average, 15.1 pupils per teacher; effect from Johnston's model</td></tr><tr><td>Flat raise</td><td>about 17% (about $12,100 on a $71,985 average salary)</td><td>benefits tied to salary add 25%; range 18.3% at 15% to 14.7% at 43%</td></tr><tr><td>More teachers at average pay</td><td>14.7% more; pupils per teacher 15.1 to 13.2</td><td>new positions carry full benefits (43% of salary)</td></tr><tr><td>More teachers at starting pay ($46,526)</td><td>22.7% more; 15.1 to 12.3</td><td>same benefits; these are novices</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>New classrooms are not counted, which flatters hiring. Salaries are NEA 2023-24. The ratio and benefit rate are computed from district finance (FY2024) joined to staffing (2023-24).</p><p><strong>Limits on the bonus figure.</strong> It multiplies Johnston's 0.014 SD per $1,000 of performance pay, taken from one Houston study, by five. His model caps bonuses at $5,000, so it cannot be scaled to $1,000 per pupil. He adds 0.017-0.023 SD per $1,000 from keeping better teachers, which takes decades to arrive. It also assumes teachers can be rated well enough to pay by results.</p>
 </section>
 <section>
-<h2>Caveats</h2>
-<ul><li>The pay measure includes aides and administrators. The cleaner F-33 instructional-salary column is not loaded (0 non-null rows in 2018, 2019, 2022, 2023).</li><li>The ratio is an average of district ratios, not class size, and a state aggregate is a weak proxy for either lever.</li><li>Wealthier high-scoring states can pay more, biasing the pay coefficient; reverse direction and leave-one-out were not tested.</li><li>Outside evidence is indirect. A search found no head-to-head causal study. Brookings reports class-size cuts work best in early grades and for disadvantaged students, mixed elsewhere. NEPC argues teacher quality matters more than class size. One PISA cross-country study found large pay effects and none for class size, but it is observational.</li><li>Targeted raises or targeted hiring (low-performing schools, early grades) matter as much as the choice itself.</li></ul>
+<h2>What the studies show</h2>
+<p><strong>Hiring (smaller classes)</strong></p><ul><li>Tennessee's randomized STAR experiment cut early-grade classes from 22 to about 15 and raised scores by 0.22 SD (<a href='https://www.brookings.edu/articles/class-size-what-research-says-and-what-it-means-for-state-policy/'>Brookings review</a>). Scaled to the 14.7% more teachers above, that is about 0.08 SD. This is my extrapolation: it assumes the effect is proportional and that pupils per teacher moves like class size.</li><li>The same review reports Texas grade 4-5 effects about half as large, mixed results in California and no effect in Florida or Connecticut.</li><li>California's statewide cut raised scores, but the rush of uncertified, inexperienced hires dampened the gain, most in poor and minority schools (<a href='https://ideas.repec.org/a/uwp/jhriss/v44y2009i1p223-250.html'>Jepsen and Rivkin</a>).</li></ul><p><strong>Pay</strong></p><ul><li>In Texas, each 1% of pay cut turnover by about 1.4%, most among new teachers (<a href='https://ideas.repec.org/a/eee/pubeco/v109y2014icp50-63.html'>Hendricks</a>). Applied to a 17% raise, that is roughly 20% fewer departures. It is not by itself a test-score estimate.</li><li>In England, pay falling 10% behind the local labour market cost about 2% in school exam performance (<a href='https://ideas.repec.org/a/eee/pubeco/v133y2016icp75-89.html'>Britton and Propper</a>). A 10% wage rise cut US high-school dropout by 3-4% (<a href='https://ideas.repec.org/a/tpr/restat/v82y2000i3p393-408.html'>Loeb and Page</a>). Neither converts cleanly into SD.</li><li>Doubling base salaries in Indonesia, a randomized test, did nothing for the learning of pupils of serving teachers after two to three years (<a href='https://ideas.repec.org/a/oup/qjecon/v133y2018i2p993-1039..html'>de Ree et al.</a>). It does not test who is drawn into teaching.</li><li>When Wisconsin districts gained freedom to vary pay, higher value-added teachers earned more and test scores rose in flexible-pay districts (<a href='https://www.educationnext.org/wp-content/uploads/2023/07/ednext_XXIII_3_biasi.pdf'>Biasi</a>), partly by drawing teachers from other districts.</li></ul><p><strong>The one structural comparison, and why it does not endorse a flat raise.</strong> <a href='https://docs.iza.org/dp14831.pdf'>Johnston</a> (a model built on one Texas district's teacher choices) finds the achievement-maximizing package has about 33% higher base pay, $5,000 bonuses for the top quarter, slightly larger classes (3.5%) and leaner pensions, for 0.09 SD a year at no extra cost once fully phased in over decades. About 75% of that gain comes from merit-pay effort and only 10% from added experience. Its classes start near 29 pupils, not 15. Teachers in the study value a 10-pupil smaller class at only $6,000 of salary.</p>
+</section>
+<section>
+<h2>The break-even for a flat raise</h2>
+<p>To match the hiring estimate, a 17% flat raise would have to lift scores by 0.04 to 0.08 SD. Johnston takes a 1 SD better teacher to be worth 0.115 SD of student achievement, so the raise would need to improve the average teacher by about 0.34 to 0.68 SD. Nothing I read shows a flat raise doing that. If hiring's true effect is near zero, as in Florida, any real effect of a raise wins.</p><p>For scale, a meta-analysis of US spending finds $1,000 per pupil sustained for four years, spent however districts chose, raises test scores 0.032 SD (<a href='https://www.aeaweb.org/doi/10.1257/app.20220279'>Jackson and Mackevicius</a>). That suggests the 0.08 SD figure is optimistic for hiring across all grades.</p>
+</section>
+<section>
+<h2>What would change the answer</h2>
+<ul><li><strong>Vacancies or uncertified hires:</strong> pay first, since added positions would be filled weakly or not at all.</li><li><strong>Large K-3 classes, high poverty, good applicant pool:</strong> hire.</li><li><strong>Classes already small or upper grades:</strong> the case for hiring weakens sharply.</li><li><strong>No credible way to judge teacher effectiveness:</strong> the bonus case falls away.</li><li><strong>Starting pay far below the local market:</strong> the retention and recruiting case for raises strengthens.</li><li><strong>Goal other than test scores</strong> (workload, behaviour, teacher wellbeing): not assessed here.</li></ul><p>Historically the US has leaned toward headcount: public-school pupils per teacher fell from 22.3 in 1970 to 15.4 in 2021 (<a href='https://nces.ed.gov/fastfacts/display.asp?id=28'>NCES</a>).</p>
+</section>
+<section>
+<h2>My own test on state data: inconclusive</h2>
+<p>I related state NAEP scores (average of grade 4 and 8 math and reading, in approximate student SD) to log pay and log teachers per pupil, controlling for child poverty. Coefficients are SD per log point, with 95% intervals.</p><table><tr><th>Model</th><th>Pay</th><th>Teachers per pupil</th><th>Pay minus teachers</th></tr><tr><td>2024 cross-section, 51 units, also controls price level, robust errors</td><td>-0.11 (-0.34 to 0.13)</td><td>0.14 (-0.05 to 0.33)</td><td>-0.24 (-0.57 to 0.08), p=0.14</td></tr><tr><td>2013-2024 panel, 49 states, 279 state-years, state and year effects, clustered</td><td>-0.21 (-0.52 to 0.09)</td><td>-0.07 (-0.30 to 0.15)</td><td>-0.14 (-0.55 to 0.27), p=0.49</td></tr></table><p>Neither model separates the two options, and no pay or staffing coefficient differs from zero. The negative signs should not be read as harm. States and districts choose pay and staffing in response to need, and the panel's pay measure averages all local-government education staff, so hiring aides lowers it. Cross-section pay is instructional salaries per teacher, which includes aides ($92,554 nationally, not an average teacher salary). Dropping any one state did not change the sign or significance of the cross-section pay coefficient. A leave-one-out run on the panel used approximate demeaning on an unbalanced panel with unclustered errors, showed a significant negative pay coefficient, and was not relied on. Earlier (2017) scores did not predict 2024 pay once 2017 pay was held fixed (coefficient -0.02, p=0.78, 46 states).</p>
+</section>
+<section>
+<h2>What was left out of the state data</h2>
+<p><strong>Query filters.</strong> The filter that drops NAEP rows without a score (avg_score IS NOT NULL) excluded no state and no row: all 204 rows in each of the six years have a score, so the headline regression figures are the same with and without it. The filter on the price-level table (geo_fips &lt;&gt; '00000') excluded only the United States national row, which is not a state; all 51 units remain, and the cross-section pay coefficient of -0.11 is unchanged because that row cannot join to a state.</p><p><strong>Join gaps.</strong> Separately, the panel is without DC and Hawaii entirely and lacks some years for Alaska, Delaware, Illinois, Maryland, Montana, Nebraska, Nevada, Ohio, Rhode Island, Utah, Vermont and Wisconsin, where a matching staffing, wage or poverty record was not available. I did not re-estimate the panel with those gaps filled. Arizona staffing covers only about 80% of pupils.</p>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Measure pay as instructional salary per teacher FTE</strong>: F-33 instruction_salaries_thousand is null in every loaded year; used QCEW NAICS 611 local-government average annual pay, which includes aides and administrators.</li><li><strong>Test reverse causality and leave-one-out</strong>: Not run; the within-state estimates are already insignificant.</li></ul>
+<ul><li><strong>Effect of each on student achievement</strong>: Hiring has scaled experimental estimates; no source read gives a test-score effect in SD for a flat US raise, so it is bounded by a break-even. The bonus figure is from a model. The state-data regressions are inconclusive.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>6 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 4 rows — 3133 ms</summary><pre><code>SELECT year, COUNT(*) n, COUNT(instruction_salaries_thousand) sal, COUNT(instruction_employee_benefits_thousand) ben FROM edu.f33_district_finance WHERE year IN (2018,2019,2022,2023) GROUP BY year ORDER BY year</code></pre></details>
-<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT n.jurisdiction AS st, n.year AS yr, n.avg_score AS score, ln(n.avg_pupil_teacher_ratio) AS ln_ptr, ln(w.total_annual_wages*1.0/w.annual_avg_emplvl) AS ln_pay, n.avg_frpl_rate AS frpl FROM edu.district_naep_spending n JOIN econ.state_wages w ON w.state_fips = lpad(CAST(n.jurisdiction AS varchar),2,'0') AND w.year = n.year AND w.industry_code='611' AND w.own_code='3' AND w.agglvl_code='55' WHERE n.subject='MAT' AND n.grade=8 AND n.year&lt;=2019 AND n.jurisdiction&gt;0 AND n.avg_pupil_teacher_ratio&gt;0 AND n.avg_frpl_rate IS NOT NULL AND w.annual_avg_emplvl&gt;0</code></pre></details>
-<details class="sqltoggle"><summary>panel_fixed_effects — 3462 ms</summary><pre><code>WITH panel AS (SELECT n.jurisdiction AS st, n.year AS yr, n.avg_score AS score, ln(n.avg_pupil_teacher_ratio) AS ln_ptr, ln(w.total_annual_wages*1.0/w.annual_avg_emplvl) AS ln_pay, n.avg_frpl_rate AS frpl FROM edu.district_naep_spending n JOIN econ.state_wages w ON w.state_fips = lpad(CAST(n.jurisdiction AS varchar),2,'0') AND w.year = n.year AND w.industry_code='611' AND w.own_code='3' AND w.agglvl_code='55' WHERE n.subject='MAT' AND n.grade=8 AND n.year&lt;=2019 AND n.jurisdiction&gt;0 AND n.avg_pupil_teacher_ratio&gt;0 AND n.avg_frpl_rate IS NOT NULL AND w.annual_avg_emplvl&gt;0) SELECT * FROM panel</code></pre></details>
-<details class="sqltoggle"><summary>ols_regression — 3874 ms</summary><pre><code>WITH panel AS (SELECT n.jurisdiction AS st, n.year AS yr, n.avg_score AS score, ln(n.avg_pupil_teacher_ratio) AS ln_ptr, ln(w.total_annual_wages*1.0/w.annual_avg_emplvl) AS ln_pay, n.avg_frpl_rate AS frpl FROM edu.district_naep_spending n JOIN econ.state_wages w ON w.state_fips = lpad(CAST(n.jurisdiction AS varchar),2,'0') AND w.year = n.year AND w.industry_code='611' AND w.own_code='3' AND w.agglvl_code='55' WHERE n.subject='MAT' AND n.grade=8 AND n.year&lt;=2019 AND n.jurisdiction&gt;0 AND n.avg_pupil_teacher_ratio&gt;0 AND n.avg_frpl_rate IS NOT NULL AND w.annual_avg_emplvl&gt;0) SELECT * FROM panel</code></pre></details>
-<details class="sqltoggle"><summary>query — 8 rows — 2576 ms</summary><pre><code>SELECT n.jurisdiction_name, n.year FROM edu.district_naep_spending n WHERE n.subject='MAT' AND n.grade=8 AND n.year&lt;=2019 AND n.jurisdiction&gt;0 AND n.avg_pupil_teacher_ratio&gt;0 AND n.avg_frpl_rate IS NULL ORDER BY 1,2</code></pre></details>
-<details class="sqltoggle"><summary>panel_fixed_effects — 3593 ms</summary><pre><code>SELECT n.jurisdiction AS st, n.year AS yr, n.avg_score AS score, ln(n.avg_pupil_teacher_ratio) AS ln_ptr, ln(w.total_annual_wages*1.0/w.annual_avg_emplvl) AS ln_pay FROM edu.district_naep_spending n JOIN econ.state_wages w ON w.state_fips = lpad(CAST(n.jurisdiction AS varchar),2,'0') AND w.year = n.year AND w.industry_code='611' AND w.own_code='3' AND w.agglvl_code='55' WHERE n.subject='MAT' AND n.grade=8 AND n.year&lt;=2019 AND n.jurisdiction&gt;0 AND n.avg_pupil_teacher_ratio&gt;0 AND w.annual_avg_emplvl&gt;0</code></pre></details>
+<p>19 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 17 rows — 5317 ms</summary><pre><code>SELECT &quot;year&quot;, COUNT(*) n, COUNT(instruction_salaries_thousand) n_sal, COUNT(instruction_employee_benefits_thousand) n_ben, SUM(instruction_salaries_thousand) s, SUM(instruction_employee_benefits_thousand) b FROM edu.f33_district_finance GROUP BY &quot;year&quot; ORDER BY &quot;year&quot;</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 3870 ms</summary><pre><code>WITH m AS (SELECT c.fips, f.instruction_salaries_thousand sal, f.instruction_employee_benefits_thousand ben, c.teachers_total_fte fte, c.enrollment enr FROM edu.f33_district_finance f JOIN edu.ccd_districts c ON c.leaid=f.leaid AND f.&quot;year&quot;=c.&quot;year&quot;+1 WHERE f.&quot;year&quot;=2024 AND c.teachers_total_fte&gt;0 AND c.enrollment&gt;0 AND f.instruction_salaries_thousand&gt;0)
+SELECT COUNT(*) n, SUM(sal)*1000/SUM(fte) pay, SUM(ben)*1000/SUM(fte) ben_per_fte, SUM(enr)/SUM(fte) ptr, SUM(enr) enr, SUM(fte) fte, SUM(sal) sal, SUM(ben) ben FROM m</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 32 ms</summary><pre><code>WITH naep AS (SELECT jurisdiction fips, &quot;year&quot; y, AVG(avg_score / CASE WHEN grade=4 AND subject='MAT' THEN 32.0 WHEN grade=4 THEN 39.0 WHEN grade=8 AND subject='MAT' THEN 40.0 ELSE 38.0 END) score, COUNT(*) ntests FROM edu.naep_scores WHERE variable_type='TOTAL' AND jurisdiction BETWEEN 1 AND 56 AND avg_score IS NOT NULL GROUP BY jurisdiction, &quot;year&quot;),
+ccd AS (SELECT fips, &quot;year&quot; y, SUM(enrollment)*1.0/SUM(teachers_total_fte) ptr FROM edu.ccd_districts WHERE teachers_total_fte&gt;0 AND enrollment&gt;0 GROUP BY fips, &quot;year&quot;),
+w AS (SELECT CAST(state_fips AS INTEGER) fips, &quot;year&quot; y, total_annual_wages*1.0/annual_avg_emplvl pay FROM econ.state_wages WHERE industry_code='611' AND own_code='3' AND agglvl_code='55' AND annual_avg_emplvl&gt;0),
+pov AS (SELECT CAST(state AS INTEGER) fips, &quot;year&quot; y, child_poverty_rate pov FROM census.saipe_poverty WHERE county IS NULL OR county='000')
+SELECT n.fips, n.y yr, n.score, LN(w.pay) lpay, LN(1.0/c.ptr) ltpp, c.ptr, w.pay, pov.pov, n.ntests FROM naep n JOIN ccd c ON c.fips=n.fips AND c.y=n.y-1 JOIN w ON w.fips=n.fips AND w.y=n.y-1 JOIN pov ON pov.fips=n.fips AND pov.y=n.y-1</code></pre></details>
+<details class="sqltoggle"><summary>query — 6 rows — 12798 ms</summary><pre><code>WITH panel AS (WITH naep AS (SELECT jurisdiction fips, &quot;year&quot; y, AVG(avg_score / CASE WHEN grade=4 AND subject='MAT' THEN 32.0 WHEN grade=4 THEN 39.0 WHEN grade=8 AND subject='MAT' THEN 40.0 ELSE 38.0 END) score, COUNT(*) ntests FROM edu.naep_scores WHERE variable_type='TOTAL' AND jurisdiction BETWEEN 1 AND 56 AND avg_score IS NOT NULL GROUP BY jurisdiction, &quot;year&quot;),
+ccd AS (SELECT fips, &quot;year&quot; y, SUM(enrollment)*1.0/SUM(teachers_total_fte) ptr FROM edu.ccd_districts WHERE teachers_total_fte&gt;0 AND enrollment&gt;0 GROUP BY fips, &quot;year&quot;),
+w AS (SELECT CAST(state_fips AS INTEGER) fips, &quot;year&quot; y, total_annual_wages*1.0/annual_avg_emplvl pay FROM econ.state_wages WHERE industry_code='611' AND own_code='3' AND agglvl_code='55' AND annual_avg_emplvl&gt;0),
+pov AS (SELECT CAST(state AS INTEGER) fips, &quot;year&quot; y, child_poverty_rate pov FROM census.saipe_poverty WHERE county IS NULL OR county='000')
+SELECT n.fips, n.y yr, n.score, LN(w.pay) lpay, LN(1.0/c.ptr) ltpp, c.ptr, w.pay, pov.pov, n.ntests FROM naep n JOIN ccd c ON c.fips=n.fips AND c.y=n.y-1 JOIN w ON w.fips=n.fips AND w.y=n.y-1 JOIN pov ON pov.fips=n.fips AND pov.y=n.y-1) SELECT yr, COUNT(*) n, AVG(ntests) nt, AVG(ptr) ptr, MIN(ptr) mn, MAX(ptr) mx, AVG(pay) pay, AVG(pov) pov, AVG(score) s FROM panel GROUP BY yr ORDER BY yr</code></pre></details>
+<details class="sqltoggle"><summary>query — 12 rows — 9840 ms</summary><pre><code>WITH panel AS (WITH naep AS (SELECT jurisdiction fips, &quot;year&quot; y, AVG(avg_score / CASE WHEN grade=4 AND subject='MAT' THEN 32.0 WHEN grade=4 THEN 39.0 WHEN grade=8 AND subject='MAT' THEN 40.0 ELSE 38.0 END) score, COUNT(*) ntests FROM edu.naep_scores WHERE variable_type='TOTAL' AND jurisdiction BETWEEN 1 AND 56 AND avg_score IS NOT NULL GROUP BY jurisdiction, &quot;year&quot;),
+ccd AS (SELECT fips, &quot;year&quot; y, SUM(enrollment)*1.0/SUM(teachers_total_fte) ptr FROM edu.ccd_districts WHERE teachers_total_fte&gt;0 AND enrollment&gt;0 GROUP BY fips, &quot;year&quot;),
+w AS (SELECT CAST(state_fips AS INTEGER) fips, &quot;year&quot; y, total_annual_wages*1.0/annual_avg_emplvl pay FROM econ.state_wages WHERE industry_code='611' AND own_code='3' AND agglvl_code='55' AND annual_avg_emplvl&gt;0),
+pov AS (SELECT CAST(state AS INTEGER) fips, &quot;year&quot; y, child_poverty_rate pov FROM census.saipe_poverty WHERE county IS NULL OR county='000')
+SELECT n.fips, n.y yr, n.score, LN(w.pay) lpay, LN(1.0/c.ptr) ltpp, c.ptr, w.pay, pov.pov, n.ntests FROM naep n JOIN ccd c ON c.fips=n.fips AND c.y=n.y-1 JOIN w ON w.fips=n.fips AND w.y=n.y-1 JOIN pov ON pov.fips=n.fips AND pov.y=n.y-1) SELECT fips, COUNT(*) n, COUNT(DISTINCT yr) d, MIN(ptr) mn, MAX(ptr) mx FROM panel GROUP BY fips HAVING COUNT(*)&lt;&gt;6 ORDER BY fips</code></pre></details>
+<details class="sqltoggle"><summary>query — 21 rows — 994 ms</summary><pre><code>SELECT fips, &quot;year&quot;, SUM(CASE WHEN teachers_total_fte&gt;0 AND enrollment&gt;0 THEN enrollment ELSE 0 END)*1.0/NULLIF(SUM(enrollment),0) cov, COUNT(*) n FROM edu.ccd_districts WHERE enrollment&gt;0 AND &quot;year&quot; IN (2012,2014,2016,2018,2021,2023) AND fips&lt;=56 GROUP BY fips,&quot;year&quot; HAVING SUM(CASE WHEN teachers_total_fte&gt;0 THEN enrollment ELSE 0 END)*1.0/SUM(enrollment) &lt; 0.95 ORDER BY fips,&quot;year&quot;</code></pre></details>
+<details class="sqltoggle"><summary>panel_fixed_effects — 8350 ms</summary><pre><code>WITH panel AS (WITH naep AS (SELECT jurisdiction fips, &quot;year&quot; y, AVG(avg_score / CASE WHEN grade=4 AND subject='MAT' THEN 32.0 WHEN grade=4 THEN 39.0 WHEN grade=8 AND subject='MAT' THEN 40.0 ELSE 38.0 END) score, COUNT(*) ntests FROM edu.naep_scores WHERE variable_type='TOTAL' AND jurisdiction BETWEEN 1 AND 56 AND avg_score IS NOT NULL GROUP BY jurisdiction, &quot;year&quot;),
+ccd AS (SELECT fips, &quot;year&quot; y, SUM(enrollment)*1.0/SUM(teachers_total_fte) ptr FROM edu.ccd_districts WHERE teachers_total_fte&gt;0 AND enrollment&gt;0 GROUP BY fips, &quot;year&quot;),
+w AS (SELECT CAST(state_fips AS INTEGER) fips, &quot;year&quot; y, total_annual_wages*1.0/annual_avg_emplvl pay FROM econ.state_wages WHERE industry_code='611' AND own_code='3' AND agglvl_code='55' AND annual_avg_emplvl&gt;0),
+pov AS (SELECT CAST(state AS INTEGER) fips, &quot;year&quot; y, child_poverty_rate pov FROM census.saipe_poverty WHERE county IS NULL OR county='000')
+SELECT n.fips, n.y yr, n.score, LN(w.pay) lpay, LN(1.0/c.ptr) ltpp, c.ptr, w.pay, pov.pov, n.ntests FROM naep n JOIN ccd c ON c.fips=n.fips AND c.y=n.y-1 JOIN w ON w.fips=n.fips AND w.y=n.y-1 JOIN pov ON pov.fips=n.fips AND pov.y=n.y-1) SELECT * FROM panel</code></pre></details>
+<details class="sqltoggle"><summary>sensitivity_analysis — 8867 ms</summary><pre><code>WITH panel AS (WITH naep AS (SELECT jurisdiction fips, &quot;year&quot; y, AVG(avg_score / CASE WHEN grade=4 AND subject='MAT' THEN 32.0 WHEN grade=4 THEN 39.0 WHEN grade=8 AND subject='MAT' THEN 40.0 ELSE 38.0 END) score, COUNT(*) ntests FROM edu.naep_scores WHERE variable_type='TOTAL' AND jurisdiction BETWEEN 1 AND 56 AND avg_score IS NOT NULL GROUP BY jurisdiction, &quot;year&quot;),
+ccd AS (SELECT fips, &quot;year&quot; y, SUM(enrollment)*1.0/SUM(teachers_total_fte) ptr FROM edu.ccd_districts WHERE teachers_total_fte&gt;0 AND enrollment&gt;0 GROUP BY fips, &quot;year&quot;),
+w AS (SELECT CAST(state_fips AS INTEGER) fips, &quot;year&quot; y, total_annual_wages*1.0/annual_avg_emplvl pay FROM econ.state_wages WHERE industry_code='611' AND own_code='3' AND agglvl_code='55' AND annual_avg_emplvl&gt;0),
+pov AS (SELECT CAST(state AS INTEGER) fips, &quot;year&quot; y, child_poverty_rate pov FROM census.saipe_poverty WHERE county IS NULL OR county='000')
+SELECT n.fips, n.y yr, n.score, LN(w.pay) lpay, LN(1.0/c.ptr) ltpp, c.ptr, w.pay, pov.pov, n.ntests FROM naep n JOIN ccd c ON c.fips=n.fips AND c.y=n.y-1 JOIN w ON w.fips=n.fips AND w.y=n.y-1 JOIN pov ON pov.fips=n.fips AND pov.y=n.y-1), d AS (SELECT p.*, score-AVG(score) OVER (PARTITION BY fips)-AVG(score) OVER (PARTITION BY yr)+AVG(score) OVER () ys, lpay-AVG(lpay) OVER (PARTITION BY fips)-AVG(lpay) OVER (PARTITION BY yr)+AVG(lpay) OVER () x1, ltpp-AVG(ltpp) OVER (PARTITION BY fips)-AVG(ltpp) OVER (PARTITION BY yr)+AVG(ltpp) OVER () x2, pov-AVG(pov) OVER (PARTITION BY fips)-AVG(pov) OVER (PARTITION BY yr)+AVG(pov) OVER () x3 FROM panel p) SELECT * FROM d</code></pre></details>
+<details class="sqltoggle"><summary>query — 51 rows — 1960 ms</summary><pre><code>WITH x AS (SELECT c.fips, SUM(f.instruction_salaries_thousand)*1000.0/SUM(c.teachers_total_fte) pay, SUM(f.instruction_employee_benefits_thousand)*1.0/SUM(f.instruction_salaries_thousand) benrate, SUM(c.enrollment)*1.0/SUM(c.teachers_total_fte) ptr, SUM(c.enrollment) enr FROM edu.f33_district_finance f JOIN edu.ccd_districts c ON c.leaid=f.leaid AND f.&quot;year&quot;=c.&quot;year&quot;+1 WHERE f.&quot;year&quot;=2024 AND c.teachers_total_fte&gt;0 AND c.enrollment&gt;0 AND f.instruction_salaries_thousand&gt;0 AND c.fips&lt;=56 GROUP BY c.fips) SELECT * FROM x ORDER BY fips</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>WITH x AS (SELECT c.fips, SUM(f.instruction_salaries_thousand)*1000.0/SUM(c.teachers_total_fte) pay, SUM(c.enrollment)*1.0/SUM(c.teachers_total_fte) ptr FROM edu.f33_district_finance f JOIN edu.ccd_districts c ON c.leaid=f.leaid AND f.&quot;year&quot;=c.&quot;year&quot;+1 WHERE f.&quot;year&quot;=2024 AND c.teachers_total_fte&gt;0 AND c.enrollment&gt;0 AND f.instruction_salaries_thousand&gt;0 AND c.fips&lt;=56 GROUP BY c.fips),
+s AS (SELECT fips, score FROM panel WHERE yr=0),
+n AS (SELECT jurisdiction fips, AVG(avg_score / CASE WHEN grade=4 AND subject='MAT' THEN 32.0 WHEN grade=4 THEN 39.0 WHEN grade=8 AND subject='MAT' THEN 40.0 ELSE 38.0 END) score FROM edu.naep_scores WHERE variable_type='TOTAL' AND &quot;year&quot;=2024 AND jurisdiction BETWEEN 1 AND 56 GROUP BY jurisdiction),
+pov AS (SELECT CAST(state AS INTEGER) fips, child_poverty_rate pov FROM census.saipe_poverty WHERE (county IS NULL OR county='000') AND &quot;year&quot;=2023),
+r AS (SELECT CAST(SUBSTRING(geo_fips FROM 1 FOR 2) AS INTEGER) fips, rpp_index rpp FROM econ.regional_price_parities WHERE tablename='SARPP' AND line_code=1 AND &quot;year&quot;=2023 AND geo_fips&lt;&gt;'00000')
+SELECT x.fips, n.score, LN(x.pay) lpay, LN(1.0/x.ptr) ltpp, pov.pov, LN(r.rpp) lrpp, LN(x.pay/(r.rpp/100)) lrealpay, x.pay, x.ptr, r.rpp FROM x JOIN n ON n.fips=x.fips JOIN pov ON pov.fips=x.fips JOIN r ON r.fips=x.fips</code></pre></details>
+<details class="sqltoggle"><summary>robust_regression — 17098 ms</summary><pre><code>WITH xs AS (WITH panel AS (WITH naep AS (SELECT jurisdiction fips, &quot;year&quot; y, AVG(avg_score / CASE WHEN grade=4 AND subject='MAT' THEN 32.0 WHEN grade=4 THEN 39.0 WHEN grade=8 AND subject='MAT' THEN 40.0 ELSE 38.0 END) score, COUNT(*) ntests FROM edu.naep_scores WHERE variable_type='TOTAL' AND jurisdiction BETWEEN 1 AND 56 AND avg_score IS NOT NULL GROUP BY jurisdiction, &quot;year&quot;),
+ccd AS (SELECT fips, &quot;year&quot; y, SUM(enrollment)*1.0/SUM(teachers_total_fte) ptr FROM edu.ccd_districts WHERE teachers_total_fte&gt;0 AND enrollment&gt;0 GROUP BY fips, &quot;year&quot;),
+w AS (SELECT CAST(state_fips AS INTEGER) fips, &quot;year&quot; y, total_annual_wages*1.0/annual_avg_emplvl pay FROM econ.state_wages WHERE industry_code='611' AND own_code='3' AND agglvl_code='55' AND annual_avg_emplvl&gt;0),
+pov AS (SELECT CAST(state AS INTEGER) fips, &quot;year&quot; y, child_poverty_rate pov FROM census.saipe_poverty WHERE county IS NULL OR county='000')
+SELECT n.fips, n.y yr, n.score, LN(w.pay) lpay, LN(1.0/c.ptr) ltpp, c.ptr, w.pay, pov.pov, n.ntests FROM naep n JOIN ccd c ON c.fips=n.fips AND c.y=n.y-1 JOIN w ON w.fips=n.fips AND w.y=n.y-1 JOIN pov ON pov.fips=n.fips AND pov.y=n.y-1), x AS (SELECT c.fips, SUM(f.instruction_salaries_thousand)*1000.0/SUM(c.teachers_total_fte) pay, SUM(c.enrollment)*1.0/SUM(c.teachers_total_fte) ptr FROM edu.f33_district_finance f JOIN edu.ccd_districts c ON c.leaid=f.leaid AND f.&quot;year&quot;=c.&quot;year&quot;+1 WHERE f.&quot;year&quot;=2024 AND c.teachers_total_fte&gt;0 AND c.enrollment&gt;0 AND f.instruction_salaries_thousand&gt;0 AND c.fips&lt;=56 GROUP BY c.fips),
+s AS (SELECT fips, score FROM panel WHERE yr=0),
+n AS (SELECT jurisdiction fips, AVG(avg_score / CASE WHEN grade=4 AND subject='MAT' THEN 32.0 WHEN grade=4 THEN 39.0 WHEN grade=8 AND subject='MAT' THEN 40.0 ELSE 38.0 END) score FROM edu.naep_scores WHERE variable_type='TOTAL' AND &quot;year&quot;=2024 AND jurisdiction BETWEEN 1 AND 56 GROUP BY jurisdiction),
+pov AS (SELECT CAST(state AS INTEGER) fips, child_poverty_rate pov FROM census.saipe_poverty WHERE (county IS NULL OR county='000') AND &quot;year&quot;=2023),
+r AS (SELECT CAST(SUBSTRING(geo_fips FROM 1 FOR 2) AS INTEGER) fips, rpp_index rpp FROM econ.regional_price_parities WHERE tablename='SARPP' AND line_code=1 AND &quot;year&quot;=2023 AND geo_fips&lt;&gt;'00000')
+SELECT x.fips, n.score, LN(x.pay) lpay, LN(1.0/x.ptr) ltpp, pov.pov, LN(r.rpp) lrpp, LN(x.pay/(r.rpp/100)) lrealpay, x.pay, x.ptr, r.rpp FROM x JOIN n ON n.fips=x.fips JOIN pov ON pov.fips=x.fips JOIN r ON r.fips=x.fips) SELECT * FROM xs</code></pre></details>
+<details class="sqltoggle"><summary>correlation_matrix — 14540 ms</summary><pre><code>WITH xs AS (WITH panel AS (WITH naep AS (SELECT jurisdiction fips, &quot;year&quot; y, AVG(avg_score / CASE WHEN grade=4 AND subject='MAT' THEN 32.0 WHEN grade=4 THEN 39.0 WHEN grade=8 AND subject='MAT' THEN 40.0 ELSE 38.0 END) score, COUNT(*) ntests FROM edu.naep_scores WHERE variable_type='TOTAL' AND jurisdiction BETWEEN 1 AND 56 AND avg_score IS NOT NULL GROUP BY jurisdiction, &quot;year&quot;),
+ccd AS (SELECT fips, &quot;year&quot; y, SUM(enrollment)*1.0/SUM(teachers_total_fte) ptr FROM edu.ccd_districts WHERE teachers_total_fte&gt;0 AND enrollment&gt;0 GROUP BY fips, &quot;year&quot;),
+w AS (SELECT CAST(state_fips AS INTEGER) fips, &quot;year&quot; y, total_annual_wages*1.0/annual_avg_emplvl pay FROM econ.state_wages WHERE industry_code='611' AND own_code='3' AND agglvl_code='55' AND annual_avg_emplvl&gt;0),
+pov AS (SELECT CAST(state AS INTEGER) fips, &quot;year&quot; y, child_poverty_rate pov FROM census.saipe_poverty WHERE county IS NULL OR county='000')
+SELECT n.fips, n.y yr, n.score, LN(w.pay) lpay, LN(1.0/c.ptr) ltpp, c.ptr, w.pay, pov.pov, n.ntests FROM naep n JOIN ccd c ON c.fips=n.fips AND c.y=n.y-1 JOIN w ON w.fips=n.fips AND w.y=n.y-1 JOIN pov ON pov.fips=n.fips AND pov.y=n.y-1), x AS (SELECT c.fips, SUM(f.instruction_salaries_thousand)*1000.0/SUM(c.teachers_total_fte) pay, SUM(c.enrollment)*1.0/SUM(c.teachers_total_fte) ptr FROM edu.f33_district_finance f JOIN edu.ccd_districts c ON c.leaid=f.leaid AND f.&quot;year&quot;=c.&quot;year&quot;+1 WHERE f.&quot;year&quot;=2024 AND c.teachers_total_fte&gt;0 AND c.enrollment&gt;0 AND f.instruction_salaries_thousand&gt;0 AND c.fips&lt;=56 GROUP BY c.fips),
+s AS (SELECT fips, score FROM panel WHERE yr=0),
+n AS (SELECT jurisdiction fips, AVG(avg_score / CASE WHEN grade=4 AND subject='MAT' THEN 32.0 WHEN grade=4 THEN 39.0 WHEN grade=8 AND subject='MAT' THEN 40.0 ELSE 38.0 END) score FROM edu.naep_scores WHERE variable_type='TOTAL' AND &quot;year&quot;=2024 AND jurisdiction BETWEEN 1 AND 56 GROUP BY jurisdiction),
+pov AS (SELECT CAST(state AS INTEGER) fips, child_poverty_rate pov FROM census.saipe_poverty WHERE (county IS NULL OR county='000') AND &quot;year&quot;=2023),
+r AS (SELECT CAST(SUBSTRING(geo_fips FROM 1 FOR 2) AS INTEGER) fips, rpp_index rpp FROM econ.regional_price_parities WHERE tablename='SARPP' AND line_code=1 AND &quot;year&quot;=2023 AND geo_fips&lt;&gt;'00000')
+SELECT x.fips, n.score, LN(x.pay) lpay, LN(1.0/x.ptr) ltpp, pov.pov, LN(r.rpp) lrpp, LN(x.pay/(r.rpp/100)) lrealpay, x.pay, x.ptr, r.rpp FROM x JOIN n ON n.fips=x.fips JOIN pov ON pov.fips=x.fips JOIN r ON r.fips=x.fips) SELECT * FROM xs</code></pre></details>
+<details class="sqltoggle"><summary>sensitivity_analysis — 11036 ms</summary><pre><code>WITH xs AS (WITH panel AS (WITH naep AS (SELECT jurisdiction fips, &quot;year&quot; y, AVG(avg_score / CASE WHEN grade=4 AND subject='MAT' THEN 32.0 WHEN grade=4 THEN 39.0 WHEN grade=8 AND subject='MAT' THEN 40.0 ELSE 38.0 END) score, COUNT(*) ntests FROM edu.naep_scores WHERE variable_type='TOTAL' AND jurisdiction BETWEEN 1 AND 56 AND avg_score IS NOT NULL GROUP BY jurisdiction, &quot;year&quot;),
+ccd AS (SELECT fips, &quot;year&quot; y, SUM(enrollment)*1.0/SUM(teachers_total_fte) ptr FROM edu.ccd_districts WHERE teachers_total_fte&gt;0 AND enrollment&gt;0 GROUP BY fips, &quot;year&quot;),
+w AS (SELECT CAST(state_fips AS INTEGER) fips, &quot;year&quot; y, total_annual_wages*1.0/annual_avg_emplvl pay FROM econ.state_wages WHERE industry_code='611' AND own_code='3' AND agglvl_code='55' AND annual_avg_emplvl&gt;0),
+pov AS (SELECT CAST(state AS INTEGER) fips, &quot;year&quot; y, child_poverty_rate pov FROM census.saipe_poverty WHERE county IS NULL OR county='000')
+SELECT n.fips, n.y yr, n.score, LN(w.pay) lpay, LN(1.0/c.ptr) ltpp, c.ptr, w.pay, pov.pov, n.ntests FROM naep n JOIN ccd c ON c.fips=n.fips AND c.y=n.y-1 JOIN w ON w.fips=n.fips AND w.y=n.y-1 JOIN pov ON pov.fips=n.fips AND pov.y=n.y-1), x AS (SELECT c.fips, SUM(f.instruction_salaries_thousand)*1000.0/SUM(c.teachers_total_fte) pay, SUM(c.enrollment)*1.0/SUM(c.teachers_total_fte) ptr FROM edu.f33_district_finance f JOIN edu.ccd_districts c ON c.leaid=f.leaid AND f.&quot;year&quot;=c.&quot;year&quot;+1 WHERE f.&quot;year&quot;=2024 AND c.teachers_total_fte&gt;0 AND c.enrollment&gt;0 AND f.instruction_salaries_thousand&gt;0 AND c.fips&lt;=56 GROUP BY c.fips),
+s AS (SELECT fips, score FROM panel WHERE yr=0),
+n AS (SELECT jurisdiction fips, AVG(avg_score / CASE WHEN grade=4 AND subject='MAT' THEN 32.0 WHEN grade=4 THEN 39.0 WHEN grade=8 AND subject='MAT' THEN 40.0 ELSE 38.0 END) score FROM edu.naep_scores WHERE variable_type='TOTAL' AND &quot;year&quot;=2024 AND jurisdiction BETWEEN 1 AND 56 GROUP BY jurisdiction),
+pov AS (SELECT CAST(state AS INTEGER) fips, child_poverty_rate pov FROM census.saipe_poverty WHERE (county IS NULL OR county='000') AND &quot;year&quot;=2023),
+r AS (SELECT CAST(SUBSTRING(geo_fips FROM 1 FOR 2) AS INTEGER) fips, rpp_index rpp FROM econ.regional_price_parities WHERE tablename='SARPP' AND line_code=1 AND &quot;year&quot;=2023 AND geo_fips&lt;&gt;'00000')
+SELECT x.fips, n.score, LN(x.pay) lpay, LN(1.0/x.ptr) ltpp, pov.pov, LN(r.rpp) lrpp, LN(x.pay/(r.rpp/100)) lrealpay, x.pay, x.ptr, r.rpp FROM x JOIN n ON n.fips=x.fips JOIN pov ON pov.fips=x.fips JOIN r ON r.fips=x.fips) SELECT * FROM xs</code></pre></details>
+<details class="sqltoggle"><summary>robust_regression — 14861 ms</summary><pre><code>WITH panel AS (WITH naep AS (SELECT jurisdiction fips, &quot;year&quot; y, AVG(avg_score / CASE WHEN grade=4 AND subject='MAT' THEN 32.0 WHEN grade=4 THEN 39.0 WHEN grade=8 AND subject='MAT' THEN 40.0 ELSE 38.0 END) score, COUNT(*) ntests FROM edu.naep_scores WHERE variable_type='TOTAL' AND jurisdiction BETWEEN 1 AND 56 AND avg_score IS NOT NULL GROUP BY jurisdiction, &quot;year&quot;),
+ccd AS (SELECT fips, &quot;year&quot; y, SUM(enrollment)*1.0/SUM(teachers_total_fte) ptr FROM edu.ccd_districts WHERE teachers_total_fte&gt;0 AND enrollment&gt;0 GROUP BY fips, &quot;year&quot;),
+w AS (SELECT CAST(state_fips AS INTEGER) fips, &quot;year&quot; y, total_annual_wages*1.0/annual_avg_emplvl pay FROM econ.state_wages WHERE industry_code='611' AND own_code='3' AND agglvl_code='55' AND annual_avg_emplvl&gt;0),
+pov AS (SELECT CAST(state AS INTEGER) fips, &quot;year&quot; y, child_poverty_rate pov FROM census.saipe_poverty WHERE county IS NULL OR county='000')
+SELECT n.fips, n.y yr, n.score, LN(w.pay) lpay, LN(1.0/c.ptr) ltpp, c.ptr, w.pay, pov.pov, n.ntests FROM naep n JOIN ccd c ON c.fips=n.fips AND c.y=n.y-1 JOIN w ON w.fips=n.fips AND w.y=n.y-1 JOIN pov ON pov.fips=n.fips AND pov.y=n.y-1) SELECT b.lpay, a.score prior_score, a.lpay prior_lpay, a.pov, a.fips FROM panel a JOIN panel b ON b.fips=a.fips AND b.yr=2024 AND a.yr=2017</code></pre></details>
+<details class="sqltoggle"><summary>robust_regression — 16605 ms</summary><pre><code>WITH xs AS (WITH panel AS (WITH naep AS (SELECT jurisdiction fips, &quot;year&quot; y, AVG(avg_score / CASE WHEN grade=4 AND subject='MAT' THEN 32.0 WHEN grade=4 THEN 39.0 WHEN grade=8 AND subject='MAT' THEN 40.0 ELSE 38.0 END) score, COUNT(*) ntests FROM edu.naep_scores WHERE variable_type='TOTAL' AND jurisdiction BETWEEN 1 AND 56 AND avg_score IS NOT NULL GROUP BY jurisdiction, &quot;year&quot;),
+ccd AS (SELECT fips, &quot;year&quot; y, SUM(enrollment)*1.0/SUM(teachers_total_fte) ptr FROM edu.ccd_districts WHERE teachers_total_fte&gt;0 AND enrollment&gt;0 GROUP BY fips, &quot;year&quot;),
+w AS (SELECT CAST(state_fips AS INTEGER) fips, &quot;year&quot; y, total_annual_wages*1.0/annual_avg_emplvl pay FROM econ.state_wages WHERE industry_code='611' AND own_code='3' AND agglvl_code='55' AND annual_avg_emplvl&gt;0),
+pov AS (SELECT CAST(state AS INTEGER) fips, &quot;year&quot; y, child_poverty_rate pov FROM census.saipe_poverty WHERE county IS NULL OR county='000')
+SELECT n.fips, n.y yr, n.score, LN(w.pay) lpay, LN(1.0/c.ptr) ltpp, c.ptr, w.pay, pov.pov, n.ntests FROM naep n JOIN ccd c ON c.fips=n.fips AND c.y=n.y-1 JOIN w ON w.fips=n.fips AND w.y=n.y-1 JOIN pov ON pov.fips=n.fips AND pov.y=n.y-1), x AS (SELECT c.fips, SUM(f.instruction_salaries_thousand)*1000.0/SUM(c.teachers_total_fte) pay, SUM(c.enrollment)*1.0/SUM(c.teachers_total_fte) ptr FROM edu.f33_district_finance f JOIN edu.ccd_districts c ON c.leaid=f.leaid AND f.&quot;year&quot;=c.&quot;year&quot;+1 WHERE f.&quot;year&quot;=2024 AND c.teachers_total_fte&gt;0 AND c.enrollment&gt;0 AND f.instruction_salaries_thousand&gt;0 AND c.fips&lt;=56 GROUP BY c.fips),
+s AS (SELECT fips, score FROM panel WHERE yr=0),
+n AS (SELECT jurisdiction fips, AVG(avg_score / CASE WHEN grade=4 AND subject='MAT' THEN 32.0 WHEN grade=4 THEN 39.0 WHEN grade=8 AND subject='MAT' THEN 40.0 ELSE 38.0 END) score FROM edu.naep_scores WHERE variable_type='TOTAL' AND &quot;year&quot;=2024 AND jurisdiction BETWEEN 1 AND 56 GROUP BY jurisdiction),
+pov AS (SELECT CAST(state AS INTEGER) fips, child_poverty_rate pov FROM census.saipe_poverty WHERE (county IS NULL OR county='000') AND &quot;year&quot;=2023),
+r AS (SELECT CAST(SUBSTRING(geo_fips FROM 1 FOR 2) AS INTEGER) fips, rpp_index rpp FROM econ.regional_price_parities WHERE tablename='SARPP' AND line_code=1 AND &quot;year&quot;=2023 AND geo_fips&lt;&gt;'00000')
+SELECT x.fips, n.score, LN(x.pay) lpay, LN(1.0/x.ptr) ltpp, pov.pov, LN(r.rpp) lrpp, LN(x.pay/(r.rpp/100)) lrealpay, x.pay, x.ptr, r.rpp FROM x JOIN n ON n.fips=x.fips JOIN pov ON pov.fips=x.fips JOIN r ON r.fips=x.fips) SELECT score, lpay, lpay+ltpp ssum, pov, lrpp FROM xs</code></pre></details>
+<details class="sqltoggle"><summary>panel_fixed_effects — 9229 ms</summary><pre><code>WITH panel AS (WITH naep AS (SELECT jurisdiction fips, &quot;year&quot; y, AVG(avg_score / CASE WHEN grade=4 AND subject='MAT' THEN 32.0 WHEN grade=4 THEN 39.0 WHEN grade=8 AND subject='MAT' THEN 40.0 ELSE 38.0 END) score, COUNT(*) ntests FROM edu.naep_scores WHERE variable_type='TOTAL' AND jurisdiction BETWEEN 1 AND 56 AND avg_score IS NOT NULL GROUP BY jurisdiction, &quot;year&quot;),
+ccd AS (SELECT fips, &quot;year&quot; y, SUM(enrollment)*1.0/SUM(teachers_total_fte) ptr FROM edu.ccd_districts WHERE teachers_total_fte&gt;0 AND enrollment&gt;0 GROUP BY fips, &quot;year&quot;),
+w AS (SELECT CAST(state_fips AS INTEGER) fips, &quot;year&quot; y, total_annual_wages*1.0/annual_avg_emplvl pay FROM econ.state_wages WHERE industry_code='611' AND own_code='3' AND agglvl_code='55' AND annual_avg_emplvl&gt;0),
+pov AS (SELECT CAST(state AS INTEGER) fips, &quot;year&quot; y, child_poverty_rate pov FROM census.saipe_poverty WHERE county IS NULL OR county='000')
+SELECT n.fips, n.y yr, n.score, LN(w.pay) lpay, LN(1.0/c.ptr) ltpp, c.ptr, w.pay, pov.pov, n.ntests FROM naep n JOIN ccd c ON c.fips=n.fips AND c.y=n.y-1 JOIN w ON w.fips=n.fips AND w.y=n.y-1 JOIN pov ON pov.fips=n.fips AND pov.y=n.y-1) SELECT score, lpay, lpay+ltpp ssum, pov, fips, yr FROM panel</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 109 ms</summary><pre><code>WITH c AS (SELECT CAST(71985 AS DOUBLE) s, CAST(46526 AS DOUBLE) st, CAST(15.146 AS DOUBLE) ptr, CAST(120408679 AS DOUBLE)/CAST(278087461 AS DOUBLE) b),
+d AS (SELECT b, s, ptr, s*(CAST(1 AS DOUBLE)+b)/ptr ha, st*(CAST(1 AS DOUBLE)+b)/ptr hs, s*CAST(1.15 AS DOUBLE)/ptr r15, s*CAST(1.25 AS DOUBLE)/ptr r25 FROM c)
+SELECT b, CAST(1000 AS DOUBLE)/r15 raise_b15, CAST(1000 AS DOUBLE)/r25 raise_b25, CAST(1000 AS DOUBLE)/ha raise_full_and_hire_avg, ptr/(CAST(1 AS DOUBLE)+CAST(1000 AS DOUBLE)/ha) ptr_avg, CAST(1000 AS DOUBLE)/hs hire_start, ptr/(CAST(1 AS DOUBLE)+CAST(1000 AS DOUBLE)/hs) ptr_start,
+CAST(0.22 AS DOUBLE)/LN(CAST(22 AS DOUBLE)/15)*LN(CAST(1 AS DOUBLE)+CAST(1000 AS DOUBLE)/ha) star_avg, CAST(0.22 AS DOUBLE)/LN(CAST(22 AS DOUBLE)/15)*LN(CAST(1 AS DOUBLE)+CAST(1000 AS DOUBLE)/hs) star_start,
+CAST(1 AS DOUBLE)-POWER(CAST(1 AS DOUBLE)+CAST(1000 AS DOUBLE)/r25, CAST(-1.4 AS DOUBLE)) turnover_cut FROM d</code></pre></details>
+<details class="sqltoggle"><summary>query — 6 rows — 857 ms</summary><pre><code>SELECT &quot;year&quot;, COUNT(*) total_rows, COUNT(avg_score) with_score, COUNT(DISTINCT jurisdiction) states FROM edu.naep_scores WHERE variable_type='TOTAL' AND jurisdiction BETWEEN 1 AND 56 GROUP BY &quot;year&quot; ORDER BY &quot;year&quot;</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 333 ms</summary><pre><code>WITH c AS (SELECT CAST(5000 AS DOUBLE) p, CAST(4 AS DOUBLE) q, CAST(15.146 AS DOUBLE) ptr)
+SELECT p/q per_teacher, p/q/ptr per_pupil, p/q*CAST(1.25 AS DOUBLE)/ptr per_pupil_loaded, p/CAST(1000 AS DOUBLE)*CAST(0.014 AS DOUBLE) effort_sd, p/CAST(1000 AS DOUBLE)*CAST(0.017 AS DOUBLE) select_lo, p/CAST(1000 AS DOUBLE)*CAST(0.023 AS DOUBLE) select_hi FROM c</code></pre></details>
 
 </section>
 <section class="sources">
 <h2>Sources</h2>
 <ol>
-<li><a href="https://askamerica.ai">AskAmerica edu.district_naep_spending + econ.state_wages</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT n.jurisdiction st, n.year yr, n.avg_score score, ln(n.avg_pupil_teacher_ratio) ln_ptr, ln(w.total_annual_wages*1.0/w.annual_avg_emplvl) ln_pay, n.avg_frpl_rate frpl FROM edu.district_naep_spending n JOIN econ.state_wages w ON w.state_fips=lpad(CAST(n.jurisdiction AS varchar),2,'0') AND w.year=n.year AND w.industry_code='611' AND w.own_code='3' AND w.agglvl_code='55' WHERE n.subject='MAT' AND n.grade=8 AND n.year&lt;=2019 AND n.jurisdiction&gt;0</code></pre></details></li>
-<li><a href="https://www.brookings.edu/articles/class-size-what-research-says/">Brookings, Class size: what research says</a></li>
-<li><a href="https://nepc.colorado.edu/sites/default/files/publications/Mathis RBOPM-9 Class Size.pdf">NEPC, Mathis, Class Size</a></li>
+<li>Cost arithmetic (AskAmerica query) <span class="note">— Salaries from NEA; ratio and benefit rate from F-33 and CCD</span><details class="sqltoggle"><summary>Show SQL</summary><pre><code>WITH c AS (SELECT CAST(71985 AS DOUBLE) s, CAST(46526 AS DOUBLE) st, CAST(15.146 AS DOUBLE) ptr, CAST(120408679 AS DOUBLE)/CAST(278087461 AS DOUBLE) b), d AS (SELECT b, s, ptr, s*(CAST(1 AS DOUBLE)+b)/ptr ha, st*(CAST(1 AS DOUBLE)+b)/ptr hs, s*CAST(1.15 AS DOUBLE)/ptr r15, s*CAST(1.25 AS DOUBLE)/ptr r25 FROM c) SELECT b, CAST(1000 AS DOUBLE)/r15, CAST(1000 AS DOUBLE)/r25, CAST(1000 AS DOUBLE)/ha, ptr/(CAST(1 AS DOUBLE)+CAST(1000 AS DOUBLE)/ha), CAST(1000 AS DOUBLE)/hs, ptr/(CAST(1 AS DOUBLE)+CAST(1000 AS DOUBLE)/hs), CAST(0.22 AS DOUBLE)/LN(CAST(22 AS DOUBLE)/15)*LN(CAST(1 AS DOUBLE)+CAST(1000 AS DOUBLE)/ha), CAST(1 AS DOUBLE)-POWER(CAST(1 AS DOUBLE)+CAST(1000 AS DOUBLE)/r25, CAST(-1.4 AS DOUBLE)) FROM d</code></pre></details></li>
+<li>Targeted bonus cost and effect (AskAmerica query on Johnston's parameters)<details class="sqltoggle"><summary>Show SQL</summary><pre><code>WITH c AS (SELECT CAST(5000 AS DOUBLE) p, CAST(4 AS DOUBLE) q, CAST(15.146 AS DOUBLE) ptr) SELECT p/q per_teacher, p/q/ptr per_pupil, p/q*CAST(1.25 AS DOUBLE)/ptr per_pupil_loaded, p/CAST(1000 AS DOUBLE)*CAST(0.014 AS DOUBLE) effort_sd, p/CAST(1000 AS DOUBLE)*CAST(0.017 AS DOUBLE) select_lo, p/CAST(1000 AS DOUBLE)*CAST(0.023 AS DOUBLE) select_hi FROM c</code></pre></details></li>
+<li>edu.f33_district_finance joined to edu.ccd_districts, FY2024<details class="sqltoggle"><summary>Show SQL</summary><pre><code>WITH m AS (SELECT f.instruction_salaries_thousand sal, f.instruction_employee_benefits_thousand ben, c.teachers_total_fte fte, c.enrollment enr FROM edu.f33_district_finance f JOIN edu.ccd_districts c ON c.leaid=f.leaid AND f.&quot;year&quot;=c.&quot;year&quot;+1 WHERE f.&quot;year&quot;=2024 AND c.teachers_total_fte&gt;0 AND c.enrollment&gt;0 AND f.instruction_salaries_thousand&gt;0) SELECT COUNT(*) n, SUM(sal)*1000/SUM(fte) pay, SUM(enr)/SUM(fte) ptr, SUM(ben) ben, SUM(sal) sal FROM m</code></pre></details></li>
+<li>State panel regression (edu.naep_scores, edu.ccd_districts, econ.state_wages, census.saipe_poverty)<details class="sqltoggle"><summary>Show tool call</summary><pre><code>panel_fixed_effects(outcome=&quot;score&quot;, predictors=&quot;lpay, ltpp, pov&quot;, entity_col=&quot;fips&quot;, time_col=&quot;yr&quot;, cluster_col=&quot;fips&quot;)</code></pre></details></li>
+<li>2024 cross-section regression<details class="sqltoggle"><summary>Show tool call</summary><pre><code>robust_regression(outcome=&quot;score&quot;, predictors=&quot;lpay, ltpp, pov, lrpp&quot;)</code></pre></details></li>
+<li><a href="https://www.nea.org/resource-library/educator-pay-and-student-spending-how-does-your-state-rank/teacher">NEA teacher pay, 2023-24 average $71,985</a></li>
+<li><a href="https://www.nea.org/resource-library/educator-pay-and-student-spending-how-does-your-state-rank/starting-teacher">NEA starting teacher pay, 2023-24 $46,526</a></li>
+<li><a href="https://www.brookings.edu/articles/class-size-what-research-says-and-what-it-means-for-state-policy/">Brookings, Class Size: What Research Says</a></li>
+<li><a href="https://ideas.repec.org/a/uwp/jhriss/v44y2009i1p223-250.html">Jepsen and Rivkin, J. Human Resources 2009 (abstract)</a></li>
+<li><a href="https://ideas.repec.org/a/eee/pubeco/v109y2014icp50-63.html">Hendricks, J. Public Economics 2014 (abstract)</a></li>
+<li><a href="https://ideas.repec.org/a/eee/pubeco/v133y2016icp75-89.html">Britton and Propper 2016 (abstract)</a></li>
+<li><a href="https://ideas.repec.org/a/tpr/restat/v82y2000i3p393-408.html">Loeb and Page 2000 (abstract)</a></li>
+<li><a href="https://ideas.repec.org/a/oup/qjecon/v133y2018i2p993-1039..html">de Ree et al., QJE 2018 (abstract)</a></li>
+<li><a href="https://www.educationnext.org/wp-content/uploads/2023/07/ednext_XXIII_3_biasi.pdf">Biasi, Education Next 2023</a></li>
+<li><a href="https://docs.iza.org/dp14831.pdf">Johnston, Teacher preferences and compensation structure (IZA DP 14831)</a></li>
+<li><a href="https://www.aeaweb.org/doi/10.1257/app.20220279">Jackson and Mackevicius, AEJ Applied 2024 (abstract)</a></li>
+<li><a href="https://nces.ed.gov/fastfacts/display.asp?id=28">NCES Fast Facts, pupil/teacher ratio</a></li>
 </ol>
 </section>
 <footer>
-<p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
+<p class="footnote">No study read here compares a flat raise with hiring head to head on achievement. Scaling STAR to a general hire is an extrapolation.</p>
+<p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a><span class="byline">Prepared 2026-12-23</span></p>
 </footer>
 </main>
 <aside class="printhint" aria-hidden="true">Print · <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>P</kbd></aside>

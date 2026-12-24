@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>State COVID death rates differed about 4-fold, and roughly three-quarters of that spread arose after vaccines became available</title>
+<title>COVID death rates differed about fourfold between US states, and about a quarter of that spread had formed before the first vaccine doses (about half by spring 2021)</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -117,6 +117,36 @@ figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:
 #s2-t1-s4:checked ~ table label[for="s2-t1-s4"]{color:var(--link)}
 #s2-t1-s4:checked ~ table label[for="s2-t1-s4"] .srtcue{opacity:1}
 #s2-t1-s4:checked ~ .srtreset{display:inline-block}
+#s3-t1-s1:checked ~ table tbody.s0{display:none}
+#s3-t1-s1:checked ~ table tbody.s1{display:table-row-group}
+#s3-t1-s1:checked ~ table label[for="s3-t1-s1"]{color:var(--link)}
+#s3-t1-s1:checked ~ table label[for="s3-t1-s1"] .srtcue{opacity:1}
+#s3-t1-s1:checked ~ .srtreset{display:inline-block}
+#s3-t1-s2:checked ~ table tbody.s0{display:none}
+#s3-t1-s2:checked ~ table tbody.s2{display:table-row-group}
+#s3-t1-s2:checked ~ table label[for="s3-t1-s2"]{color:var(--link)}
+#s3-t1-s2:checked ~ table label[for="s3-t1-s2"] .srtcue{opacity:1}
+#s3-t1-s2:checked ~ .srtreset{display:inline-block}
+#s3-t1-s3:checked ~ table tbody.s0{display:none}
+#s3-t1-s3:checked ~ table tbody.s3{display:table-row-group}
+#s3-t1-s3:checked ~ table label[for="s3-t1-s3"]{color:var(--link)}
+#s3-t1-s3:checked ~ table label[for="s3-t1-s3"] .srtcue{opacity:1}
+#s3-t1-s3:checked ~ .srtreset{display:inline-block}
+#s3-t1-s4:checked ~ table tbody.s0{display:none}
+#s3-t1-s4:checked ~ table tbody.s4{display:table-row-group}
+#s3-t1-s4:checked ~ table label[for="s3-t1-s4"]{color:var(--link)}
+#s3-t1-s4:checked ~ table label[for="s3-t1-s4"] .srtcue{opacity:1}
+#s3-t1-s4:checked ~ .srtreset{display:inline-block}
+#s3-t1-s5:checked ~ table tbody.s0{display:none}
+#s3-t1-s5:checked ~ table tbody.s5{display:table-row-group}
+#s3-t1-s5:checked ~ table label[for="s3-t1-s5"]{color:var(--link)}
+#s3-t1-s5:checked ~ table label[for="s3-t1-s5"] .srtcue{opacity:1}
+#s3-t1-s5:checked ~ .srtreset{display:inline-block}
+#s3-t1-s6:checked ~ table tbody.s0{display:none}
+#s3-t1-s6:checked ~ table tbody.s6{display:table-row-group}
+#s3-t1-s6:checked ~ table label[for="s3-t1-s6"]{color:var(--link)}
+#s3-t1-s6:checked ~ table label[for="s3-t1-s6"] .srtcue{opacity:1}
+#s3-t1-s6:checked ~ .srtreset{display:inline-block}
 }
 </style>
 </head>
@@ -129,8 +159,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>State COVID death rates differed about 4-fold, and roughly three-quarters of that spread arose after vaccines became available</h1>
-<p class="subtitle">CDC/NCHS provisional, age-adjusted deaths per 100,000 (2000 std pop), cumulative from 2020-01-01 to 2026-09-12; 50 states + DC</p>
+<h1>COVID death rates differed about fourfold between US states, and about a quarter of that spread had formed before the first vaccine doses (about half by spring 2021)</h1>
+<p class="subtitle">CDC/NCHS provisional age-adjusted COVID-19 deaths per 100,000 by state of residence, 2020 to Sept 12, 2026 (data as of Sept 17, 2026). 50 states plus DC.</p>
 </header>
 <figure class="board">
 <!--
@@ -150,7 +180,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 570" width="880" height="570" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 1217" width="880" height="1217" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -177,122 +207,402 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="880" height="570" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">State COVID age-adjusted death rates: before vs after vaccines</text>
+  <rect class="dash-bg" x="0" y="0" width="880" height="1217" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">State COVID death rates: size of the gap and when it opened</text>
+  <text class="dash-subtitle" x="20" y="66" fill="#6b7280" style="font-size:13px">Age-adjusted deaths per 100,000; 50 states + DC; CDC/NCHS, through Sept 2026</text>
   <g id="p1-stat">
-  <rect class="panel-edge" x="20" y="64" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="36" y="100" fill="#6b7280">Highest / lowest state rate</text>
-  <text class="stat-value" x="36" y="130" fill="#1f2328">472 / 117</text>
-  <text class="stat-delta" x="36" y="150" fill="#6b7280">about 4.0x</text>
+  <rect class="panel-edge" x="20" y="82" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="36" y="118" fill="#6b7280">Highest vs lowest state (Mississippi 472, Hawaii 117)</text>
+  <text class="stat-value" x="36" y="148" fill="#1f2328">4.0x</text>
+  <text class="stat-delta" x="36" y="168" fill="#6b7280">SD 71 per 100k</text>
   </g>
   <g id="p2-stat">
-  <rect class="panel-edge" x="448" y="64" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="464" y="100" fill="#6b7280">Share of cross-state variance from pre-vaccine period</text>
-  <text class="stat-value" x="464" y="130" fill="#1f2328">26%</text>
-  <text class="stat-delta" x="464" y="150" fill="#6b7280">50% with Apr 2021 cutoff</text>
+  <rect class="panel-edge" x="448" y="82" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="464" y="118" fill="#6b7280">Share of state spread formed before first doses</text>
+  <text class="stat-value" x="464" y="148" fill="#1f2328">26%</text>
+  <text class="stat-delta" x="464" y="168" fill="#6b7280">49-50% by Mar-Apr 2021</text>
   </g>
-  <rect class="panel-edge" x="20" y="188" width="840" height="330" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="188" width="840" height="330" viewBox="0 0 840 330" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="840" height="330" class="chart-bg" fill="#ffffff"/>
-    <text id="p3-chart-title" class="title" x="420" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Age-adjusted COVID deaths per 100k, pre vs after Dec 12 2020</text>
+  <rect class="panel-edge" x="20" y="206" width="412" height="268" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="206" width="412" height="268" viewBox="0 0 412 268" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="268" class="chart-bg" fill="#ffffff"/>
+    <text id="p3-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">State spread vs US deaths, before each date</text>
     <g id="p3-gridlines">
-      <line class="grid" x1="49" y1="252" x2="818" y2="252" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-0" class="tick" x="41" y="256" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
-      <line class="grid" x1="49" y1="203" x2="818" y2="203" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-1" class="tick" x="41" y="207" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">100</text>
-      <line class="grid" x1="49" y1="154" x2="818" y2="154" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-2" class="tick" x="41" y="158" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">200</text>
-      <line class="grid" x1="49" y1="105" x2="818" y2="105" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-3" class="tick" x="41" y="109" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">300</text>
-      <line class="grid" x1="49" y1="56" x2="818" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p3-ytick-4" class="tick" x="41" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">400</text>
+      <line class="grid" x1="60" y1="190" x2="390" y2="190" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-0" class="tick" x="52" y="194" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="60" y1="163.20" x2="390" y2="163.20" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-1" class="tick" x="52" y="167.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10</text>
+      <line class="grid" x1="60" y1="136.40" x2="390" y2="136.40" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-2" class="tick" x="52" y="140.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">20</text>
+      <line class="grid" x1="60" y1="109.60" x2="390" y2="109.60" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-3" class="tick" x="52" y="113.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">30</text>
+      <line class="grid" x1="60" y1="82.80" x2="390" y2="82.80" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-4" class="tick" x="52" y="86.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">40</text>
+      <line class="grid" x1="60" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-5" class="tick" x="52" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">50</text>
     </g>
     <g id="p3-axes">
-      <line class="axis" x1="49" y1="56" x2="49" y2="252" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="49" y1="252" x2="818" y2="252" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="60" y1="56" x2="60" y2="190" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="60" y1="190" x2="390" y2="190" stroke="#9ca3af" stroke-width="1"/>
     </g>
+    <text id="p3-y-axis-title" class="axis-title" x="14" y="123" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 123)">Percent of final</text>
     <g id="p3-x-axis-labels">
-      <text id="p3-xtick-mississippi" class="tick" x="113.08" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Mississippi</text>
-      <text id="p3-xtick-oklahoma" class="tick" x="241.25" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Oklahoma</text>
-      <text id="p3-xtick-kentucky" class="tick" x="369.42" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Kentucky</text>
-      <text id="p3-xtick-new-jersey" class="tick" x="497.58" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">New Jersey</text>
-      <text id="p3-xtick-vermont" class="tick" x="625.75" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Vermont</text>
-      <text id="p3-xtick-hawaii" class="tick" x="753.92" y="270" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Hawaii</text>
+      <text id="p3-xtick-dec-12-2020" class="tick" x="115" y="208" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Dec 12 2020</text>
+      <text id="p3-xtick-mar-13-2021" class="tick" x="225" y="208" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Mar 13 2021</text>
+      <text id="p3-xtick-apr-17-2021" class="tick" x="335" y="208" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Apr 17 2021</text>
     </g>
-    <g id="p3-series-pre-vaccine" class="series">
+    <g id="p3-series-share-of-state-spread" class="series">
       <g class="hover">
-        <title>Mississippi — Pre-vaccine: 126.6</title>
-        <rect id="p3-mark-pre-vaccine-mississippi" class="bar" x="72.07" y="189.97" width="40.01" height="62.03" fill="#2563eb"/>
-        <rect class="hit" x="72.07" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
+        <title>Dec 12 2020 — Share of state spread (%): 26</title>
+        <rect id="p3-mark-share-of-state-spread-dec-12-2020" class="bar" x="79.80" y="120.32" width="34.20" height="69.68" fill="#2563eb"/>
+        <rect class="hit" x="79.80" y="56" width="34.20" height="134" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p3-value-share-of-state-spread-dec-12-2020" class="value-label" x="96.90" y="116.32" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">26</text>
       <g class="hover">
-        <title>Oklahoma — Pre-vaccine: 92.8</title>
-        <rect id="p3-mark-pre-vaccine-oklahoma" class="bar" x="200.24" y="206.53" width="40.01" height="45.47" fill="#2563eb"/>
-        <rect class="hit" x="200.24" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
+        <title>Mar 13 2021 — Share of state spread (%): 49</title>
+        <rect id="p3-mark-share-of-state-spread-mar-13-2021" class="bar" x="189.80" y="58.68" width="34.20" height="131.32" fill="#2563eb"/>
+        <rect class="hit" x="189.80" y="56" width="34.20" height="134" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p3-value-share-of-state-spread-mar-13-2021" class="value-label" x="206.90" y="54.68" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">49</text>
       <g class="hover">
-        <title>Kentucky — Pre-vaccine: 67.5</title>
-        <rect id="p3-mark-pre-vaccine-kentucky" class="bar" x="328.40" y="218.93" width="40.01" height="33.07" fill="#2563eb"/>
-        <rect class="hit" x="328.40" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
+        <title>Apr 17 2021 — Share of state spread (%): 50</title>
+        <rect id="p3-mark-share-of-state-spread-apr-17-2021" class="bar" x="299.80" y="56" width="34.20" height="134" fill="#2563eb"/>
+        <rect class="hit" x="299.80" y="56" width="34.20" height="134" fill="#000" fill-opacity="0"/>
       </g>
-      <g class="hover">
-        <title>New Jersey — Pre-vaccine: 140.4</title>
-        <rect id="p3-mark-pre-vaccine-new-jersey" class="bar" x="456.57" y="183.20" width="40.01" height="68.80" fill="#2563eb"/>
-        <rect class="hit" x="456.57" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>Vermont — Pre-vaccine: 13.5</title>
-        <rect id="p3-mark-pre-vaccine-vermont" class="bar" x="584.74" y="245.39" width="40.01" height="6.62" fill="#2563eb"/>
-        <rect class="hit" x="584.74" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>Hawaii — Pre-vaccine: 17.5</title>
-        <rect id="p3-mark-pre-vaccine-hawaii" class="bar" x="712.90" y="243.43" width="40.01" height="8.57" fill="#2563eb"/>
-        <rect class="hit" x="712.90" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
-      </g>
+      <text id="p3-value-share-of-state-spread-apr-17-2021" class="value-label" x="316.90" y="52" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">50</text>
     </g>
-    <g id="p3-series-after" class="series">
+    <g id="p3-series-share-of-us-death-rate" class="series">
       <g class="hover">
-        <title>Mississippi — After: 345.6</title>
-        <rect id="p3-mark-after-mississippi" class="bar" x="113.08" y="82.66" width="40.01" height="169.34" fill="#ea580c"/>
-        <rect class="hit" x="113.08" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
+        <title>Dec 12 2020 — Share of US death rate (%): 26</title>
+        <rect id="p3-mark-share-of-us-death-rate-dec-12-2020" class="bar" x="115" y="120.32" width="34.20" height="69.68" fill="#ea580c"/>
+        <rect class="hit" x="115" y="56" width="34.20" height="134" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p3-value-share-of-us-death-rate-dec-12-2020" class="value-label" x="132.10" y="116.32" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">26</text>
       <g class="hover">
-        <title>Oklahoma — After: 374.2</title>
-        <rect id="p3-mark-after-oklahoma" class="bar" x="241.25" y="68.64" width="40.01" height="183.36" fill="#ea580c"/>
-        <rect class="hit" x="241.25" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
+        <title>Mar 13 2021 — Share of US death rate (%): 44</title>
+        <rect id="p3-mark-share-of-us-death-rate-mar-13-2021" class="bar" x="225" y="72.08" width="34.20" height="117.92" fill="#ea580c"/>
+        <rect class="hit" x="225" y="56" width="34.20" height="134" fill="#000" fill-opacity="0"/>
       </g>
+      <text id="p3-value-share-of-us-death-rate-mar-13-2021" class="value-label" x="242.10" y="68.08" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">44</text>
       <g class="hover">
-        <title>Kentucky — After: 352.6</title>
-        <rect id="p3-mark-after-kentucky" class="bar" x="369.42" y="79.23" width="40.01" height="172.77" fill="#ea580c"/>
-        <rect class="hit" x="369.42" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
+        <title>Apr 17 2021 — Share of US death rate (%): 46</title>
+        <rect id="p3-mark-share-of-us-death-rate-apr-17-2021" class="bar" x="335" y="66.72" width="34.20" height="123.28" fill="#ea580c"/>
+        <rect class="hit" x="335" y="56" width="34.20" height="134" fill="#000" fill-opacity="0"/>
       </g>
-      <g class="hover">
-        <title>New Jersey — After: 185.1</title>
-        <rect id="p3-mark-after-new-jersey" class="bar" x="497.58" y="161.30" width="40.01" height="90.70" fill="#ea580c"/>
-        <rect class="hit" x="497.58" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>Vermont — After: 140.7</title>
-        <rect id="p3-mark-after-vermont" class="bar" x="625.75" y="183.06" width="40.01" height="68.94" fill="#ea580c"/>
-        <rect class="hit" x="625.75" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
-      </g>
-      <g class="hover">
-        <title>Hawaii — After: 99.3</title>
-        <rect id="p3-mark-after-hawaii" class="bar" x="753.92" y="203.34" width="40.01" height="48.66" fill="#ea580c"/>
-        <rect class="hit" x="753.92" y="56" width="40.01" height="196" fill="#000" fill-opacity="0"/>
-      </g>
+      <text id="p3-value-share-of-us-death-rate-apr-17-2021" class="value-label" x="352.10" y="62.72" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">46</text>
     </g>
     <g id="p3-legend">
-      <rect id="p3-legend-swatch-pre-vaccine" x="351" y="296" width="11" height="11" fill="#2563eb"/>
-      <text id="p3-legend-label-pre-vaccine" class="legend-label" x="367" y="305" fill="#1f2328" font-size="11" style="font-size:11px">Pre-vaccine</text>
-      <rect id="p3-legend-swatch-after" x="446" y="296" width="11" height="11" fill="#ea580c"/>
-      <text id="p3-legend-label-after" class="legend-label" x="462" y="305" fill="#1f2328" font-size="11" style="font-size:11px">After</text>
+      <rect id="p3-legend-swatch-share-of-state-spread" x="48.50" y="234" width="11" height="11" fill="#2563eb"/>
+      <text id="p3-legend-label-share-of-state-spread" class="legend-label" x="64.50" y="243" fill="#1f2328" font-size="11" style="font-size:11px">Share of state spread (%)</text>
+      <rect id="p3-legend-swatch-share-of-us-death-rate" x="211.50" y="234" width="11" height="11" fill="#ea580c"/>
+      <text id="p3-legend-label-share-of-us-death-rate" class="legend-label" x="227.50" y="243" fill="#1f2328" font-size="11" style="font-size:11px">Share of US death rate (%)</text>
     </g>
     <g id="p3-annotations"><!-- panel annotations --></g>
   </svg>
+  <text class="caption" x="24" y="487" fill="#6b7280">The spread built up roughly in step with deaths</text>
+  <rect class="panel-edge" x="448" y="206" width="412" height="300" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="448" y="206" width="412" height="300" viewBox="0 0 412 300" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="300" class="chart-bg" fill="#ffffff"/>
+    <text id="p4-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">10 highest vs 10 lowest states</text>
+    <g id="p4-gridlines">
+      <line class="grid" x1="67" y1="222" x2="390" y2="222" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-ytick-0" class="tick" x="59" y="226" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="67" y1="188.80" x2="390" y2="188.80" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-ytick-1" class="tick" x="59" y="192.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">100</text>
+      <line class="grid" x1="67" y1="155.60" x2="390" y2="155.60" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-ytick-2" class="tick" x="59" y="159.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">200</text>
+      <line class="grid" x1="67" y1="122.40" x2="390" y2="122.40" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-ytick-3" class="tick" x="59" y="126.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">300</text>
+      <line class="grid" x1="67" y1="89.20" x2="390" y2="89.20" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-ytick-4" class="tick" x="59" y="93.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">400</text>
+      <line class="grid" x1="67" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-ytick-5" class="tick" x="59" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">500</text>
+    </g>
+    <g id="p4-axes">
+      <line class="axis" x1="67" y1="56" x2="67" y2="222" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="67" y1="222" x2="390" y2="222" stroke="#9ca3af" stroke-width="1"/>
+    </g>
+    <text id="p4-y-axis-title" class="axis-title" x="14" y="139" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 139)">Deaths per 100k</text>
+    <g id="p4-x-axis-labels">
+      <text id="p4-xtick-10-highest" class="tick" x="147.75" y="240" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10 highest</text>
+      <text id="p4-xtick-10-lowest" class="tick" x="309.25" y="240" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10 lowest</text>
+    </g>
+    <g id="p4-series-before-dec-12-2020" class="series">
+      <g class="hover">
+        <title>10 highest — Before Dec 12 2020: 85</title>
+        <rect id="p4-mark-before-dec-12-2020-10-highest" class="bar" x="96.07" y="193.78" width="50.68" height="28.22" fill="#2563eb"/>
+        <rect class="hit" x="96.07" y="56" width="50.68" height="166" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p4-value-before-dec-12-2020-10-highest" class="value-label" x="121.41" y="189.78" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">85</text>
+      <g class="hover">
+        <title>10 lowest — Before Dec 12 2020: 37</title>
+        <rect id="p4-mark-before-dec-12-2020-10-lowest" class="bar" x="257.57" y="209.72" width="50.68" height="12.28" fill="#2563eb"/>
+        <rect class="hit" x="257.57" y="56" width="50.68" height="166" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p4-value-before-dec-12-2020-10-lowest" class="value-label" x="282.91" y="205.72" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">37</text>
+    </g>
+    <g id="p4-series-full-period" class="series">
+      <g class="hover">
+        <title>10 highest — Full period: 401</title>
+        <rect id="p4-mark-full-period-10-highest" class="bar" x="147.75" y="88.87" width="50.68" height="133.13" fill="#ea580c"/>
+        <rect class="hit" x="147.75" y="56" width="50.68" height="166" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p4-value-full-period-10-highest" class="value-label" x="173.09" y="84.87" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">401</text>
+      <g class="hover">
+        <title>10 lowest — Full period: 205</title>
+        <rect id="p4-mark-full-period-10-lowest" class="bar" x="309.25" y="153.94" width="50.68" height="68.06" fill="#ea580c"/>
+        <rect class="hit" x="309.25" y="56" width="50.68" height="166" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p4-value-full-period-10-lowest" class="value-label" x="334.59" y="149.94" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">205</text>
+    </g>
+    <g id="p4-legend">
+      <rect id="p4-legend-swatch-before-dec-12-2020" x="101" y="266" width="11" height="11" fill="#2563eb"/>
+      <text id="p4-legend-label-before-dec-12-2020" class="legend-label" x="117" y="275" fill="#1f2328" font-size="11" style="font-size:11px">Before Dec 12 2020</text>
+      <rect id="p4-legend-swatch-full-period" x="238" y="266" width="11" height="11" fill="#ea580c"/>
+      <text id="p4-legend-label-full-period" class="legend-label" x="254" y="275" fill="#1f2328" font-size="11" style="font-size:11px">Full period</text>
+    </g>
+    <g id="p4-annotations"><!-- panel annotations --></g>
+  </svg>
+  <rect class="panel-edge" x="20" y="522" width="840" height="300" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="522" width="840" height="300" viewBox="0 0 840 300" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="840" height="300" class="chart-bg" fill="#ffffff"/>
+    <text id="p5-chart-title" class="title" x="420" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Selected states: before and after the first doses</text>
+    <g id="p5-gridlines">
+      <line class="grid" x1="85" y1="56" x2="85" y2="208" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p5-value-tick-0" class="tick" x="85" y="224" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0</text>
+      <line class="grid" x1="268.25" y1="56" x2="268.25" y2="208" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p5-value-tick-1" class="tick" x="268.25" y="224" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">100</text>
+      <line class="grid" x1="451.50" y1="56" x2="451.50" y2="208" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p5-value-tick-2" class="tick" x="451.50" y="224" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">200</text>
+      <line class="grid" x1="634.75" y1="56" x2="634.75" y2="208" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p5-value-tick-3" class="tick" x="634.75" y="224" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">300</text>
+      <line class="grid" x1="818" y1="56" x2="818" y2="208" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p5-value-tick-4" class="tick" x="818" y="224" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">400</text>
+    </g>
+    <g id="p5-axes">
+      <line class="axis" x1="85" y1="56" x2="85" y2="208" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="85" y1="208" x2="818" y2="208" stroke="#9ca3af" stroke-width="1"/>
+    </g>
+    <text id="p5-value-axis-title" class="axis-title" x="451.50" y="252" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">Deaths per 100k</text>
+    <g id="p5-category-axis-labels">
+      <text id="p5-xtick-mississippi" class="tick" x="77" y="67.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Mississippi</text>
+      <text id="p5-xtick-oklahoma" class="tick" x="77" y="82.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Oklahoma</text>
+      <text id="p5-xtick-kentucky" class="tick" x="77" y="98" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Kentucky</text>
+      <text id="p5-xtick-west-virginia" class="tick" x="77" y="113.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">West Virginia</text>
+      <text id="p5-xtick-new-york" class="tick" x="77" y="128.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">New York</text>
+      <text id="p5-xtick-new-jersey" class="tick" x="77" y="143.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">New Jersey</text>
+      <text id="p5-xtick-florida" class="tick" x="77" y="158.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Florida</text>
+      <text id="p5-xtick-california" class="tick" x="77" y="174" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">California</text>
+      <text id="p5-xtick-vermont" class="tick" x="77" y="189.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Vermont</text>
+      <text id="p5-xtick-hawaii" class="tick" x="77" y="204.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">Hawaii</text>
+    </g>
+    <g id="p5-series-before-dec-12-2020" class="series">
+      <g class="hover">
+        <title>Mississippi — Before Dec 12 2020: 126.6</title>
+        <rect id="p5-mark-before-dec-12-2020-mississippi" class="bar" x="85" y="58.74" width="231.99" height="3.86" fill="#2563eb"/>
+        <rect class="hit" x="85" y="52.67" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Oklahoma — Before Dec 12 2020: 92.8</title>
+        <rect id="p5-mark-before-dec-12-2020-oklahoma" class="bar" x="85" y="73.94" width="170.06" height="3.86" fill="#2563eb"/>
+        <rect class="hit" x="85" y="67.87" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Kentucky — Before Dec 12 2020: 67.5</title>
+        <rect id="p5-mark-before-dec-12-2020-kentucky" class="bar" x="85" y="89.14" width="123.69" height="3.86" fill="#2563eb"/>
+        <rect class="hit" x="85" y="83.07" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>West Virginia — Before Dec 12 2020: 45.2</title>
+        <rect id="p5-mark-before-dec-12-2020-west-virginia" class="bar" x="85" y="104.34" width="82.83" height="3.86" fill="#2563eb"/>
+        <rect class="hit" x="85" y="98.27" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>New York — Before Dec 12 2020: 138.8</title>
+        <rect id="p5-mark-before-dec-12-2020-new-york" class="bar" x="85" y="119.54" width="254.35" height="3.86" fill="#2563eb"/>
+        <rect class="hit" x="85" y="113.47" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>New Jersey — Before Dec 12 2020: 140.4</title>
+        <rect id="p5-mark-before-dec-12-2020-new-jersey" class="bar" x="85" y="134.74" width="257.28" height="3.86" fill="#2563eb"/>
+        <rect class="hit" x="85" y="128.67" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Florida — Before Dec 12 2020: 58.9</title>
+        <rect id="p5-mark-before-dec-12-2020-florida" class="bar" x="85" y="149.94" width="107.93" height="3.86" fill="#2563eb"/>
+        <rect class="hit" x="85" y="143.87" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>California — Before Dec 12 2020: 52.8</title>
+        <rect id="p5-mark-before-dec-12-2020-california" class="bar" x="85" y="165.14" width="96.76" height="3.86" fill="#2563eb"/>
+        <rect class="hit" x="85" y="159.07" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Vermont — Before Dec 12 2020: 13.5</title>
+        <rect id="p5-mark-before-dec-12-2020-vermont" class="bar" x="85" y="180.34" width="24.74" height="3.86" fill="#2563eb"/>
+        <rect class="hit" x="85" y="174.27" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Hawaii — Before Dec 12 2020: 17.5</title>
+        <rect id="p5-mark-before-dec-12-2020-hawaii" class="bar" x="85" y="195.54" width="32.07" height="3.86" fill="#2563eb"/>
+        <rect class="hit" x="85" y="189.47" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p5-series-after" class="series">
+      <g class="hover">
+        <title>Mississippi — After: 345.6</title>
+        <rect id="p5-mark-after-mississippi" class="bar" x="85" y="63.60" width="633.31" height="3.86" fill="#ea580c"/>
+        <rect class="hit" x="85" y="57.53" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Oklahoma — After: 374.2</title>
+        <rect id="p5-mark-after-oklahoma" class="bar" x="85" y="78.80" width="685.72" height="3.86" fill="#ea580c"/>
+        <rect class="hit" x="85" y="72.73" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Kentucky — After: 352.6</title>
+        <rect id="p5-mark-after-kentucky" class="bar" x="85" y="94.00" width="646.14" height="3.86" fill="#ea580c"/>
+        <rect class="hit" x="85" y="87.93" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>West Virginia — After: 338.4</title>
+        <rect id="p5-mark-after-west-virginia" class="bar" x="85" y="109.20" width="620.12" height="3.86" fill="#ea580c"/>
+        <rect class="hit" x="85" y="103.13" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>New York — After: 199.7</title>
+        <rect id="p5-mark-after-new-york" class="bar" x="85" y="124.40" width="365.95" height="3.86" fill="#ea580c"/>
+        <rect class="hit" x="85" y="118.33" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>New Jersey — After: 185.1</title>
+        <rect id="p5-mark-after-new-jersey" class="bar" x="85" y="139.60" width="339.20" height="3.86" fill="#ea580c"/>
+        <rect class="hit" x="85" y="133.53" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Florida — After: 211.2</title>
+        <rect id="p5-mark-after-florida" class="bar" x="85" y="154.80" width="387.02" height="3.86" fill="#ea580c"/>
+        <rect class="hit" x="85" y="148.73" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>California — After: 213.1</title>
+        <rect id="p5-mark-after-california" class="bar" x="85" y="170.00" width="390.51" height="3.86" fill="#ea580c"/>
+        <rect class="hit" x="85" y="163.93" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Vermont — After: 140.7</title>
+        <rect id="p5-mark-after-vermont" class="bar" x="85" y="185.20" width="257.83" height="3.86" fill="#ea580c"/>
+        <rect class="hit" x="85" y="179.13" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Hawaii — After: 99.3</title>
+        <rect id="p5-mark-after-hawaii" class="bar" x="85" y="200.40" width="181.97" height="3.86" fill="#ea580c"/>
+        <rect class="hit" x="85" y="194.33" width="733" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p5-legend">
+      <rect id="p5-legend-swatch-before-dec-12-2020" x="330" y="266" width="11" height="11" fill="#2563eb"/>
+      <text id="p5-legend-label-before-dec-12-2020" class="legend-label" x="346" y="275" fill="#1f2328" font-size="11" style="font-size:11px">Before Dec 12 2020</text>
+      <rect id="p5-legend-swatch-after" x="467" y="266" width="11" height="11" fill="#ea580c"/>
+      <text id="p5-legend-label-after" class="legend-label" x="483" y="275" fill="#1f2328" font-size="11" style="font-size:11px">After</text>
+    </g>
+    <g id="p5-annotations"><!-- panel annotations --></g>
+  </svg>
+  <rect class="panel-edge" x="20" y="838" width="840" height="268" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="838" width="840" height="268" viewBox="0 0 840 268" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="840" height="268" class="chart-bg" fill="#ffffff"/>
+    <text id="p6-chart-title" class="title" x="420" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Death rates by vaccination fifth</text>
+    <g id="p6-gridlines">
+      <line class="grid" x1="67" y1="190" x2="818" y2="190" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p6-ytick-0" class="tick" x="59" y="194" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0</text>
+      <line class="grid" x1="67" y1="163.20" x2="818" y2="163.20" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p6-ytick-1" class="tick" x="59" y="167.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">50</text>
+      <line class="grid" x1="67" y1="136.40" x2="818" y2="136.40" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p6-ytick-2" class="tick" x="59" y="140.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">100</text>
+      <line class="grid" x1="67" y1="109.60" x2="818" y2="109.60" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p6-ytick-3" class="tick" x="59" y="113.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">150</text>
+      <line class="grid" x1="67" y1="82.80" x2="818" y2="82.80" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p6-ytick-4" class="tick" x="59" y="86.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">200</text>
+      <line class="grid" x1="67" y1="56" x2="818" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p6-ytick-5" class="tick" x="59" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">250</text>
+    </g>
+    <g id="p6-axes">
+      <line class="axis" x1="67" y1="56" x2="67" y2="190" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="67" y1="190" x2="818" y2="190" stroke="#9ca3af" stroke-width="1"/>
+    </g>
+    <text id="p6-y-axis-title" class="axis-title" x="14" y="123" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 123)">Deaths per 100k</text>
+    <g id="p6-x-axis-labels">
+      <text id="p6-xtick-least-vaccinated" class="tick" x="142.10" y="208" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Least vaccinated</text>
+      <text id="p6-xtick-2nd" class="tick" x="292.30" y="208" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2nd</text>
+      <text id="p6-xtick-3rd" class="tick" x="442.50" y="208" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">3rd</text>
+      <text id="p6-xtick-4th" class="tick" x="592.70" y="208" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">4th</text>
+      <text id="p6-xtick-most-vaccinated" class="tick" x="742.90" y="208" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">Most vaccinated</text>
+    </g>
+    <g id="p6-series-before-apr-17-2021" class="series">
+      <g class="hover">
+        <title>Least vaccinated — Before Apr 17 2021: 152</title>
+        <rect id="p6-mark-before-apr-17-2021-least-vaccinated" class="bar" x="94.04" y="108.53" width="47.06" height="81.47" fill="#2563eb"/>
+        <rect class="hit" x="94.04" y="56" width="47.06" height="134" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2nd — Before Apr 17 2021: 131</title>
+        <rect id="p6-mark-before-apr-17-2021-2nd" class="bar" x="244.24" y="119.78" width="47.06" height="70.22" fill="#2563eb"/>
+        <rect class="hit" x="244.24" y="56" width="47.06" height="134" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>3rd — Before Apr 17 2021: 125</title>
+        <rect id="p6-mark-before-apr-17-2021-3rd" class="bar" x="394.44" y="123" width="47.06" height="67" fill="#2563eb"/>
+        <rect class="hit" x="394.44" y="56" width="47.06" height="134" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>4th — Before Apr 17 2021: 125</title>
+        <rect id="p6-mark-before-apr-17-2021-4th" class="bar" x="544.64" y="123" width="47.06" height="67" fill="#2563eb"/>
+        <rect class="hit" x="544.64" y="56" width="47.06" height="134" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Most vaccinated — Before Apr 17 2021: 127</title>
+        <rect id="p6-mark-before-apr-17-2021-most-vaccinated" class="bar" x="694.84" y="121.93" width="47.06" height="68.07" fill="#2563eb"/>
+        <rect class="hit" x="694.84" y="56" width="47.06" height="134" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p6-series-after-apr-17-2021" class="series">
+      <g class="hover">
+        <title>Least vaccinated — After Apr 17 2021: 203</title>
+        <rect id="p6-mark-after-apr-17-2021-least-vaccinated" class="bar" x="142.10" y="81.19" width="47.06" height="108.81" fill="#ea580c"/>
+        <rect class="hit" x="142.10" y="56" width="47.06" height="134" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>2nd — After Apr 17 2021: 221</title>
+        <rect id="p6-mark-after-apr-17-2021-2nd" class="bar" x="292.30" y="71.54" width="47.06" height="118.46" fill="#ea580c"/>
+        <rect class="hit" x="292.30" y="56" width="47.06" height="134" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>3rd — After Apr 17 2021: 157</title>
+        <rect id="p6-mark-after-apr-17-2021-3rd" class="bar" x="442.50" y="105.85" width="47.06" height="84.15" fill="#ea580c"/>
+        <rect class="hit" x="442.50" y="56" width="47.06" height="134" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>4th — After Apr 17 2021: 154</title>
+        <rect id="p6-mark-after-apr-17-2021-4th" class="bar" x="592.70" y="107.46" width="47.06" height="82.54" fill="#ea580c"/>
+        <rect class="hit" x="592.70" y="56" width="47.06" height="134" fill="#000" fill-opacity="0"/>
+      </g>
+      <g class="hover">
+        <title>Most vaccinated — After Apr 17 2021: 132</title>
+        <rect id="p6-mark-after-apr-17-2021-most-vaccinated" class="bar" x="742.90" y="119.25" width="47.06" height="70.75" fill="#ea580c"/>
+        <rect class="hit" x="742.90" y="56" width="47.06" height="134" fill="#000" fill-opacity="0"/>
+      </g>
+    </g>
+    <g id="p6-legend">
+      <rect id="p6-legend-swatch-before-apr-17-2021" x="294.50" y="234" width="11" height="11" fill="#2563eb"/>
+      <text id="p6-legend-label-before-apr-17-2021" class="legend-label" x="310.50" y="243" fill="#1f2328" font-size="11" style="font-size:11px">Before Apr 17 2021</text>
+      <rect id="p6-legend-swatch-after-apr-17-2021" x="431.50" y="234" width="11" height="11" fill="#ea580c"/>
+      <text id="p6-legend-label-after-apr-17-2021" class="legend-label" x="447.50" y="243" fill="#1f2328" font-size="11" style="font-size:11px">After Apr 17 2021</text>
+    </g>
+    <g id="p6-annotations"><!-- panel annotations --></g>
+  </svg>
+  <text class="caption" x="24" y="1119" fill="#6b7280">States ranked by share fully vaccinated at Dec 29, 2021. Association only.</text>
+  <text class="footnote" x="20" y="1164" fill="#6b7280">Provisional counts; COVID as underlying or contributing cause; New York includes New York City. Puerto Rico left out.</text>
   <g id="brand">
-  <svg x="20" y="529" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="1176" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -301,52 +611,264 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="544" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="1191" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:56407/a/a9e655bf993bb9e43f359f29cdb79ba3.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:64647/a/e9ac54d2c143e786f7d5fe46a8dd97eb.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
 <h2>Answer</h2>
-<p>Age-adjusted cumulative COVID death rates (2020 to Sept 2026) ran from <b>116.8 per 100,000 (Hawaii)</b> to <b>472.2 (Mississippi)</b>, about 4.0x, mean 306, SD 71 across 50 states + DC. Before vaccines (through Dec 12, 2020) rates ran 13.5 (Vermont) to 140.4 (New Jersey), a 10x ratio but a much smaller absolute gap (127 points vs 355 overall). In variance terms, the pre-vaccine period accounts for only <b>about 26%</b> of the cross-state variance in the final rate; <b>about 74%</b> came from deaths after Dec 12, 2020.</p><p>Where you put the cutoff matters: if vaccines are counted as available only once adults were broadly eligible (Apr 17 2021), the pre share rises to about 50%, and with a Jun 26 2021 cutoff, about 52%. So the honest answer is roughly one quarter (strict cutoff) to one half (late cutoff) before, the rest after.</p>
+<p><strong>About fourfold.</strong> Age-adjusted COVID-19 death rates from 2020 to September 2026 ran from 117 per 100,000 in Hawaii to 472 in Mississippi. The US figure was 311.</p><p><strong>About a quarter of the state-to-state spread had formed before the first vaccine doses; about half by spring 2021.</strong> At December 12, 2020 the share is 26% (95% interval roughly 17% to 35%). At March 13, 2021, the kind of mid-March line published studies use, it is 49%. At April 17, 2021, when all adults were about to be eligible, it is 50% (about 40% to 60%). The winter 2020-21 wave falls between the first and later dates. By March many older people were already vaccinated, so the later dates mean "before most people could get a shot".</p><p><strong>The spread built up roughly in step with deaths.</strong> Of the final US death rate, 26% had accrued by December 12, 2020, 44% by March 13, 2021 and 46% by April 17. So most of the state difference built up after vaccines existed (on the December date) largely because most deaths did too. The vaccine era was not unusually divergent in relative terms, and none of this shows vaccines caused the gap.</p>
 </section>
 <section>
-<h2>What changed in the ranking</h2>
-<p>Pre-vaccine and post-vaccine rates are only weakly correlated across states (r = 0.18 for the strict cutoff). The early hot spots (New Jersey 140, New York 139, South Dakota 131, North Dakota 128, Mississippi 127) were not the final worst states except Mississippi. Oklahoma (467), Kentucky (420) and West Virginia (384) had modest early rates (93, 68, 45) but very large later ones (374, 353, 338). Post-Dec-2020 rates alone ranged 99 (Hawaii) to 374 (Oklahoma), mean 229, SD 58, versus a pre-vaccine mean of 78 and SD 31. The northeast, hit first, were later overtaken by the South and Appalachia.</p><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><table><tr><th><label class="srth" for="s2-t1-s1">State<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s2">Pre (to Dec 12, 2020)<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">After<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">Total<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>Mississippi</td><td>126.6</td><td>345.6</td><td>472.2</td></tr><tr><td>Oklahoma</td><td>92.8</td><td>374.2</td><td>467.0</td></tr><tr><td>Kentucky</td><td>67.5</td><td>352.6</td><td>420.1</td></tr><tr><td>New Jersey</td><td>140.4</td><td>185.1</td><td>325.5</td></tr><tr><td>Vermont</td><td>13.5</td><td>140.7</td><td>154.2</td></tr><tr><td>Hawaii</td><td>17.5</td><td>99.3</td><td>116.8</td></tr></tbody><tbody class="srt s1"><tr><td>Hawaii</td><td>17.5</td><td>99.3</td><td>116.8</td></tr><tr><td>Kentucky</td><td>67.5</td><td>352.6</td><td>420.1</td></tr><tr><td>Mississippi</td><td>126.6</td><td>345.6</td><td>472.2</td></tr><tr><td>New Jersey</td><td>140.4</td><td>185.1</td><td>325.5</td></tr><tr><td>Oklahoma</td><td>92.8</td><td>374.2</td><td>467.0</td></tr><tr><td>Vermont</td><td>13.5</td><td>140.7</td><td>154.2</td></tr></tbody><tbody class="srt s2"><tr><td>New Jersey</td><td>140.4</td><td>185.1</td><td>325.5</td></tr><tr><td>Mississippi</td><td>126.6</td><td>345.6</td><td>472.2</td></tr><tr><td>Oklahoma</td><td>92.8</td><td>374.2</td><td>467.0</td></tr><tr><td>Kentucky</td><td>67.5</td><td>352.6</td><td>420.1</td></tr><tr><td>Hawaii</td><td>17.5</td><td>99.3</td><td>116.8</td></tr><tr><td>Vermont</td><td>13.5</td><td>140.7</td><td>154.2</td></tr></tbody><tbody class="srt s3"><tr><td>Oklahoma</td><td>92.8</td><td>374.2</td><td>467.0</td></tr><tr><td>Kentucky</td><td>67.5</td><td>352.6</td><td>420.1</td></tr><tr><td>Mississippi</td><td>126.6</td><td>345.6</td><td>472.2</td></tr><tr><td>New Jersey</td><td>140.4</td><td>185.1</td><td>325.5</td></tr><tr><td>Vermont</td><td>13.5</td><td>140.7</td><td>154.2</td></tr><tr><td>Hawaii</td><td>17.5</td><td>99.3</td><td>116.8</td></tr></tbody><tbody class="srt s4"><tr><td>Mississippi</td><td>126.6</td><td>345.6</td><td>472.2</td></tr><tr><td>Oklahoma</td><td>92.8</td><td>374.2</td><td>467.0</td></tr><tr><td>Kentucky</td><td>67.5</td><td>352.6</td><td>420.1</td></tr><tr><td>New Jersey</td><td>140.4</td><td>185.1</td><td>325.5</td></tr><tr><td>Vermont</td><td>13.5</td><td>140.7</td><td>154.2</td></tr><tr><td>Hawaii</td><td>17.5</td><td>99.3</td><td>116.8</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label>
+<h2>How much states differed</h2>
+<input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><table><tr><th><label class="srth" for="s2-t1-s1">Highest<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s2">Rate<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">Lowest<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s2-t1-s4">Rate<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>Mississippi</td><td>472</td><td>Hawaii</td><td>117</td></tr><tr><td>Oklahoma</td><td>467</td><td>Vermont</td><td>154</td></tr><tr><td>Kentucky</td><td>420</td><td>Washington</td><td>197</td></tr><tr><td>New Mexico</td><td>392</td><td>Maine</td><td>197</td></tr><tr><td>Alabama</td><td>386</td><td>Oregon</td><td>201</td></tr></tbody><tbody class="srt s1"><tr><td>Alabama</td><td>386</td><td>Oregon</td><td>201</td></tr><tr><td>Kentucky</td><td>420</td><td>Washington</td><td>197</td></tr><tr><td>Mississippi</td><td>472</td><td>Hawaii</td><td>117</td></tr><tr><td>New Mexico</td><td>392</td><td>Maine</td><td>197</td></tr><tr><td>Oklahoma</td><td>467</td><td>Vermont</td><td>154</td></tr></tbody><tbody class="srt s2"><tr><td>Mississippi</td><td>472</td><td>Hawaii</td><td>117</td></tr><tr><td>Oklahoma</td><td>467</td><td>Vermont</td><td>154</td></tr><tr><td>Kentucky</td><td>420</td><td>Washington</td><td>197</td></tr><tr><td>New Mexico</td><td>392</td><td>Maine</td><td>197</td></tr><tr><td>Alabama</td><td>386</td><td>Oregon</td><td>201</td></tr></tbody><tbody class="srt s3"><tr><td>Mississippi</td><td>472</td><td>Hawaii</td><td>117</td></tr><tr><td>New Mexico</td><td>392</td><td>Maine</td><td>197</td></tr><tr><td>Alabama</td><td>386</td><td>Oregon</td><td>201</td></tr><tr><td>Oklahoma</td><td>467</td><td>Vermont</td><td>154</td></tr><tr><td>Kentucky</td><td>420</td><td>Washington</td><td>197</td></tr></tbody><tbody class="srt s4"><tr><td>Alabama</td><td>386</td><td>Oregon</td><td>201</td></tr><tr><td>Kentucky</td><td>420</td><td>Washington</td><td>197</td></tr><tr><td>New Mexico</td><td>392</td><td>Maine</td><td>197</td></tr><tr><td>Oklahoma</td><td>467</td><td>Vermont</td><td>154</td></tr><tr><td>Mississippi</td><td>472</td><td>Hawaii</td><td>117</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>The 90th-percentile state (384) was 1.85 times the 10th (207). The ten highest states averaged 401 and the ten lowest 205, a gap of 196. About a quarter of that gap (48) was there at December 2020 and about half (99) by April 17, 2021. Without age adjustment the max/min ratio is 3.4 rather than 4.0, and West Virginia's rate is 535 instead of 384.</p>
 </section>
 <section>
-<h2>Method and caveats</h2>
-<ul><li>Source: health.cdc_covid_death_rates_state, period_type=cumulative, geo_level=state. Post-period = final cumulative minus cumulative at the cutoff date (the table instructs subtracting cumulative values). Age weights are applied to each cumulative window separately, so subtraction is approximate.</li><li>Puerto Rico excluded (141.6 total), leaving 51 units. DC is included. Including PR would widen the min/max only marginally (not the maximum).</li><li>Cutoff Dec 12, 2020 is the week before first US vaccinations; the vaccine era starts Dec 14, 2020, but doses reached few people for months. The variance share is a timing decomposition, not a causal estimate of vaccine effect: later waves (Delta, Omicron) were also different viruses, and states differ in age, race, nursing-home exposure and vaccination uptake. State vaccination rates were not in the warehouse (the table is national only), so I did not test uptake.</li><li>Deaths are by state of residence, COVID as underlying or contributing cause, provisional. n=51 is small; no leave-one-out test was run on the shares.</li></ul>
+<h2>Before and after</h2>
+<input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s0" checked><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s1"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s2"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s3"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s4"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s5"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s6"><table><tr><th><label class="srth" for="s3-t1-s1">Cut date (end Sept 2026)<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s2">Before share<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s3">Variance before / after / covariance<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s4">Correlation, before vs after<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s5">Max/min before / after<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s3-t1-s6">SD before / after<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>Dec 12, 2020 (first doses)</td><td>26%</td><td>19% / 67% / 13%</td><td>0.18</td><td>10.4x / 3.8x</td><td>31 / 58</td></tr><tr><td>Mar 13, 2021 (Woolf's line)</td><td>49%</td><td>38% / 40% / 22%</td><td>0.28</td><td>8.9x / 3.1x</td><td>44 / 45</td></tr><tr><td>Apr 3, 2021</td><td>50%</td><td>39% / 40% / 21%</td><td>0.27</td><td>8.9x / 3.1x</td><td>44 / 45</td></tr><tr><td>Apr 17, 2021 (all adults)</td><td>50%</td><td>40% / 40% / 20%</td><td>0.26</td><td>8.9x / 3.1x</td><td>45 / 45</td></tr></tbody><tbody class="srt s1"><tr><td>Apr 17, 2021 (all adults)</td><td>50%</td><td>40% / 40% / 20%</td><td>0.26</td><td>8.9x / 3.1x</td><td>45 / 45</td></tr><tr><td>Mar 13, 2021 (Woolf's line)</td><td>49%</td><td>38% / 40% / 22%</td><td>0.28</td><td>8.9x / 3.1x</td><td>44 / 45</td></tr><tr><td>Dec 12, 2020 (first doses)</td><td>26%</td><td>19% / 67% / 13%</td><td>0.18</td><td>10.4x / 3.8x</td><td>31 / 58</td></tr><tr><td>Apr 3, 2021</td><td>50%</td><td>39% / 40% / 21%</td><td>0.27</td><td>8.9x / 3.1x</td><td>44 / 45</td></tr></tbody><tbody class="srt s2"><tr><td>Apr 3, 2021</td><td>50%</td><td>39% / 40% / 21%</td><td>0.27</td><td>8.9x / 3.1x</td><td>44 / 45</td></tr><tr><td>Apr 17, 2021 (all adults)</td><td>50%</td><td>40% / 40% / 20%</td><td>0.26</td><td>8.9x / 3.1x</td><td>45 / 45</td></tr><tr><td>Mar 13, 2021 (Woolf's line)</td><td>49%</td><td>38% / 40% / 22%</td><td>0.28</td><td>8.9x / 3.1x</td><td>44 / 45</td></tr><tr><td>Dec 12, 2020 (first doses)</td><td>26%</td><td>19% / 67% / 13%</td><td>0.18</td><td>10.4x / 3.8x</td><td>31 / 58</td></tr></tbody><tbody class="srt s3"><tr><td>Apr 17, 2021 (all adults)</td><td>50%</td><td>40% / 40% / 20%</td><td>0.26</td><td>8.9x / 3.1x</td><td>45 / 45</td></tr><tr><td>Apr 3, 2021</td><td>50%</td><td>39% / 40% / 21%</td><td>0.27</td><td>8.9x / 3.1x</td><td>44 / 45</td></tr><tr><td>Mar 13, 2021 (Woolf's line)</td><td>49%</td><td>38% / 40% / 22%</td><td>0.28</td><td>8.9x / 3.1x</td><td>44 / 45</td></tr><tr><td>Dec 12, 2020 (first doses)</td><td>26%</td><td>19% / 67% / 13%</td><td>0.18</td><td>10.4x / 3.8x</td><td>31 / 58</td></tr></tbody><tbody class="srt s4"><tr><td>Mar 13, 2021 (Woolf's line)</td><td>49%</td><td>38% / 40% / 22%</td><td>0.28</td><td>8.9x / 3.1x</td><td>44 / 45</td></tr><tr><td>Apr 3, 2021</td><td>50%</td><td>39% / 40% / 21%</td><td>0.27</td><td>8.9x / 3.1x</td><td>44 / 45</td></tr><tr><td>Apr 17, 2021 (all adults)</td><td>50%</td><td>40% / 40% / 20%</td><td>0.26</td><td>8.9x / 3.1x</td><td>45 / 45</td></tr><tr><td>Dec 12, 2020 (first doses)</td><td>26%</td><td>19% / 67% / 13%</td><td>0.18</td><td>10.4x / 3.8x</td><td>31 / 58</td></tr></tbody><tbody class="srt s5"><tr><td>Dec 12, 2020 (first doses)</td><td>26%</td><td>19% / 67% / 13%</td><td>0.18</td><td>10.4x / 3.8x</td><td>31 / 58</td></tr><tr><td>Mar 13, 2021 (Woolf's line)</td><td>49%</td><td>38% / 40% / 22%</td><td>0.28</td><td>8.9x / 3.1x</td><td>44 / 45</td></tr><tr><td>Apr 3, 2021</td><td>50%</td><td>39% / 40% / 21%</td><td>0.27</td><td>8.9x / 3.1x</td><td>44 / 45</td></tr><tr><td>Apr 17, 2021 (all adults)</td><td>50%</td><td>40% / 40% / 20%</td><td>0.26</td><td>8.9x / 3.1x</td><td>45 / 45</td></tr></tbody><tbody class="srt s6"><tr><td>Apr 17, 2021 (all adults)</td><td>50%</td><td>40% / 40% / 20%</td><td>0.26</td><td>8.9x / 3.1x</td><td>45 / 45</td></tr><tr><td>Mar 13, 2021 (Woolf's line)</td><td>49%</td><td>38% / 40% / 22%</td><td>0.28</td><td>8.9x / 3.1x</td><td>44 / 45</td></tr><tr><td>Apr 3, 2021</td><td>50%</td><td>39% / 40% / 21%</td><td>0.27</td><td>8.9x / 3.1x</td><td>44 / 45</td></tr><tr><td>Dec 12, 2020 (first doses)</td><td>26%</td><td>19% / 67% / 13%</td><td>0.18</td><td>10.4x / 3.8x</td><td>31 / 58</td></tr></tbody></table><label class="srtreset" for="s3-t1-s0">reset order</label><p>Relative gaps were larger early (Vermont 13.5, New Jersey 140 at December 2020), because some states had barely been hit. Absolute gaps grew larger later. The two periods are only weakly correlated, so the states that were worst early were often not the worst later. New Jersey and New York had the highest rates at December 2020 and finished 20th and 17th of 51. West Virginia was at 45 then and finished at 384. Mississippi was high in both.</p><p>The "before share" is cov(before, final) / var(final) across states, and the after share is the remainder. The three variance terms add to 100% (rounded). The 95% intervals use robust standard errors from a regression of the before rate on the final rate.</p>
 </section>
 <section>
-<h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Vaccination rates by state as a driver</strong>: The warehouse vaccination table is national only; I did not test vaccination coverage as a cause. The split is timing, not a causal effect of vaccines.</li></ul>
+<h2>Robustness</h2>
+<ul><li>Dropping any one state: the December share stays between 24% and 28%, and the April share between 48% and 53%.</li><li>Without New York and New Jersey: 25% and 49%. Without DC: 26% and 50%. Without Hawaii and Vermont: 23% and 47%, and the max/min ratio falls from 4.0 to 2.4, so the fourfold figure depends on those two low states.</li><li>Ending in May 2023: 28% and 54%. Ending in July 2022: 31% and 58%. An earlier end date leaves less time after, so the before share rises.</li><li>Crude (not age-adjusted) rates: 26% and 50%.</li></ul><p><strong>Rows excluded from the state figures.</strong> Puerto Rico is excluded because the question is about states; with it included (52 rows) the max/min ratio is unchanged at 4.0 and the before shares are 26% (December) and 51% (April). The United States total row is excluded from every state statistic because it is the national total, not a state; counting it as a 52nd place would double count every state, so it is used only as the national comparison (311). In the all-cause check, Puerto Rico and the United States total are excluded for the same two reasons.</p><p>The sample labels used in the robustness query (the column <code>smp</code>: all 51, no DC, no NJ and NY, no HI and VT) are separate reruns, each computed on its own. No figure here sums across them, so the data-quality warning about rollup rows in <code>smp</code> does not mean any state is counted twice.</p>
+</section>
+<section>
+<h2>Check with deaths from all causes</h2>
+<p>COVID coding differs between states, so we also compared all-cause deaths with each state's 2017-2019 average (NCHS weekly counts by state of occurrence, not adjusted for age or population growth; Puerto Rico and the United States total excluded). The 2020 excess tracks the pre-vaccine COVID rate closely (r = 0.78), and the 2021-22 excess tracks the later COVID rate less closely (r = 0.57). On this measure 2020 accounts for about 20% of the 2020-22 spread.</p><p>The two measures disagree on some states. Arizona ranks first on excess (31% above baseline) but 13th on COVID rate to July 2022, and Alaska ranks 3rd against 43rd. Population growth may inflate some of these. Woolf and colleagues (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11306623/">AJPH 2024</a>) modeled excess deaths per 100,000 through July 2023. Their ten highest states are West Virginia, New Mexico, Mississippi, South Carolina, Wyoming, Louisiana, Arizona, Kentucky, Arkansas and Alabama. Six of these are in our COVID top ten. They put 51.5% of national excess deaths after vaccines were available, with their vaccine period starting the week ending March 20, 2021.</p>
+</section>
+<section>
+<h2>Vaccination (association only)</h2>
+<p>States with higher full vaccination at the end of 2021 (<a href="https://data.cdc.gov/resource/unsk-b7fc.json">CDC</a>) had lower death rates afterwards (r = -0.70 after April 17, 2021; -0.65 after December 12, 2020). The relationship with deaths before vaccines is much weaker (-0.13 at December, -0.24 at April), which argues against it being only a pre-existing difference. The least-vaccinated fifth of states had 203 post-April deaths per 100,000, against 132 in the most-vaccinated fifth. Income, health, prior infection, politics and behavior also differ between these states, and this is not a causal estimate.</p>
+</section>
+<section>
+<h2>Other estimates</h2>
+<p>Bollyky and colleagues (<a href="https://faculty.washington.edu/cadolph/articles/IHMElancet2023a.pdf">Lancet 2023</a>), covering 2020 to July 2022 and adjusting for age and other illnesses and for under-reporting, found rates from 147 in Hawaii to 581 in Arizona, also about fourfold. Their high end differs from ours: they rank Arizona, DC and New Mexico highest, while our certificate-based, age-only rates rank Mississippi and Oklahoma highest. We did not find a before/after split of the spread in that paper.</p>
+</section>
+<section>
+<h2>Limits</h2>
+<ul><li>Counts are provisional and by state of residence, with COVID as underlying or contributing cause. Testing was scarce in spring 2020, so early deaths are likely undercounted, unevenly across states.</li><li>Rates use 2021 population for every period, which makes before and after add up exactly.</li><li>A death comes weeks after infection, so the cut dates are approximate markers of vaccine protection.</li><li>The shares describe 51 observations. They are not causal.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>4 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 3 rows — 850 ms</summary><pre><code>SELECT * FROM health.cdc_covid_death_rates_state FETCH FIRST 3 ROWS ONLY</code></pre></details>
-<details class="sqltoggle"><summary>query — 3 rows — 954 ms</summary><pre><code>SELECT period_type, MIN(period_end) mn, MAX(period_end) mx, COUNT(*) n FROM health.cdc_covid_death_rates_state GROUP BY period_type</code></pre></details>
-<details class="sqltoggle"><summary>query — 52 rows — 534 ms</summary><pre><code>WITH c AS (SELECT state_name, jurisdiction, period_end, age_adjusted_rate aa, crude_rate cr, covid_deaths d FROM health.cdc_covid_death_rates_state WHERE period_type='cumulative' AND geo_level='state' AND period_end IN ('2020-12-12','2021-04-17','2021-06-26','2026-09-12'))
-SELECT jurisdiction,
- MAX(CASE WHEN period_end='2020-12-12' THEN aa END) aa_pre, MAX(CASE WHEN period_end='2021-04-17' THEN aa END) aa_apr21,
- MAX(CASE WHEN period_end='2021-06-26' THEN aa END) aa_jun21, MAX(CASE WHEN period_end='2026-09-12' THEN aa END) aa_tot,
- MAX(CASE WHEN period_end='2026-09-12' THEN d END) d_tot
-FROM c GROUP BY jurisdiction ORDER BY aa_tot DESC</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 680 ms</summary><pre><code>WITH c AS (SELECT jurisdiction j, MAX(CASE WHEN period_end='2020-12-12' THEN age_adjusted_rate END) p1, MAX(CASE WHEN period_end='2021-04-17' THEN age_adjusted_rate END) p2, MAX(CASE WHEN period_end='2021-06-26' THEN age_adjusted_rate END) p3, MAX(CASE WHEN period_end='2026-09-12' THEN age_adjusted_rate END) t FROM health.cdc_covid_death_rates_state WHERE period_type='cumulative' AND geo_level='state' AND period_end IN ('2020-12-12','2021-04-17','2021-06-26','2026-09-12') AND jurisdiction&lt;&gt;'Puerto Rico' GROUP BY jurisdiction)
-SELECT COUNT(*) n, MIN(t) tmin, MAX(t) tmax, AVG(t) tmean, stddev_samp(t) tsd, median(t) tmed,
- MIN(p1) p1min, MAX(p1) p1max, AVG(p1) p1mean, stddev_samp(p1) p1sd,
- stddev_samp(t-p1) post1sd, AVG(t-p1) post1mean, MIN(t-p1) post1min, MAX(t-p1) post1max, corr(p1,t-p1) c1,
- covar_samp(p1,t)/var_samp(t) shpre1, covar_samp(t-p1,t)/var_samp(t) shpost1, corr(p1,t) ctot1,
- AVG(p2) p2mean, stddev_samp(p2) p2sd, covar_samp(p2,t)/var_samp(t) shpre2, corr(p2,t-p2) c2, stddev_samp(t-p2) post2sd,
- AVG(p3) p3mean, stddev_samp(p3) p3sd, covar_samp(p3,t)/var_samp(t) shpre3, corr(p3,t-p3) c3, stddev_samp(t-p3) post3sd
-FROM c</code></pre></details>
+<p>25 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 4 rows — 1626 ms</summary><pre><code>SELECT * FROM health.cdc_covid_death_rates_state WHERE period_type='cumulative' AND period_end IN ('2020-12-12','2021-04-03','2021-04-17') FETCH FIRST 4 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 3 rows — 539 ms</summary><pre><code>SELECT period_type, MIN(period_end) mn, MAX(period_end) mx, COUNT(*) n, COUNT(DISTINCT period_end) np FROM health.cdc_covid_death_rates_state GROUP BY period_type</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 1 ms</summary><pre><code>SELECT jurisdiction AS st,
+ MAX(CASE WHEN period_end='2020-12-12' THEN age_adjusted_rate END) a_dec20,
+ MAX(CASE WHEN period_end='2021-04-03' THEN age_adjusted_rate END) a_apr03,
+ MAX(CASE WHEN period_end='2021-04-17' THEN age_adjusted_rate END) a_apr17,
+ MAX(CASE WHEN period_end='2022-07-30' THEN age_adjusted_rate END) a_jul22,
+ MAX(CASE WHEN period_end='2023-05-13' THEN age_adjusted_rate END) a_may23,
+ MAX(CASE WHEN period_end='2026-09-12' THEN age_adjusted_rate END) a_fin,
+ MAX(CASE WHEN period_end='2020-12-12' THEN crude_rate END) c_dec20,
+ MAX(CASE WHEN period_end='2021-04-17' THEN crude_rate END) c_apr17,
+ MAX(CASE WHEN period_end='2026-09-12' THEN crude_rate END) c_fin
+FROM health.cdc_covid_death_rates_state
+WHERE geo_level='state' AND period_type='cumulative' AND jurisdiction &lt;&gt; 'Puerto Rico'
+GROUP BY jurisdiction</code></pre></details>
+<details class="sqltoggle"><summary>query — 51 rows — 917 ms</summary><pre><code>WITH cv AS (SELECT jurisdiction AS st,
+ MAX(CASE WHEN period_end='2020-12-12' THEN age_adjusted_rate END) a_dec20,
+ MAX(CASE WHEN period_end='2021-04-03' THEN age_adjusted_rate END) a_apr03,
+ MAX(CASE WHEN period_end='2021-04-17' THEN age_adjusted_rate END) a_apr17,
+ MAX(CASE WHEN period_end='2022-07-30' THEN age_adjusted_rate END) a_jul22,
+ MAX(CASE WHEN period_end='2023-05-13' THEN age_adjusted_rate END) a_may23,
+ MAX(CASE WHEN period_end='2026-09-12' THEN age_adjusted_rate END) a_fin,
+ MAX(CASE WHEN period_end='2020-12-12' THEN crude_rate END) c_dec20,
+ MAX(CASE WHEN period_end='2021-04-17' THEN crude_rate END) c_apr17,
+ MAX(CASE WHEN period_end='2026-09-12' THEN crude_rate END) c_fin
+FROM health.cdc_covid_death_rates_state
+WHERE geo_level='state' AND period_type='cumulative' AND jurisdiction &lt;&gt; 'Puerto Rico'
+GROUP BY jurisdiction) SELECT * FROM cv ORDER BY a_fin DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 3 rows — 1640 ms</summary><pre><code>SELECT * FROM health.cdc_mortality WHERE source_type='weekly' AND cause_name='All Cause' AND &quot;year&quot;='2019' FETCH FIRST 3 ROWS ONLY</code></pre></details>
+<details class="sqltoggle"><summary>query — 51 rows — 921 ms</summary><pre><code>WITH w AS (SELECT CASE WHEN state IN ('New York','New York City') THEN 'New York and New York City' ELSE state END st, &quot;year&quot; yr, week_ending_date wk, SUM(CAST(deaths AS DOUBLE)) d, COUNT(deaths) c FROM health.cdc_mortality WHERE source_type='weekly' AND cause_name='All Cause' AND &quot;year&quot; IN ('2017','2018','2019','2020','2021','2022') AND state NOT IN ('Puerto Rico','United States') GROUP BY CASE WHEN state IN ('New York','New York City') THEN 'New York and New York City' ELSE state END, &quot;year&quot;, week_ending_date)
+SELECT st,
+ AVG(CASE WHEN yr IN ('2017','2018','2019') THEN d END) base_wk,
+ AVG(CASE WHEN yr='2020' THEN d END) wk2020,
+ AVG(CASE WHEN yr IN ('2021','2022') THEN d END) wk2122,
+ COUNT(*) n_weeks, MIN(c) min_parts
+FROM w GROUP BY st ORDER BY st</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT c.st, c.a_dec20 AS p1, c.a_apr17 AS p2, c.a_apr03 AS p2b, c.a_jul22 AS j22, c.a_may23 AS m23, c.a_fin AS fin, c.c_dec20 AS cp1, c.c_apr17 AS cp2, c.c_fin AS cfin, c.a_fin - c.a_dec20 AS q1, c.a_fin - c.a_apr17 AS q2, v.dose1, v.full_all, v.full65 FROM cv c JOIN (VALUES ('Alabama',58.4,47.6,79.6),('Alaska',65.0,56.3,84.2),('Arizona',67.2,56.9,83.5),('Arkansas',62.7,51.2,78.3),('California',82.6,66.0,86.7),('Colorado',74.4,66.1,89.1),('Connecticut',88.4,74.5,94.6),('Delaware',76.5,64.1,92.8),('District of Columbia',88.3,67.5,88.7),('Florida',74.4,63.3,88.9),('Georgia',61.2,51.0,80.6),('Hawaii',87.8,63.5,90.0),('Idaho',52.1,46.2,84.7),('Illinois',72.4,64.3,87.0),('Indiana',57.8,51.9,85.6),('Iowa',64.8,58.9,91.5),('Kansas',69.2,56.9,88.2),('Kentucky',62.4,54.2,84.4),('Louisiana',57.3,50.2,84.8),('Maine',85.7,75.7,95.0),('Maryland',80.3,70.3,92.4),('Massachusetts',90.5,74.5,92.8),('Michigan',63.4,56.7,86.3),('Minnesota',71.3,65.4,94.7),('Mississippi',55.3,48.1,81.7),('Missouri',62.2,53.0,82.3),('Montana',62.0,54.0,84.2),('Nebraska',66.3,59.8,90.3),('Nevada',69.4,56.4,81.2),('New Hampshire',95.0,67.1,92.4),('New Jersey',83.5,70.4,89.9),('New Mexico',80.5,66.2,91.0),('New York and New York City',83.8,71.7,88.7),('North Carolina',76.2,56.7,84.7),('North Dakota',62.1,52.5,84.5),('Ohio',60.4,55.2,86.1),('Oklahoma',65.9,53.4,84.4),('Oregon',74.0,66.4,89.2),('Pennsylvania',78.0,63.7,90.9),('Rhode Island',88.7,76.3,95.0),('South Carolina',62.7,53.1,85.1),('South Dakota',70.8,57.0,91.5),('Tennessee',58.6,51.3,82.7),('Texas',66.7,56.9,84.3),('Utah',67.3,58.7,90.2),('Vermont',89.2,77.3,95.0),('Virginia',78.9,67.9,89.9),('Washington',75.6,67.9,91.6),('West Virginia',61.8,55.0,82.8),('Wisconsin',68.1,61.9,93.4),('Wyoming',55.8,47.5,82.1)) AS v(st, dose1, full_all, full65) ON c.st = v.st</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT c.st, c.a_dec20 AS p1, c.a_apr17 AS p2, c.a_apr03 AS p2b, c.a_jul22 AS j22, c.a_may23 AS m23, c.a_fin AS fin, c.c_dec20 AS cp1, c.c_apr17 AS cp2, c.c_fin AS cfin, c.a_fin - c.a_dec20 AS q1, c.a_fin - c.a_apr17 AS q2, v.dose1, v.full_all, v.full65 FROM cv c JOIN (VALUES ('Alabama',58.4,47.6,79.6),('Alaska',65.0,56.3,84.2),('Arizona',67.2,56.9,83.5),('Arkansas',62.7,51.2,78.3),('California',82.6,66.0,86.7),('Colorado',74.4,66.1,89.1),('Connecticut',88.4,74.5,94.6),('Delaware',76.5,64.1,92.8),('District of Columbia',88.3,67.5,88.7),('Florida',74.4,63.3,88.9),('Georgia',61.2,51.0,80.6),('Hawaii',87.8,63.5,90.0),('Idaho',52.1,46.2,84.7),('Illinois',72.4,64.3,87.0),('Indiana',57.8,51.9,85.6),('Iowa',64.8,58.9,91.5),('Kansas',69.2,56.9,88.2),('Kentucky',62.4,54.2,84.4),('Louisiana',57.3,50.2,84.8),('Maine',85.7,75.7,95.0),('Maryland',80.3,70.3,92.4),('Massachusetts',90.5,74.5,92.8),('Michigan',63.4,56.7,86.3),('Minnesota',71.3,65.4,94.7),('Mississippi',55.3,48.1,81.7),('Missouri',62.2,53.0,82.3),('Montana',62.0,54.0,84.2),('Nebraska',66.3,59.8,90.3),('Nevada',69.4,56.4,81.2),('New Hampshire',95.0,67.1,92.4),('New Jersey',83.5,70.4,89.9),('New Mexico',80.5,66.2,91.0),('New York and New York City',83.8,71.7,88.7),('North Carolina',76.2,56.7,84.7),('North Dakota',62.1,52.5,84.5),('Ohio',60.4,55.2,86.1),('Oklahoma',65.9,53.4,84.4),('Oregon',74.0,66.4,89.2),('Pennsylvania',78.0,63.7,90.9),('Rhode Island',88.7,76.3,95.0),('South Carolina',62.7,53.1,85.1),('South Dakota',70.8,57.0,91.5),('Tennessee',58.6,51.3,82.7),('Texas',66.7,56.9,84.3),('Utah',67.3,58.7,90.2),('Vermont',89.2,77.3,95.0),('Virginia',78.9,67.9,89.9),('Washington',75.6,67.9,91.6),('West Virginia',61.8,55.0,82.8),('Wisconsin',68.1,61.9,93.4),('Wyoming',55.8,47.5,82.1)) AS v(st, dose1, full_all, full65) ON TRIM(c.st) = TRIM(v.st)</code></pre></details>
+<details class="sqltoggle"><summary>query — 36 rows — 5752 ms</summary><pre><code>WITH d AS (WITH cv AS (SELECT jurisdiction AS st,
+ MAX(CASE WHEN period_end='2020-12-12' THEN age_adjusted_rate END) a_dec20,
+ MAX(CASE WHEN period_end='2021-04-03' THEN age_adjusted_rate END) a_apr03,
+ MAX(CASE WHEN period_end='2021-04-17' THEN age_adjusted_rate END) a_apr17,
+ MAX(CASE WHEN period_end='2022-07-30' THEN age_adjusted_rate END) a_jul22,
+ MAX(CASE WHEN period_end='2023-05-13' THEN age_adjusted_rate END) a_may23,
+ MAX(CASE WHEN period_end='2026-09-12' THEN age_adjusted_rate END) a_fin,
+ MAX(CASE WHEN period_end='2020-12-12' THEN crude_rate END) c_dec20,
+ MAX(CASE WHEN period_end='2021-04-17' THEN crude_rate END) c_apr17,
+ MAX(CASE WHEN period_end='2026-09-12' THEN crude_rate END) c_fin
+FROM health.cdc_covid_death_rates_state
+WHERE geo_level='state' AND period_type='cumulative' AND jurisdiction &lt;&gt; 'Puerto Rico'
+GROUP BY jurisdiction) SELECT c.st, c.a_dec20 AS p1, c.a_apr17 AS p2, c.a_apr03 AS p2b, c.a_jul22 AS j22, c.a_may23 AS m23, c.a_fin AS fin, c.c_dec20 AS cp1, c.c_apr17 AS cp2, c.c_fin AS cfin, c.a_fin - c.a_dec20 AS q1, c.a_fin - c.a_apr17 AS q2, v.dose1, v.full_all, v.full65 FROM cv c JOIN (VALUES ('Alabama',58.4,47.6,79.6),('Alaska',65.0,56.3,84.2),('Arizona',67.2,56.9,83.5),('Arkansas',62.7,51.2,78.3),('California',82.6,66.0,86.7),('Colorado',74.4,66.1,89.1),('Connecticut',88.4,74.5,94.6),('Delaware',76.5,64.1,92.8),('District of Columbia',88.3,67.5,88.7),('Florida',74.4,63.3,88.9),('Georgia',61.2,51.0,80.6),('Hawaii',87.8,63.5,90.0),('Idaho',52.1,46.2,84.7),('Illinois',72.4,64.3,87.0),('Indiana',57.8,51.9,85.6),('Iowa',64.8,58.9,91.5),('Kansas',69.2,56.9,88.2),('Kentucky',62.4,54.2,84.4),('Louisiana',57.3,50.2,84.8),('Maine',85.7,75.7,95.0),('Maryland',80.3,70.3,92.4),('Massachusetts',90.5,74.5,92.8),('Michigan',63.4,56.7,86.3),('Minnesota',71.3,65.4,94.7),('Mississippi',55.3,48.1,81.7),('Missouri',62.2,53.0,82.3),('Montana',62.0,54.0,84.2),('Nebraska',66.3,59.8,90.3),('Nevada',69.4,56.4,81.2),('New Hampshire',95.0,67.1,92.4),('New Jersey',83.5,70.4,89.9),('New Mexico',80.5,66.2,91.0),('New York and New York City',83.8,71.7,88.7),('North Carolina',76.2,56.7,84.7),('North Dakota',62.1,52.5,84.5),('Ohio',60.4,55.2,86.1),('Oklahoma',65.9,53.4,84.4),('Oregon',74.0,66.4,89.2),('Pennsylvania',78.0,63.7,90.9),('Rhode Island',88.7,76.3,95.0),('South Carolina',62.7,53.1,85.1),('South Dakota',70.8,57.0,91.5),('Tennessee',58.6,51.3,82.7),('Texas',66.7,56.9,84.3),('Utah',67.3,58.7,90.2),('Vermont',89.2,77.3,95.0),('Virginia',78.9,67.9,89.9),('Washington',75.6,67.9,91.6),('West Virginia',61.8,55.0,82.8),('Wisconsin',68.1,61.9,93.4),('Wyoming',55.8,47.5,82.1)) AS v(st, dose1, full_all, full65) ON TRIM(c.st) = TRIM(v.st)), l AS (
+ SELECT 'A dec20' cut, st, p1 pre, fin tot FROM d UNION ALL
+ SELECT 'B apr03', st, p2b, fin FROM d UNION ALL
+ SELECT 'C apr17', st, p2, fin FROM d UNION ALL
+ SELECT 'D dec20 to Jul22', st, p1, j22 FROM d UNION ALL
+ SELECT 'E apr17 to Jul22', st, p2, j22 FROM d UNION ALL
+ SELECT 'F dec20 to May23', st, p1, m23 FROM d UNION ALL
+ SELECT 'G apr17 to May23', st, p2, m23 FROM d UNION ALL
+ SELECT 'H crude dec20', st, cp1, cfin FROM d UNION ALL
+ SELECT 'I crude apr17', st, cp2, cfin FROM d),
+s AS (
+ SELECT cut, 'all 51' smp, st, pre, tot FROM l UNION ALL
+ SELECT cut, 'no DC', st, pre, tot FROM l WHERE TRIM(st) &lt;&gt; 'District of Columbia' UNION ALL
+ SELECT cut, 'no NJ, NY', st, pre, tot FROM l WHERE TRIM(st) NOT IN ('New Jersey','New York and New York City') UNION ALL
+ SELECT cut, 'no HI, VT', st, pre, tot FROM l WHERE TRIM(st) NOT IN ('Hawaii','Vermont'))
+SELECT cut, smp, COUNT(*) n, var_samp(pre)/var_samp(tot) v_pre, var_samp(tot-pre)/var_samp(tot) v_post, 2*covar_samp(pre,tot-pre)/var_samp(tot) cov2, covar_samp(pre,tot)/var_samp(tot) share_pre, corr(pre,tot-pre) r_pre_post, corr(pre,tot) r_pre_tot,
+ AVG(pre) mean_pre, AVG(tot-pre) mean_post, stddev_samp(pre) sd_pre, stddev_samp(tot-pre) sd_post, stddev_samp(tot) sd_tot, MAX(pre)/MIN(pre) ratio_pre, MAX(tot-pre)/MIN(tot-pre) ratio_post, MAX(tot)/MIN(tot) ratio_tot
+FROM s GROUP BY cut, smp ORDER BY cut, smp</code></pre></details>
+<details class="sqltoggle"><summary>sensitivity_analysis — 873 ms</summary><pre><code>WITH d AS (WITH cv AS (SELECT jurisdiction AS st,
+ MAX(CASE WHEN period_end='2020-12-12' THEN age_adjusted_rate END) a_dec20,
+ MAX(CASE WHEN period_end='2021-04-03' THEN age_adjusted_rate END) a_apr03,
+ MAX(CASE WHEN period_end='2021-04-17' THEN age_adjusted_rate END) a_apr17,
+ MAX(CASE WHEN period_end='2022-07-30' THEN age_adjusted_rate END) a_jul22,
+ MAX(CASE WHEN period_end='2023-05-13' THEN age_adjusted_rate END) a_may23,
+ MAX(CASE WHEN period_end='2026-09-12' THEN age_adjusted_rate END) a_fin,
+ MAX(CASE WHEN period_end='2020-12-12' THEN crude_rate END) c_dec20,
+ MAX(CASE WHEN period_end='2021-04-17' THEN crude_rate END) c_apr17,
+ MAX(CASE WHEN period_end='2026-09-12' THEN crude_rate END) c_fin
+FROM health.cdc_covid_death_rates_state
+WHERE geo_level='state' AND period_type='cumulative' AND jurisdiction &lt;&gt; 'Puerto Rico'
+GROUP BY jurisdiction) SELECT c.st, c.a_dec20 AS p1, c.a_apr17 AS p2, c.a_apr03 AS p2b, c.a_jul22 AS j22, c.a_may23 AS m23, c.a_fin AS fin, c.c_dec20 AS cp1, c.c_apr17 AS cp2, c.c_fin AS cfin, c.a_fin - c.a_dec20 AS q1, c.a_fin - c.a_apr17 AS q2, v.dose1, v.full_all, v.full65 FROM cv c JOIN (VALUES ('Alabama',58.4,47.6,79.6),('Alaska',65.0,56.3,84.2),('Arizona',67.2,56.9,83.5),('Arkansas',62.7,51.2,78.3),('California',82.6,66.0,86.7),('Colorado',74.4,66.1,89.1),('Connecticut',88.4,74.5,94.6),('Delaware',76.5,64.1,92.8),('District of Columbia',88.3,67.5,88.7),('Florida',74.4,63.3,88.9),('Georgia',61.2,51.0,80.6),('Hawaii',87.8,63.5,90.0),('Idaho',52.1,46.2,84.7),('Illinois',72.4,64.3,87.0),('Indiana',57.8,51.9,85.6),('Iowa',64.8,58.9,91.5),('Kansas',69.2,56.9,88.2),('Kentucky',62.4,54.2,84.4),('Louisiana',57.3,50.2,84.8),('Maine',85.7,75.7,95.0),('Maryland',80.3,70.3,92.4),('Massachusetts',90.5,74.5,92.8),('Michigan',63.4,56.7,86.3),('Minnesota',71.3,65.4,94.7),('Mississippi',55.3,48.1,81.7),('Missouri',62.2,53.0,82.3),('Montana',62.0,54.0,84.2),('Nebraska',66.3,59.8,90.3),('Nevada',69.4,56.4,81.2),('New Hampshire',95.0,67.1,92.4),('New Jersey',83.5,70.4,89.9),('New Mexico',80.5,66.2,91.0),('New York and New York City',83.8,71.7,88.7),('North Carolina',76.2,56.7,84.7),('North Dakota',62.1,52.5,84.5),('Ohio',60.4,55.2,86.1),('Oklahoma',65.9,53.4,84.4),('Oregon',74.0,66.4,89.2),('Pennsylvania',78.0,63.7,90.9),('Rhode Island',88.7,76.3,95.0),('South Carolina',62.7,53.1,85.1),('South Dakota',70.8,57.0,91.5),('Tennessee',58.6,51.3,82.7),('Texas',66.7,56.9,84.3),('Utah',67.3,58.7,90.2),('Vermont',89.2,77.3,95.0),('Virginia',78.9,67.9,89.9),('Washington',75.6,67.9,91.6),('West Virginia',61.8,55.0,82.8),('Wisconsin',68.1,61.9,93.4),('Wyoming',55.8,47.5,82.1)) AS v(st, dose1, full_all, full65) ON TRIM(c.st) = TRIM(v.st)) SELECT st, p1, fin FROM d</code></pre></details>
+<details class="sqltoggle"><summary>sensitivity_analysis — 1058 ms</summary><pre><code>WITH d AS (WITH cv AS (SELECT jurisdiction AS st,
+ MAX(CASE WHEN period_end='2020-12-12' THEN age_adjusted_rate END) a_dec20,
+ MAX(CASE WHEN period_end='2021-04-03' THEN age_adjusted_rate END) a_apr03,
+ MAX(CASE WHEN period_end='2021-04-17' THEN age_adjusted_rate END) a_apr17,
+ MAX(CASE WHEN period_end='2022-07-30' THEN age_adjusted_rate END) a_jul22,
+ MAX(CASE WHEN period_end='2023-05-13' THEN age_adjusted_rate END) a_may23,
+ MAX(CASE WHEN period_end='2026-09-12' THEN age_adjusted_rate END) a_fin,
+ MAX(CASE WHEN period_end='2020-12-12' THEN crude_rate END) c_dec20,
+ MAX(CASE WHEN period_end='2021-04-17' THEN crude_rate END) c_apr17,
+ MAX(CASE WHEN period_end='2026-09-12' THEN crude_rate END) c_fin
+FROM health.cdc_covid_death_rates_state
+WHERE geo_level='state' AND period_type='cumulative' AND jurisdiction &lt;&gt; 'Puerto Rico'
+GROUP BY jurisdiction) SELECT c.st, c.a_dec20 AS p1, c.a_apr17 AS p2, c.a_apr03 AS p2b, c.a_jul22 AS j22, c.a_may23 AS m23, c.a_fin AS fin, c.c_dec20 AS cp1, c.c_apr17 AS cp2, c.c_fin AS cfin, c.a_fin - c.a_dec20 AS q1, c.a_fin - c.a_apr17 AS q2, v.dose1, v.full_all, v.full65 FROM cv c JOIN (VALUES ('Alabama',58.4,47.6,79.6),('Alaska',65.0,56.3,84.2),('Arizona',67.2,56.9,83.5),('Arkansas',62.7,51.2,78.3),('California',82.6,66.0,86.7),('Colorado',74.4,66.1,89.1),('Connecticut',88.4,74.5,94.6),('Delaware',76.5,64.1,92.8),('District of Columbia',88.3,67.5,88.7),('Florida',74.4,63.3,88.9),('Georgia',61.2,51.0,80.6),('Hawaii',87.8,63.5,90.0),('Idaho',52.1,46.2,84.7),('Illinois',72.4,64.3,87.0),('Indiana',57.8,51.9,85.6),('Iowa',64.8,58.9,91.5),('Kansas',69.2,56.9,88.2),('Kentucky',62.4,54.2,84.4),('Louisiana',57.3,50.2,84.8),('Maine',85.7,75.7,95.0),('Maryland',80.3,70.3,92.4),('Massachusetts',90.5,74.5,92.8),('Michigan',63.4,56.7,86.3),('Minnesota',71.3,65.4,94.7),('Mississippi',55.3,48.1,81.7),('Missouri',62.2,53.0,82.3),('Montana',62.0,54.0,84.2),('Nebraska',66.3,59.8,90.3),('Nevada',69.4,56.4,81.2),('New Hampshire',95.0,67.1,92.4),('New Jersey',83.5,70.4,89.9),('New Mexico',80.5,66.2,91.0),('New York and New York City',83.8,71.7,88.7),('North Carolina',76.2,56.7,84.7),('North Dakota',62.1,52.5,84.5),('Ohio',60.4,55.2,86.1),('Oklahoma',65.9,53.4,84.4),('Oregon',74.0,66.4,89.2),('Pennsylvania',78.0,63.7,90.9),('Rhode Island',88.7,76.3,95.0),('South Carolina',62.7,53.1,85.1),('South Dakota',70.8,57.0,91.5),('Tennessee',58.6,51.3,82.7),('Texas',66.7,56.9,84.3),('Utah',67.3,58.7,90.2),('Vermont',89.2,77.3,95.0),('Virginia',78.9,67.9,89.9),('Washington',75.6,67.9,91.6),('West Virginia',61.8,55.0,82.8),('Wisconsin',68.1,61.9,93.4),('Wyoming',55.8,47.5,82.1)) AS v(st, dose1, full_all, full65) ON TRIM(c.st) = TRIM(v.st)) SELECT st, p2, fin FROM d</code></pre></details>
+<details class="sqltoggle"><summary>robust_regression — 854 ms</summary><pre><code>WITH d AS (WITH cv AS (SELECT jurisdiction AS st,
+ MAX(CASE WHEN period_end='2020-12-12' THEN age_adjusted_rate END) a_dec20,
+ MAX(CASE WHEN period_end='2021-04-03' THEN age_adjusted_rate END) a_apr03,
+ MAX(CASE WHEN period_end='2021-04-17' THEN age_adjusted_rate END) a_apr17,
+ MAX(CASE WHEN period_end='2022-07-30' THEN age_adjusted_rate END) a_jul22,
+ MAX(CASE WHEN period_end='2023-05-13' THEN age_adjusted_rate END) a_may23,
+ MAX(CASE WHEN period_end='2026-09-12' THEN age_adjusted_rate END) a_fin,
+ MAX(CASE WHEN period_end='2020-12-12' THEN crude_rate END) c_dec20,
+ MAX(CASE WHEN period_end='2021-04-17' THEN crude_rate END) c_apr17,
+ MAX(CASE WHEN period_end='2026-09-12' THEN crude_rate END) c_fin
+FROM health.cdc_covid_death_rates_state
+WHERE geo_level='state' AND period_type='cumulative' AND jurisdiction &lt;&gt; 'Puerto Rico'
+GROUP BY jurisdiction) SELECT c.st, c.a_dec20 AS p1, c.a_apr17 AS p2, c.a_apr03 AS p2b, c.a_jul22 AS j22, c.a_may23 AS m23, c.a_fin AS fin, c.c_dec20 AS cp1, c.c_apr17 AS cp2, c.c_fin AS cfin, c.a_fin - c.a_dec20 AS q1, c.a_fin - c.a_apr17 AS q2, v.dose1, v.full_all, v.full65 FROM cv c JOIN (VALUES ('Alabama',58.4,47.6,79.6),('Alaska',65.0,56.3,84.2),('Arizona',67.2,56.9,83.5),('Arkansas',62.7,51.2,78.3),('California',82.6,66.0,86.7),('Colorado',74.4,66.1,89.1),('Connecticut',88.4,74.5,94.6),('Delaware',76.5,64.1,92.8),('District of Columbia',88.3,67.5,88.7),('Florida',74.4,63.3,88.9),('Georgia',61.2,51.0,80.6),('Hawaii',87.8,63.5,90.0),('Idaho',52.1,46.2,84.7),('Illinois',72.4,64.3,87.0),('Indiana',57.8,51.9,85.6),('Iowa',64.8,58.9,91.5),('Kansas',69.2,56.9,88.2),('Kentucky',62.4,54.2,84.4),('Louisiana',57.3,50.2,84.8),('Maine',85.7,75.7,95.0),('Maryland',80.3,70.3,92.4),('Massachusetts',90.5,74.5,92.8),('Michigan',63.4,56.7,86.3),('Minnesota',71.3,65.4,94.7),('Mississippi',55.3,48.1,81.7),('Missouri',62.2,53.0,82.3),('Montana',62.0,54.0,84.2),('Nebraska',66.3,59.8,90.3),('Nevada',69.4,56.4,81.2),('New Hampshire',95.0,67.1,92.4),('New Jersey',83.5,70.4,89.9),('New Mexico',80.5,66.2,91.0),('New York and New York City',83.8,71.7,88.7),('North Carolina',76.2,56.7,84.7),('North Dakota',62.1,52.5,84.5),('Ohio',60.4,55.2,86.1),('Oklahoma',65.9,53.4,84.4),('Oregon',74.0,66.4,89.2),('Pennsylvania',78.0,63.7,90.9),('Rhode Island',88.7,76.3,95.0),('South Carolina',62.7,53.1,85.1),('South Dakota',70.8,57.0,91.5),('Tennessee',58.6,51.3,82.7),('Texas',66.7,56.9,84.3),('Utah',67.3,58.7,90.2),('Vermont',89.2,77.3,95.0),('Virginia',78.9,67.9,89.9),('Washington',75.6,67.9,91.6),('West Virginia',61.8,55.0,82.8),('Wisconsin',68.1,61.9,93.4),('Wyoming',55.8,47.5,82.1)) AS v(st, dose1, full_all, full65) ON TRIM(c.st) = TRIM(v.st)) SELECT p1, p2, fin FROM d</code></pre></details>
+<details class="sqltoggle"><summary>robust_regression — 888 ms</summary><pre><code>WITH d AS (WITH cv AS (SELECT jurisdiction AS st,
+ MAX(CASE WHEN period_end='2020-12-12' THEN age_adjusted_rate END) a_dec20,
+ MAX(CASE WHEN period_end='2021-04-03' THEN age_adjusted_rate END) a_apr03,
+ MAX(CASE WHEN period_end='2021-04-17' THEN age_adjusted_rate END) a_apr17,
+ MAX(CASE WHEN period_end='2022-07-30' THEN age_adjusted_rate END) a_jul22,
+ MAX(CASE WHEN period_end='2023-05-13' THEN age_adjusted_rate END) a_may23,
+ MAX(CASE WHEN period_end='2026-09-12' THEN age_adjusted_rate END) a_fin,
+ MAX(CASE WHEN period_end='2020-12-12' THEN crude_rate END) c_dec20,
+ MAX(CASE WHEN period_end='2021-04-17' THEN crude_rate END) c_apr17,
+ MAX(CASE WHEN period_end='2026-09-12' THEN crude_rate END) c_fin
+FROM health.cdc_covid_death_rates_state
+WHERE geo_level='state' AND period_type='cumulative' AND jurisdiction &lt;&gt; 'Puerto Rico'
+GROUP BY jurisdiction) SELECT c.st, c.a_dec20 AS p1, c.a_apr17 AS p2, c.a_apr03 AS p2b, c.a_jul22 AS j22, c.a_may23 AS m23, c.a_fin AS fin, c.c_dec20 AS cp1, c.c_apr17 AS cp2, c.c_fin AS cfin, c.a_fin - c.a_dec20 AS q1, c.a_fin - c.a_apr17 AS q2, v.dose1, v.full_all, v.full65 FROM cv c JOIN (VALUES ('Alabama',58.4,47.6,79.6),('Alaska',65.0,56.3,84.2),('Arizona',67.2,56.9,83.5),('Arkansas',62.7,51.2,78.3),('California',82.6,66.0,86.7),('Colorado',74.4,66.1,89.1),('Connecticut',88.4,74.5,94.6),('Delaware',76.5,64.1,92.8),('District of Columbia',88.3,67.5,88.7),('Florida',74.4,63.3,88.9),('Georgia',61.2,51.0,80.6),('Hawaii',87.8,63.5,90.0),('Idaho',52.1,46.2,84.7),('Illinois',72.4,64.3,87.0),('Indiana',57.8,51.9,85.6),('Iowa',64.8,58.9,91.5),('Kansas',69.2,56.9,88.2),('Kentucky',62.4,54.2,84.4),('Louisiana',57.3,50.2,84.8),('Maine',85.7,75.7,95.0),('Maryland',80.3,70.3,92.4),('Massachusetts',90.5,74.5,92.8),('Michigan',63.4,56.7,86.3),('Minnesota',71.3,65.4,94.7),('Mississippi',55.3,48.1,81.7),('Missouri',62.2,53.0,82.3),('Montana',62.0,54.0,84.2),('Nebraska',66.3,59.8,90.3),('Nevada',69.4,56.4,81.2),('New Hampshire',95.0,67.1,92.4),('New Jersey',83.5,70.4,89.9),('New Mexico',80.5,66.2,91.0),('New York and New York City',83.8,71.7,88.7),('North Carolina',76.2,56.7,84.7),('North Dakota',62.1,52.5,84.5),('Ohio',60.4,55.2,86.1),('Oklahoma',65.9,53.4,84.4),('Oregon',74.0,66.4,89.2),('Pennsylvania',78.0,63.7,90.9),('Rhode Island',88.7,76.3,95.0),('South Carolina',62.7,53.1,85.1),('South Dakota',70.8,57.0,91.5),('Tennessee',58.6,51.3,82.7),('Texas',66.7,56.9,84.3),('Utah',67.3,58.7,90.2),('Vermont',89.2,77.3,95.0),('Virginia',78.9,67.9,89.9),('Washington',75.6,67.9,91.6),('West Virginia',61.8,55.0,82.8),('Wisconsin',68.1,61.9,93.4),('Wyoming',55.8,47.5,82.1)) AS v(st, dose1, full_all, full65) ON TRIM(c.st) = TRIM(v.st)) SELECT p1, p2, fin FROM d</code></pre></details>
+<details class="sqltoggle"><summary>define_dataset — 0 ms</summary><pre><code>SELECT w.st, AVG(CASE WHEN w.yr='2020' THEN w.n END)/AVG(CASE WHEN w.yr IN ('2017','2018','2019') THEN w.n END) - 1 AS ex20, AVG(CASE WHEN w.yr IN ('2021','2022') THEN w.n END)/AVG(CASE WHEN w.yr IN ('2017','2018','2019') THEN w.n END) - 1 AS ex2122, AVG(CASE WHEN w.yr IN ('2020','2021','2022') THEN w.n END)/AVG(CASE WHEN w.yr IN ('2017','2018','2019') THEN w.n END) - 1 AS exall FROM (SELECT CASE WHEN state IN ('New York','New York City') THEN 'New York and New York City' ELSE state END AS st, &quot;year&quot; AS yr, week_ending_date AS wk, SUM(CAST(deaths AS DOUBLE)) AS n FROM health.cdc_mortality WHERE source_type='weekly' AND cause_name='All Cause' AND &quot;year&quot; IN ('2017','2018','2019','2020','2021','2022') AND state NOT IN ('Puerto Rico','United States') GROUP BY CASE WHEN state IN ('New York','New York City') THEN 'New York and New York City' ELSE state END, &quot;year&quot;, week_ending_date) w GROUP BY w.st</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 803 ms</summary><pre><code>WITH d AS (WITH cv AS (SELECT jurisdiction AS st,
+ MAX(CASE WHEN period_end='2020-12-12' THEN age_adjusted_rate END) a_dec20,
+ MAX(CASE WHEN period_end='2021-04-03' THEN age_adjusted_rate END) a_apr03,
+ MAX(CASE WHEN period_end='2021-04-17' THEN age_adjusted_rate END) a_apr17,
+ MAX(CASE WHEN period_end='2022-07-30' THEN age_adjusted_rate END) a_jul22,
+ MAX(CASE WHEN period_end='2023-05-13' THEN age_adjusted_rate END) a_may23,
+ MAX(CASE WHEN period_end='2026-09-12' THEN age_adjusted_rate END) a_fin,
+ MAX(CASE WHEN period_end='2020-12-12' THEN crude_rate END) c_dec20,
+ MAX(CASE WHEN period_end='2021-04-17' THEN crude_rate END) c_apr17,
+ MAX(CASE WHEN period_end='2026-09-12' THEN crude_rate END) c_fin
+FROM health.cdc_covid_death_rates_state
+WHERE geo_level='state' AND period_type='cumulative' AND jurisdiction &lt;&gt; 'Puerto Rico'
+GROUP BY jurisdiction) SELECT c.st, c.a_dec20 AS p1, c.a_apr17 AS p2, c.a_apr03 AS p2b, c.a_jul22 AS j22, c.a_may23 AS m23, c.a_fin AS fin, c.c_dec20 AS cp1, c.c_apr17 AS cp2, c.c_fin AS cfin, c.a_fin - c.a_dec20 AS q1, c.a_fin - c.a_apr17 AS q2, v.dose1, v.full_all, v.full65 FROM cv c JOIN (VALUES ('Alabama',58.4,47.6,79.6),('Alaska',65.0,56.3,84.2),('Arizona',67.2,56.9,83.5),('Arkansas',62.7,51.2,78.3),('California',82.6,66.0,86.7),('Colorado',74.4,66.1,89.1),('Connecticut',88.4,74.5,94.6),('Delaware',76.5,64.1,92.8),('District of Columbia',88.3,67.5,88.7),('Florida',74.4,63.3,88.9),('Georgia',61.2,51.0,80.6),('Hawaii',87.8,63.5,90.0),('Idaho',52.1,46.2,84.7),('Illinois',72.4,64.3,87.0),('Indiana',57.8,51.9,85.6),('Iowa',64.8,58.9,91.5),('Kansas',69.2,56.9,88.2),('Kentucky',62.4,54.2,84.4),('Louisiana',57.3,50.2,84.8),('Maine',85.7,75.7,95.0),('Maryland',80.3,70.3,92.4),('Massachusetts',90.5,74.5,92.8),('Michigan',63.4,56.7,86.3),('Minnesota',71.3,65.4,94.7),('Mississippi',55.3,48.1,81.7),('Missouri',62.2,53.0,82.3),('Montana',62.0,54.0,84.2),('Nebraska',66.3,59.8,90.3),('Nevada',69.4,56.4,81.2),('New Hampshire',95.0,67.1,92.4),('New Jersey',83.5,70.4,89.9),('New Mexico',80.5,66.2,91.0),('New York and New York City',83.8,71.7,88.7),('North Carolina',76.2,56.7,84.7),('North Dakota',62.1,52.5,84.5),('Ohio',60.4,55.2,86.1),('Oklahoma',65.9,53.4,84.4),('Oregon',74.0,66.4,89.2),('Pennsylvania',78.0,63.7,90.9),('Rhode Island',88.7,76.3,95.0),('South Carolina',62.7,53.1,85.1),('South Dakota',70.8,57.0,91.5),('Tennessee',58.6,51.3,82.7),('Texas',66.7,56.9,84.3),('Utah',67.3,58.7,90.2),('Vermont',89.2,77.3,95.0),('Virginia',78.9,67.9,89.9),('Washington',75.6,67.9,91.6),('West Virginia',61.8,55.0,82.8),('Wisconsin',68.1,61.9,93.4),('Wyoming',55.8,47.5,82.1)) AS v(st, dose1, full_all, full65) ON TRIM(c.st) = TRIM(v.st)), ex AS (SELECT w.st, AVG(CASE WHEN w.yr='2020' THEN w.n END)/AVG(CASE WHEN w.yr IN ('2017','2018','2019') THEN w.n END) - 1 AS ex20, AVG(CASE WHEN w.yr IN ('2021','2022') THEN w.n END)/AVG(CASE WHEN w.yr IN ('2017','2018','2019') THEN w.n END) - 1 AS ex2122, AVG(CASE WHEN w.yr IN ('2020','2021','2022') THEN w.n END)/AVG(CASE WHEN w.yr IN ('2017','2018','2019') THEN w.n END) - 1 AS exall FROM (SELECT CASE WHEN state IN ('New York','New York City') THEN 'New York and New York City' ELSE state END AS st, &quot;year&quot; AS yr, week_ending_date AS wk, SUM(CAST(deaths AS DOUBLE)) AS n FROM health.cdc_mortality WHERE source_type='weekly' AND cause_name='All Cause' AND &quot;year&quot; IN ('2017','2018','2019','2020','2021','2022') AND state NOT IN ('Puerto Rico','United States') GROUP BY CASE WHEN state IN ('New York','New York City') THEN 'New York and New York City' ELSE state END, &quot;year&quot;, week_ending_date) w GROUP BY w.st) SELECT COUNT(*) n, corr(e.ex20,d.p1) r_ex20_p1, corr(e.ex2122, d.j22-d.p1) r_ex2122_post, corr(e.exall,d.j22) r_exall_j22, corr(e.ex20,e.ex2122) r_ex_pre_post, stddev_samp(e.ex20) sd20, stddev_samp(e.ex2122) sd2122, AVG(e.ex20) m20, AVG(e.ex2122) m2122, MIN(e.exall) mn, MAX(e.exall) mx FROM d JOIN ex e ON TRIM(d.st)=TRIM(e.st)</code></pre></details>
+<details class="sqltoggle"><summary>query — 51 rows — 1807 ms</summary><pre><code>WITH d AS (WITH cv AS (SELECT jurisdiction AS st,
+ MAX(CASE WHEN period_end='2020-12-12' THEN age_adjusted_rate END) a_dec20,
+ MAX(CASE WHEN period_end='2021-04-03' THEN age_adjusted_rate END) a_apr03,
+ MAX(CASE WHEN period_end='2021-04-17' THEN age_adjusted_rate END) a_apr17,
+ MAX(CASE WHEN period_end='2022-07-30' THEN age_adjusted_rate END) a_jul22,
+ MAX(CASE WHEN period_end='2023-05-13' THEN age_adjusted_rate END) a_may23,
+ MAX(CASE WHEN period_end='2026-09-12' THEN age_adjusted_rate END) a_fin,
+ MAX(CASE WHEN period_end='2020-12-12' THEN crude_rate END) c_dec20,
+ MAX(CASE WHEN period_end='2021-04-17' THEN crude_rate END) c_apr17,
+ MAX(CASE WHEN period_end='2026-09-12' THEN crude_rate END) c_fin
+FROM health.cdc_covid_death_rates_state
+WHERE geo_level='state' AND period_type='cumulative' AND jurisdiction &lt;&gt; 'Puerto Rico'
+GROUP BY jurisdiction) SELECT c.st, c.a_dec20 AS p1, c.a_apr17 AS p2, c.a_apr03 AS p2b, c.a_jul22 AS j22, c.a_may23 AS m23, c.a_fin AS fin, c.c_dec20 AS cp1, c.c_apr17 AS cp2, c.c_fin AS cfin, c.a_fin - c.a_dec20 AS q1, c.a_fin - c.a_apr17 AS q2, v.dose1, v.full_all, v.full65 FROM cv c JOIN (VALUES ('Alabama',58.4,47.6,79.6),('Alaska',65.0,56.3,84.2),('Arizona',67.2,56.9,83.5),('Arkansas',62.7,51.2,78.3),('California',82.6,66.0,86.7),('Colorado',74.4,66.1,89.1),('Connecticut',88.4,74.5,94.6),('Delaware',76.5,64.1,92.8),('District of Columbia',88.3,67.5,88.7),('Florida',74.4,63.3,88.9),('Georgia',61.2,51.0,80.6),('Hawaii',87.8,63.5,90.0),('Idaho',52.1,46.2,84.7),('Illinois',72.4,64.3,87.0),('Indiana',57.8,51.9,85.6),('Iowa',64.8,58.9,91.5),('Kansas',69.2,56.9,88.2),('Kentucky',62.4,54.2,84.4),('Louisiana',57.3,50.2,84.8),('Maine',85.7,75.7,95.0),('Maryland',80.3,70.3,92.4),('Massachusetts',90.5,74.5,92.8),('Michigan',63.4,56.7,86.3),('Minnesota',71.3,65.4,94.7),('Mississippi',55.3,48.1,81.7),('Missouri',62.2,53.0,82.3),('Montana',62.0,54.0,84.2),('Nebraska',66.3,59.8,90.3),('Nevada',69.4,56.4,81.2),('New Hampshire',95.0,67.1,92.4),('New Jersey',83.5,70.4,89.9),('New Mexico',80.5,66.2,91.0),('New York and New York City',83.8,71.7,88.7),('North Carolina',76.2,56.7,84.7),('North Dakota',62.1,52.5,84.5),('Ohio',60.4,55.2,86.1),('Oklahoma',65.9,53.4,84.4),('Oregon',74.0,66.4,89.2),('Pennsylvania',78.0,63.7,90.9),('Rhode Island',88.7,76.3,95.0),('South Carolina',62.7,53.1,85.1),('South Dakota',70.8,57.0,91.5),('Tennessee',58.6,51.3,82.7),('Texas',66.7,56.9,84.3),('Utah',67.3,58.7,90.2),('Vermont',89.2,77.3,95.0),('Virginia',78.9,67.9,89.9),('Washington',75.6,67.9,91.6),('West Virginia',61.8,55.0,82.8),('Wisconsin',68.1,61.9,93.4),('Wyoming',55.8,47.5,82.1)) AS v(st, dose1, full_all, full65) ON TRIM(c.st) = TRIM(v.st)), ex AS (SELECT w.st, AVG(CASE WHEN w.yr='2020' THEN w.n END)/AVG(CASE WHEN w.yr IN ('2017','2018','2019') THEN w.n END) - 1 AS ex20, AVG(CASE WHEN w.yr IN ('2021','2022') THEN w.n END)/AVG(CASE WHEN w.yr IN ('2017','2018','2019') THEN w.n END) - 1 AS ex2122, AVG(CASE WHEN w.yr IN ('2020','2021','2022') THEN w.n END)/AVG(CASE WHEN w.yr IN ('2017','2018','2019') THEN w.n END) - 1 AS exall FROM (SELECT CASE WHEN state IN ('New York','New York City') THEN 'New York and New York City' ELSE state END AS st, &quot;year&quot; AS yr, week_ending_date AS wk, SUM(CAST(deaths AS DOUBLE)) AS n FROM health.cdc_mortality WHERE source_type='weekly' AND cause_name='All Cause' AND &quot;year&quot; IN ('2017','2018','2019','2020','2021','2022') AND state NOT IN ('Puerto Rico','United States') GROUP BY CASE WHEN state IN ('New York','New York City') THEN 'New York and New York City' ELSE state END, &quot;year&quot;, week_ending_date) w GROUP BY w.st) SELECT e.st, e.ex20, e.ex2122, e.exall, d.p1, d.j22, d.fin, RANK() OVER (ORDER BY e.exall DESC) rk_excess, RANK() OVER (ORDER BY d.j22 DESC) rk_covid FROM d JOIN ex e ON TRIM(d.st)=TRIM(e.st) ORDER BY e.exall DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 440 ms</summary><pre><code>WITH d AS (WITH cv AS (SELECT jurisdiction AS st,
+ MAX(CASE WHEN period_end='2020-12-12' THEN age_adjusted_rate END) a_dec20,
+ MAX(CASE WHEN period_end='2021-04-03' THEN age_adjusted_rate END) a_apr03,
+ MAX(CASE WHEN period_end='2021-04-17' THEN age_adjusted_rate END) a_apr17,
+ MAX(CASE WHEN period_end='2022-07-30' THEN age_adjusted_rate END) a_jul22,
+ MAX(CASE WHEN period_end='2023-05-13' THEN age_adjusted_rate END) a_may23,
+ MAX(CASE WHEN period_end='2026-09-12' THEN age_adjusted_rate END) a_fin,
+ MAX(CASE WHEN period_end='2020-12-12' THEN crude_rate END) c_dec20,
+ MAX(CASE WHEN period_end='2021-04-17' THEN crude_rate END) c_apr17,
+ MAX(CASE WHEN period_end='2026-09-12' THEN crude_rate END) c_fin
+FROM health.cdc_covid_death_rates_state
+WHERE geo_level='state' AND period_type='cumulative' AND jurisdiction &lt;&gt; 'Puerto Rico'
+GROUP BY jurisdiction) SELECT c.st, c.a_dec20 AS p1, c.a_apr17 AS p2, c.a_apr03 AS p2b, c.a_jul22 AS j22, c.a_may23 AS m23, c.a_fin AS fin, c.c_dec20 AS cp1, c.c_apr17 AS cp2, c.c_fin AS cfin, c.a_fin - c.a_dec20 AS q1, c.a_fin - c.a_apr17 AS q2, v.dose1, v.full_all, v.full65 FROM cv c JOIN (VALUES ('Alabama',58.4,47.6,79.6),('Alaska',65.0,56.3,84.2),('Arizona',67.2,56.9,83.5),('Arkansas',62.7,51.2,78.3),('California',82.6,66.0,86.7),('Colorado',74.4,66.1,89.1),('Connecticut',88.4,74.5,94.6),('Delaware',76.5,64.1,92.8),('District of Columbia',88.3,67.5,88.7),('Florida',74.4,63.3,88.9),('Georgia',61.2,51.0,80.6),('Hawaii',87.8,63.5,90.0),('Idaho',52.1,46.2,84.7),('Illinois',72.4,64.3,87.0),('Indiana',57.8,51.9,85.6),('Iowa',64.8,58.9,91.5),('Kansas',69.2,56.9,88.2),('Kentucky',62.4,54.2,84.4),('Louisiana',57.3,50.2,84.8),('Maine',85.7,75.7,95.0),('Maryland',80.3,70.3,92.4),('Massachusetts',90.5,74.5,92.8),('Michigan',63.4,56.7,86.3),('Minnesota',71.3,65.4,94.7),('Mississippi',55.3,48.1,81.7),('Missouri',62.2,53.0,82.3),('Montana',62.0,54.0,84.2),('Nebraska',66.3,59.8,90.3),('Nevada',69.4,56.4,81.2),('New Hampshire',95.0,67.1,92.4),('New Jersey',83.5,70.4,89.9),('New Mexico',80.5,66.2,91.0),('New York and New York City',83.8,71.7,88.7),('North Carolina',76.2,56.7,84.7),('North Dakota',62.1,52.5,84.5),('Ohio',60.4,55.2,86.1),('Oklahoma',65.9,53.4,84.4),('Oregon',74.0,66.4,89.2),('Pennsylvania',78.0,63.7,90.9),('Rhode Island',88.7,76.3,95.0),('South Carolina',62.7,53.1,85.1),('South Dakota',70.8,57.0,91.5),('Tennessee',58.6,51.3,82.7),('Texas',66.7,56.9,84.3),('Utah',67.3,58.7,90.2),('Vermont',89.2,77.3,95.0),('Virginia',78.9,67.9,89.9),('Washington',75.6,67.9,91.6),('West Virginia',61.8,55.0,82.8),('Wisconsin',68.1,61.9,93.4),('Wyoming',55.8,47.5,82.1)) AS v(st, dose1, full_all, full65) ON TRIM(c.st) = TRIM(v.st)) SELECT COUNT(*) n, corr(dose1,p1) d1_pre1, corr(dose1,p2) d1_pre2, corr(dose1,q1) d1_post1, corr(dose1,q2) d1_post2, corr(full_all,p1) f_pre1, corr(full_all,p2) f_pre2, corr(full_all,q1) f_post1, corr(full_all,q2) f_post2, corr(full_all,fin) f_fin, corr(full65,p1) e_pre1, corr(full65,q1) e_post1, corr(full65,q2) e_post2, regr_slope(q2,full_all) slope_post2, regr_slope(q1,full_all) slope_post1 FROM d</code></pre></details>
+<details class="sqltoggle"><summary>query — 5 rows — 847 ms</summary><pre><code>WITH d AS (WITH cv AS (SELECT jurisdiction AS st,
+ MAX(CASE WHEN period_end='2020-12-12' THEN age_adjusted_rate END) a_dec20,
+ MAX(CASE WHEN period_end='2021-04-03' THEN age_adjusted_rate END) a_apr03,
+ MAX(CASE WHEN period_end='2021-04-17' THEN age_adjusted_rate END) a_apr17,
+ MAX(CASE WHEN period_end='2022-07-30' THEN age_adjusted_rate END) a_jul22,
+ MAX(CASE WHEN period_end='2023-05-13' THEN age_adjusted_rate END) a_may23,
+ MAX(CASE WHEN period_end='2026-09-12' THEN age_adjusted_rate END) a_fin,
+ MAX(CASE WHEN period_end='2020-12-12' THEN crude_rate END) c_dec20,
+ MAX(CASE WHEN period_end='2021-04-17' THEN crude_rate END) c_apr17,
+ MAX(CASE WHEN period_end='2026-09-12' THEN crude_rate END) c_fin
+FROM health.cdc_covid_death_rates_state
+WHERE geo_level='state' AND period_type='cumulative' AND jurisdiction &lt;&gt; 'Puerto Rico'
+GROUP BY jurisdiction) SELECT c.st, c.a_dec20 AS p1, c.a_apr17 AS p2, c.a_apr03 AS p2b, c.a_jul22 AS j22, c.a_may23 AS m23, c.a_fin AS fin, c.c_dec20 AS cp1, c.c_apr17 AS cp2, c.c_fin AS cfin, c.a_fin - c.a_dec20 AS q1, c.a_fin - c.a_apr17 AS q2, v.dose1, v.full_all, v.full65 FROM cv c JOIN (VALUES ('Alabama',58.4,47.6,79.6),('Alaska',65.0,56.3,84.2),('Arizona',67.2,56.9,83.5),('Arkansas',62.7,51.2,78.3),('California',82.6,66.0,86.7),('Colorado',74.4,66.1,89.1),('Connecticut',88.4,74.5,94.6),('Delaware',76.5,64.1,92.8),('District of Columbia',88.3,67.5,88.7),('Florida',74.4,63.3,88.9),('Georgia',61.2,51.0,80.6),('Hawaii',87.8,63.5,90.0),('Idaho',52.1,46.2,84.7),('Illinois',72.4,64.3,87.0),('Indiana',57.8,51.9,85.6),('Iowa',64.8,58.9,91.5),('Kansas',69.2,56.9,88.2),('Kentucky',62.4,54.2,84.4),('Louisiana',57.3,50.2,84.8),('Maine',85.7,75.7,95.0),('Maryland',80.3,70.3,92.4),('Massachusetts',90.5,74.5,92.8),('Michigan',63.4,56.7,86.3),('Minnesota',71.3,65.4,94.7),('Mississippi',55.3,48.1,81.7),('Missouri',62.2,53.0,82.3),('Montana',62.0,54.0,84.2),('Nebraska',66.3,59.8,90.3),('Nevada',69.4,56.4,81.2),('New Hampshire',95.0,67.1,92.4),('New Jersey',83.5,70.4,89.9),('New Mexico',80.5,66.2,91.0),('New York and New York City',83.8,71.7,88.7),('North Carolina',76.2,56.7,84.7),('North Dakota',62.1,52.5,84.5),('Ohio',60.4,55.2,86.1),('Oklahoma',65.9,53.4,84.4),('Oregon',74.0,66.4,89.2),('Pennsylvania',78.0,63.7,90.9),('Rhode Island',88.7,76.3,95.0),('South Carolina',62.7,53.1,85.1),('South Dakota',70.8,57.0,91.5),('Tennessee',58.6,51.3,82.7),('Texas',66.7,56.9,84.3),('Utah',67.3,58.7,90.2),('Vermont',89.2,77.3,95.0),('Virginia',78.9,67.9,89.9),('Washington',75.6,67.9,91.6),('West Virginia',61.8,55.0,82.8),('Wisconsin',68.1,61.9,93.4),('Wyoming',55.8,47.5,82.1)) AS v(st, dose1, full_all, full65) ON TRIM(c.st) = TRIM(v.st)), t AS (SELECT d.*, NTILE(5) OVER (ORDER BY full_all) vq FROM d) SELECT vq, COUNT(*) n, MIN(full_all) lo, MAX(full_all) hi, AVG(p1) pre1, AVG(q1) post1, AVG(p2) pre2, AVG(q2) post2, AVG(fin) fin FROM t GROUP BY vq ORDER BY vq</code></pre></details>
+<details class="sqltoggle"><summary>query — 10 rows — 834 ms</summary><pre><code>WITH d AS (WITH cv AS (SELECT jurisdiction AS st,
+ MAX(CASE WHEN period_end='2020-12-12' THEN age_adjusted_rate END) a_dec20,
+ MAX(CASE WHEN period_end='2021-04-03' THEN age_adjusted_rate END) a_apr03,
+ MAX(CASE WHEN period_end='2021-04-17' THEN age_adjusted_rate END) a_apr17,
+ MAX(CASE WHEN period_end='2022-07-30' THEN age_adjusted_rate END) a_jul22,
+ MAX(CASE WHEN period_end='2023-05-13' THEN age_adjusted_rate END) a_may23,
+ MAX(CASE WHEN period_end='2026-09-12' THEN age_adjusted_rate END) a_fin,
+ MAX(CASE WHEN period_end='2020-12-12' THEN crude_rate END) c_dec20,
+ MAX(CASE WHEN period_end='2021-04-17' THEN crude_rate END) c_apr17,
+ MAX(CASE WHEN period_end='2026-09-12' THEN crude_rate END) c_fin
+FROM health.cdc_covid_death_rates_state
+WHERE geo_level='state' AND period_type='cumulative' AND jurisdiction &lt;&gt; 'Puerto Rico'
+GROUP BY jurisdiction) SELECT c.st, c.a_dec20 AS p1, c.a_apr17 AS p2, c.a_apr03 AS p2b, c.a_jul22 AS j22, c.a_may23 AS m23, c.a_fin AS fin, c.c_dec20 AS cp1, c.c_apr17 AS cp2, c.c_fin AS cfin, c.a_fin - c.a_dec20 AS q1, c.a_fin - c.a_apr17 AS q2, v.dose1, v.full_all, v.full65 FROM cv c JOIN (VALUES ('Alabama',58.4,47.6,79.6),('Alaska',65.0,56.3,84.2),('Arizona',67.2,56.9,83.5),('Arkansas',62.7,51.2,78.3),('California',82.6,66.0,86.7),('Colorado',74.4,66.1,89.1),('Connecticut',88.4,74.5,94.6),('Delaware',76.5,64.1,92.8),('District of Columbia',88.3,67.5,88.7),('Florida',74.4,63.3,88.9),('Georgia',61.2,51.0,80.6),('Hawaii',87.8,63.5,90.0),('Idaho',52.1,46.2,84.7),('Illinois',72.4,64.3,87.0),('Indiana',57.8,51.9,85.6),('Iowa',64.8,58.9,91.5),('Kansas',69.2,56.9,88.2),('Kentucky',62.4,54.2,84.4),('Louisiana',57.3,50.2,84.8),('Maine',85.7,75.7,95.0),('Maryland',80.3,70.3,92.4),('Massachusetts',90.5,74.5,92.8),('Michigan',63.4,56.7,86.3),('Minnesota',71.3,65.4,94.7),('Mississippi',55.3,48.1,81.7),('Missouri',62.2,53.0,82.3),('Montana',62.0,54.0,84.2),('Nebraska',66.3,59.8,90.3),('Nevada',69.4,56.4,81.2),('New Hampshire',95.0,67.1,92.4),('New Jersey',83.5,70.4,89.9),('New Mexico',80.5,66.2,91.0),('New York and New York City',83.8,71.7,88.7),('North Carolina',76.2,56.7,84.7),('North Dakota',62.1,52.5,84.5),('Ohio',60.4,55.2,86.1),('Oklahoma',65.9,53.4,84.4),('Oregon',74.0,66.4,89.2),('Pennsylvania',78.0,63.7,90.9),('Rhode Island',88.7,76.3,95.0),('South Carolina',62.7,53.1,85.1),('South Dakota',70.8,57.0,91.5),('Tennessee',58.6,51.3,82.7),('Texas',66.7,56.9,84.3),('Utah',67.3,58.7,90.2),('Vermont',89.2,77.3,95.0),('Virginia',78.9,67.9,89.9),('Washington',75.6,67.9,91.6),('West Virginia',61.8,55.0,82.8),('Wisconsin',68.1,61.9,93.4),('Wyoming',55.8,47.5,82.1)) AS v(st, dose1, full_all, full65) ON TRIM(c.st) = TRIM(v.st)) SELECT st, p1, p2, q1, q2, fin, cfin FROM d WHERE TRIM(st) IN ('Mississippi','Hawaii','New Jersey','New York and New York City','West Virginia','Vermont','Oklahoma','Kentucky','California','Florida') ORDER BY fin DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1357 ms</summary><pre><code>WITH ex AS (SELECT w.st, AVG(CASE WHEN w.yr='2020' THEN w.n END)/AVG(CASE WHEN w.yr IN ('2017','2018','2019') THEN w.n END) - 1 AS ex20, AVG(CASE WHEN w.yr IN ('2021','2022') THEN w.n END)/AVG(CASE WHEN w.yr IN ('2017','2018','2019') THEN w.n END) - 1 AS ex2122, AVG(CASE WHEN w.yr IN ('2020','2021','2022') THEN w.n END)/AVG(CASE WHEN w.yr IN ('2017','2018','2019') THEN w.n END) - 1 AS exall FROM (SELECT CASE WHEN state IN ('New York','New York City') THEN 'New York and New York City' ELSE state END AS st, &quot;year&quot; AS yr, week_ending_date AS wk, SUM(CAST(deaths AS DOUBLE)) AS n FROM health.cdc_mortality WHERE source_type='weekly' AND cause_name='All Cause' AND &quot;year&quot; IN ('2017','2018','2019','2020','2021','2022') AND state NOT IN ('Puerto Rico','United States') GROUP BY CASE WHEN state IN ('New York','New York City') THEN 'New York and New York City' ELSE state END, &quot;year&quot;, week_ending_date) w GROUP BY w.st) SELECT covar_samp(e.ex20/3.0, e.exall)/var_samp(e.exall) AS share_2020, COUNT(*) n FROM ex e</code></pre></details>
+<details class="sqltoggle"><summary>query — 3 rows — 389 ms</summary><pre><code>SELECT jurisdiction, geo_level, period_end, age_adjusted_rate, covid_deaths FROM health.cdc_covid_death_rates_state WHERE jurisdiction='United States' AND period_type='cumulative' AND period_end IN ('2020-12-12','2021-04-17','2026-09-12') ORDER BY period_end</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 820 ms</summary><pre><code>WITH d AS (WITH cv AS (SELECT jurisdiction AS st,
+ MAX(CASE WHEN period_end='2020-12-12' THEN age_adjusted_rate END) a_dec20,
+ MAX(CASE WHEN period_end='2021-04-03' THEN age_adjusted_rate END) a_apr03,
+ MAX(CASE WHEN period_end='2021-04-17' THEN age_adjusted_rate END) a_apr17,
+ MAX(CASE WHEN period_end='2022-07-30' THEN age_adjusted_rate END) a_jul22,
+ MAX(CASE WHEN period_end='2023-05-13' THEN age_adjusted_rate END) a_may23,
+ MAX(CASE WHEN period_end='2026-09-12' THEN age_adjusted_rate END) a_fin,
+ MAX(CASE WHEN period_end='2020-12-12' THEN crude_rate END) c_dec20,
+ MAX(CASE WHEN period_end='2021-04-17' THEN crude_rate END) c_apr17,
+ MAX(CASE WHEN period_end='2026-09-12' THEN crude_rate END) c_fin
+FROM health.cdc_covid_death_rates_state
+WHERE geo_level='state' AND period_type='cumulative' AND jurisdiction &lt;&gt; 'Puerto Rico'
+GROUP BY jurisdiction) SELECT c.st, c.a_dec20 AS p1, c.a_apr17 AS p2, c.a_apr03 AS p2b, c.a_jul22 AS j22, c.a_may23 AS m23, c.a_fin AS fin, c.c_dec20 AS cp1, c.c_apr17 AS cp2, c.c_fin AS cfin, c.a_fin - c.a_dec20 AS q1, c.a_fin - c.a_apr17 AS q2, v.dose1, v.full_all, v.full65 FROM cv c JOIN (VALUES ('Alabama',58.4,47.6,79.6),('Alaska',65.0,56.3,84.2),('Arizona',67.2,56.9,83.5),('Arkansas',62.7,51.2,78.3),('California',82.6,66.0,86.7),('Colorado',74.4,66.1,89.1),('Connecticut',88.4,74.5,94.6),('Delaware',76.5,64.1,92.8),('District of Columbia',88.3,67.5,88.7),('Florida',74.4,63.3,88.9),('Georgia',61.2,51.0,80.6),('Hawaii',87.8,63.5,90.0),('Idaho',52.1,46.2,84.7),('Illinois',72.4,64.3,87.0),('Indiana',57.8,51.9,85.6),('Iowa',64.8,58.9,91.5),('Kansas',69.2,56.9,88.2),('Kentucky',62.4,54.2,84.4),('Louisiana',57.3,50.2,84.8),('Maine',85.7,75.7,95.0),('Maryland',80.3,70.3,92.4),('Massachusetts',90.5,74.5,92.8),('Michigan',63.4,56.7,86.3),('Minnesota',71.3,65.4,94.7),('Mississippi',55.3,48.1,81.7),('Missouri',62.2,53.0,82.3),('Montana',62.0,54.0,84.2),('Nebraska',66.3,59.8,90.3),('Nevada',69.4,56.4,81.2),('New Hampshire',95.0,67.1,92.4),('New Jersey',83.5,70.4,89.9),('New Mexico',80.5,66.2,91.0),('New York and New York City',83.8,71.7,88.7),('North Carolina',76.2,56.7,84.7),('North Dakota',62.1,52.5,84.5),('Ohio',60.4,55.2,86.1),('Oklahoma',65.9,53.4,84.4),('Oregon',74.0,66.4,89.2),('Pennsylvania',78.0,63.7,90.9),('Rhode Island',88.7,76.3,95.0),('South Carolina',62.7,53.1,85.1),('South Dakota',70.8,57.0,91.5),('Tennessee',58.6,51.3,82.7),('Texas',66.7,56.9,84.3),('Utah',67.3,58.7,90.2),('Vermont',89.2,77.3,95.0),('Virginia',78.9,67.9,89.9),('Washington',75.6,67.9,91.6),('West Virginia',61.8,55.0,82.8),('Wisconsin',68.1,61.9,93.4),('Wyoming',55.8,47.5,82.1)) AS v(st, dose1, full_all, full65) ON TRIM(c.st) = TRIM(v.st)) SELECT COUNT(CASE WHEN fin&gt;=364 THEN 1 END) n_top, COUNT(CASE WHEN fin&lt;=256.2 THEN 1 END) n_bot, AVG(CASE WHEN fin&gt;=364 THEN p1 END) top_p1, AVG(CASE WHEN fin&lt;=256.2 THEN p1 END) bot_p1, AVG(CASE WHEN fin&gt;=364 THEN p2 END) top_p2, AVG(CASE WHEN fin&lt;=256.2 THEN p2 END) bot_p2, AVG(CASE WHEN fin&gt;=364 THEN fin END) top10, AVG(CASE WHEN fin&lt;=256.2 THEN fin END) bot10, quantile_cont(fin,0.9) p90, quantile_cont(fin,0.1) p10, stddev_samp(fin)/AVG(fin) cv_fin, stddev_samp(cfin)/AVG(cfin) cv_crude, stddev_samp(p1)/AVG(p1) cv_p1, stddev_samp(q1)/AVG(q1) cv_q1, stddev_samp(p2)/AVG(p2) cv_p2, stddev_samp(q2)/AVG(q2) cv_q2 FROM d</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 763 ms</summary><pre><code>WITH x AS (SELECT jurisdiction AS st, MAX(CASE WHEN period_end='2021-03-13' THEN age_adjusted_rate END) pre, MAX(CASE WHEN period_end='2026-09-12' THEN age_adjusted_rate END) tot FROM health.cdc_covid_death_rates_state WHERE (geo_level IN ('state','national')) AND period_type='cumulative' AND jurisdiction &lt;&gt; 'Puerto Rico' GROUP BY jurisdiction)
+SELECT COUNT(*) n, covar_samp(pre,tot)/var_samp(tot) share_pre, var_samp(pre)/var_samp(tot) v_pre, var_samp(tot-pre)/var_samp(tot) v_post, 2*covar_samp(pre,tot-pre)/var_samp(tot) cov2, corr(pre,tot-pre) r, MAX(pre)/MIN(pre) ratio_pre, MAX(tot-pre)/MIN(tot-pre) ratio_post, stddev_samp(pre) sd_pre, stddev_samp(tot-pre) sd_post FROM x WHERE st &lt;&gt; 'United States'</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 360 ms</summary><pre><code>SELECT period_end, age_adjusted_rate FROM health.cdc_covid_death_rates_state WHERE jurisdiction='United States' AND period_type='cumulative' AND period_end='2021-03-13'</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 465 ms</summary><pre><code>WITH x AS (SELECT jurisdiction AS st, MAX(CASE WHEN period_end='2020-12-12' THEN age_adjusted_rate END) p1, MAX(CASE WHEN period_end='2021-04-17' THEN age_adjusted_rate END) p2, MAX(CASE WHEN period_end='2026-09-12' THEN age_adjusted_rate END) tot FROM health.cdc_covid_death_rates_state WHERE geo_level='state' AND period_type='cumulative' GROUP BY jurisdiction)
+SELECT COUNT(*) n, MAX(tot) mx, MIN(tot) mn, MAX(tot)/MIN(tot) ratio, covar_samp(p1,tot)/var_samp(tot) share_dec, covar_samp(p2,tot)/var_samp(tot) share_apr, MAX(CASE WHEN st='Puerto Rico' THEN tot END) pr FROM x</code></pre></details>
 
 </section>
 <section class="sources">
 <h2>Sources</h2>
 <ol>
-<li><a href="https://data.cdc.gov/resource/mpx5-t7tu">health.cdc_covid_death_rates_state (CDC NCHS data.cdc.gov mpx5-t7tu)</a> <span class="note">— data_as_of 2026-09-17</span><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT jurisdiction, period_end, age_adjusted_rate FROM health.cdc_covid_death_rates_state WHERE period_type='cumulative' AND geo_level='state' AND period_end IN ('2020-12-12','2021-04-17','2021-06-26','2026-09-12')</code></pre></details></li>
+<li><a href="https://data.cdc.gov/d/mpx5-t7tu">CDC/NCHS COVID-19 death rates by state (health.cdc_covid_death_rates_state)</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT jurisdiction, period_end, age_adjusted_rate, crude_rate FROM health.cdc_covid_death_rates_state WHERE geo_level IN ('state','national') AND period_type='cumulative' AND jurisdiction &lt;&gt; 'Puerto Rico' AND period_end IN ('2020-12-12','2021-03-13','2021-04-03','2021-04-17','2022-07-30','2023-05-13','2026-09-12')</code></pre></details></li>
+<li><a href="https://data.cdc.gov/d/muzy-jte6">CDC/NCHS weekly all-cause deaths (health.cdc_mortality)</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT state, &quot;year&quot;, week_ending_date, deaths FROM health.cdc_mortality WHERE source_type='weekly' AND cause_name='All Cause' AND &quot;year&quot; IN ('2017','2018','2019','2020','2021','2022')</code></pre></details></li>
+<li><a href="https://data.cdc.gov/resource/unsk-b7fc.json">CDC COVID-19 vaccinations by jurisdiction, Dec 29, 2021</a></li>
+<li><a href="https://faculty.washington.edu/cadolph/articles/IHMElancet2023a.pdf">Bollyky et al., Lancet 2023</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11306623/">Woolf et al., Excess Death Rates by State, AJPH 2024</a></li>
+<li><a href="https://www.cdc.gov/mmwr/volumes/70/wr/mm7008e3.htm">CDC MMWR: vaccination began Dec 14, 2020</a></li>
+<li><a href="https://kffhealthnews.org/morning-breakout/50-states-all-adults-everyone-16-or-older-can-now-get-a-covid-shot/">KFF Health News: all adults eligible by April 19, 2021</a></li>
 </ol>
 </section>
 <footer>
