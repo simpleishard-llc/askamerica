@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Properties that flooded at least twice account for about 38% of federal flood insurance claims over $1,000 since 1978</title>
+<title>Repeat-flood properties hold about 38% of paid NFIP flood claims since 1978, while making up at least about 17% of properties with a claim</title>
 <style>
 :root{--ink:#1f2328;--muted:#6b7280;--rule:#e5e7eb;--bg:#fff;--link:#1a3a8a}
 @media(prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa4b2;--rule:#2c3038;--bg:#16181d;--link:#8ab4f8}}
@@ -117,11 +117,6 @@ figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:
 #s2-t1-s4:checked ~ table label[for="s2-t1-s4"]{color:var(--link)}
 #s2-t1-s4:checked ~ table label[for="s2-t1-s4"] .srtcue{opacity:1}
 #s2-t1-s4:checked ~ .srtreset{display:inline-block}
-#s2-t1-s5:checked ~ table tbody.s0{display:none}
-#s2-t1-s5:checked ~ table tbody.s5{display:table-row-group}
-#s2-t1-s5:checked ~ table label[for="s2-t1-s5"]{color:var(--link)}
-#s2-t1-s5:checked ~ table label[for="s2-t1-s5"] .srtcue{opacity:1}
-#s2-t1-s5:checked ~ .srtreset{display:inline-block}
 #s3-t1-s1:checked ~ table tbody.s0{display:none}
 #s3-t1-s1:checked ~ table tbody.s1{display:table-row-group}
 #s3-t1-s1:checked ~ table label[for="s3-t1-s1"]{color:var(--link)}
@@ -137,6 +132,31 @@ figcaption{display:flex;justify-content:flex-end;padding:.4rem .6rem;border-top:
 #s3-t1-s3:checked ~ table label[for="s3-t1-s3"]{color:var(--link)}
 #s3-t1-s3:checked ~ table label[for="s3-t1-s3"] .srtcue{opacity:1}
 #s3-t1-s3:checked ~ .srtreset{display:inline-block}
+#s3-t1-s4:checked ~ table tbody.s0{display:none}
+#s3-t1-s4:checked ~ table tbody.s4{display:table-row-group}
+#s3-t1-s4:checked ~ table label[for="s3-t1-s4"]{color:var(--link)}
+#s3-t1-s4:checked ~ table label[for="s3-t1-s4"] .srtcue{opacity:1}
+#s3-t1-s4:checked ~ .srtreset{display:inline-block}
+#s6-t1-s1:checked ~ table tbody.s0{display:none}
+#s6-t1-s1:checked ~ table tbody.s1{display:table-row-group}
+#s6-t1-s1:checked ~ table label[for="s6-t1-s1"]{color:var(--link)}
+#s6-t1-s1:checked ~ table label[for="s6-t1-s1"] .srtcue{opacity:1}
+#s6-t1-s1:checked ~ .srtreset{display:inline-block}
+#s6-t1-s2:checked ~ table tbody.s0{display:none}
+#s6-t1-s2:checked ~ table tbody.s2{display:table-row-group}
+#s6-t1-s2:checked ~ table label[for="s6-t1-s2"]{color:var(--link)}
+#s6-t1-s2:checked ~ table label[for="s6-t1-s2"] .srtcue{opacity:1}
+#s6-t1-s2:checked ~ .srtreset{display:inline-block}
+#s6-t1-s3:checked ~ table tbody.s0{display:none}
+#s6-t1-s3:checked ~ table tbody.s3{display:table-row-group}
+#s6-t1-s3:checked ~ table label[for="s6-t1-s3"]{color:var(--link)}
+#s6-t1-s3:checked ~ table label[for="s6-t1-s3"] .srtcue{opacity:1}
+#s6-t1-s3:checked ~ .srtreset{display:inline-block}
+#s6-t1-s4:checked ~ table tbody.s0{display:none}
+#s6-t1-s4:checked ~ table tbody.s4{display:table-row-group}
+#s6-t1-s4:checked ~ table label[for="s6-t1-s4"]{color:var(--link)}
+#s6-t1-s4:checked ~ table label[for="s6-t1-s4"] .srtcue{opacity:1}
+#s6-t1-s4:checked ~ .srtreset{display:inline-block}
 }
 </style>
 </head>
@@ -149,8 +169,8 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
 </div>
 <main>
 <header>
-<h1>Properties that flooded at least twice account for about 38% of federal flood insurance claims over $1,000 since 1978</h1>
-<p class="subtitle">FEMA OpenFEMA multiple-loss properties (snapshot 2026-12-09) and NFIP claims since 1978; claim counts over $1,000. Dollar shares are cited, not computed.</p>
+<h1>Repeat-flood properties hold about 38% of paid NFIP flood claims since 1978, while making up at least about 17% of properties with a claim</h1>
+<p class="subtitle">FEMA NFIP multiple-loss property file (snapshot 2026-12-09) against NFIP claims 1978 to November 2026; claim counts unless stated</p>
 </header>
 <figure class="board">
 <!--
@@ -170,7 +190,7 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
   panel's axis domain: panels sharing a scale_group were given one
   domain deliberately so they can be compared.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 933" width="1300" height="933" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 590" width="880" height="590" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
   <style>
     .dash-title { font-size: 20px; font-weight: 650 }
     .dash-subtitle { font-size: 13px }
@@ -197,274 +217,209 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
       .grid { stroke: #2c3038 }
     }
   </style>
-  <rect class="dash-bg" x="0" y="0" width="1300" height="933" fill="#ffffff"/>
-  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Repeat flooding and NFIP claims</text>
-  <text class="dash-subtitle" x="20" y="66" fill="#6b7280" style="font-size:13px">FEMA multiple-loss list (2026-12-09) over NFIP claims above $1,000 since 1978</text>
+  <rect class="dash-bg" x="0" y="0" width="880" height="590" fill="#ffffff"/>
+  <text class="dash-title" x="20" y="42" fill="#1f2328" style="font-size:20px">Repeat-flood properties and NFIP claims</text>
+  <text class="dash-subtitle" x="20" y="66" fill="#6b7280" style="font-size:13px">Paid claims over $1,000, 1978 to 2026; FEMA multiple-loss file as of 2026-12-09</text>
   <g id="p1-stat">
-  <rect class="panel-edge" x="20" y="82" width="409.33" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="36" y="118" fill="#6b7280">Claims from 2+ loss properties</text>
-  <text class="stat-value" x="36" y="148" fill="#1f2328">38.2%</text>
+  <rect class="panel-edge" x="20" y="82" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="36" y="118" fill="#6b7280">Claims on listed multiple-loss properties</text>
+  <text class="stat-value" x="36" y="148" fill="#1f2328">38%</text>
   </g>
-  <text class="caption" x="24" y="203" fill="#6b7280">741,149 of 1,938,742</text>
+  <text class="caption" x="24" y="203" fill="#6b7280">Held by at least about 17% of properties with a claim</text>
   <g id="p2-stat">
-  <rect class="panel-edge" x="445.33" y="82" width="409.33" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="461.33" y="118" fill="#6b7280">Share of claimed properties (floor)</text>
-  <text class="stat-value" x="461.33" y="148" fill="#1f2328">&gt;= 16.7%</text>
+  <rect class="panel-edge" x="448" y="82" width="412" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
+  <text class="stat-label" x="464" y="118" fill="#6b7280">Claims on severe repetitive loss properties</text>
+  <text class="stat-value" x="464" y="148" fill="#1f2328">9.6-13.4%</text>
   </g>
-  <text class="caption" x="449.33" y="203" fill="#6b7280">240,379 buildings</text>
-  <g id="p3-stat">
-  <rect class="panel-edge" x="870.67" y="82" width="409.33" height="108" fill="none" stroke="#e5e7eb" rx="6"/>
-  <text class="stat-label" x="886.67" y="118" fill="#6b7280">Claims from 4+ loss properties</text>
-  <text class="stat-value" x="886.67" y="148" fill="#1f2328">16.6%</text>
-  </g>
-  <text class="caption" x="874.67" y="203" fill="#6b7280">59,160 buildings</text>
-  <rect class="panel-edge" x="20" y="238" width="1260" height="300" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="238" width="1260" height="300" viewBox="0 0 1260 300" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="1260" height="300" class="chart-bg" fill="#ffffff"/>
-    <text id="p4-chart-title" class="title" x="630" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Share of properties and of claims, by losses per property</text>
+  <text class="caption" x="452" y="203" fill="#6b7280">Insurance flag only, or with grant flag</text>
+  <rect class="panel-edge" x="20" y="238" width="412" height="300" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="20" y="238" width="412" height="300" viewBox="0 0 412 300" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="300" class="chart-bg" fill="#ffffff"/>
+    <text id="p3-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Share of all claims, by claims per property</text>
+    <g id="p3-gridlines">
+      <line class="grid" x1="77" y1="232" x2="390" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-0" class="tick" x="69" y="236" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.0%</text>
+      <line class="grid" x1="77" y1="206.86" x2="390" y2="206.86" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-1" class="tick" x="69" y="210.86" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2.0%</text>
+      <line class="grid" x1="77" y1="181.71" x2="390" y2="181.71" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-2" class="tick" x="69" y="185.71" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">4.0%</text>
+      <line class="grid" x1="77" y1="156.57" x2="390" y2="156.57" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-3" class="tick" x="69" y="160.57" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">6.0%</text>
+      <line class="grid" x1="77" y1="131.43" x2="390" y2="131.43" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-4" class="tick" x="69" y="135.43" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">8.0%</text>
+      <line class="grid" x1="77" y1="106.29" x2="390" y2="106.29" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-5" class="tick" x="69" y="110.29" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10.0%</text>
+      <line class="grid" x1="77" y1="81.14" x2="390" y2="81.14" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-6" class="tick" x="69" y="85.14" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">12.0%</text>
+      <line class="grid" x1="77" y1="56" x2="390" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p3-ytick-7" class="tick" x="69" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">14.0%</text>
+    </g>
+    <g id="p3-axes">
+      <line class="axis" x1="77" y1="56" x2="77" y2="232" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="77" y1="232" x2="390" y2="232" stroke="#9ca3af" stroke-width="1"/>
+    </g>
+    <text id="p3-y-axis-title" class="axis-title" x="14" y="144" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 144)">% of all claims</text>
+    <g id="p3-x-axis-labels">
+      <text id="p3-xtick-2-claims" class="tick" x="108.30" y="250" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2 claims</text>
+      <text id="p3-xtick-3-claims" class="tick" x="170.90" y="250" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">3 claims</text>
+      <text id="p3-xtick-4-claims" class="tick" x="233.50" y="250" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">4 claims</text>
+      <text id="p3-xtick-5-9-claims" class="tick" x="296.10" y="250" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">5-9</text>
+      <text id="p3-xtick-5-9-claims-2" class="tick" x="296.10" y="264" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">claims</text>
+      <text id="p3-xtick-10-claims" class="tick" x="358.70" y="250" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10+</text>
+      <text id="p3-xtick-10-claims-2" class="tick" x="358.70" y="264" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">claims</text>
+    </g>
+    <g id="p3-series-share-of-claims" class="series">
+      <g class="hover">
+        <title>2 claims — Share of claims: 12.8%</title>
+        <rect id="p3-mark-share-of-claims-2-claims" class="bar" x="88.27" y="71.09" width="39.06" height="160.91" fill="#2563eb"/>
+        <rect class="hit" x="88.27" y="56" width="39.06" height="176" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p3-value-share-of-claims-2-claims" class="value-label" x="107.80" y="67.09" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">12.8%</text>
+      <g class="hover">
+        <title>3 claims — Share of claims: 8.9%</title>
+        <rect id="p3-mark-share-of-claims-3-claims" class="bar" x="150.87" y="120.11" width="39.06" height="111.89" fill="#2563eb"/>
+        <rect class="hit" x="150.87" y="56" width="39.06" height="176" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p3-value-share-of-claims-3-claims" class="value-label" x="170.40" y="116.11" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">8.9%</text>
+      <g class="hover">
+        <title>4 claims — Share of claims: 5.7%</title>
+        <rect id="p3-mark-share-of-claims-4-claims" class="bar" x="213.47" y="160.34" width="39.06" height="71.66" fill="#2563eb"/>
+        <rect class="hit" x="213.47" y="56" width="39.06" height="176" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p3-value-share-of-claims-4-claims" class="value-label" x="233" y="156.34" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">5.7%</text>
+      <g class="hover">
+        <title>5-9 claims — Share of claims: 8.9%</title>
+        <rect id="p3-mark-share-of-claims-5-9-claims" class="bar" x="276.07" y="120.11" width="39.06" height="111.89" fill="#2563eb"/>
+        <rect class="hit" x="276.07" y="56" width="39.06" height="176" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p3-value-share-of-claims-5-9-claims" class="value-label" x="295.60" y="116.11" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">8.9%</text>
+      <g class="hover">
+        <title>10+ claims — Share of claims: 2.1%</title>
+        <rect id="p3-mark-share-of-claims-10-claims" class="bar" x="338.67" y="205.60" width="39.06" height="26.40" fill="#2563eb"/>
+        <rect class="hit" x="338.67" y="56" width="39.06" height="176" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p3-value-share-of-claims-10-claims" class="value-label" x="358.20" y="201.60" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">2.1%</text>
+    </g>
+    <g id="p3-annotations"><!-- panel annotations --></g>
+  </svg>
+  <rect class="panel-edge" x="448" y="238" width="412" height="268" fill="none" stroke="#e5e7eb" rx="6"/>
+  <svg x="448" y="238" width="412" height="268" viewBox="0 0 412 268" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="412" height="268" class="chart-bg" fill="#ffffff"/>
+    <text id="p4-chart-title" class="title" x="206" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Listed share, 12 largest claim states</text>
     <g id="p4-gridlines">
-      <line class="grid" x1="77" y1="208" x2="1238" y2="208" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-0" class="tick" x="69" y="212" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">0.0%</text>
-      <line class="grid" x1="77" y1="186.29" x2="1238" y2="186.29" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-1" class="tick" x="69" y="190.29" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">2.0%</text>
-      <line class="grid" x1="77" y1="164.57" x2="1238" y2="164.57" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-2" class="tick" x="69" y="168.57" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">4.0%</text>
-      <line class="grid" x1="77" y1="142.86" x2="1238" y2="142.86" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-3" class="tick" x="69" y="146.86" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">6.0%</text>
-      <line class="grid" x1="77" y1="121.14" x2="1238" y2="121.14" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-4" class="tick" x="69" y="125.14" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">8.0%</text>
-      <line class="grid" x1="77" y1="99.43" x2="1238" y2="99.43" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-5" class="tick" x="69" y="103.43" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">10.0%</text>
-      <line class="grid" x1="77" y1="77.71" x2="1238" y2="77.71" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-6" class="tick" x="69" y="81.71" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">12.0%</text>
-      <line class="grid" x1="77" y1="56" x2="1238" y2="56" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p4-ytick-7" class="tick" x="69" y="60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">14.0%</text>
+      <line class="grid" x1="34" y1="56" x2="34" y2="200" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-value-tick-0" class="tick" x="34" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.0%</text>
+      <line class="grid" x1="86.17" y1="56" x2="86.17" y2="200" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-value-tick-1" class="tick" x="86.17" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10.0%</text>
+      <line class="grid" x1="138.33" y1="56" x2="138.33" y2="200" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-value-tick-2" class="tick" x="138.33" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">20.0%</text>
+      <line class="grid" x1="190.50" y1="56" x2="190.50" y2="200" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-value-tick-3" class="tick" x="190.50" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">30.0%</text>
+      <line class="grid" x1="242.67" y1="56" x2="242.67" y2="200" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-value-tick-4" class="tick" x="242.67" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">40.0%</text>
+      <line class="grid" x1="294.83" y1="56" x2="294.83" y2="200" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-value-tick-5" class="tick" x="294.83" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">50.0%</text>
+      <line class="grid" x1="347" y1="56" x2="347" y2="200" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
+      <text id="p4-value-tick-6" class="tick" x="347" y="216" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">60.0%</text>
     </g>
     <g id="p4-axes">
-      <line class="axis" x1="77" y1="56" x2="77" y2="208" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="77" y1="208" x2="1238" y2="208" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="34" y1="56" x2="34" y2="200" stroke="#9ca3af" stroke-width="1"/>
+      <line class="axis" x1="34" y1="200" x2="347" y2="200" stroke="#9ca3af" stroke-width="1"/>
     </g>
-    <text id="p4-x-axis-title" class="axis-title" x="657.50" y="252" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">Losses</text>
-    <text id="p4-y-axis-title" class="axis-title" x="14" y="132" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 132)">Percent</text>
-    <g id="p4-x-axis-labels">
-      <text id="p4-xtick-2" class="tick" x="193.10" y="226" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">2</text>
-      <text id="p4-xtick-3" class="tick" x="425.30" y="226" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">3</text>
-      <text id="p4-xtick-4" class="tick" x="657.50" y="226" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">4</text>
-      <text id="p4-xtick-5-9" class="tick" x="889.70" y="226" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">5-9</text>
-      <text id="p4-xtick-10" class="tick" x="1121.90" y="226" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10+</text>
+    <text id="p4-value-axis-title" class="axis-title" x="190.50" y="244" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">% of state claims</text>
+    <g id="p4-category-axis-labels">
+      <text id="p4-xtick-va" class="tick" x="26" y="66" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">VA</text>
+      <text id="p4-xtick-pa" class="tick" x="26" y="78" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">PA</text>
+      <text id="p4-xtick-al" class="tick" x="26" y="90" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">AL</text>
+      <text id="p4-xtick-nc" class="tick" x="26" y="102" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NC</text>
+      <text id="p4-xtick-mo" class="tick" x="26" y="114" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">MO</text>
+      <text id="p4-xtick-ny" class="tick" x="26" y="126" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NY</text>
+      <text id="p4-xtick-tx" class="tick" x="26" y="138" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">TX</text>
+      <text id="p4-xtick-il" class="tick" x="26" y="150" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">IL</text>
+      <text id="p4-xtick-ms" class="tick" x="26" y="162" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">MS</text>
+      <text id="p4-xtick-nj" class="tick" x="26" y="174" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NJ</text>
+      <text id="p4-xtick-la" class="tick" x="26" y="186" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">LA</text>
+      <text id="p4-xtick-fl" class="tick" x="26" y="198" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">FL</text>
     </g>
-    <g id="p4-series-minimum-of-claimed-properties" class="series">
+    <g id="p4-series-share" class="series">
       <g class="hover">
-        <title>2 — Minimum % of claimed properties: 8.6%</title>
-        <rect id="p4-mark-minimum-of-claimed-properties-2" class="bar" x="118.80" y="114.63" width="73.30" height="93.37" fill="#2563eb"/>
-        <rect class="hit" x="118.80" y="56" width="73.30" height="152" fill="#000" fill-opacity="0"/>
+        <title>VA — Share: 52.5%</title>
+        <rect id="p4-mark-share-va" class="bar" x="34" y="58.16" width="273.88" height="6.68" fill="#2563eb"/>
+        <rect class="hit" x="34" y="53.50" width="313" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p4-value-minimum-of-claimed-properties-2" class="value-label" x="155.45" y="110.63" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">8.6%</text>
+      <text id="p4-value-share-va" class="value-label" x="311.88" y="66" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">52.5%</text>
       <g class="hover">
-        <title>3 — Minimum % of claimed properties: 4.0%</title>
-        <rect id="p4-mark-minimum-of-claimed-properties-3" class="bar" x="351.00" y="164.57" width="73.30" height="43.43" fill="#2563eb"/>
-        <rect class="hit" x="351.00" y="56" width="73.30" height="152" fill="#000" fill-opacity="0"/>
+        <title>PA — Share: 49.8%</title>
+        <rect id="p4-mark-share-pa" class="bar" x="34" y="70.16" width="259.79" height="6.68" fill="#2563eb"/>
+        <rect class="hit" x="34" y="65.50" width="313" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p4-value-minimum-of-claimed-properties-3" class="value-label" x="387.65" y="160.57" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">4.0%</text>
+      <text id="p4-value-share-pa" class="value-label" x="297.79" y="78" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">49.8%</text>
       <g class="hover">
-        <title>4 — Minimum % of claimed properties: 1.9%</title>
-        <rect id="p4-mark-minimum-of-claimed-properties-4" class="bar" x="583.20" y="187.37" width="73.30" height="20.63" fill="#2563eb"/>
-        <rect class="hit" x="583.20" y="56" width="73.30" height="152" fill="#000" fill-opacity="0"/>
+        <title>AL — Share: 49.0%</title>
+        <rect id="p4-mark-share-al" class="bar" x="34" y="82.16" width="255.62" height="6.68" fill="#2563eb"/>
+        <rect class="hit" x="34" y="77.50" width="313" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p4-value-minimum-of-claimed-properties-4" class="value-label" x="619.85" y="183.37" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">1.9%</text>
+      <text id="p4-value-share-al" class="value-label" x="293.62" y="90" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">49.0%</text>
       <g class="hover">
-        <title>5-9 — Minimum % of claimed properties: 2.0%</title>
-        <rect id="p4-mark-minimum-of-claimed-properties-5-9" class="bar" x="815.40" y="186.29" width="73.30" height="21.71" fill="#2563eb"/>
-        <rect class="hit" x="815.40" y="56" width="73.30" height="152" fill="#000" fill-opacity="0"/>
+        <title>NC — Share: 48.9%</title>
+        <rect id="p4-mark-share-nc" class="bar" x="34" y="94.16" width="255.09" height="6.68" fill="#2563eb"/>
+        <rect class="hit" x="34" y="89.50" width="313" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p4-value-minimum-of-claimed-properties-5-9" class="value-label" x="852.05" y="182.29" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">2.0%</text>
+      <text id="p4-value-share-nc" class="value-label" x="293.09" y="102" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">48.9%</text>
       <g class="hover">
-        <title>10+ — Minimum % of claimed properties: 0.2%</title>
-        <rect id="p4-mark-minimum-of-claimed-properties-10" class="bar" x="1047.60" y="205.83" width="73.30" height="2.17" fill="#2563eb"/>
-        <rect class="hit" x="1047.60" y="56" width="73.30" height="152" fill="#000" fill-opacity="0"/>
+        <title>MO — Share: 47.6%</title>
+        <rect id="p4-mark-share-mo" class="bar" x="34" y="106.16" width="248.31" height="6.68" fill="#2563eb"/>
+        <rect class="hit" x="34" y="101.50" width="313" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p4-value-minimum-of-claimed-properties-10" class="value-label" x="1084.25" y="201.83" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">0.2%</text>
-    </g>
-    <g id="p4-series-of-claims-over-1-000" class="series">
+      <text id="p4-value-share-mo" class="value-label" x="286.31" y="114" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">47.6%</text>
       <g class="hover">
-        <title>2 — % of claims over $1,000: 12.8%</title>
-        <rect id="p4-mark-of-claims-over-1-000-2" class="bar" x="193.10" y="69.03" width="73.30" height="138.97" fill="#ea580c"/>
-        <rect class="hit" x="193.10" y="56" width="73.30" height="152" fill="#000" fill-opacity="0"/>
+        <title>NY — Share: 42.6%</title>
+        <rect id="p4-mark-share-ny" class="bar" x="34" y="118.16" width="222.23" height="6.68" fill="#2563eb"/>
+        <rect class="hit" x="34" y="113.50" width="313" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p4-value-of-claims-over-1-000-2" class="value-label" x="229.75" y="65.03" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">12.8%</text>
+      <text id="p4-value-share-ny" class="value-label" x="260.23" y="126" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">42.6%</text>
       <g class="hover">
-        <title>3 — % of claims over $1,000: 8.9%</title>
-        <rect id="p4-mark-of-claims-over-1-000-3" class="bar" x="425.30" y="111.37" width="73.30" height="96.63" fill="#ea580c"/>
-        <rect class="hit" x="425.30" y="56" width="73.30" height="152" fill="#000" fill-opacity="0"/>
+        <title>TX — Share: 40.9%</title>
+        <rect id="p4-mark-share-tx" class="bar" x="34" y="130.16" width="213.36" height="6.68" fill="#2563eb"/>
+        <rect class="hit" x="34" y="125.50" width="313" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p4-value-of-claims-over-1-000-3" class="value-label" x="461.95" y="107.37" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">8.9%</text>
+      <text id="p4-value-share-tx" class="value-label" x="251.36" y="138" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">40.9%</text>
       <g class="hover">
-        <title>4 — % of claims over $1,000: 5.7%</title>
-        <rect id="p4-mark-of-claims-over-1-000-4" class="bar" x="657.50" y="146.11" width="73.30" height="61.89" fill="#ea580c"/>
-        <rect class="hit" x="657.50" y="56" width="73.30" height="152" fill="#000" fill-opacity="0"/>
+        <title>IL — Share: 40.6%</title>
+        <rect id="p4-mark-share-il" class="bar" x="34" y="142.16" width="211.80" height="6.68" fill="#2563eb"/>
+        <rect class="hit" x="34" y="137.50" width="313" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p4-value-of-claims-over-1-000-4" class="value-label" x="694.15" y="142.11" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">5.7%</text>
+      <text id="p4-value-share-il" class="value-label" x="249.80" y="150" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">40.6%</text>
       <g class="hover">
-        <title>5-9 — % of claims over $1,000: 8.9%</title>
-        <rect id="p4-mark-of-claims-over-1-000-5-9" class="bar" x="889.70" y="111.37" width="73.30" height="96.63" fill="#ea580c"/>
-        <rect class="hit" x="889.70" y="56" width="73.30" height="152" fill="#000" fill-opacity="0"/>
+        <title>MS — Share: 38.5%</title>
+        <rect id="p4-mark-share-ms" class="bar" x="34" y="154.16" width="200.84" height="6.68" fill="#2563eb"/>
+        <rect class="hit" x="34" y="149.50" width="313" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p4-value-of-claims-over-1-000-5-9" class="value-label" x="926.35" y="107.37" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">8.9%</text>
+      <text id="p4-value-share-ms" class="value-label" x="238.84" y="162" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">38.5%</text>
       <g class="hover">
-        <title>10+ — % of claims over $1,000: 2.1%</title>
-        <rect id="p4-mark-of-claims-over-1-000-10" class="bar" x="1121.90" y="185.20" width="73.30" height="22.80" fill="#ea580c"/>
-        <rect class="hit" x="1121.90" y="56" width="73.30" height="152" fill="#000" fill-opacity="0"/>
+        <title>NJ — Share: 36.8%</title>
+        <rect id="p4-mark-share-nj" class="bar" x="34" y="166.16" width="191.97" height="6.68" fill="#2563eb"/>
+        <rect class="hit" x="34" y="161.50" width="313" height="16" fill="#000" fill-opacity="0"/>
       </g>
-      <text id="p4-value-of-claims-over-1-000-10" class="value-label" x="1158.55" y="181.20" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600" text-anchor="middle">2.1%</text>
-    </g>
-    <g id="p4-legend">
-      <rect id="p4-legend-swatch-minimum-of-claimed-properties" x="455" y="266" width="11" height="11" fill="#2563eb"/>
-      <text id="p4-legend-label-minimum-of-claimed-properties" class="legend-label" x="471" y="275" fill="#1f2328" font-size="11" style="font-size:11px">Minimum % of claimed properties</text>
-      <rect id="p4-legend-swatch-of-claims-over-1-000" x="663" y="266" width="11" height="11" fill="#ea580c"/>
-      <text id="p4-legend-label-of-claims-over-1-000" class="legend-label" x="679" y="275" fill="#1f2328" font-size="11" style="font-size:11px">% of claims over $1,000</text>
+      <text id="p4-value-share-nj" class="value-label" x="229.97" y="174" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">36.8%</text>
+      <g class="hover">
+        <title>LA — Share: 34.7%</title>
+        <rect id="p4-mark-share-la" class="bar" x="34" y="178.16" width="181.02" height="6.68" fill="#2563eb"/>
+        <rect class="hit" x="34" y="173.50" width="313" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p4-value-share-la" class="value-label" x="219.02" y="186" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">34.7%</text>
+      <g class="hover">
+        <title>FL — Share: 32.3%</title>
+        <rect id="p4-mark-share-fl" class="bar" x="34" y="190.16" width="168.50" height="6.68" fill="#2563eb"/>
+        <rect class="hit" x="34" y="185.50" width="313" height="16" fill="#000" fill-opacity="0"/>
+      </g>
+      <text id="p4-value-share-fl" class="value-label" x="206.50" y="198" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">32.3%</text>
     </g>
     <g id="p4-annotations"><!-- panel annotations --></g>
   </svg>
-  <rect class="panel-edge" x="20" y="554" width="1260" height="300" fill="none" stroke="#e5e7eb" rx="6"/>
-  <svg x="20" y="554" width="1260" height="300" viewBox="0 0 1260 300" preserveAspectRatio="xMidYMid meet">
-    <rect x="0" y="0" width="1260" height="300" class="chart-bg" fill="#ffffff"/>
-    <text id="p5-chart-title" class="title" x="630" y="26" fill="#1f2328" font-size="15" style="font-size:15px" font-weight="600" text-anchor="middle">Repeat-property share of claims, states with 30,000+ claims</text>
-    <g id="p5-gridlines">
-      <line class="grid" x1="52" y1="56" x2="52" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p5-value-tick-0" class="tick" x="52" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">0.0%</text>
-      <line class="grid" x1="242.50" y1="56" x2="242.50" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p5-value-tick-1" class="tick" x="242.50" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">10.0%</text>
-      <line class="grid" x1="433" y1="56" x2="433" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p5-value-tick-2" class="tick" x="433" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">20.0%</text>
-      <line class="grid" x1="623.50" y1="56" x2="623.50" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p5-value-tick-3" class="tick" x="623.50" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">30.0%</text>
-      <line class="grid" x1="814" y1="56" x2="814" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p5-value-tick-4" class="tick" x="814" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">40.0%</text>
-      <line class="grid" x1="1004.50" y1="56" x2="1004.50" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p5-value-tick-5" class="tick" x="1004.50" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">50.0%</text>
-      <line class="grid" x1="1195" y1="56" x2="1195" y2="232" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
-      <text id="p5-value-tick-6" class="tick" x="1195" y="248" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="middle">60.0%</text>
-    </g>
-    <g id="p5-axes">
-      <line class="axis" x1="52" y1="56" x2="52" y2="232" stroke="#9ca3af" stroke-width="1"/>
-      <line class="axis" x1="52" y1="232" x2="1195" y2="232" stroke="#9ca3af" stroke-width="1"/>
-    </g>
-    <text id="p5-value-axis-title" class="axis-title" x="623.50" y="276" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle">% of state claims</text>
-    <text id="p5-category-axis-title" class="axis-title" x="14" y="144" fill="#1f2328" font-size="12" style="font-size:12px" text-anchor="middle" transform="rotate(-90 14 144)">State</text>
-    <g id="p5-category-axis-labels">
-      <text id="p5-xtick-va" class="tick" x="44" y="65.87" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">VA</text>
-      <text id="p5-xtick-pa" class="tick" x="44" y="77.60" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">PA</text>
-      <text id="p5-xtick-al" class="tick" x="44" y="89.33" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">AL</text>
-      <text id="p5-xtick-nc" class="tick" x="44" y="101.07" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NC</text>
-      <text id="p5-xtick-mo" class="tick" x="44" y="112.80" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">MO</text>
-      <text id="p5-xtick-ny" class="tick" x="44" y="124.53" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NY</text>
-      <text id="p5-xtick-tx" class="tick" x="44" y="136.27" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">TX</text>
-      <text id="p5-xtick-il" class="tick" x="44" y="148" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">IL</text>
-      <text id="p5-xtick-ms" class="tick" x="44" y="159.73" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">MS</text>
-      <text id="p5-xtick-us" class="tick" x="44" y="171.47" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">US</text>
-      <text id="p5-xtick-nj" class="tick" x="44" y="183.20" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">NJ</text>
-      <text id="p5-xtick-sc" class="tick" x="44" y="194.93" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">SC</text>
-      <text id="p5-xtick-la" class="tick" x="44" y="206.67" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">LA</text>
-      <text id="p5-xtick-ca" class="tick" x="44" y="218.40" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">CA</text>
-      <text id="p5-xtick-fl" class="tick" x="44" y="230.13" fill="#1f2328" font-size="11" style="font-size:11px" text-anchor="end">FL</text>
-    </g>
-    <g id="p5-series-from-repeat-properties" class="series">
-      <g class="hover">
-        <title>VA — % from repeat properties: 52.5%</title>
-        <rect id="p5-mark-from-repeat-properties-va" class="bar" x="52" y="58.11" width="1000.13" height="6.51" fill="#2563eb"/>
-        <rect class="hit" x="52" y="53.37" width="1143" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p5-value-from-repeat-properties-va" class="value-label" x="1056.13" y="65.87" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">52.5%</text>
-      <g class="hover">
-        <title>PA — % from repeat properties: 49.8%</title>
-        <rect id="p5-mark-from-repeat-properties-pa" class="bar" x="52" y="69.85" width="948.69" height="6.51" fill="#2563eb"/>
-        <rect class="hit" x="52" y="65.10" width="1143" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p5-value-from-repeat-properties-pa" class="value-label" x="1004.69" y="77.60" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">49.8%</text>
-      <g class="hover">
-        <title>AL — % from repeat properties: 49.0%</title>
-        <rect id="p5-mark-from-repeat-properties-al" class="bar" x="52" y="81.58" width="933.45" height="6.51" fill="#2563eb"/>
-        <rect class="hit" x="52" y="76.83" width="1143" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p5-value-from-repeat-properties-al" class="value-label" x="989.45" y="89.33" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">49.0%</text>
-      <g class="hover">
-        <title>NC — % from repeat properties: 48.9%</title>
-        <rect id="p5-mark-from-repeat-properties-nc" class="bar" x="52" y="93.31" width="931.55" height="6.51" fill="#2563eb"/>
-        <rect class="hit" x="52" y="88.57" width="1143" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p5-value-from-repeat-properties-nc" class="value-label" x="987.55" y="101.07" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">48.9%</text>
-      <g class="hover">
-        <title>MO — % from repeat properties: 47.6%</title>
-        <rect id="p5-mark-from-repeat-properties-mo" class="bar" x="52" y="105.05" width="906.78" height="6.51" fill="#2563eb"/>
-        <rect class="hit" x="52" y="100.30" width="1143" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p5-value-from-repeat-properties-mo" class="value-label" x="962.78" y="112.80" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">47.6%</text>
-      <g class="hover">
-        <title>NY — % from repeat properties: 42.6%</title>
-        <rect id="p5-mark-from-repeat-properties-ny" class="bar" x="52" y="116.78" width="811.53" height="6.51" fill="#2563eb"/>
-        <rect class="hit" x="52" y="112.03" width="1143" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p5-value-from-repeat-properties-ny" class="value-label" x="867.53" y="124.53" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">42.6%</text>
-      <g class="hover">
-        <title>TX — % from repeat properties: 40.9%</title>
-        <rect id="p5-mark-from-repeat-properties-tx" class="bar" x="52" y="128.51" width="779.15" height="6.51" fill="#2563eb"/>
-        <rect class="hit" x="52" y="123.77" width="1143" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p5-value-from-repeat-properties-tx" class="value-label" x="835.15" y="136.27" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">40.9%</text>
-      <g class="hover">
-        <title>IL — % from repeat properties: 40.6%</title>
-        <rect id="p5-mark-from-repeat-properties-il" class="bar" x="52" y="140.25" width="773.43" height="6.51" fill="#2563eb"/>
-        <rect class="hit" x="52" y="135.50" width="1143" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p5-value-from-repeat-properties-il" class="value-label" x="829.43" y="148" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">40.6%</text>
-      <g class="hover">
-        <title>MS — % from repeat properties: 38.5%</title>
-        <rect id="p5-mark-from-repeat-properties-ms" class="bar" x="52" y="151.98" width="733.43" height="6.51" fill="#2563eb"/>
-        <rect class="hit" x="52" y="147.23" width="1143" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p5-value-from-repeat-properties-ms" class="value-label" x="789.43" y="159.73" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">38.5%</text>
-      <g class="hover">
-        <title>US — % from repeat properties: 38.2%</title>
-        <rect id="p5-mark-from-repeat-properties-us" class="bar" x="52" y="163.71" width="727.71" height="6.51" fill="#2563eb"/>
-        <rect class="hit" x="52" y="158.97" width="1143" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p5-value-from-repeat-properties-us" class="value-label" x="783.71" y="171.47" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">38.2%</text>
-      <g class="hover">
-        <title>NJ — % from repeat properties: 36.8%</title>
-        <rect id="p5-mark-from-repeat-properties-nj" class="bar" x="52" y="175.45" width="701.04" height="6.51" fill="#2563eb"/>
-        <rect class="hit" x="52" y="170.70" width="1143" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p5-value-from-repeat-properties-nj" class="value-label" x="757.04" y="183.20" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">36.8%</text>
-      <g class="hover">
-        <title>SC — % from repeat properties: 34.9%</title>
-        <rect id="p5-mark-from-repeat-properties-sc" class="bar" x="52" y="187.18" width="664.85" height="6.51" fill="#2563eb"/>
-        <rect class="hit" x="52" y="182.43" width="1143" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p5-value-from-repeat-properties-sc" class="value-label" x="720.85" y="194.93" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">34.9%</text>
-      <g class="hover">
-        <title>LA — % from repeat properties: 34.7%</title>
-        <rect id="p5-mark-from-repeat-properties-la" class="bar" x="52" y="198.91" width="661.04" height="6.51" fill="#2563eb"/>
-        <rect class="hit" x="52" y="194.17" width="1143" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p5-value-from-repeat-properties-la" class="value-label" x="717.04" y="206.67" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">34.7%</text>
-      <g class="hover">
-        <title>CA — % from repeat properties: 34.4%</title>
-        <rect id="p5-mark-from-repeat-properties-ca" class="bar" x="52" y="210.65" width="655.32" height="6.51" fill="#2563eb"/>
-        <rect class="hit" x="52" y="205.90" width="1143" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p5-value-from-repeat-properties-ca" class="value-label" x="711.32" y="218.40" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">34.4%</text>
-      <g class="hover">
-        <title>FL — % from repeat properties: 32.3%</title>
-        <rect id="p5-mark-from-repeat-properties-fl" class="bar" x="52" y="222.38" width="615.31" height="6.51" fill="#2563eb"/>
-        <rect class="hit" x="52" y="217.63" width="1143" height="16" fill="#000" fill-opacity="0"/>
-      </g>
-      <text id="p5-value-from-repeat-properties-fl" class="value-label" x="671.31" y="230.13" fill="#1f2328" font-size="11" style="font-size:11px" font-weight="600">32.3%</text>
-    </g>
-    <g id="p5-annotations"><!-- panel annotations --></g>
-  </svg>
-  <text class="footnote" x="20" y="880" fill="#6b7280">Claim counts, not dollars. GAO's dollar share is 48% (as of Dec 2021).</text>
+  <text class="caption" x="452" y="519" fill="#6b7280">The 12 states with the most paid claims, ordered by share</text>
   <g id="brand">
-  <svg x="20" y="892" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
+  <svg x="20" y="549" width="18" height="18" viewBox="0 0 100 100" role="img" aria-label="AskAmerica">
     <defs><clipPath id="brand-tile"><rect width="100" height="100" rx="22"/></clipPath></defs>
     <g clip-path="url(#brand-tile)">
       <polygon fill="#1a3a8a" points="0,0 100,0 0,100"/>
@@ -473,61 +428,103 @@ padding:10px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;">
     <path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
     <polygon fill="#ffffff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/>
   </svg>
-    <text class="brand-mark" x="45" y="907" fill="#374151">AskAmerica · askamerica.ai</text>
+    <text class="brand-mark" x="45" y="564" fill="#374151">AskAmerica · askamerica.ai</text>
   </g>
   <g id="annotations"><!-- dashboard-level callouts here --></g>
-</svg><figcaption><a class="dl" href="http://127.0.0.1:61820/a/cf73e78e001ceb9585d8339bab343966.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
+</svg><figcaption><a class="dl" href="http://127.0.0.1:56373/a/fc287f08b2665d6d7cb1eb48a17252f6.svg" download="askamerica-dashboard.svg" title="Download this chart as SVG"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12v1.5h11V12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> SVG</a></figcaption>
 </figure>
 <section>
-<h2>Answer</h2>
-<p><strong>Quite concentrated.</strong> Properties with two or more paid losses account for <strong>about 38% of all National Flood Insurance Program (NFIP) claims over $1,000 since 1978</strong> (741,149 of 1,938,742), from 240,379 buildings. They are <strong>at least 17%</strong> of the properties that ever had such a claim. That 17% is a floor I derived, not a FEMA figure.</p><p>Measured by dollars, the latest published figure is higher: GAO reported that <strong>48% of claim dollars</strong> had gone to properties with two or more losses as of December 2021. FEMA's property list has no dollar field, so I could not recompute that.</p><p>Much of the burden is from repeated but not extreme flooding. Properties with exactly two losses supply about a third of the repeat claims. Properties with four or more losses (59,160) hold 16.6% of all claims, and those with ten or more (3,064) hold 2.1%.</p>
+<h2>Summary</h2>
+<p><strong>Substantially concentrated, but spread across about 241,000 properties.</strong> The properties on FEMA's multiple-loss list account for <strong>741,826 of 1,938,742 paid flood claims over $1,000, or 38%</strong>, since 1978. By my bound they make up <strong>at least about 17%</strong> of all properties that have had such a claim.</p><p>The severe group (four or more sizeable claims, or claims exceeding the building's value) holds <strong>9.6% to 13.4%</strong> of claims, depending on which FEMA flag is used. In dollars, GAO, citing FEMA, puts the share paid to properties with two or more losses at <strong>48%</strong> as of December 2021. Other estimates are much lower or use other definitions, so the dollar share is less settled than the count share.</p>
 </section>
 <section>
-<h2>How concentrated, by number of losses</h2>
-<input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s5"><table><tr><th><label class="srth" for="s2-t1-s1">Losses per property<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s2">Properties<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">Minimum % of claimed properties<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">Claims<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s5">% of claims over $1,000<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>2</td><td>123,805</td><td>8.6%</td><td>247,610</td><td>12.8%</td></tr><tr><td>3</td><td>57,414</td><td>4.0%</td><td>172,242</td><td>8.9%</td></tr><tr><td>4</td><td>27,387</td><td>1.9%</td><td>109,548</td><td>5.7%</td></tr><tr><td>5 to 9</td><td>28,709</td><td>2.0%</td><td>171,758</td><td>8.9%</td></tr><tr><td>10 or more</td><td>3,064</td><td>0.2%</td><td>39,991</td><td>2.1%</td></tr><tr><td><strong>2 or more</strong></td><td><strong>240,379</strong></td><td><strong>16.7%</strong></td><td><strong>741,149</strong></td><td><strong>38.2%</strong></td></tr></tbody><tbody class="srt s1"><tr><td>5 to 9</td><td>28,709</td><td>2.0%</td><td>171,758</td><td>8.9%</td></tr><tr><td>10 or more</td><td>3,064</td><td>0.2%</td><td>39,991</td><td>2.1%</td></tr><tr><td>4</td><td>27,387</td><td>1.9%</td><td>109,548</td><td>5.7%</td></tr><tr><td>3</td><td>57,414</td><td>4.0%</td><td>172,242</td><td>8.9%</td></tr><tr><td>2</td><td>123,805</td><td>8.6%</td><td>247,610</td><td>12.8%</td></tr><tr><td><strong>2 or more</strong></td><td><strong>240,379</strong></td><td><strong>16.7%</strong></td><td><strong>741,149</strong></td><td><strong>38.2%</strong></td></tr></tbody><tbody class="srt s2"><tr><td><strong>2 or more</strong></td><td><strong>240,379</strong></td><td><strong>16.7%</strong></td><td><strong>741,149</strong></td><td><strong>38.2%</strong></td></tr><tr><td>2</td><td>123,805</td><td>8.6%</td><td>247,610</td><td>12.8%</td></tr><tr><td>3</td><td>57,414</td><td>4.0%</td><td>172,242</td><td>8.9%</td></tr><tr><td>5 to 9</td><td>28,709</td><td>2.0%</td><td>171,758</td><td>8.9%</td></tr><tr><td>4</td><td>27,387</td><td>1.9%</td><td>109,548</td><td>5.7%</td></tr><tr><td>10 or more</td><td>3,064</td><td>0.2%</td><td>39,991</td><td>2.1%</td></tr></tbody><tbody class="srt s3"><tr><td><strong>2 or more</strong></td><td><strong>240,379</strong></td><td><strong>16.7%</strong></td><td><strong>741,149</strong></td><td><strong>38.2%</strong></td></tr><tr><td>2</td><td>123,805</td><td>8.6%</td><td>247,610</td><td>12.8%</td></tr><tr><td>3</td><td>57,414</td><td>4.0%</td><td>172,242</td><td>8.9%</td></tr><tr><td>5 to 9</td><td>28,709</td><td>2.0%</td><td>171,758</td><td>8.9%</td></tr><tr><td>4</td><td>27,387</td><td>1.9%</td><td>109,548</td><td>5.7%</td></tr><tr><td>10 or more</td><td>3,064</td><td>0.2%</td><td>39,991</td><td>2.1%</td></tr></tbody><tbody class="srt s4"><tr><td><strong>2 or more</strong></td><td><strong>240,379</strong></td><td><strong>16.7%</strong></td><td><strong>741,149</strong></td><td><strong>38.2%</strong></td></tr><tr><td>2</td><td>123,805</td><td>8.6%</td><td>247,610</td><td>12.8%</td></tr><tr><td>3</td><td>57,414</td><td>4.0%</td><td>172,242</td><td>8.9%</td></tr><tr><td>5 to 9</td><td>28,709</td><td>2.0%</td><td>171,758</td><td>8.9%</td></tr><tr><td>4</td><td>27,387</td><td>1.9%</td><td>109,548</td><td>5.7%</td></tr><tr><td>10 or more</td><td>3,064</td><td>0.2%</td><td>39,991</td><td>2.1%</td></tr></tbody><tbody class="srt s5"><tr><td><strong>2 or more</strong></td><td><strong>240,379</strong></td><td><strong>16.7%</strong></td><td><strong>741,149</strong></td><td><strong>38.2%</strong></td></tr><tr><td>2</td><td>123,805</td><td>8.6%</td><td>247,610</td><td>12.8%</td></tr><tr><td>3</td><td>57,414</td><td>4.0%</td><td>172,242</td><td>8.9%</td></tr><tr><td>5 to 9</td><td>28,709</td><td>2.0%</td><td>171,758</td><td>8.9%</td></tr><tr><td>4</td><td>27,387</td><td>1.9%</td><td>109,548</td><td>5.7%</td></tr><tr><td>10 or more</td><td>3,064</td><td>0.2%</td><td>39,991</td><td>2.1%</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p><strong>The choice of denominator matters.</strong> FEMA counts a property's losses only when a paid claim exceeds $1,000, so the matching total is all claims over $1,000. Against claims with a building or contents payment (2,119,091) the share is 35.0%. Against every record in the claims file (2,731,064) it is 27.1%, but about 611,000 of those records show no building, contents or compliance payment, so that figure mixes unlike things.</p><p><strong>The property floor.</strong> The 1,197,593 claims not on the repeat list could belong to at most that many different buildings. So no more than about 1.44 million buildings ever had a claim over $1,000, and repeat buildings are at least 240,379 of them (16.7%). The percentages of properties by loss band use the same 1.44 million maximum.</p>
+<h2>How the claims are spread</h2>
+<input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s0" checked><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s1"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s2"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s3"><input type="radio" name="s2-t1" class="srtbox" id="s2-t1-s4"><table><tr><th><label class="srth" for="s2-t1-s1">Paid claims on the property<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s2">Properties<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s3">Claims<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s2-t1-s4">Share of all claims over $1,000<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>2</td><td>123,805</td><td>247,610</td><td>12.8%</td></tr><tr><td>3</td><td>57,414</td><td>172,242</td><td>8.9%</td></tr><tr><td>4</td><td>27,387</td><td>109,548</td><td>5.7%</td></tr><tr><td>5 to 9</td><td>28,709</td><td>171,758</td><td>8.9%</td></tr><tr><td>10 or more</td><td>3,064</td><td>39,991</td><td>2.1%</td></tr></tbody><tbody class="srt s1"><tr><td>5 to 9</td><td>28,709</td><td>171,758</td><td>8.9%</td></tr><tr><td>10 or more</td><td>3,064</td><td>39,991</td><td>2.1%</td></tr><tr><td>4</td><td>27,387</td><td>109,548</td><td>5.7%</td></tr><tr><td>3</td><td>57,414</td><td>172,242</td><td>8.9%</td></tr><tr><td>2</td><td>123,805</td><td>247,610</td><td>12.8%</td></tr></tbody><tbody class="srt s2"><tr><td>2</td><td>123,805</td><td>247,610</td><td>12.8%</td></tr><tr><td>3</td><td>57,414</td><td>172,242</td><td>8.9%</td></tr><tr><td>5 to 9</td><td>28,709</td><td>171,758</td><td>8.9%</td></tr><tr><td>4</td><td>27,387</td><td>109,548</td><td>5.7%</td></tr><tr><td>10 or more</td><td>3,064</td><td>39,991</td><td>2.1%</td></tr></tbody><tbody class="srt s3"><tr><td>2</td><td>123,805</td><td>247,610</td><td>12.8%</td></tr><tr><td>3</td><td>57,414</td><td>172,242</td><td>8.9%</td></tr><tr><td>5 to 9</td><td>28,709</td><td>171,758</td><td>8.9%</td></tr><tr><td>4</td><td>27,387</td><td>109,548</td><td>5.7%</td></tr><tr><td>10 or more</td><td>3,064</td><td>39,991</td><td>2.1%</td></tr></tbody><tbody class="srt s4"><tr><td>2</td><td>123,805</td><td>247,610</td><td>12.8%</td></tr><tr><td>3</td><td>57,414</td><td>172,242</td><td>8.9%</td></tr><tr><td>5 to 9</td><td>28,709</td><td>171,758</td><td>8.9%</td></tr><tr><td>4</td><td>27,387</td><td>109,548</td><td>5.7%</td></tr><tr><td>10 or more</td><td>3,064</td><td>39,991</td><td>2.1%</td></tr></tbody></table><label class="srtreset" for="s2-t1-s0">reset order</label><p>A further 677 listed properties show one claim (0.03% of claims). The most-claimed 1% of listed properties hold 4.5% of listed claims, and the top 10% hold 23%. Most of the repeat claims come from properties with two to four claims, not from a handful of extreme cases. Counting only the second and later claims on each listed property gives 26% of all claims.</p><p><strong>The 17% bound.</strong> Claims not on listed properties number 1,196,916, so at most about that many other properties had a claim over $1,000. Listed properties are therefore at least 241,056 of about 1.44 million, or 17%. This is approximate, because it relies on FEMA's linking of claims to properties.</p>
 </section>
 <section>
-<h2>Dollars: what has been published</h2>
-<p>These differ in date, unit and definition, so they are not one trend. My 38% counts claims. The bases differ, so its match with GAO's 2004 figure should not be read as confirmation.</p><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s0" checked><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s1"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s2"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s3"><table><tr><th><label class="srth" for="s3-t1-s1">Source<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s2">Figure<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s3">Basis and group<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>GAO, March 2026, citing FEMA</td><td>48%</td><td>Claim dollars to properties with two or more losses, as of December 2021</td></tr><tr><td>GAO, March 2004</td><td>about 38%</td><td>Claim costs, repetitive loss properties (two claims of $1,000+ in 10 years), since 1978</td></tr><tr><td>Pew, October 2016</td><td>25 to 30%</td><td>"Flood claims", repeatedly flooded properties, "historically"</td></tr><tr><td>NRDC, August 2016</td><td>10.6% ($5.5 billion)</td><td>Claim payments 1978 to 2015, severe repetitive loss properties only (30,369)</td></tr></tbody><tbody class="srt s1"><tr><td>GAO, March 2026, citing FEMA</td><td>48%</td><td>Claim dollars to properties with two or more losses, as of December 2021</td></tr><tr><td>Pew, October 2016</td><td>25 to 30%</td><td>"Flood claims", repeatedly flooded properties, "historically"</td></tr><tr><td>NRDC, August 2016</td><td>10.6% ($5.5 billion)</td><td>Claim payments 1978 to 2015, severe repetitive loss properties only (30,369)</td></tr><tr><td>GAO, March 2004</td><td>about 38%</td><td>Claim costs, repetitive loss properties (two claims of $1,000+ in 10 years), since 1978</td></tr></tbody><tbody class="srt s2"><tr><td>Pew, October 2016</td><td>25 to 30%</td><td>"Flood claims", repeatedly flooded properties, "historically"</td></tr><tr><td>GAO, March 2026, citing FEMA</td><td>48%</td><td>Claim dollars to properties with two or more losses, as of December 2021</td></tr><tr><td>GAO, March 2004</td><td>about 38%</td><td>Claim costs, repetitive loss properties (two claims of $1,000+ in 10 years), since 1978</td></tr><tr><td>NRDC, August 2016</td><td>10.6% ($5.5 billion)</td><td>Claim payments 1978 to 2015, severe repetitive loss properties only (30,369)</td></tr></tbody><tbody class="srt s3"><tr><td>NRDC, August 2016</td><td>10.6% ($5.5 billion)</td><td>Claim payments 1978 to 2015, severe repetitive loss properties only (30,369)</td></tr><tr><td>GAO, March 2004</td><td>about 38%</td><td>Claim costs, repetitive loss properties (two claims of $1,000+ in 10 years), since 1978</td></tr><tr><td>GAO, March 2026, citing FEMA</td><td>48%</td><td>Claim dollars to properties with two or more losses, as of December 2021</td></tr><tr><td>Pew, October 2016</td><td>25 to 30%</td><td>"Flood claims", repeatedly flooded properties, "historically"</td></tr></tbody></table><label class="srtreset" for="s3-t1-s0">reset order</label><p>I cannot fully explain why 48% sits above the 25 to 30% figures. Date and definition both differ.</p><p>The often-quoted pairing of "2.5% of policies, 48% of dollars" compares two different groups. The 2.5% is the 112,640 repetitive loss properties insured in January 2026. The 48% is cumulative payments to all properties with two or more losses, insured or not.</p><p><strong>Direction.</strong> RAND's summary page for its study of one- to four-family multiple-loss properties states that "the proportion of NFIP claim payments attributable to MLPs has been declining," citing possible causes such as mitigation and owners dropping insurance. I read only that summary page, not the report. GAO reports the number of unmitigated repetitive loss properties rose from about 131,000 in 2009 to 227,000 in 2026, so a falling share can coexist with a growing count.</p>
+<h2>Which definition of repeat flooding</h2>
+<input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s0" checked><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s1"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s2"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s3"><input type="radio" name="s3-t1" class="srtbox" id="s3-t1-s4"><table><tr><th><label class="srth" for="s3-t1-s1">Group<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s3-t1-s2">Properties<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s3">Claims<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s3-t1-s4">Share of claims over $1,000<span class="srtcue" aria-hidden="true">↓</span></label></th></tr><tbody class="srt s0"><tr><td>Everything on the list</td><td>241,056</td><td>741,826</td><td>38.3%</td></tr><tr><td>Repetitive loss, insurance or grant flag</td><td>231,925</td><td>696,233</td><td>35.9%</td></tr><tr><td>Repetitive loss, insurance flag only</td><td>219,257</td><td>656,624</td><td>33.9%</td></tr><tr><td>Severe, insurance or grant flag</td><td>50,443</td><td>258,989</td><td>13.4%</td></tr><tr><td>Severe, insurance flag only</td><td>35,047</td><td>185,527</td><td>9.6%</td></tr></tbody><tbody class="srt s1"><tr><td>Everything on the list</td><td>241,056</td><td>741,826</td><td>38.3%</td></tr><tr><td>Repetitive loss, insurance flag only</td><td>219,257</td><td>656,624</td><td>33.9%</td></tr><tr><td>Repetitive loss, insurance or grant flag</td><td>231,925</td><td>696,233</td><td>35.9%</td></tr><tr><td>Severe, insurance flag only</td><td>35,047</td><td>185,527</td><td>9.6%</td></tr><tr><td>Severe, insurance or grant flag</td><td>50,443</td><td>258,989</td><td>13.4%</td></tr></tbody><tbody class="srt s2"><tr><td>Everything on the list</td><td>241,056</td><td>741,826</td><td>38.3%</td></tr><tr><td>Repetitive loss, insurance or grant flag</td><td>231,925</td><td>696,233</td><td>35.9%</td></tr><tr><td>Repetitive loss, insurance flag only</td><td>219,257</td><td>656,624</td><td>33.9%</td></tr><tr><td>Severe, insurance or grant flag</td><td>50,443</td><td>258,989</td><td>13.4%</td></tr><tr><td>Severe, insurance flag only</td><td>35,047</td><td>185,527</td><td>9.6%</td></tr></tbody><tbody class="srt s3"><tr><td>Everything on the list</td><td>241,056</td><td>741,826</td><td>38.3%</td></tr><tr><td>Repetitive loss, insurance or grant flag</td><td>231,925</td><td>696,233</td><td>35.9%</td></tr><tr><td>Repetitive loss, insurance flag only</td><td>219,257</td><td>656,624</td><td>33.9%</td></tr><tr><td>Severe, insurance or grant flag</td><td>50,443</td><td>258,989</td><td>13.4%</td></tr><tr><td>Severe, insurance flag only</td><td>35,047</td><td>185,527</td><td>9.6%</td></tr></tbody><tbody class="srt s4"><tr><td>Everything on the list</td><td>241,056</td><td>741,826</td><td>38.3%</td></tr><tr><td>Repetitive loss, insurance or grant flag</td><td>231,925</td><td>696,233</td><td>35.9%</td></tr><tr><td>Repetitive loss, insurance flag only</td><td>219,257</td><td>656,624</td><td>33.9%</td></tr><tr><td>Severe, insurance or grant flag</td><td>50,443</td><td>258,989</td><td>13.4%</td></tr><tr><td>Severe, insurance flag only</td><td>35,047</td><td>185,527</td><td>9.6%</td></tr></tbody></table><label class="srtreset" for="s3-t1-s0">reset order</label><p>The insurance-only flags appear to leave out many mitigated (bought out or elevated) properties: of 8,889 properties carrying only the grant-program severe flag, 6,291 are recorded as mitigated. For a history of claims since 1978, the combined flags are the fuller count.</p>
 </section>
 <section>
-<h2>Where the repeat claims are</h2>
-<p>Louisiana, Texas, Florida, New Jersey and New York hold 61% of repeat-property claims, but they also hold 64% of all claims over $1,000. Repeat claims are about as geographically concentrated as claims overall.</p><p>The share of a state's claims that come from repeat properties tells a different story. Among all states with at least 30,000 claims over $1,000, Virginia (52.5%), Pennsylvania (49.8%), Alabama (49.0%) and North Carolina (48.9%) are well above the national 38%, while Louisiana (34.7%) and Florida (32.3%) are below it. State figures include a negligible number of list entries with one loss.</p>
+<h2>Sensitivity checks</h2>
+<p>Using all claims with any payment (2,119,853) as the denominator gives 35.0% for the whole list. That understates the share, because FEMA counts only claims over $1,000 on each property. FEMA warns that wrongly linked structures can inflate a property's count. Dropping the 178 properties with more than 20 claims (4,751 claims) moves the share only from 38.3% to 38.0%.</p><p>The 38% could err in either direction. The list omits some twice-claimed properties (for example two claims more than 10 years apart that meet no grant threshold), which pushes it down. Wrongly linked structures push it up.</p>
 </section>
 <section>
-<h2>Checks and limits</h2>
-<ul><li><strong>Check.</strong> The list holds 227,685 properties not flagged as mitigated, close to GAO's 227,000 unmitigated.</li><li><strong>Unreconciled.</strong> The list flags about 98,300 as currently insured, against GAO's 112,640 for January 2026. This does not enter the 38%.</li><li><strong>Undercount of repeats.</strong> The list includes only buildings that met a repetitive loss threshold, mostly two claims within 10 years. A building that flooded twice further apart may be missing, so "two or more" is likely somewhat higher.</li><li><strong>Possible overcount.</strong> FEMA warns that loss counts may be inflated by incorrectly linked structures. If so, both the 38% and the 17% floor are too high.</li><li><strong>Coverage.</strong> Only insured, paid NFIP losses appear; uninsured flooding does not. The list includes mitigated and no-longer-insured buildings.</li><li><strong>No trend of my own.</strong> The property list is one snapshot. Its date (2026-12-09) and the claims file's latest loss (2026-11-14) differ slightly.</li></ul>
+<h2>Against today's policies</h2>
+<p>Of listed properties, 89,487 are insured, unmitigated insurance-flag repetitive loss properties. That equals about <strong>2.0%</strong> of the 4.54 million policies in force on 1 September 2026 (summed from the NFIP policy file, which does not mark cancellations). GAO reports 112,640 insured repetitive loss properties, about 2.5% of 4.58 million policies as of December 2025. The gap is not reconciled. This is a current snapshot, while the 38% covers claims since 1978, so the two should not be read as &quot;2% of properties cause 38% of claims&quot;.</p>
+</section>
+<section>
+<h2>Published estimates of the dollar share</h2>
+<input type="radio" name="s6-t1" class="srtbox" id="s6-t1-s0" checked><input type="radio" name="s6-t1" class="srtbox" id="s6-t1-s1"><input type="radio" name="s6-t1" class="srtbox" id="s6-t1-s2"><input type="radio" name="s6-t1" class="srtbox" id="s6-t1-s3"><input type="radio" name="s6-t1" class="srtbox" id="s6-t1-s4"><table><tr><th><label class="srth" for="s6-t1-s1">Source<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s6-t1-s2">Group<span class="srtcue" aria-hidden="true">↑</span></label></th><th><label class="srth" for="s6-t1-s3">Share<span class="srtcue" aria-hidden="true">↓</span></label></th><th><label class="srth" for="s6-t1-s4">Period and note<span class="srtcue" aria-hidden="true">↑</span></label></th></tr><tbody class="srt s0"><tr><td><a href="https://www.gao.gov/assets/gao-26-109045.pdf">GAO-26-109045</a> (FEMA data)</td><td>Properties with two or more losses</td><td>48% of claim dollars</td><td>As of December 2021; released March 2026. Its 2.5% of policies refers to a narrower group, unmitigated repetitive loss properties.</td></tr><tr><td><a href="https://www.gao.gov/assets/a110627.html">GAO-04-401T</a></td><td>Repetitive loss</td><td>About 38% of claim costs, about 1% of insured properties</td><td>Historical, as of 2004</td></tr><tr><td><a href="https://www.everycrsreport.com/reports/R42850.html">CRS R42850</a></td><td>Repetitive and severe repetitive loss</td><td>Over a third of claims paid, about 1% of insured properties</td><td>Described only as historical</td></tr><tr><td><a href="https://www.eesi.org/articles/view/the-national-flood-insurance-program-is-perpetually-underwater-are-there-bipartisan-solutions">NRDC testimony, as reported by EESI</a></td><td>Severe repetitive loss</td><td>Over 10% of claim payouts, 1% of policies</td><td>March 2026 hearing; secondhand account</td></tr><tr><td><a href="https://www.rand.org/pubs/research_reports/RRA2462-1.html">RAND RR-A2462-1</a> (search excerpt only)</td><td>Severe repetitive loss; repetitive loss</td><td>10.3% and 20.4% of claim payments</td><td>1978 to 2021. Figures not read in the report.</td></tr></tbody><tbody class="srt s1"><tr><td><a href="https://www.everycrsreport.com/reports/R42850.html">CRS R42850</a></td><td>Repetitive and severe repetitive loss</td><td>Over a third of claims paid, about 1% of insured properties</td><td>Described only as historical</td></tr><tr><td><a href="https://www.gao.gov/assets/a110627.html">GAO-04-401T</a></td><td>Repetitive loss</td><td>About 38% of claim costs, about 1% of insured properties</td><td>Historical, as of 2004</td></tr><tr><td><a href="https://www.gao.gov/assets/gao-26-109045.pdf">GAO-26-109045</a> (FEMA data)</td><td>Properties with two or more losses</td><td>48% of claim dollars</td><td>As of December 2021; released March 2026. Its 2.5% of policies refers to a narrower group, unmitigated repetitive loss properties.</td></tr><tr><td><a href="https://www.eesi.org/articles/view/the-national-flood-insurance-program-is-perpetually-underwater-are-there-bipartisan-solutions">NRDC testimony, as reported by EESI</a></td><td>Severe repetitive loss</td><td>Over 10% of claim payouts, 1% of policies</td><td>March 2026 hearing; secondhand account</td></tr><tr><td><a href="https://www.rand.org/pubs/research_reports/RRA2462-1.html">RAND RR-A2462-1</a> (search excerpt only)</td><td>Severe repetitive loss; repetitive loss</td><td>10.3% and 20.4% of claim payments</td><td>1978 to 2021. Figures not read in the report.</td></tr></tbody><tbody class="srt s2"><tr><td><a href="https://www.gao.gov/assets/gao-26-109045.pdf">GAO-26-109045</a> (FEMA data)</td><td>Properties with two or more losses</td><td>48% of claim dollars</td><td>As of December 2021; released March 2026. Its 2.5% of policies refers to a narrower group, unmitigated repetitive loss properties.</td></tr><tr><td><a href="https://www.everycrsreport.com/reports/R42850.html">CRS R42850</a></td><td>Repetitive and severe repetitive loss</td><td>Over a third of claims paid, about 1% of insured properties</td><td>Described only as historical</td></tr><tr><td><a href="https://www.gao.gov/assets/a110627.html">GAO-04-401T</a></td><td>Repetitive loss</td><td>About 38% of claim costs, about 1% of insured properties</td><td>Historical, as of 2004</td></tr><tr><td><a href="https://www.eesi.org/articles/view/the-national-flood-insurance-program-is-perpetually-underwater-are-there-bipartisan-solutions">NRDC testimony, as reported by EESI</a></td><td>Severe repetitive loss</td><td>Over 10% of claim payouts, 1% of policies</td><td>March 2026 hearing; secondhand account</td></tr><tr><td><a href="https://www.rand.org/pubs/research_reports/RRA2462-1.html">RAND RR-A2462-1</a> (search excerpt only)</td><td>Severe repetitive loss; repetitive loss</td><td>10.3% and 20.4% of claim payments</td><td>1978 to 2021. Figures not read in the report.</td></tr></tbody><tbody class="srt s3"><tr><td><a href="https://www.gao.gov/assets/a110627.html">GAO-04-401T</a></td><td>Repetitive loss</td><td>About 38% of claim costs, about 1% of insured properties</td><td>Historical, as of 2004</td></tr><tr><td><a href="https://www.eesi.org/articles/view/the-national-flood-insurance-program-is-perpetually-underwater-are-there-bipartisan-solutions">NRDC testimony, as reported by EESI</a></td><td>Severe repetitive loss</td><td>Over 10% of claim payouts, 1% of policies</td><td>March 2026 hearing; secondhand account</td></tr><tr><td><a href="https://www.gao.gov/assets/gao-26-109045.pdf">GAO-26-109045</a> (FEMA data)</td><td>Properties with two or more losses</td><td>48% of claim dollars</td><td>As of December 2021; released March 2026. Its 2.5% of policies refers to a narrower group, unmitigated repetitive loss properties.</td></tr><tr><td><a href="https://www.everycrsreport.com/reports/R42850.html">CRS R42850</a></td><td>Repetitive and severe repetitive loss</td><td>Over a third of claims paid, about 1% of insured properties</td><td>Described only as historical</td></tr><tr><td><a href="https://www.rand.org/pubs/research_reports/RRA2462-1.html">RAND RR-A2462-1</a> (search excerpt only)</td><td>Severe repetitive loss; repetitive loss</td><td>10.3% and 20.4% of claim payments</td><td>1978 to 2021. Figures not read in the report.</td></tr></tbody><tbody class="srt s4"><tr><td><a href="https://www.rand.org/pubs/research_reports/RRA2462-1.html">RAND RR-A2462-1</a> (search excerpt only)</td><td>Severe repetitive loss; repetitive loss</td><td>10.3% and 20.4% of claim payments</td><td>1978 to 2021. Figures not read in the report.</td></tr><tr><td><a href="https://www.gao.gov/assets/gao-26-109045.pdf">GAO-26-109045</a> (FEMA data)</td><td>Properties with two or more losses</td><td>48% of claim dollars</td><td>As of December 2021; released March 2026. Its 2.5% of policies refers to a narrower group, unmitigated repetitive loss properties.</td></tr><tr><td><a href="https://www.everycrsreport.com/reports/R42850.html">CRS R42850</a></td><td>Repetitive and severe repetitive loss</td><td>Over a third of claims paid, about 1% of insured properties</td><td>Described only as historical</td></tr><tr><td><a href="https://www.gao.gov/assets/a110627.html">GAO-04-401T</a></td><td>Repetitive loss</td><td>About 38% of claim costs, about 1% of insured properties</td><td>Historical, as of 2004</td></tr><tr><td><a href="https://www.eesi.org/articles/view/the-national-flood-insurance-program-is-perpetually-underwater-are-there-bipartisan-solutions">NRDC testimony, as reported by EESI</a></td><td>Severe repetitive loss</td><td>Over 10% of claim payouts, 1% of policies</td><td>March 2026 hearing; secondhand account</td></tr></tbody></table><label class="srtreset" for="s6-t1-s0">reset order</label><p>RAND's landing page was read, but the text of its PDF could not be extracted. A second search excerpt gives $31.6 billion (2021 dollars) paid to multiple-loss properties through 2021. Against the $100.5 billion paid through 2021 in the warehouse, restated in 2021 dollars (the window stops there to match), that is about 31%, close to the 10.3% plus 20.4% above if those groups do not overlap. Both are well below GAO's 48%. The difference is unexplained and the RAND figures are unverified, but 48% should not be quoted as the only estimate.</p><p>A FEMA paper on excessive loss properties was identified but not read: the server refused one fetch and the text could not be extracted on the other.</p><p>Technical note on the deflator: the query that restated payments filtered out the BLS annual-average period code M13 from the monthly CPI average. No such rows exist for 1978 to 2021 (0 removed), so the result is the same with or without that filter.</p>
+</section>
+<section>
+<h2>Where it is most concentrated</h2>
+<p>Among states with more than 20,000 paid claims over $1,000, the share on listed properties is highest in Virginia (52.5%), Pennsylvania (49.8%), Alabama (49.0%), North Carolina (48.9%) and Connecticut (48.1%). Louisiana has the most claims (362,660) but a lower share (34.7%), and Florida is at 32.3%. Across all states the lowest include Utah (8.0%), Colorado (8.5%) and North Dakota (9.9%). Each share divides a state's listed claims by all its claims over $1,000.</p>
+</section>
+<section>
+<h2>What this does not show</h2>
+<ul><li>It covers only paid NFIP claims, not uninsured flood damage, private flood insurance or disaster aid.</li><li>It does not test whether concentration is rising or falling, because the property list is one snapshot. RAND's landing page says the share of claim payments going to one- to four-family multiple-loss properties has been declining. GAO reports that the number of unmitigated repetitive loss properties grew from about 131,000 in 2009 to 227,000 in 2026. A falling share and a rising count can both be true.</li><li>Dollar shares by property could not be computed here. A data request has been filed; new series typically take 24 to 48 hours.</li></ul>
 </section>
 <section>
 <h2>What This Report Does Not Answer</h2>
-<ul><li><strong>Concentration measured in dollars</strong>: FEMA's property list carries no payment amounts, so dollar shares are cited from GAO, Pew and NRDC and not computed.</li></ul>
+<ul><li><strong>Concentration in dollars paid</strong>: The warehouse has no dollar amounts per property; published estimates are reported instead and differ by definition and period.</li></ul>
 </section>
 <section>
 <h2>Every query behind this report</h2>
-<p>5 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
-<details class="sqltoggle"><summary>query — 1 rows — 1239 ms</summary><pre><code>SELECT COUNT(*) AS all_rows, COUNT(DISTINCT id) AS ids, SUM(CASE WHEN COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)+COALESCE(amount_paid_icc,0)&gt;0 THEN 1 ELSE 0 END) AS paid_any, SUM(CASE WHEN COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)&gt;0 THEN 1 ELSE 0 END) AS paid_bc, SUM(CASE WHEN COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)&gt;1000 THEN 1 ELSE 0 END) AS over1000, SUM(COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)) AS dollars_bc, SUM(COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)+COALESCE(amount_paid_icc,0)) AS dollars_all, SUM(CASE WHEN COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)&gt;1000 THEN COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0) ELSE 0 END) AS dollars_over1000, MAX(date_of_loss) AS maxd FROM disasters.nfip_claims</code></pre></details>
-<details class="sqltoggle"><summary>query — 47 rows — 1118 ms</summary><pre><code>SELECT total_losses, COUNT(*) AS properties, COUNT(*) FILTER (WHERE nfip_rl) AS rl, COUNT(*) FILTER (WHERE nfip_srl) AS srl, COUNT(*) FILTER (WHERE fma_rl) AS fma_rl_n, COUNT(*) FILTER (WHERE fma_srl) AS fma_srl_n, COUNT(*) FILTER (WHERE mitigated_indicator) AS mitigated, COUNT(*) FILTER (WHERE insured_indicator) AS insured, MAX(as_of_date) AS asof, MAX(most_recent_date_of_loss) AS maxd FROM disasters.nfip_multiple_loss_properties GROUP BY total_losses ORDER BY total_losses</code></pre></details>
-<details class="sqltoggle"><summary>query — 58 rows — 1993 ms</summary><pre><code>WITH m AS (SELECT state_abbr, COUNT(*) AS props, SUM(total_losses) AS mlp_claims, COUNT(*) FILTER (WHERE total_losses&gt;=4) AS props4, SUM(total_losses) FILTER (WHERE total_losses&gt;=4) AS claims4, SUM(total_losses) FILTER (WHERE nfip_rl OR nfip_srl) AS rl_claims, COUNT(*) FILTER (WHERE nfip_rl OR nfip_srl) AS rl_props, SUM(total_losses) FILTER (WHERE nfip_srl OR fma_srl) AS srl_claims, COUNT(*) FILTER (WHERE nfip_srl OR fma_srl) AS srl_props FROM disasters.nfip_multiple_loss_properties GROUP BY state_abbr), c AS (SELECT state_abbr, COUNT(*) AS claims FROM disasters.nfip_claims WHERE COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)&gt;1000 GROUP BY state_abbr) SELECT c.state_abbr, c.claims, m.props, m.mlp_claims, m.props4, m.claims4, m.rl_props, m.rl_claims, m.srl_props, m.srl_claims FROM c LEFT JOIN m ON c.state_abbr=m.state_abbr ORDER BY m.mlp_claims DESC NULLS LAST</code></pre></details>
-<details class="sqltoggle"><summary>query — 6 rows — 15473 ms</summary><pre><code>SELECT CASE WHEN total_losses&gt;=10 THEN '10+' WHEN total_losses&gt;=5 THEN '5-9' WHEN total_losses=4 THEN '4' WHEN total_losses=3 THEN '3' WHEN total_losses=2 THEN '2' ELSE '1' END AS band, COUNT(*) AS props, SUM(total_losses) AS claims, SUM(total_losses)*1.0/1938742 AS share_claims_over1000, SUM(total_losses)*1.0/2119091 AS share_claims_allpaid, COUNT(*) FILTER (WHERE insured_indicator) AS insured, COUNT(*) FILTER (WHERE insured_indicator AND NOT mitigated_indicator) AS insured_unmitigated, COUNT(*) FILTER (WHERE mitigated_indicator) AS mitigated FROM disasters.nfip_multiple_loss_properties GROUP BY CASE WHEN total_losses&gt;=10 THEN '10+' WHEN total_losses&gt;=5 THEN '5-9' WHEN total_losses=4 THEN '4' WHEN total_losses=3 THEN '3' WHEN total_losses=2 THEN '2' ELSE '1' END ORDER BY band</code></pre></details>
-<details class="sqltoggle"><summary>query — 1 rows — 291 ms</summary><pre><code>SELECT CAST(SUM(props) AS DOUBLE) AS props, CAST(SUM(claims) AS DOUBLE) AS claims, CAST(SUM(claims) AS DOUBLE)/1938742 AS sh_over1000, CAST(SUM(claims) AS DOUBLE)/2119091 AS sh_paid, CAST(SUM(claims) AS DOUBLE)/2731064 AS sh_allrec, CAST(SUM(props) AS DOUBLE)/CAST(1938742-SUM(claims)+SUM(props) AS DOUBLE) AS min_prop_share, CAST(SUM(claims) FILTER (WHERE k&gt;=4) AS DOUBLE)/1938742 AS sh4, CAST(SUM(claims) FILTER (WHERE k&gt;=5) AS DOUBLE)/1938742 AS sh5, CAST(SUM(claims) FILTER (WHERE k&gt;=10) AS DOUBLE)/1938742 AS sh10, CAST(SUM(props) FILTER (WHERE k&gt;=4) AS DOUBLE) AS p4, CAST(SUM(props) FILTER (WHERE k&gt;=4) AS DOUBLE)/CAST(1938742-SUM(claims)+SUM(props) AS DOUBLE) AS min_prop4 FROM (VALUES (2,123805,247610),(3,57414,172242),(4,27387,109548),(5,28709,171758),(10,3064,39991)) AS t(k,props,claims)</code></pre></details>
+<p>14 warehouse calls ran in this session, in order. Each is reproducible against the same snapshot.</p>
+<details class="sqltoggle"><summary>query — 1 rows — 1669 ms</summary><pre><code>SELECT COUNT(*) AS n, COUNT(DISTINCT id) AS ids, MIN(as_of_date) AS as_min, MAX(as_of_date) AS as_max, MIN(total_losses) AS tl_min, MAX(total_losses) AS tl_max, SUM(total_losses) AS tl_sum, COUNT(total_losses) AS tl_nonnull, MAX(most_recent_date_of_loss) AS last_loss FROM disasters.nfip_multiple_loss_properties</code></pre></details>
+<details class="sqltoggle"><summary>query — 14 rows — 577 ms</summary><pre><code>SELECT nfip_rl, nfip_srl, fma_rl, fma_srl, COUNT(*) AS props, SUM(total_losses) AS losses, MIN(total_losses) AS mn, SUM(CASE WHEN mitigated_indicator THEN 1 ELSE 0 END) AS mitigated, SUM(CASE WHEN insured_indicator THEN 1 ELSE 0 END) AS insured FROM disasters.nfip_multiple_loss_properties GROUP BY nfip_rl, nfip_srl, fma_rl, fma_srl ORDER BY props DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 681 ms</summary><pre><code>SELECT COUNT(*) AS all_rows,
+ SUM(CASE WHEN p &gt; 0 THEN 1 ELSE 0 END) AS paid_gt0,
+ SUM(CASE WHEN p &gt; 1000 THEN 1 ELSE 0 END) AS paid_gt1000,
+ SUM(CASE WHEN bc &gt; 1000 THEN 1 ELSE 0 END) AS bc_gt1000,
+ SUM(CASE WHEN bc &gt; 0 THEN 1 ELSE 0 END) AS bc_gt0,
+ SUM(CASE WHEN bc &gt; 5000 THEN 1 ELSE 0 END) AS bc_gt5000,
+ SUM(p) AS dollars_all, SUM(bc) AS dollars_bc, SUM(CASE WHEN bc &gt; 1000 THEN bc ELSE 0 END) AS dollars_gt1000, MAX(date_of_loss) AS last_loss
+FROM (SELECT date_of_loss, COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)+COALESCE(amount_paid_icc,0) AS p, COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0) AS bc FROM disasters.nfip_claims) t</code></pre></details>
+<details class="sqltoggle"><summary>query — 6 rows — 475 ms</summary><pre><code>SELECT CASE WHEN total_losses=1 THEN '1' WHEN total_losses=2 THEN '2' WHEN total_losses=3 THEN '3' WHEN total_losses=4 THEN '4' WHEN total_losses BETWEEN 5 AND 9 THEN '5-9' ELSE '10+' END AS bin,
+ COUNT(*) AS props, SUM(total_losses) AS losses,
+ SUM(CASE WHEN nfip_rl THEN 1 ELSE 0 END) AS rl_props, SUM(CASE WHEN nfip_rl THEN total_losses ELSE 0 END) AS rl_losses,
+ SUM(CASE WHEN nfip_srl THEN 1 ELSE 0 END) AS srl_props, SUM(CASE WHEN nfip_srl THEN total_losses ELSE 0 END) AS srl_losses
+FROM disasters.nfip_multiple_loss_properties GROUP BY 1 + 0, CASE WHEN total_losses=1 THEN '1' WHEN total_losses=2 THEN '2' WHEN total_losses=3 THEN '3' WHEN total_losses=4 THEN '4' WHEN total_losses BETWEEN 5 AND 9 THEN '5-9' ELSE '10+' END ORDER BY MIN(total_losses)</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 538 ms</summary><pre><code>WITH r AS (SELECT total_losses AS t, ROW_NUMBER() OVER (ORDER BY total_losses DESC, id) AS rn, COUNT(*) OVER () AS n FROM disasters.nfip_multiple_loss_properties)
+SELECT MAX(n) AS n, SUM(CASE WHEN rn &lt;= n*0.01 THEN t ELSE 0 END) AS top1, SUM(CASE WHEN rn &lt;= n*0.10 THEN t ELSE 0 END) AS top10, SUM(t) AS total, SUM(t-1) AS repeat_only,
+ SUM(CASE WHEN t&lt;=20 THEN t ELSE 0 END) AS total_drop_gt20, SUM(CASE WHEN t&gt;20 THEN 1 ELSE 0 END) AS n_gt20, SUM(CASE WHEN t&gt;20 THEN t ELSE 0 END) AS losses_gt20,
+ SUM(CASE WHEN t&gt;=2 THEN t ELSE 0 END) AS total_t2, SUM(CASE WHEN t&gt;=2 THEN 1 ELSE 0 END) AS n_t2 FROM r</code></pre></details>
+<details class="sqltoggle"><summary>query — 58 rows — 1075 ms</summary><pre><code>WITH m AS (SELECT state_abbr, COUNT(*) AS props, SUM(total_losses) AS losses, SUM(CASE WHEN nfip_rl THEN total_losses ELSE 0 END) AS rl_losses, SUM(CASE WHEN nfip_srl THEN total_losses ELSE 0 END) AS srl_losses FROM disasters.nfip_multiple_loss_properties GROUP BY state_abbr),
+c AS (SELECT state_abbr, COUNT(*) AS claims FROM disasters.nfip_claims WHERE COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0) &gt; 1000 GROUP BY state_abbr)
+SELECT c.state_abbr, c.claims, m.props, m.losses, m.rl_losses, m.srl_losses, ROUND(100.0*m.losses/c.claims,1) AS pct_listed, ROUND(100.0*m.rl_losses/c.claims,1) AS pct_rl, ROUND(100.0*m.srl_losses/c.claims,1) AS pct_srl FROM c LEFT JOIN m ON m.state_abbr=c.state_abbr ORDER BY c.claims DESC</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 454 ms</summary><pre><code>SELECT COUNT(*) AS props_insured, SUM(CASE WHEN nfip_rl THEN 1 ELSE 0 END) AS rl_ins, SUM(CASE WHEN nfip_rl AND NOT mitigated_indicator THEN 1 ELSE 0 END) AS rl_ins_unmit, SUM(CASE WHEN nfip_srl AND NOT mitigated_indicator THEN 1 ELSE 0 END) AS srl_ins_unmit, SUM(CASE WHEN NOT mitigated_indicator THEN 1 ELSE 0 END) AS all_ins_unmit FROM disasters.nfip_multiple_loss_properties WHERE insured_indicator</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 4209 ms</summary><pre><code>SELECT SUM(policy_count) AS policies_in_force, COUNT(*) AS n_rows FROM disasters.nfip_policies WHERE &quot;year&quot; IN (2025,2026) AND policy_effective_date &lt;= DATE '2026-09-01' AND policy_termination_date &gt; DATE '2026-09-01'</code></pre></details>
+<details class="sqltoggle"><summary>query — 44 rows — 2112 ms</summary><pre><code>SELECT &quot;year&quot;, SUM(COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)+COALESCE(amount_paid_icc,0)) AS paid FROM disasters.nfip_claims WHERE &quot;year&quot; &lt;= 2021 GROUP BY &quot;year&quot; ORDER BY &quot;year&quot;</code></pre></details>
+<details class="sqltoggle"><summary>adjust_inflation — 3409 ms</summary><pre><code>SELECT &quot;year&quot; AS yr, SUM(COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)+COALESCE(amount_paid_icc,0)) AS paid FROM disasters.nfip_claims WHERE &quot;year&quot; &lt;= 2021 GROUP BY &quot;year&quot;</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 2070 ms</summary><pre><code>WITH c AS (SELECT series, &quot;year&quot; AS y, period, &quot;value&quot; AS v FROM econ.inflation_metrics WHERE series='CUUR0000SA0' AND period LIKE 'M%' AND period &lt;&gt; 'M13'),
+a AS (SELECT CAST(y AS INTEGER) AS y, AVG(v) AS cpi FROM c GROUP BY CAST(y AS INTEGER)),
+p AS (SELECT &quot;year&quot; AS y, SUM(COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)+COALESCE(amount_paid_icc,0)) AS paid FROM disasters.nfip_claims WHERE &quot;year&quot; &lt;= 2021 GROUP BY &quot;year&quot;)
+SELECT COUNT(*) AS yrs, SUM(p.paid) AS nominal, SUM(p.paid*270.96975/a.cpi) AS real2021, 31.6e9/SUM(p.paid*270.96975/a.cpi) AS mlp_share FROM p JOIN a ON a.y=p.y</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 112 ms</summary><pre><code>SELECT CAST(100.0*741826/1938742 AS DOUBLE) AS listed, CAST(100.0*656624/1938742 AS DOUBLE) AS rl, CAST(100.0*185527/1938742 AS DOUBLE) AS srl, CAST(100.0*500770/1938742 AS DOUBLE) AS repeat_only, CAST(100.0*741826/2119853 AS DOUBLE) AS listed_allpaid, CAST(100.0*656624/2119853 AS DOUBLE) AS rl_allpaid, CAST(100.0*185527/2119853 AS DOUBLE) AS srl_allpaid, CAST(100.0*33451/741826 AS DOUBLE) AS top1_listed, CAST(100.0*173409/741826 AS DOUBLE) AS top10_listed, CAST(100.0*33451/1938742 AS DOUBLE) AS top1_all, CAST(100.0*173409/1938742 AS DOUBLE) AS top10_all, CAST(100.0*89487/4536241 AS DOUBLE) AS rl_policy_pct, CAST(100.0*94350/4536241 AS DOUBLE) AS any_policy_pct, CAST(100.0*247610/1938742 AS DOUBLE) AS b2, CAST(100.0*172242/1938742 AS DOUBLE) AS b3, CAST(100.0*109548/1938742 AS DOUBLE) AS b4, CAST(100.0*171758/1938742 AS DOUBLE) AS b59, CAST(100.0*39991/1938742 AS DOUBLE) AS b10, CAST(100.0*737075/1938742 AS DOUBLE) AS drop_gt20 FROM (VALUES (1)) t(x)</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 830 ms</summary><pre><code>SELECT COUNT(*) AS n_m13 FROM econ.inflation_metrics WHERE series='CUUR0000SA0' AND period='M13' AND &quot;year&quot; BETWEEN 1978 AND 2021</code></pre></details>
+<details class="sqltoggle"><summary>query — 1 rows — 1070 ms</summary><pre><code>SELECT SUM(CASE WHEN nfip_srl OR fma_srl THEN 1 ELSE 0 END) AS srl_any_props, SUM(CASE WHEN nfip_srl OR fma_srl THEN total_losses ELSE 0 END) AS srl_any_losses, SUM(CASE WHEN nfip_rl OR fma_rl THEN 1 ELSE 0 END) AS rl_any_props, SUM(CASE WHEN nfip_rl OR fma_rl THEN total_losses ELSE 0 END) AS rl_any_losses, SUM(CASE WHEN mitigated_indicator THEN 1 ELSE 0 END) AS mitigated FROM disasters.nfip_multiple_loss_properties</code></pre></details>
 
 </section>
 <section class="sources">
 <h2>Sources</h2>
 <ol>
-<li><a href="https://www.fema.gov/api/open/v1/NfipMultipleLossProperties">FEMA NFIP Multiple Loss Properties (disasters.nfip_multiple_loss_properties)</a> <span class="note">— Snapshot 2026-12-09</span><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT CASE WHEN total_losses&gt;=10 THEN '10+' WHEN total_losses&gt;=5 THEN '5-9' WHEN total_losses=4 THEN '4' WHEN total_losses=3 THEN '3' WHEN total_losses=2 THEN '2' ELSE '1' END AS band, COUNT(*) AS props, SUM(total_losses) AS claims, SUM(total_losses)*1.0/1938742 AS share_claims_over1000, SUM(total_losses)*1.0/2119091 AS share_claims_allpaid, COUNT(*) FILTER (WHERE insured_indicator) AS insured, COUNT(*) FILTER (WHERE insured_indicator AND NOT mitigated_indicator) AS insured_unmitigated, COUNT(*) FILTER (WHERE mitigated_indicator) AS mitigated FROM disasters.nfip_multiple_loss_properties GROUP BY CASE WHEN total_losses&gt;=10 THEN '10+' WHEN total_losses&gt;=5 THEN '5-9' WHEN total_losses=4 THEN '4' WHEN total_losses=3 THEN '3' WHEN total_losses=2 THEN '2' ELSE '1' END ORDER BY band</code></pre></details></li>
-<li><a href="https://www.fema.gov/about/reports-and-data/openfema/v3/NfipClaimsV3.parquet">FEMA NFIP claims (disasters.nfip_claims), denominators</a> <span class="note">— 1978 to 2026-11-14. paid_bc (2,119,091) is claims with a building or contents payment</span><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT COUNT(*) AS all_rows, COUNT(DISTINCT id) AS ids, SUM(CASE WHEN COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)+COALESCE(amount_paid_icc,0)&gt;0 THEN 1 ELSE 0 END) AS paid_any, SUM(CASE WHEN COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)&gt;0 THEN 1 ELSE 0 END) AS paid_bc, SUM(CASE WHEN COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)&gt;1000 THEN 1 ELSE 0 END) AS over1000 FROM disasters.nfip_claims</code></pre></details></li>
-<li>State shares (both tables)<details class="sqltoggle"><summary>Show SQL</summary><pre><code>WITH m AS (SELECT state_abbr, SUM(total_losses) AS mlp_claims FROM disasters.nfip_multiple_loss_properties GROUP BY state_abbr), c AS (SELECT state_abbr, COUNT(*) AS claims FROM disasters.nfip_claims WHERE COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0)&gt;1000 GROUP BY state_abbr) SELECT c.state_abbr, c.claims, m.mlp_claims FROM c LEFT JOIN m ON c.state_abbr=m.state_abbr</code></pre></details></li>
-<li><a href="https://www.gao.gov/assets/gao-26-109045.pdf">GAO-26-109045, Flood Risk Mitigation (March 2026)</a></li>
-<li><a href="https://gao.gov/assets/a110627.html">GAO-04-401T (March 2004)</a></li>
-<li><a href="https://www.pew.org/~/media/assets/2016/10/repeatedly_flooded_properties_cost_billions.pdf?la=en">Pew, Repeatedly Flooded Properties Cost Billions (2016)</a></li>
-<li><a href="https://www.nrdc.org/bio/rob-moore/flood-rebuild-repeat-need-flood-insurance-reforms">NRDC, Flood, Rebuild, Repeat (2016)</a></li>
-<li><a href="https://www.rand.org/pubs/research_reports/RRA2462-1.html">RAND RR-A2462-1 summary page</a> <span class="note">— Summary page only, read with a second fetch tool; full report not read</span></li>
-<li><a href="https://www.nrdc.org/bio/anna-weber/flooded-again-visualizing-repeated-flooding-across-us">NRDC, Flooded Again</a> <span class="note">— Independent count: over 250,000 properties, over 750,000 claims</span></li>
+<li><a href="https://www.fema.gov/openfema-data-page/nfip-multiple-loss-properties-v1">disasters.nfip_multiple_loss_properties (FEMA)</a> <span class="note">— snapshot 2026-12-09</span><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT SUM(CASE WHEN nfip_srl OR fma_srl THEN 1 ELSE 0 END) AS srl_any_props, SUM(CASE WHEN nfip_srl OR fma_srl THEN total_losses ELSE 0 END) AS srl_any_losses, SUM(CASE WHEN nfip_rl OR fma_rl THEN total_losses ELSE 0 END) AS rl_any_losses, COUNT(*) AS props, SUM(total_losses) AS losses FROM disasters.nfip_multiple_loss_properties</code></pre></details></li>
+<li><a href="https://www.fema.gov/about/reports-and-data/openfema">disasters.nfip_claims (FEMA)</a> <span class="note">— 1978 to November 2026</span><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT COUNT(*) FROM disasters.nfip_claims WHERE COALESCE(amount_paid_building,0)+COALESCE(amount_paid_contents,0) &gt; 1000</code></pre></details></li>
+<li><a href="https://www.fema.gov/about/reports-and-data/openfema">disasters.nfip_policies, policies in force 2026-09-01</a><details class="sqltoggle"><summary>Show SQL</summary><pre><code>SELECT SUM(policy_count) FROM disasters.nfip_policies WHERE &quot;year&quot; IN (2025,2026) AND policy_effective_date &lt;= DATE '2026-09-01' AND policy_termination_date &gt; DATE '2026-09-01'</code></pre></details></li>
+<li>Claim payments through 2021 in 2021 dollars<details class="sqltoggle"><summary>Show tool call</summary><pre><code>adjust_inflation(sql=&quot;annual sum of building+contents+ICC payments, year &lt;= 2021&quot;, value_col=&quot;paid&quot;, year_col=&quot;yr&quot;, base_year=2021)</code></pre></details></li>
+<li><a href="https://www.gao.gov/assets/gao-26-109045.pdf">GAO-26-109045</a></li>
+<li><a href="https://www.gao.gov/assets/a110627.html">GAO-04-401T</a></li>
+<li><a href="https://www.everycrsreport.com/reports/R42850.html">CRS R42850</a></li>
+<li><a href="https://www.eesi.org/articles/view/the-national-flood-insurance-program-is-perpetually-underwater-are-there-bipartisan-solutions">EESI article reporting NRDC testimony</a></li>
+<li><a href="https://www.rand.org/pubs/research_reports/RRA2462-1.html">RAND RR-A2462-1 (landing page read; report figures from search excerpts only)</a></li>
+<li><a href="https://www.fema.gov/sites/default/files/documents/fema_NFIP-improve-resiliency-item-10-excessive-loss-properties.pdf">FEMA excessive loss properties paper (identified, not read)</a></li>
 </ol>
 </section>
 <footer>
-<p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a></p>
+<p class="footnote">Claim-count shares, not dollar shares. The property list omits some twice-claimed properties and may contain wrongly linked structures.</p>
+<p class="brand"><svg class="mark" width="20" height="20" viewBox="0 0 100 100" role="img" aria-label="AskAmerica"><defs><clipPath id="rp-tile"><rect width="100" height="100" rx="22"/></clipPath></defs><g clip-path="url(#rp-tile)"><polygon fill="#1a3a8a" points="0,0 100,0 0,100"/><polygon fill="#d5322f" points="100,0 100,100 0,100"/></g><path d="M33 34 A17 17 0 1 1 61 46 C55 52 50 55 50 63" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><polygon fill="#fff" points="50,68 52.82,76.12 61.4,76.29 54.57,81.48 57.05,89.71 50,84.8 42.95,89.71 45.43,81.48 38.6,76.29 47.18,76.12"/></svg><strong>AskAmerica</strong> · <a href="https://askamerica.ai">askamerica.ai</a><span class="byline">Prepared 2026-12-24</span></p>
 </footer>
 </main>
 <aside class="printhint" aria-hidden="true">Print · <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>P</kbd></aside>
